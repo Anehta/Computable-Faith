@@ -1,0 +1,118 @@
+1|via|保留|解|凡受造的都藉道而有|∀ e, a.made e → a.through a.word e|via
+2|jointWork|保留|信|所论每一位都参与道的创造行动|∀ p e, a.made e → a.through a.word e → a.through p e|jointWork
+3|selfBan|保留|理|施作者不能参与创造自己的本体|∀ p, a.made (a.essence p) → ¬a.through p (a.essence p)|selfBan
+4|meet|改用|信|给出任意两项与后者已通过的一种检验，能找到同样过关的共同根据|Common.share v.a|meet groundReal upGood informed resource
+5|bare|保留|理|非受造者没有与自己不同的更低根据|∀ e x, ¬a.made x → a.before e x → e = x|bare
+6|inhabitedWorld|保留|理|每个所考虑的情境至少有一样实在之物|∀ w, ∃ x, a.real w x|inhabitedWorld
+7|groundReal|免交|理|若某物实在，它所依赖的根据也实在|∀ w e x, a.before e x → a.real w x → a.real w e|groundReal
+8|goodExample|保留|理|每种选为正的性质都至少有一个实例|∀ g, a.positive g → ∃ x, g x|goodExample
+9|upGood|免交|信|一种正性质能沿根据关系追到源头|∀ g, a.positive g → ∀ e x, a.before e x → g x → g e|upGood
+10|earlier|改用|解|通往每个人至少有一条传授路径，沿途接收者若是成员，传者也是成员|Transport.parent v|earlier parentMember
+11|ourFather|保留|文|祷文的起始传授者称呼父|a.address a.first = a.father|ourFather
+12|sameAddress|保留|解|沿每次传授保持所称呼的对象|∀ i j, a.sends i j → a.address i = a.address j|sameAddress
+13|separate|保留|理|每两个不同情境至少有一个观察者能分清|∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y|separate
+14|informed|免交|信|授予某物存在的根据能保留其可见的区别|∀ e z, a.before e z → ∀ x y, a.see e x = a.see e y → a.see z x = a.see z y|informed
+15|resource|免交|信|每个可提供的具体选项都能追溯到其根据|∀ e z, a.before e z → ∀ i g, a.offer z i g → a.offer e i g|resource
+16|seen|保留|文|有一件可见的受造物|∃ e, a.visible e ∧ a.made e|seen
+17|unseen|保留|文|有一件不可见的受造物|∃ e, ¬a.visible e ∧ a.made e|unseen
+18|namesake|保留|文|所生孩子被命名为耶稣|a.named a.delivered = some a.jesus|namesake
+19|sameChild|保留|解|叙述受孕和分娩时在说同一孩子|a.conceived = a.delivered|sameChild
+20|son|免交|解|按受生的读法理解道与父的关系|a.begotten a.word|son
+21|onlySon|保留|信|受生这个特定关系至多指一位|∀ p q, a.begotten p → a.begotten q → p = q|onlySon
+22|formerGlory|保留|文|有一处创世前的情境，父与道共享荣耀|∃ w, a.prior w ∧ a.gloryBefore w a.father a.word|formerGlory
+23|presence|保留|信|若所承载的本体实在，位格就在场|∀ w p, a.real w (a.essence p) → a.present w p|presence
+24|icon|保留|解|受生者的像不丢失其本体的可辨区别|∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y|icon
+25|notBorn|保留|信|父不处在受生的位置|¬a.begotten a.father|notBorn
+26|notOwnSource|保留|理|发出的关系不指回自身|∀ p, ¬a.origin p p|notOwnSource
+27|notOwnSender|保留|解|此处差遣保惠师的关系不指回自身|∀ p, ¬a.mission p p|notOwnSender
+28|relations|保留|信|凡非父且不受生的位格，都从父发出|∀ p, p ≠ a.father → ¬a.begotten p → a.origin a.father p|relations
+29|given|保留|解|这里所说悔改的成员都在受托的人之列|∀ i, a.member i → a.turns i → a.people i|given
+30|lifeGoal|保留|解|对受托的人，道以给予生命为目的|∀ i, a.people i → a.goalLife a.word i|lifeGoal
+31|raiseGoal|保留|解|对受托的人，给生命的使命含使其复起|∀ p i, a.people i → a.goalLife p i → a.goalRaise p i|raiseGoal
+32|mother|保留|文|受孕叙事中的母亲是马利亚|a.mother a.conceived = a.mary|mother
+33|virgin|保留|文|受孕叙事将母亲描述为童女|a.virgin a.mary a.conceived|virgin
+34|early|保留|文|受孕记在同居之前|a.beforeUnion a.conceived|early
+35|agency|保留|解|受孕归于保惠师所指的那一位|a.source a.conceived = a.helper|agency
+36|childWord|保留|信|把这次受孕所指的孩子认作道|a.named a.conceived = some a.word|childWord
+37|ever|保留|信|神性无始|a.eternal a.deity|ever
+38|begins|保留|信|所取的人性有起点|¬a.eternal a.humanity|begins
+39|divineBearer|保留|信|受生者一直承载神性|∀ p, a.begotten p → ∀ t, a.bears p a.deity t|divineBearer
+40|assumes|保留|解|道自设定的时刻起承载人性|∀ t, a.start ≤ t → a.bears a.word a.humanity t|assumes
+41|twoKinds|保留|信|在所论范围中，所承载的本性限于神性和人性|∀ p n t, a.bears p n t → n = a.deity ∨ n = a.humanity|twoKinds
+42|supply|改用|信|每张有限的需要清单都有人能整张接下|Finite.joint v.a.Repairs|supply down
+43|down|免交|理|能且获准承担高层需要，就能且获准承担低层|∀ p i j, i ≤ j → a.Repairs p j → a.Repairs p i|down
+44|license|保留|解|连最小的代偿也须由人来代表人|∀ p, a.authorized p 0 → a.human p|license
+45|embodied|保留|解|位格若算作人，就在某时承载人性|∀ p, a.human (some p) → ∃ t, a.bears p a.humanity t|embodied
+46|sonAlone|保留|信|所论神圣位格中，只有受生者能取人性|∀ p t, a.bears p a.humanity t → a.begotten p|sonAlone
+47|finiteAgent|改用|信|其他人合在一起，至少有一级没法同时获准并承担|Finite.outside v|finiteAgent
+48|divinity|保留|解|承载神性就满足代表的神性判据|∀ p t, a.bears p a.deity t → a.divine (some p)|divinity
+49|governor|保留|文|有彼拉多交付的记录|a.pilate a.order|governor
+50|crucifixion|保留|文|有钉十字架的记录|a.crucified a.cross|crucifixion
+51|death|保留|文|有断气的记录|a.deadAt a.expiry|death
+52|grave|保留|文|有安葬的记录|a.buried a.grave|grave
+53|prisoner|保留|文|交付的对象是耶稣|a.who a.order = some a.jesus|prisoner
+54|toCross|保留|解|交付接上钉十字架|v.hand a.order a.cross|toCross
+55|toDeath|保留|解|钉十字架接上死亡|v.hand a.cross a.expiry|toDeath
+56|toBurial|保留|解|死亡接上安葬|v.hand a.expiry a.grave|toBurial
+57|sameVictim|保留|解|每次交接不更换人|∀ x y, v.hand x y → a.who x = a.who y|sameVictim
+58|later|保留|理|每次交接推进事件次序|∀ x y, v.hand x y → a.tick x < a.tick y|later
+59|deathIndex|保留|解|死亡记录所在的时刻对准生命日历|a.tick a.expiry = a.died|deathIndex
+60|trulyDead|保留|解|断气确为当事人按人性的死亡|∀ x p, a.deadAt x → a.who x = some p → ¬a.lives p (a.tick x)|trulyDead
+61|atoning|保留|信|采用为罪而死的解释|a.forSins a.expiry|atoning
+62|covered|保留|信|受托者在所论医治范围内|∀ i, a.people i → a.included i|covered
+63|benefit|保留|信|为罪而死且能代偿的这位，使范围内的人得医治|∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i|benefit
+64|report|保留|文|在死后至第三日的窗口内至少有一次显现见证|∃ t, a.died < t ∧ t ≤ a.third ∧ v.testimony a.jesus t|report
+65|bodily|保留|信|所采纳的显现见证足以担保所指之人当时按人性活着|∀ p t, v.testimony p t → a.lives p t|bodily
+66|restDay|保留|解|死后次日仍未按人性复生|¬a.lives a.jesus (a.died + 1)|restDay
+67|resurrection|保留|解|这位死后再有生命，就算复活宣告所指的事件|∀ t, a.died < t → a.lives a.jesus t → a.event|resurrection
+68|alreadyBorn|保留|解|降生起点不晚于死亡日|a.start ≤ a.died|alreadyBorn
+69|divineLife|保留|信|神性所承担的生命不受人性死亡中断|∀ p t, a.bears p a.deity t → a.livesAs p a.deity t|divineLife
+70|permanent|保留|信|耶稣在死后若再活着，次日仍活着|∀ t, a.died < t → a.lives a.jesus t → a.lives a.jesus (t+1)|permanent
+71|ascentRecord|保留|文|按叙事，升天的是道所指的那一位|a.ascends a.word a.ascent|ascentRecord
+72|honor|保留|解|这次升天包含得尊荣|∀ p, a.ascends p a.ascent → a.seat p a.ascent|honor
+73|installation|保留|解|这次的尊荣包含登位|∀ p, a.seat p a.ascent → a.throne a.ascent = some p|installation
+74|returnPledge|保留|信|这次升天者必按宣告再来|∀ p, a.ascends p a.ascent → a.appears p a.coming|returnPledge
+75|living|保留|文|所论者中有活人|∃ i, a.live i|living
+76|exclusive|免交|理|同一审判截面中活人和死人不重合|∀ i, a.dead i → ¬a.live i|exclusive
+77|everyone|保留|解|这次审判所论之人全属活人或死者|∀ i, a.live i ∨ a.dead i|everyone
+78|arrive|保留|解|再临不早于升天|a.ascent ≤ a.coming|arrive
+79|jurisdiction|保留|信|再临时的君王审判活人及被唤起者|∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i|jurisdiction
+80|afterThird|保留|解|升天不早于所说第三日|a.third ≤ a.ascent|afterThird
+81|succession|保留|信|若在位者次日仍活着，同一王位就不更替|∀ p t, a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p|succession
+82|lordName|保留|解|在这个用语中，配受敬拜者也得称为主|∀ p, a.worship p → a.lord p|lordName
+83|guest|保留|信|受托的人有圣灵内住|∀ i, a.people i → a.dwells a.spirit i|guest
+84|renew|保留|信|复活事件成立时，父藉内住者使其居所之人复生|a.event → ∀ i, a.dwells a.spirit i → a.revives a.father a.spirit i|renew
+85|sourceHelp|保留|文|保惠师从父出来|a.origin a.father a.helper|sourceHelp
+86|sourceSpirit|保留|解|把真理的灵从父出来这件事归于圣灵|a.origin a.father a.spirit|sourceSpirit
+87|justOne|保留|信|从父发出的专门关系至多有一个承受者|∀ x y, a.origin a.father x → a.origin a.father y → x = y|justOne
+88|sendHelp|保留|文|耶稣差遣保惠师|a.mission a.jesus a.helper|sendHelp
+89|revere|保留|信|本体非受造又参与一切创造的位格配得敬拜|∀ p, ¬a.made (a.essence p) → (∀ x, a.made x → a.through p x) → a.worship p|revere
+90|praise|保留|解|配得敬拜就配得荣耀|∀ p, a.worship p → a.glory p|praise
+91|utter|保留|文|所选先知有一次起始言说|a.speaks a.prophet a.firstWord|utter
+92|inspire|保留|信|所选先知受保惠师推动|a.moved a.helper a.prophet|inspire
+93|sourceText|保留|解|受感且出言，就在所论话语上归于这一来源|∀ p i t, a.moved p i → a.speaks i t → a.behind p t|sourceText
+94|chainText|改用|解|原话到末端至少有一条保留来源的实际传述链|Transport.record v|chainText keepText
+95|keepText|免交|解|每次传述保留话语的来源归属|∀ x y p, v.copy x y → a.behind p x → a.behind p y|keepText
+96|parentMember|免交|解|成员的这条传授链在群体内部|∀ i j, a.sends i j → a.member j → a.member i|parentMember
+97|keepBody|保留|解|传给成员时不改变身体归属|∀ i j, a.sends i j → a.member j → a.body i = a.body j|keepBody
+98|different|保留|文|有一位成员的恩赐不同于第一人|∃ i, a.member i ∧ a.gift i ≠ a.gift a.first|different
+99|apostle|保留|解|这批传授起于使徒|a.apostolic a.first|apostle
+100|dedicated|保留|信|起始者被分别出来|a.setApart a.first|dedicated
+101|carry|保留|信|进入这条成员传授链时保留奉献身份|∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j|carry
+102|firstField|保留|解|起始者受派到一个起始族群|a.membersSent a.first v.field|firstField
+103|connected|改用|信|通往每族至少有一条能延续差遣的路径|Transport.mission v|connected continueMission
+104|continueMission|免交|信|若已有成员受派，邻接的目标也有成员受派|∀ i x y, a.member i → a.membersSent i x → v.travel x y → ∃ j, a.member j ∧ a.membersSent j y|continueMission
+105|oneRite|保留|解|成员若属同一身体，洗礼就同类型|∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j|oneRite
+106|penitent|保留|文|成员中至少有一位悔改|∃ i, a.member i ∧ a.turns i|penitent
+107|forgive|保留|信|所论成员悔改时得到赦免|∀ i, a.member i → a.turns i → a.forgiven i|forgive
+108|deadWitness|保留|文|所论者中有死者|∃ i, a.dead i|deadWitness
+109|hearAll|保留|信|每位死者听见召唤|∀ i, a.dead i → a.hears i|hearAll
+110|answer|保留|信|所说听见召唤的死者应声出来|∀ i, a.dead i → a.hears i → a.emerges i|answer
+111|emergence|保留|解|这里死者出来表示复起|∀ i, a.dead i → a.emerges i → a.raised i|emergence
+112|afterComing|保留|解|新创造的起点不早于再临|a.coming ≤ a.beginning|afterComing
+113|received|保留|信|至少有一人蒙接纳|∃ i, a.welcomed i|received
+114|entry|保留|信|蒙接纳者在起点得以同住|∀ i, a.welcomed i → a.home i a.beginning|entry
+115|noExile|保留|信|在新创造中已经同住的，次日仍同住|∀ i t, a.beginning ≤ t → a.home i t → a.home i (t+1)|noExile
+116|inhabit|保留|解|所论同住者有生命|∀ i t, a.home i t → a.alive i t|inhabit
+117|noTears|保留|信|新创造中的同住排除眼泪|∀ i t, a.beginning ≤ t → a.home i t → ¬a.tears i t|noTears
+118|noDeath|保留|信|新创造中的同住排除死亡|∀ i t, a.beginning ≤ t → a.home i t → ¬a.perishes i t|noDeath

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="262" viewBox="0 0 680 262">
+<rect x="1" y="1" width="678" height="260" rx="18" fill="#fcf8ec" stroke="#dbc498" stroke-width="2"/>
+<path transform="translate(18 131) scale(0.62)" d="M0-12 2.8-3 10 0 2.8 3 0 12-2.8 3-10 0-2.8-3Z" fill="#b58a49"/><path transform="translate(662 131) scale(0.62)" d="M0-12 2.8-3 10 0 2.8 3 0 12-2.8 3-10 0-2.8-3Z" fill="#b58a49"/><g transform="translate(25 18) scale(1)"><path d="M8 218q5-58 39-65l42-3q44 2 53 68z" fill="#1a6559"/>
+    <path d="M41 157l26 60 33-61" fill="#ece1c0"/>
+    <path d="M55 122v38q20 14 31-3v-33" fill="#a16147"/>
+    <path d="M40 95q0-37 35-32t35 28v13l9 17-11 3q-2 27-21 25l-31-7q-16-7-16-47" fill="#ba7751"/>
+    <path d="M58 113q-12-8-15 1t13 17l-17 23q-12-16-13-54 0-34 31-44 35-9 58 23l-4 17-15-12q-8 21-38 17Z" fill="#3e302f"/>
+    <circle cx="97" cy="103" r="3" fill="#362929"/><path d="M98 133l8-2" stroke="#47312b" stroke-width="3" stroke-linecap="round"/><path d="M122 97 139 68V30q0-21 23-21h100q25 1 25 23v90q0 23-22 23h-105q-21 0-21-22V99Z" fill="#fffcf1" stroke="#937349" stroke-width="3"/><g transform="translate(215 75) scale(0.81)">
+    <circle r="58" fill="#e0a23e"/><path transform="translate(0 -5) scale(1.36)" d="M-4 -24h8v16h15v8H4v28h-8V0h-15v-8h15z" fill="#fff9de"/>
+    <path d="M-62 53q2-33 39-24 12 3 23 25 4-25 21-29 31-8 44 24-44-7-64 15-17-23-63-11" fill="#39745c"/>
+    </g>
+    <path d="M306 107H411" stroke="#c89f64" stroke-width="5" stroke-dasharray="7 11"/>
+    <path d="M399 94l13 13-13 13" fill="none" stroke="#c89f64" stroke-width="5"/>
+    <circle cx="351" cy="107" r="30" fill="#f2dda8"/>
+    <text x="351" y="121" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#a05b19">?</text>
+    <rect x="432" y="20" width="169" height="178" rx="84" fill="#fdf9ea" stroke="#ccad75" stroke-width="3" stroke-dasharray="6 8"/>
+    <text x="516" y="137" text-anchor="middle" font-family="Georgia,serif" font-size="94" font-weight="bold" fill="#a05b19">?</text></g>
+</svg>

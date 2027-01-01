@@ -1,0 +1,1271 @@
+import Basis
+import Basis.Kernel15
+open Basis
+set_option maxHeartbeats 6500000
+set_option maxRecDepth 12000
+example : Hope.list = [Hope.Step.oneSon,Hope.Step.oneSpirit,Hope.Step.entrusted,Hope.Step.mediator,Hope.Step.will,Hope.Step.gift,Hope.Step.faithful,Hope.Step.death,Hope.Step.life,Hope.Step.pending,Hope.Step.home,Hope.Step.meeting] := rfl
+example : Hope.needed .promise = [Hope.Step.oneSpirit,Hope.Step.entrusted,Hope.Step.will,Hope.Step.gift] := rfl
+example : Hope.needed .rescue = [Hope.Step.faithful,Hope.Step.oneSpirit,Hope.Step.entrusted,Hope.Step.will,Hope.Step.gift] := rfl
+example : Hope.needed .encounter = [Hope.Step.oneSon,Hope.Step.mediator,Hope.Step.home,Hope.Step.meeting,Hope.Step.faithful,Hope.Step.oneSpirit,Hope.Step.entrusted,Hope.Step.will,Hope.Step.gift] := rfl
+example : Hope.needed .later = [Hope.Step.death,Hope.Step.pending,Hope.Step.oneSon,Hope.Step.mediator,Hope.Step.home,Hope.Step.meeting,Hope.Step.faithful,Hope.Step.oneSpirit,Hope.Step.entrusted,Hope.Step.will,Hope.Step.gift] := rfl
+example : Hope.needed .victory = [Hope.Step.oneSon,Hope.Step.oneSpirit,Hope.Step.entrusted,Hope.Step.mediator,Hope.Step.will,Hope.Step.gift,Hope.Step.faithful,Hope.Step.death,Hope.Step.life,Hope.Step.pending,Hope.Step.home,Hope.Step.meeting] := rfl
+example : Hope.History.further = [Hope.Step.entrusted,Hope.Step.gift,Hope.Step.faithful,Hope.Step.death,Hope.Step.life,Hope.Step.home,Hope.Step.meeting,Hope.Step.pending] := rfl
+example : Hope.Footing.baseKeys = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.lifeGoal,Key.raiseGoal] := rfl
+example : Hope.Footing.going = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.lifeGoal,Key.raiseGoal,Key.ascentRecord] := rfl
+example : Hope.Footing.seated = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.lifeGoal,Key.raiseGoal,Key.ascentRecord,Key.report,Key.permanent,Key.honor,Key.installation,Key.succession] := rfl
+example : Hope.Name.sharedKeys = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.lifeGoal,Key.raiseGoal,Key.ascentRecord,Key.meet,Key.bare,Key.separate,Key.icon] := rfl
+example : Hope.History.remaining = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.living,Key.everyone,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Plain.plan = [Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.seen,Key.unseen,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.notBorn,Key.notOwnSource,Key.notOwnSender,Key.relations,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.later,Key.deathIndex,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.bodily,Key.restDay,Key.resurrection,Key.alreadyBorn,Key.divineLife,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.afterThird,Key.succession,Key.lordName,Key.guest,Key.renew,Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Previous.budget = [Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.later,Key.deathIndex,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.bodily,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.afterThird,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Short.menu = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.later,Key.deathIndex,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Passion.retained = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Rooted.Local.route .t01 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.formerGlory] := rfl
+example : Rooted.Local.limited true true .t01 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample] := rfl
+example : Rooted.Local.route .t02 = [Key.earlier,Key.ourFather,Key.sameAddress] := rfl
+example : Rooted.Local.limited true true .t02 = [Key.earlier,Key.ourFather,Key.sameAddress] := rfl
+example : Rooted.Local.indicator .t02 = .ourFather := rfl
+example : Rooted.Local.route .t03 = [Key.meet,Key.bare,Key.separate] := rfl
+example : Rooted.Local.limited true true .t03 = [Key.meet,Key.bare,Key.separate] := rfl
+example : Rooted.Local.route .t05 = [Key.namesake,Key.onlySon,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Rooted.Local.limited true true .t05 = [Key.namesake,Key.onlySon,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Rooted.Local.route .t06 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Rooted.Local.limited true true .t06 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Rooted.Local.indicator .t06 = .presence := rfl
+example : Rooted.Local.route .t07 = [Key.meet,Key.bare,Key.separate,Key.namesake,Key.icon,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Rooted.Local.limited true true .t07 = [Key.meet,Key.bare,Key.separate,Key.namesake,Key.icon,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Rooted.Local.indicator .t07 = .icon := rfl
+example : Rooted.Local.route .t11 = [Key.namesake,Key.onlySon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.childWord,Key.assumes,Key.supply,Key.embodied,Key.sonAlone,Key.finiteAgent] := rfl
+example : Rooted.Local.limited true true .t11 = [Key.namesake,Key.onlySon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.childWord,Key.assumes,Key.supply,Key.embodied,Key.sonAlone,Key.finiteAgent] := rfl
+example : Rooted.Local.indicator .t11 = .given := rfl
+example : Rooted.Local.route .t12 = [Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Rooted.Local.limited true true .t12 = [Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Rooted.Local.indicator .t12 = .mother := rfl
+example : Rooted.Local.route .t13 = [Key.namesake,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.sonAlone] := rfl
+example : Rooted.Local.limited true true .t13 = [Key.namesake,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.sonAlone] := rfl
+example : Rooted.Local.indicator .t13 = .ever := rfl
+example : Rooted.Local.route .t14 = [Key.namesake,Key.onlySon,Key.childWord,Key.divineBearer,Key.assumes,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity] := rfl
+example : Rooted.Local.limited true true .t14 = [Key.namesake,Key.onlySon,Key.childWord,Key.divineBearer,Key.assumes,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity] := rfl
+example : Rooted.Local.indicator .t14 = .license := rfl
+example : Rooted.Local.route .t15 = [Key.namesake,Key.childWord,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead] := rfl
+example : Rooted.Local.limited true true .t15 = [Key.namesake,Key.childWord,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead] := rfl
+example : Rooted.Local.indicator .t15 = .governor := rfl
+example : Rooted.Local.route .t16 = [Key.namesake,Key.onlySon,Key.childWord,Key.assumes,Key.supply,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.grave,Key.prisoner,Key.sameVictim,Key.atoning,Key.covered,Key.benefit] := rfl
+example : Rooted.Local.limited true true .t16 = [Key.namesake,Key.onlySon,Key.childWord,Key.assumes,Key.supply,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.grave,Key.prisoner,Key.sameVictim,Key.atoning,Key.covered,Key.benefit] := rfl
+example : Rooted.Local.indicator .t16 = .atoning := rfl
+example : Rooted.Local.route .t19 = [Key.namesake,Key.childWord,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge] := rfl
+example : Rooted.Local.limited true true .t19 = [Key.namesake,Key.childWord,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge] := rfl
+example : Rooted.Local.route .t20 = [Key.namesake,Key.childWord,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.jurisdiction,Key.different,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Rooted.Local.limited true true .t20 = [Key.namesake,Key.childWord,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.jurisdiction,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Rooted.Local.indicator .t20 = .living := rfl
+example : Rooted.Local.route .t21 = [Key.namesake,Key.childWord,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.succession] := rfl
+example : Rooted.Local.limited true true .t21 = [Key.namesake,Key.childWord,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.succession] := rfl
+example : Rooted.Local.indicator .t21 = .report := rfl
+example : Rooted.Local.route .t24 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Rooted.Local.limited true true .t24 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Rooted.Local.route .t25 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.formerGlory,Key.revere,Key.praise] := rfl
+example : Rooted.Local.limited true true .t25 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.revere,Key.praise] := rfl
+example : Rooted.Local.indicator .t25 = .revere := rfl
+example : Rooted.Local.route .t26 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.utter,Key.inspire,Key.sourceText,Key.chainText] := rfl
+example : Rooted.Local.limited true true .t26 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.utter,Key.inspire,Key.sourceText,Key.chainText] := rfl
+example : Rooted.Local.indicator .t26 = .utter := rfl
+example : Rooted.Local.route .t27 = [Key.earlier,Key.keepBody,Key.different] := rfl
+example : Rooted.Local.limited true true .t27 = [Key.earlier,Key.keepBody,Key.different] := rfl
+example : Rooted.Local.indicator .t27 = .different := rfl
+example : Rooted.Local.route .t28 = [Key.earlier,Key.keepBody,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected] := rfl
+example : Rooted.Local.limited true true .t28 = [Key.earlier,Key.keepBody,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected] := rfl
+example : Rooted.Local.indicator .t28 = .apostle := rfl
+example : Rooted.Local.route .t29 = [Key.earlier,Key.keepBody,Key.oneRite,Key.penitent,Key.forgive] := rfl
+example : Rooted.Local.limited true true .t29 = [Key.earlier,Key.keepBody,Key.oneRite,Key.penitent,Key.forgive] := rfl
+example : Rooted.Local.indicator .t29 = .oneRite := rfl
+example : Rooted.Local.route .t30 = [Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Rooted.Local.limited true true .t30 = [Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Rooted.Local.route .t31 = [Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Rooted.Local.limited true true .t31 = [Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Rooted.Local.indicator .t31 = .afterComing := rfl
+example : Screen.menu = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Screen.edits = [Key.onlySon,Key.childWord,Key.supply,Key.license,Key.sonAlone] := rfl
+example : Screen.extras = [Key.sonAlone,Key.bare,Key.earlier,Key.later,Key.covered,Key.report,Key.permanent,Key.everyone,Key.chainText,Key.connected,Key.received] := rfl
+example : Screen.mark .meet = .contained := rfl
+example : ∀ v : Setting, Screen.test v .meet = ((Source.four v)) := by intro v; rfl
+example : Screen.mark .bare = .extra := rfl
+example : ∀ v : Setting, Screen.test v .bare = ((Source.basic v)) := by intro v; rfl
+example : Screen.mark .inhabitedWorld = .contained := rfl
+example : ∀ v : Setting, Screen.test v .inhabitedWorld = (let a := v.a; (∀ w, ∃ x, a.real w x)) := by intro v; rfl
+example : Screen.mark .goodExample = .contained := rfl
+example : ∀ v : Setting, Screen.test v .goodExample = (let a := v.a; (∀ g, a.positive g → ∃ x, g x)) := by intro v; rfl
+example : Screen.mark .earlier = .extra := rfl
+example : ∀ v : Setting, Screen.test v .earlier = ((Rooted.network v)) := by intro v; rfl
+example : Screen.mark .ourFather = .contained := rfl
+example : ∀ v : Setting, Screen.test v .ourFather = (let a := v.a; (a.address a.first = a.father)) := by intro v; rfl
+example : Screen.mark .sameAddress = .contained := rfl
+example : ∀ v : Setting, Screen.test v .sameAddress = (let a := v.a; (∀ i j, a.sends i j → a.address i = a.address j)) := by intro v; rfl
+example : Screen.mark .separate = .contained := rfl
+example : ∀ v : Setting, Screen.test v .separate = (let a := v.a; (∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y)) := by intro v; rfl
+example : Screen.mark .namesake = .contained := rfl
+example : ∀ v : Setting, Screen.test v .namesake = (let a := v.a; (a.named a.conceived = some a.jesus)) := by intro v; rfl
+example : Screen.mark .onlySon = .contained := rfl
+example : ∀ v : Setting, Screen.test v .onlySon = ((Screen.identified v)) := by intro v; rfl
+example : Screen.mark .formerGlory = .contained := rfl
+example : ∀ v : Setting, Screen.test v .formerGlory = ((Rooted.share v)) := by intro v; rfl
+example : Screen.mark .presence = .contained := rfl
+example : ∀ v : Setting, Screen.test v .presence = ((Rooted.attendance v)) := by intro v; rfl
+example : Screen.mark .icon = .contained := rfl
+example : ∀ v : Setting, Screen.test v .icon = (let a := v.a; (∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y)) := by intro v; rfl
+example : Screen.mark .given = .contained := rfl
+example : ∀ v : Setting, Screen.test v .given = (let a := v.a; (∃ i, a.people i)) := by intro v; rfl
+example : Screen.mark .lifeGoal = .contained := rfl
+example : ∀ v : Setting, Screen.test v .lifeGoal = (let a := v.a; (∀ i, a.people i → a.goalLife a.word i)) := by intro v; rfl
+example : Screen.mark .raiseGoal = .contained := rfl
+example : ∀ v : Setting, Screen.test v .raiseGoal = (let a := v.a; (∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i)) := by intro v; rfl
+example : Screen.mark .mother = .contained := rfl
+example : ∀ v : Setting, Screen.test v .mother = (let a := v.a; (a.mother a.delivered = a.mary)) := by intro v; rfl
+example : Screen.mark .virgin = .contained := rfl
+example : ∀ v : Setting, Screen.test v .virgin = (let a := v.a; (a.virgin a.mary a.delivered)) := by intro v; rfl
+example : Screen.mark .early = .contained := rfl
+example : ∀ v : Setting, Screen.test v .early = (let a := v.a; (a.beforeUnion a.delivered)) := by intro v; rfl
+example : Screen.mark .agency = .contained := rfl
+example : ∀ v : Setting, Screen.test v .agency = (let a := v.a; (a.source a.delivered = a.helper)) := by intro v; rfl
+example : Screen.mark .childWord = .contained := rfl
+example : ∀ v : Setting, Screen.test v .childWord = ((Screen.inCradle v)) := by intro v; rfl
+example : Screen.mark .ever = .contained := rfl
+example : ∀ v : Setting, Screen.test v .ever = (let a := v.a; (a.eternal a.deity)) := by intro v; rfl
+example : Screen.mark .begins = .contained := rfl
+example : ∀ v : Setting, Screen.test v .begins = (let a := v.a; (¬a.eternal a.humanity)) := by intro v; rfl
+example : Screen.mark .divineBearer = .contained := rfl
+example : ∀ v : Setting, Screen.test v .divineBearer = (let a := v.a; (∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t)) := by intro v; rfl
+example : Screen.mark .assumes = .contained := rfl
+example : ∀ v : Setting, Screen.test v .assumes = (let a := v.a; (∀ t, a.start ≤ t → a.bears a.word a.humanity t)) := by intro v; rfl
+example : Screen.mark .twoKinds = .contained := rfl
+example : ∀ v : Setting, Screen.test v .twoKinds = (let a := v.a; (∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity)) := by intro v; rfl
+example : Screen.mark .supply = .contained := rfl
+example : ∀ v : Setting, Screen.test v .supply = ((Finite.joint v.a.Repairs)) := by intro v; rfl
+example : Screen.mark .license = .contained := rfl
+example : ∀ v : Setting, Screen.test v .license = ((Sonship.bridge v)) := by intro v; rfl
+example : Screen.mark .sonAlone = .extra := rfl
+example : ∀ v : Setting, Screen.test v .sonAlone = ((Screen.cutoff v)) := by intro v; rfl
+example : Screen.mark .finiteAgent = .contained := rfl
+example : ∀ v : Setting, Screen.test v .finiteAgent = ((Finite.outside v)) := by intro v; rfl
+example : Screen.mark .divinity = .contained := rfl
+example : ∀ v : Setting, Screen.test v .divinity = (let a := v.a; (∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p))) := by intro v; rfl
+example : Screen.mark .governor = .contained := rfl
+example : ∀ v : Setting, Screen.test v .governor = (let a := v.a; (a.pilate a.order)) := by intro v; rfl
+example : Screen.mark .crucifixion = .contained := rfl
+example : ∀ v : Setting, Screen.test v .crucifixion = (let a := v.a; (a.crucified a.cross)) := by intro v; rfl
+example : Screen.mark .death = .contained := rfl
+example : ∀ v : Setting, Screen.test v .death = (let a := v.a; (a.deadAt a.expiry)) := by intro v; rfl
+example : Screen.mark .grave = .contained := rfl
+example : ∀ v : Setting, Screen.test v .grave = (let a := v.a; (a.buried a.grave)) := by intro v; rfl
+example : Screen.mark .prisoner = .contained := rfl
+example : ∀ v : Setting, Screen.test v .prisoner = (let a := v.a; (a.who a.order = some a.jesus)) := by intro v; rfl
+example : Screen.mark .sameVictim = .contained := rfl
+example : ∀ v : Setting, Screen.test v .sameVictim = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.who x = a.who y)) := by intro v; rfl
+example : Screen.mark .later = .extra := rfl
+example : ∀ v : Setting, Screen.test v .later = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.tick x < a.tick y)) := by intro v; rfl
+example : Screen.mark .trulyDead = .contained := rfl
+example : ∀ v : Setting, Screen.test v .trulyDead = (let a := v.a; (∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died)) := by intro v; rfl
+example : Screen.mark .atoning = .contained := rfl
+example : ∀ v : Setting, Screen.test v .atoning = (let a := v.a; (a.forSins a.expiry)) := by intro v; rfl
+example : Screen.mark .covered = .extra := rfl
+example : ∀ v : Setting, Screen.test v .covered = ((Rooted.somePatient v)) := by intro v; rfl
+example : Screen.mark .benefit = .contained := rfl
+example : ∀ v : Setting, Screen.test v .benefit = (let a := v.a; (∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i)) := by intro v; rfl
+example : Screen.mark .report = .extra := rfl
+example : ∀ v : Setting, Screen.test v .report = ((Short.breath v)) := by intro v; rfl
+example : Screen.mark .permanent = .extra := rfl
+example : ∀ v : Setting, Screen.test v .permanent = ((Short.undying v)) := by intro v; rfl
+example : Screen.mark .ascentRecord = .contained := rfl
+example : ∀ v : Setting, Screen.test v .ascentRecord = (let a := v.a; (a.ascends a.word a.ascent)) := by intro v; rfl
+example : Screen.mark .honor = .contained := rfl
+example : ∀ v : Setting, Screen.test v .honor = (let a := v.a; (a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent)) := by intro v; rfl
+example : Screen.mark .installation = .contained := rfl
+example : ∀ v : Setting, Screen.test v .installation = (let a := v.a; (a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus)) := by intro v; rfl
+example : Screen.mark .returnPledge = .contained := rfl
+example : ∀ v : Setting, Screen.test v .returnPledge = (let a := v.a; (a.ascends a.jesus a.ascent → a.appears a.jesus a.coming)) := by intro v; rfl
+example : Screen.mark .living = .contained := rfl
+example : ∀ v : Setting, Screen.test v .living = (let a := v.a; (∃ i, a.live i)) := by intro v; rfl
+example : Screen.mark .everyone = .extra := rfl
+example : ∀ v : Setting, Screen.test v .everyone = (let a := v.a; (∀ i, a.live i ∨ a.dead i)) := by intro v; rfl
+example : Screen.mark .jurisdiction = .contained := rfl
+example : ∀ v : Setting, Screen.test v .jurisdiction = ((Rooted.returnCourt v)) := by intro v; rfl
+example : Screen.mark .succession = .contained := rfl
+example : ∀ v : Setting, Screen.test v .succession = (let a := v.a; (∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p)) := by intro v; rfl
+example : Screen.mark .sourceHelp = .contained := rfl
+example : ∀ v : Setting, Screen.test v .sourceHelp = (let a := v.a; (a.origin a.father a.helper)) := by intro v; rfl
+example : Screen.mark .sourceSpirit = .contained := rfl
+example : ∀ v : Setting, Screen.test v .sourceSpirit = (let a := v.a; (∀ x, a.origin a.father x → a.mission a.jesus x → x = a.spirit)) := by intro v; rfl
+example : Screen.mark .sendHelp = .contained := rfl
+example : ∀ v : Setting, Screen.test v .sendHelp = (let a := v.a; (a.mission a.jesus a.helper)) := by intro v; rfl
+example : Screen.mark .revere = .contained := rfl
+example : ∀ v : Setting, Screen.test v .revere = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.Common (a.essence p) → a.worship p)) := by intro v; rfl
+example : Screen.mark .praise = .contained := rfl
+example : ∀ v : Setting, Screen.test v .praise = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p)) := by intro v; rfl
+example : Screen.mark .utter = .contained := rfl
+example : ∀ v : Setting, Screen.test v .utter = (let a := v.a; (a.speaks a.prophet a.firstWord)) := by intro v; rfl
+example : Screen.mark .inspire = .contained := rfl
+example : ∀ v : Setting, Screen.test v .inspire = (let a := v.a; (a.moved a.helper a.prophet)) := by intro v; rfl
+example : Screen.mark .sourceText = .contained := rfl
+example : ∀ v : Setting, Screen.test v .sourceText = (let a := v.a; (a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord)) := by intro v; rfl
+example : Screen.mark .chainText = .extra := rfl
+example : ∀ v : Setting, Screen.test v .chainText = ((Transport.record v)) := by intro v; rfl
+example : Screen.mark .keepBody = .contained := rfl
+example : ∀ v : Setting, Screen.test v .keepBody = ((Source.internal v)) := by intro v; rfl
+example : Screen.mark .different = .contained := rfl
+example : ∀ v : Setting, Screen.test v .different = (let a := v.a; (∃ i, a.member i ∧ a.gift i ≠ a.gift a.first)) := by intro v; rfl
+example : Screen.mark .apostle = .context := rfl
+example : ∀ v : Setting, Screen.test v .apostle = ((Rooted.line v)) := by intro v; rfl
+example : Screen.mark .dedicated = .context := rfl
+example : ∀ v : Setting, Screen.test v .dedicated = (let a := v.a; (a.setApart a.first)) := by intro v; rfl
+example : Screen.mark .carry = .contained := rfl
+example : ∀ v : Setting, Screen.test v .carry = (let a := v.a; (∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j)) := by intro v; rfl
+example : Screen.mark .firstField = .contained := rfl
+example : ∀ v : Setting, Screen.test v .firstField = ((Rooted.start v)) := by intro v; rfl
+example : Screen.mark .connected = .extra := rfl
+example : ∀ v : Setting, Screen.test v .connected = ((Transport.mission v)) := by intro v; rfl
+example : Screen.mark .oneRite = .contained := rfl
+example : ∀ v : Setting, Screen.test v .oneRite = (let a := v.a; (∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j)) := by intro v; rfl
+example : Screen.mark .penitent = .contained := rfl
+example : ∀ v : Setting, Screen.test v .penitent = (let a := v.a; (∃ i, a.member i ∧ a.turns i)) := by intro v; rfl
+example : Screen.mark .forgive = .contained := rfl
+example : ∀ v : Setting, Screen.test v .forgive = (let a := v.a; (∀ i, a.member i → a.turns i → a.forgiven i)) := by intro v; rfl
+example : Screen.mark .deadWitness = .contained := rfl
+example : ∀ v : Setting, Screen.test v .deadWitness = (let a := v.a; (∃ i, a.dead i)) := by intro v; rfl
+example : Screen.mark .hearAll = .contained := rfl
+example : ∀ v : Setting, Screen.test v .hearAll = (let a := v.a; (∀ i, a.dead i → a.hears i)) := by intro v; rfl
+example : Screen.mark .answer = .contained := rfl
+example : ∀ v : Setting, Screen.test v .answer = (let a := v.a; (∀ i, a.dead i → a.hears i → a.emerges i)) := by intro v; rfl
+example : Screen.mark .emergence = .contained := rfl
+example : ∀ v : Setting, Screen.test v .emergence = (let a := v.a; (∀ i, a.dead i → a.emerges i → a.raised i)) := by intro v; rfl
+example : Screen.mark .afterComing = .contained := rfl
+example : ∀ v : Setting, Screen.test v .afterComing = (let a := v.a; (a.coming ≤ a.beginning)) := by intro v; rfl
+example : Screen.mark .received = .extra := rfl
+example : ∀ v : Setting, Screen.test v .received = (let a := v.a; (∃ i, a.welcomed i)) := by intro v; rfl
+example : Screen.mark .entry = .contained := rfl
+example : ∀ v : Setting, Screen.test v .entry = (let a := v.a; (∀ i, a.welcomed i → a.home i a.beginning)) := by intro v; rfl
+example : Screen.mark .noExile = .contained := rfl
+example : ∀ v : Setting, Screen.test v .noExile = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1))) := by intro v; rfl
+example : Screen.mark .inhabit = .contained := rfl
+example : ∀ v : Setting, Screen.test v .inhabit = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t)) := by intro v; rfl
+example : Screen.mark .noTears = .contained := rfl
+example : ∀ v : Setting, Screen.test v .noTears = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t)) := by intro v; rfl
+example : Screen.mark .noDeath = .contained := rfl
+example : ∀ v : Setting, Screen.test v .noDeath = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.perishes i t)) := by intro v; rfl
+example : Screen.ByQuestion.route .t01 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.formerGlory] := rfl
+example : Screen.ByQuestion.limited true true .t01 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample] := rfl
+example : Screen.ByQuestion.route .t02 = [Key.earlier,Key.ourFather,Key.sameAddress] := rfl
+example : Screen.ByQuestion.limited true true .t02 = [Key.earlier,Key.ourFather,Key.sameAddress] := rfl
+example : Rooted.Local.indicator .t02 = .ourFather := rfl
+example : Screen.ByQuestion.route .t03 = [Key.meet,Key.bare,Key.separate] := rfl
+example : Screen.ByQuestion.limited true true .t03 = [Key.meet,Key.bare,Key.separate] := rfl
+example : Screen.ByQuestion.route .t05 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Screen.ByQuestion.limited true true .t05 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Screen.ByQuestion.route .t06 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Screen.ByQuestion.limited true true .t06 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Rooted.Local.indicator .t06 = .presence := rfl
+example : Screen.ByQuestion.route .t07 = [Key.meet,Key.bare,Key.separate,Key.namesake,Key.icon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Screen.ByQuestion.limited true true .t07 = [Key.meet,Key.bare,Key.separate,Key.namesake,Key.icon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Rooted.Local.indicator .t07 = .icon := rfl
+example : Screen.ByQuestion.route .t11 = [Key.namesake,Key.onlySon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Screen.ByQuestion.limited true true .t11 = [Key.namesake,Key.onlySon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Rooted.Local.indicator .t11 = .given := rfl
+example : Screen.ByQuestion.route .t12 = [Key.onlySon,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Screen.ByQuestion.limited true true .t12 = [Key.onlySon,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Rooted.Local.indicator .t12 = .mother := rfl
+example : Screen.ByQuestion.route .t13 = [Key.namesake,Key.onlySon,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Screen.ByQuestion.limited true true .t13 = [Key.namesake,Key.onlySon,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Rooted.Local.indicator .t13 = .ever := rfl
+example : Screen.ByQuestion.route .t14 = [Key.namesake,Key.onlySon,Key.childWord,Key.divineBearer,Key.assumes,Key.supply,Key.license,Key.sonAlone,Key.finiteAgent,Key.divinity] := rfl
+example : Screen.ByQuestion.limited true true .t14 = [Key.namesake,Key.onlySon,Key.childWord,Key.divineBearer,Key.assumes,Key.supply,Key.license,Key.sonAlone,Key.finiteAgent,Key.divinity] := rfl
+example : Rooted.Local.indicator .t14 = .license := rfl
+example : Screen.ByQuestion.route .t15 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead] := rfl
+example : Screen.ByQuestion.limited true true .t15 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead] := rfl
+example : Rooted.Local.indicator .t15 = .governor := rfl
+example : Screen.ByQuestion.route .t16 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.grave,Key.prisoner,Key.sameVictim,Key.atoning,Key.covered,Key.benefit] := rfl
+example : Screen.ByQuestion.limited true true .t16 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.grave,Key.prisoner,Key.sameVictim,Key.atoning,Key.covered,Key.benefit] := rfl
+example : Rooted.Local.indicator .t16 = .atoning := rfl
+example : Screen.ByQuestion.route .t19 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge] := rfl
+example : Screen.ByQuestion.limited true true .t19 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge] := rfl
+example : Screen.ByQuestion.route .t20 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.jurisdiction,Key.different,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Screen.ByQuestion.limited true true .t20 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.jurisdiction,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Rooted.Local.indicator .t20 = .living := rfl
+example : Screen.ByQuestion.route .t21 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.succession] := rfl
+example : Screen.ByQuestion.limited true true .t21 = [Key.namesake,Key.onlySon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.succession] := rfl
+example : Rooted.Local.indicator .t21 = .report := rfl
+example : Screen.ByQuestion.route .t24 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Screen.ByQuestion.limited true true .t24 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp] := rfl
+example : Screen.ByQuestion.route .t25 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.formerGlory,Key.revere,Key.praise] := rfl
+example : Screen.ByQuestion.limited true true .t25 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.revere,Key.praise] := rfl
+example : Rooted.Local.indicator .t25 = .revere := rfl
+example : Screen.ByQuestion.route .t26 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.utter,Key.inspire,Key.sourceText,Key.chainText] := rfl
+example : Screen.ByQuestion.limited true true .t26 = [Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.utter,Key.inspire,Key.sourceText,Key.chainText] := rfl
+example : Rooted.Local.indicator .t26 = .utter := rfl
+example : Screen.ByQuestion.route .t27 = [Key.earlier,Key.keepBody,Key.different] := rfl
+example : Screen.ByQuestion.limited true true .t27 = [Key.earlier,Key.keepBody,Key.different] := rfl
+example : Rooted.Local.indicator .t27 = .different := rfl
+example : Screen.ByQuestion.route .t28 = [Key.earlier,Key.keepBody,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected] := rfl
+example : Screen.ByQuestion.limited true true .t28 = [Key.earlier,Key.keepBody,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected] := rfl
+example : Rooted.Local.indicator .t28 = .apostle := rfl
+example : Screen.ByQuestion.route .t29 = [Key.earlier,Key.keepBody,Key.oneRite,Key.penitent,Key.forgive] := rfl
+example : Screen.ByQuestion.limited true true .t29 = [Key.earlier,Key.keepBody,Key.oneRite,Key.penitent,Key.forgive] := rfl
+example : Rooted.Local.indicator .t29 = .oneRite := rfl
+example : Screen.ByQuestion.route .t30 = [Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Screen.ByQuestion.limited true true .t30 = [Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Screen.ByQuestion.route .t31 = [Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Screen.ByQuestion.limited true true .t31 = [Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Rooted.Local.indicator .t31 = .afterComing := rfl
+example : Seal.stages = [Seal.Part.speaker,Seal.Part.publicAim,Seal.Part.request,Seal.Part.continuity,Seal.Part.death,Seal.Part.alive,Seal.Part.order,Seal.Part.intent,Seal.Part.accredits,Seal.Part.began,Seal.Part.lasts,Seal.Part.covers,Seal.Part.fidelity,Seal.Part.honest,Seal.Part.recognize] := rfl
+example : Deed.steps = [Deed.Test.onFile,Deed.Test.source,Deed.Test.earlier,Deed.Test.samePerson,Deed.Test.samePost,Deed.Test.authority,Deed.Test.performance,Deed.Test.effect] := rfl
+example : Correction.rules = [Correction.Rule.access,Correction.Rule.edit,Correction.Rule.concern,Correction.Rule.choice] := rfl
+example : Correction.inputs = [Key.meet,Key.bare,Key.separate,Key.namesake,Key.icon,Key.childWord,Key.supply,Key.sonAlone,Key.finiteAgent] := rfl
+example : Court.rules = [.quiet,.alternative,.free,.silence,.speech,.reserve,.belief,.error] := rfl
+example : Screen.timed = Key.arrive :: Screen.menu := rfl
+example : Rooted.Local.principal = [Canon.Free.Item.t02,Canon.Free.Item.t06,Canon.Free.Item.t07,Canon.Free.Item.t11,Canon.Free.Item.t12,Canon.Free.Item.t13,Canon.Free.Item.t14,Canon.Free.Item.t15,Canon.Free.Item.t16,Canon.Free.Item.t20,Canon.Free.Item.t21,Canon.Free.Item.t25,Canon.Free.Item.t26,Canon.Free.Item.t28,Canon.Free.Item.t29,Canon.Free.Item.t31] := rfl
+example : Rooted.chronological = Key.arrive :: Rooted.menu := rfl
+example : Rooted.change = [Key.earlier,Key.formerGlory,Key.presence,Key.supply,Key.license,Key.embodied,Key.covered,Key.jurisdiction,Key.apostle,Key.firstField] := rfl
+example : Rooted.contexts = [Key.license,Key.apostle,Key.dedicated] := rfl
+example : Sight.rules = [.refer,.cover,.own,.enter,.agree] := rfl
+example : Sight.Table.checks = [.covers,.readout,.coherent,.follows] := rfl
+example : Outcomes.Pair.eight = [.word,.retold,.pointing,.child,.naming,.sense,.event,.copy] := rfl
+example : Jordan.items = [Jordan.Test.name,Jordan.Test.refers,Jordan.Test.down,Jordan.Test.rests,Jordan.Test.sign,Jordan.Test.namedInActs,Jordan.Test.pronoun,Jordan.Test.outpour,Jordan.Test.gift,Jordan.Test.likeness,Jordan.Test.fireReading,Jordan.Test.divide,Jordan.Test.burn,Jordan.Test.riverDay,Jordan.Test.riverCourt,Jordan.Test.dayCourt,Jordan.Test.title] := rfl
+example : Jordan.ways = [[Jordan.Test.namedInActs,Jordan.Test.pronoun,Jordan.Test.outpour,Jordan.Test.gift,Jordan.Test.likeness,Jordan.Test.fireReading,Jordan.Test.title],[Jordan.Test.namedInActs,Jordan.Test.pronoun,Jordan.Test.outpour,Jordan.Test.gift,Jordan.Test.divide,Jordan.Test.burn,Jordan.Test.dayCourt,Jordan.Test.title],[Jordan.Test.namedInActs,Jordan.Test.pronoun,Jordan.Test.outpour,Jordan.Test.gift,Jordan.Test.divide,Jordan.Test.burn,Jordan.Test.riverDay,Jordan.Test.riverCourt,Jordan.Test.title],[Jordan.Test.name,Jordan.Test.refers,Jordan.Test.down,Jordan.Test.rests,Jordan.Test.sign,Jordan.Test.divide,Jordan.Test.burn,Jordan.Test.riverCourt,Jordan.Test.title],[Jordan.Test.name,Jordan.Test.refers,Jordan.Test.down,Jordan.Test.rests,Jordan.Test.sign,Jordan.Test.divide,Jordan.Test.burn,Jordan.Test.riverDay,Jordan.Test.dayCourt,Jordan.Test.title],[Jordan.Test.name,Jordan.Test.refers,Jordan.Test.down,Jordan.Test.rests,Jordan.Test.sign,Jordan.Test.namedInActs,Jordan.Test.pronoun,Jordan.Test.outpour,Jordan.Test.likeness,Jordan.Test.fireReading,Jordan.Test.riverDay,Jordan.Test.title],[Jordan.Test.name,Jordan.Test.refers,Jordan.Test.down,Jordan.Test.rests,Jordan.Test.sign,Jordan.Test.namedInActs,Jordan.Test.pronoun,Jordan.Test.outpour,Jordan.Test.likeness,Jordan.Test.fireReading,Jordan.Test.riverCourt,Jordan.Test.dayCourt,Jordan.Test.title]] := rfl
+example : Jordan.john = [.name,.refers,.down,.rests,.sign] := rfl
+example : Jordan.act = [.namedInActs,.pronoun,.outpour] := rfl
+example : CloseRead.menu = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.later,Key.deathIndex,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : CloseRead.changed = [Key.namesake,Key.given,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.divineBearer,Key.twoKinds,Key.divinity,Key.trulyDead,Key.honor,Key.installation,Key.returnPledge,Key.succession,Key.sourceSpirit,Key.revere,Key.praise,Key.sourceText,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : CloseRead.extras = [Key.bare,Key.earlier,Key.presence,Key.license,Key.embodied,Key.sonAlone,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.later,Key.deathIndex,Key.covered,Key.report,Key.permanent,Key.everyone,Key.arrive,Key.chainText,Key.apostle,Key.firstField,Key.connected,Key.received] := rfl
+example : CloseRead.restore = [Key.sameChild,Key.given,Key.raiseGoal,Key.divineBearer,Key.twoKinds,Key.divinity,Key.trulyDead,Key.honor,Key.installation,Key.succession,Key.justOne,Key.revere,Key.praise,Key.sourceText,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : CloseRead.mark .meet = .contained := rfl
+example : CloseRead.mark .bare = .extra := rfl
+example : CloseRead.mark .inhabitedWorld = .contained := rfl
+example : CloseRead.mark .goodExample = .contained := rfl
+example : CloseRead.mark .earlier = .extra := rfl
+example : CloseRead.mark .ourFather = .contained := rfl
+example : CloseRead.mark .sameAddress = .contained := rfl
+example : CloseRead.mark .separate = .contained := rfl
+example : CloseRead.mark .namesake = .contained := rfl
+example : CloseRead.mark .onlySon = .contained := rfl
+example : CloseRead.mark .formerGlory = .contained := rfl
+example : CloseRead.mark .presence = .extra := rfl
+example : CloseRead.mark .icon = .contained := rfl
+example : CloseRead.mark .given = .contained := rfl
+example : CloseRead.mark .lifeGoal = .contained := rfl
+example : CloseRead.mark .raiseGoal = .contained := rfl
+example : CloseRead.mark .mother = .contained := rfl
+example : CloseRead.mark .virgin = .contained := rfl
+example : CloseRead.mark .early = .contained := rfl
+example : CloseRead.mark .agency = .contained := rfl
+example : CloseRead.mark .childWord = .contained := rfl
+example : CloseRead.mark .ever = .contained := rfl
+example : CloseRead.mark .begins = .contained := rfl
+example : CloseRead.mark .divineBearer = .contained := rfl
+example : CloseRead.mark .assumes = .contained := rfl
+example : CloseRead.mark .twoKinds = .contained := rfl
+example : CloseRead.mark .supply = .contained := rfl
+example : CloseRead.mark .license = .extra := rfl
+example : CloseRead.mark .embodied = .extra := rfl
+example : CloseRead.mark .sonAlone = .extra := rfl
+example : CloseRead.mark .finiteAgent = .contained := rfl
+example : CloseRead.mark .divinity = .contained := rfl
+example : CloseRead.mark .governor = .contained := rfl
+example : CloseRead.mark .crucifixion = .contained := rfl
+example : CloseRead.mark .death = .contained := rfl
+example : CloseRead.mark .grave = .contained := rfl
+example : CloseRead.mark .prisoner = .contained := rfl
+example : CloseRead.mark .toCross = .extra := rfl
+example : CloseRead.mark .toDeath = .extra := rfl
+example : CloseRead.mark .toBurial = .extra := rfl
+example : CloseRead.mark .sameVictim = .extra := rfl
+example : CloseRead.mark .later = .extra := rfl
+example : CloseRead.mark .deathIndex = .extra := rfl
+example : CloseRead.mark .trulyDead = .context := rfl
+example : CloseRead.mark .atoning = .contained := rfl
+example : CloseRead.mark .covered = .extra := rfl
+example : CloseRead.mark .benefit = .contained := rfl
+example : CloseRead.mark .report = .extra := rfl
+example : CloseRead.mark .permanent = .extra := rfl
+example : CloseRead.mark .ascentRecord = .contained := rfl
+example : CloseRead.mark .honor = .contained := rfl
+example : CloseRead.mark .installation = .contained := rfl
+example : CloseRead.mark .returnPledge = .contained := rfl
+example : CloseRead.mark .living = .contained := rfl
+example : CloseRead.mark .everyone = .extra := rfl
+example : CloseRead.mark .arrive = .extra := rfl
+example : CloseRead.mark .jurisdiction = .context := rfl
+example : CloseRead.mark .succession = .contained := rfl
+example : CloseRead.mark .sourceHelp = .contained := rfl
+example : CloseRead.mark .sourceSpirit = .contained := rfl
+example : CloseRead.mark .sendHelp = .contained := rfl
+example : CloseRead.mark .revere = .contained := rfl
+example : CloseRead.mark .praise = .contained := rfl
+example : CloseRead.mark .utter = .contained := rfl
+example : CloseRead.mark .inspire = .contained := rfl
+example : CloseRead.mark .sourceText = .contained := rfl
+example : CloseRead.mark .chainText = .extra := rfl
+example : CloseRead.mark .keepBody = .contained := rfl
+example : CloseRead.mark .different = .contained := rfl
+example : CloseRead.mark .apostle = .extra := rfl
+example : CloseRead.mark .dedicated = .context := rfl
+example : CloseRead.mark .carry = .contained := rfl
+example : CloseRead.mark .firstField = .extra := rfl
+example : CloseRead.mark .connected = .extra := rfl
+example : CloseRead.mark .oneRite = .contained := rfl
+example : CloseRead.mark .penitent = .contained := rfl
+example : CloseRead.mark .forgive = .contained := rfl
+example : CloseRead.mark .deadWitness = .contained := rfl
+example : CloseRead.mark .hearAll = .contained := rfl
+example : CloseRead.mark .answer = .contained := rfl
+example : CloseRead.mark .emergence = .contained := rfl
+example : CloseRead.mark .afterComing = .contained := rfl
+example : CloseRead.mark .received = .extra := rfl
+example : CloseRead.mark .entry = .contained := rfl
+example : CloseRead.mark .noExile = .contained := rfl
+example : CloseRead.mark .inhabit = .contained := rfl
+example : CloseRead.mark .noTears = .contained := rfl
+example : CloseRead.mark .noDeath = .contained := rfl
+example : FinalAudit.mark .via = .contained := rfl
+example : Inverse.mark .via = .extra := rfl
+example : FinalAudit.mark .selfBan = .contained := rfl
+example : Inverse.mark .selfBan = .extra := rfl
+example : FinalAudit.mark .meet = .contained := rfl
+example : Inverse.mark .meet = .contained := rfl
+example : FinalAudit.mark .bare = .extra := rfl
+example : Inverse.mark .bare = .extra := rfl
+example : FinalAudit.mark .inhabitedWorld = .contained := rfl
+example : Inverse.mark .inhabitedWorld = .contained := rfl
+example : FinalAudit.mark .goodExample = .contained := rfl
+example : Inverse.mark .goodExample = .contained := rfl
+example : FinalAudit.mark .earlier = .extra := rfl
+example : Inverse.mark .earlier = .extra := rfl
+example : FinalAudit.mark .ourFather = .contained := rfl
+example : Inverse.mark .ourFather = .contained := rfl
+example : FinalAudit.mark .sameAddress = .contained := rfl
+example : Inverse.mark .sameAddress = .contained := rfl
+example : FinalAudit.mark .separate = .contained := rfl
+example : Inverse.mark .separate = .contained := rfl
+example : FinalAudit.mark .seen = .contained := rfl
+example : FinalAudit.mark .unseen = .contained := rfl
+example : FinalAudit.mark .namesake = .context := rfl
+example : Inverse.mark .namesake = .context := rfl
+example : FinalAudit.mark .sameChild = .extra := rfl
+example : Inverse.mark .sameChild = .extra := rfl
+example : FinalAudit.mark .onlySon = .contained := rfl
+example : Inverse.mark .onlySon = .contained := rfl
+example : FinalAudit.mark .formerGlory = .contained := rfl
+example : Inverse.mark .formerGlory = .contained := rfl
+example : FinalAudit.mark .presence = .extra := rfl
+example : Inverse.mark .presence = .extra := rfl
+example : FinalAudit.mark .icon = .contained := rfl
+example : Inverse.mark .icon = .contained := rfl
+example : FinalAudit.mark .notBorn = .contained := rfl
+example : FinalAudit.mark .notOwnSource = .extra := rfl
+example : FinalAudit.mark .notOwnSender = .extra := rfl
+example : FinalAudit.mark .relations = .contained := rfl
+example : FinalAudit.mark .given = .extra := rfl
+example : Inverse.mark .given = .extra := rfl
+example : FinalAudit.mark .lifeGoal = .contained := rfl
+example : Inverse.mark .lifeGoal = .contained := rfl
+example : FinalAudit.mark .raiseGoal = .extra := rfl
+example : Inverse.mark .raiseGoal = .extra := rfl
+example : FinalAudit.mark .mother = .context := rfl
+example : Inverse.mark .mother = .context := rfl
+example : FinalAudit.mark .virgin = .context := rfl
+example : Inverse.mark .virgin = .context := rfl
+example : FinalAudit.mark .early = .context := rfl
+example : Inverse.mark .early = .context := rfl
+example : FinalAudit.mark .agency = .context := rfl
+example : Inverse.mark .agency = .context := rfl
+example : FinalAudit.mark .childWord = .contained := rfl
+example : Inverse.mark .childWord = .contained := rfl
+example : FinalAudit.mark .ever = .contained := rfl
+example : Inverse.mark .ever = .contained := rfl
+example : FinalAudit.mark .begins = .contained := rfl
+example : Inverse.mark .begins = .contained := rfl
+example : FinalAudit.mark .divineBearer = .extra := rfl
+example : Inverse.mark .divineBearer = .extra := rfl
+example : FinalAudit.mark .assumes = .contained := rfl
+example : Inverse.mark .assumes = .contained := rfl
+example : FinalAudit.mark .twoKinds = .extra := rfl
+example : Inverse.mark .twoKinds = .extra := rfl
+example : FinalAudit.mark .supply = .contained := rfl
+example : Inverse.mark .supply = .contained := rfl
+example : FinalAudit.mark .license = .extra := rfl
+example : Inverse.mark .license = .extra := rfl
+example : FinalAudit.mark .embodied = .extra := rfl
+example : Inverse.mark .embodied = .extra := rfl
+example : FinalAudit.mark .sonAlone = .extra := rfl
+example : Inverse.mark .sonAlone = .extra := rfl
+example : FinalAudit.mark .finiteAgent = .contained := rfl
+example : Inverse.mark .finiteAgent = .contained := rfl
+example : FinalAudit.mark .divinity = .extra := rfl
+example : Inverse.mark .divinity = .extra := rfl
+example : FinalAudit.mark .governor = .contained := rfl
+example : Inverse.mark .governor = .contained := rfl
+example : FinalAudit.mark .crucifixion = .contained := rfl
+example : Inverse.mark .crucifixion = .contained := rfl
+example : FinalAudit.mark .death = .contained := rfl
+example : Inverse.mark .death = .contained := rfl
+example : FinalAudit.mark .grave = .contained := rfl
+example : Inverse.mark .grave = .contained := rfl
+example : FinalAudit.mark .prisoner = .contained := rfl
+example : Inverse.mark .prisoner = .contained := rfl
+example : FinalAudit.mark .toCross = .extra := rfl
+example : Inverse.mark .toCross = .extra := rfl
+example : FinalAudit.mark .toDeath = .extra := rfl
+example : Inverse.mark .toDeath = .extra := rfl
+example : FinalAudit.mark .toBurial = .extra := rfl
+example : Inverse.mark .toBurial = .extra := rfl
+example : FinalAudit.mark .sameVictim = .extra := rfl
+example : Inverse.mark .sameVictim = .extra := rfl
+example : FinalAudit.mark .later = .extra := rfl
+example : Inverse.mark .later = .extra := rfl
+example : FinalAudit.mark .deathIndex = .extra := rfl
+example : Inverse.mark .deathIndex = .extra := rfl
+example : FinalAudit.mark .trulyDead = .extra := rfl
+example : Inverse.mark .trulyDead = .extra := rfl
+example : FinalAudit.mark .atoning = .contained := rfl
+example : Inverse.mark .atoning = .contained := rfl
+example : FinalAudit.mark .covered = .extra := rfl
+example : Inverse.mark .covered = .extra := rfl
+example : FinalAudit.mark .benefit = .contained := rfl
+example : Inverse.mark .benefit = .contained := rfl
+example : FinalAudit.mark .report = .extra := rfl
+example : Inverse.mark .report = .extra := rfl
+example : FinalAudit.mark .bodily = .extra := rfl
+example : Inverse.mark .bodily = .extra := rfl
+example : FinalAudit.mark .restDay = .contained := rfl
+example : FinalAudit.mark .resurrection = .contained := rfl
+example : FinalAudit.mark .alreadyBorn = .extra := rfl
+example : FinalAudit.mark .divineLife = .extra := rfl
+example : FinalAudit.mark .permanent = .contained := rfl
+example : Inverse.mark .permanent = .extra := rfl
+example : FinalAudit.mark .ascentRecord = .contained := rfl
+example : Inverse.mark .ascentRecord = .contained := rfl
+example : FinalAudit.mark .honor = .extra := rfl
+example : Inverse.mark .honor = .extra := rfl
+example : FinalAudit.mark .installation = .extra := rfl
+example : Inverse.mark .installation = .extra := rfl
+example : FinalAudit.mark .returnPledge = .context := rfl
+example : Inverse.mark .returnPledge = .context := rfl
+example : FinalAudit.mark .living = .contained := rfl
+example : Inverse.mark .living = .contained := rfl
+example : FinalAudit.mark .everyone = .extra := rfl
+example : Inverse.mark .everyone = .extra := rfl
+example : FinalAudit.mark .arrive = .extra := rfl
+example : Inverse.mark .arrive = .extra := rfl
+example : FinalAudit.mark .jurisdiction = .context := rfl
+example : Inverse.mark .jurisdiction = .context := rfl
+example : FinalAudit.mark .afterThird = .extra := rfl
+example : Inverse.mark .afterThird = .extra := rfl
+example : FinalAudit.mark .succession = .extra := rfl
+example : Inverse.mark .succession = .extra := rfl
+example : FinalAudit.mark .lordName = .extra := rfl
+example : FinalAudit.mark .guest = .extra := rfl
+example : FinalAudit.mark .renew = .contained := rfl
+example : FinalAudit.mark .sourceHelp = .contained := rfl
+example : Inverse.mark .sourceHelp = .contained := rfl
+example : FinalAudit.mark .sourceSpirit = .contained := rfl
+example : Inverse.mark .sourceSpirit = .contained := rfl
+example : FinalAudit.mark .justOne = .extra := rfl
+example : Inverse.mark .justOne = .extra := rfl
+example : FinalAudit.mark .sendHelp = .contained := rfl
+example : Inverse.mark .sendHelp = .contained := rfl
+example : FinalAudit.mark .revere = .contained := rfl
+example : Inverse.mark .revere = .extra := rfl
+example : FinalAudit.mark .praise = .contained := rfl
+example : Inverse.mark .praise = .extra := rfl
+example : FinalAudit.mark .utter = .contained := rfl
+example : Inverse.mark .utter = .contained := rfl
+example : FinalAudit.mark .inspire = .contained := rfl
+example : Inverse.mark .inspire = .contained := rfl
+example : FinalAudit.mark .sourceText = .extra := rfl
+example : Inverse.mark .sourceText = .extra := rfl
+example : FinalAudit.mark .chainText = .extra := rfl
+example : Inverse.mark .chainText = .extra := rfl
+example : FinalAudit.mark .keepBody = .contained := rfl
+example : Inverse.mark .keepBody = .contained := rfl
+example : FinalAudit.mark .different = .contained := rfl
+example : Inverse.mark .different = .contained := rfl
+example : FinalAudit.mark .apostle = .extra := rfl
+example : Inverse.mark .apostle = .extra := rfl
+example : FinalAudit.mark .dedicated = .context := rfl
+example : Inverse.mark .dedicated = .context := rfl
+example : FinalAudit.mark .carry = .contained := rfl
+example : Inverse.mark .carry = .contained := rfl
+example : FinalAudit.mark .firstField = .extra := rfl
+example : Inverse.mark .firstField = .extra := rfl
+example : FinalAudit.mark .connected = .extra := rfl
+example : Inverse.mark .connected = .extra := rfl
+example : FinalAudit.mark .oneRite = .contained := rfl
+example : Inverse.mark .oneRite = .contained := rfl
+example : FinalAudit.mark .penitent = .contained := rfl
+example : Inverse.mark .penitent = .contained := rfl
+example : FinalAudit.mark .forgive = .contained := rfl
+example : Inverse.mark .forgive = .contained := rfl
+example : FinalAudit.mark .deadWitness = .contained := rfl
+example : Inverse.mark .deadWitness = .contained := rfl
+example : FinalAudit.mark .hearAll = .contained := rfl
+example : Inverse.mark .hearAll = .contained := rfl
+example : FinalAudit.mark .answer = .contained := rfl
+example : Inverse.mark .answer = .contained := rfl
+example : FinalAudit.mark .emergence = .contained := rfl
+example : Inverse.mark .emergence = .contained := rfl
+example : FinalAudit.mark .afterComing = .contained := rfl
+example : Inverse.mark .afterComing = .contained := rfl
+example : FinalAudit.mark .received = .extra := rfl
+example : Inverse.mark .received = .extra := rfl
+example : FinalAudit.mark .entry = .contained := rfl
+example : Inverse.mark .entry = .contained := rfl
+example : FinalAudit.mark .noExile = .extra := rfl
+example : Inverse.mark .noExile = .extra := rfl
+example : FinalAudit.mark .inhabit = .extra := rfl
+example : Inverse.mark .inhabit = .extra := rfl
+example : FinalAudit.mark .noTears = .extra := rfl
+example : Inverse.mark .noTears = .extra := rfl
+example : FinalAudit.mark .noDeath = .extra := rfl
+example : Inverse.mark .noDeath = .extra := rfl
+example : DirectText.menu = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : DirectText.extras = [Key.bare,Key.earlier,Key.presence,Key.license,Key.embodied,Key.sonAlone,Key.later,Key.covered,Key.report,Key.permanent,Key.everyone,Key.arrive,Key.chainText,Key.apostle,Key.firstField,Key.connected,Key.received] := rfl
+example : DirectText.mark .meet = .contained := rfl
+example : DirectText.mark .bare = .extra := rfl
+example : DirectText.mark .inhabitedWorld = .contained := rfl
+example : DirectText.mark .goodExample = .contained := rfl
+example : DirectText.mark .earlier = .extra := rfl
+example : DirectText.mark .ourFather = .contained := rfl
+example : DirectText.mark .sameAddress = .contained := rfl
+example : DirectText.mark .separate = .contained := rfl
+example : DirectText.mark .namesake = .contained := rfl
+example : DirectText.mark .onlySon = .contained := rfl
+example : DirectText.mark .formerGlory = .contained := rfl
+example : DirectText.mark .presence = .extra := rfl
+example : DirectText.mark .icon = .contained := rfl
+example : DirectText.mark .given = .contained := rfl
+example : DirectText.mark .lifeGoal = .contained := rfl
+example : DirectText.mark .raiseGoal = .contained := rfl
+example : DirectText.mark .mother = .contained := rfl
+example : DirectText.mark .virgin = .contained := rfl
+example : DirectText.mark .early = .contained := rfl
+example : DirectText.mark .agency = .contained := rfl
+example : DirectText.mark .childWord = .contained := rfl
+example : DirectText.mark .ever = .contained := rfl
+example : DirectText.mark .begins = .contained := rfl
+example : DirectText.mark .divineBearer = .contained := rfl
+example : DirectText.mark .assumes = .contained := rfl
+example : DirectText.mark .twoKinds = .contained := rfl
+example : DirectText.mark .supply = .contained := rfl
+example : DirectText.mark .license = .extra := rfl
+example : DirectText.mark .embodied = .extra := rfl
+example : DirectText.mark .sonAlone = .extra := rfl
+example : DirectText.mark .finiteAgent = .contained := rfl
+example : DirectText.mark .divinity = .contained := rfl
+example : DirectText.mark .governor = .contained := rfl
+example : DirectText.mark .crucifixion = .contained := rfl
+example : DirectText.mark .death = .contained := rfl
+example : DirectText.mark .grave = .contained := rfl
+example : DirectText.mark .prisoner = .contained := rfl
+example : DirectText.mark .sameVictim = .contained := rfl
+example : DirectText.mark .later = .extra := rfl
+example : DirectText.mark .trulyDead = .contained := rfl
+example : DirectText.mark .atoning = .contained := rfl
+example : DirectText.mark .covered = .extra := rfl
+example : DirectText.mark .benefit = .contained := rfl
+example : DirectText.mark .report = .extra := rfl
+example : DirectText.mark .permanent = .extra := rfl
+example : DirectText.mark .ascentRecord = .contained := rfl
+example : DirectText.mark .honor = .contained := rfl
+example : DirectText.mark .installation = .contained := rfl
+example : DirectText.mark .returnPledge = .contained := rfl
+example : DirectText.mark .living = .contained := rfl
+example : DirectText.mark .everyone = .extra := rfl
+example : DirectText.mark .arrive = .extra := rfl
+example : DirectText.mark .jurisdiction = .context := rfl
+example : DirectText.mark .succession = .contained := rfl
+example : DirectText.mark .sourceHelp = .contained := rfl
+example : DirectText.mark .sourceSpirit = .contained := rfl
+example : DirectText.mark .sendHelp = .contained := rfl
+example : DirectText.mark .revere = .contained := rfl
+example : DirectText.mark .praise = .contained := rfl
+example : DirectText.mark .utter = .contained := rfl
+example : DirectText.mark .inspire = .contained := rfl
+example : DirectText.mark .sourceText = .contained := rfl
+example : DirectText.mark .chainText = .extra := rfl
+example : DirectText.mark .keepBody = .contained := rfl
+example : DirectText.mark .different = .contained := rfl
+example : DirectText.mark .apostle = .extra := rfl
+example : DirectText.mark .dedicated = .context := rfl
+example : DirectText.mark .carry = .contained := rfl
+example : DirectText.mark .firstField = .extra := rfl
+example : DirectText.mark .connected = .extra := rfl
+example : DirectText.mark .oneRite = .contained := rfl
+example : DirectText.mark .penitent = .contained := rfl
+example : DirectText.mark .forgive = .contained := rfl
+example : DirectText.mark .deadWitness = .contained := rfl
+example : DirectText.mark .hearAll = .contained := rfl
+example : DirectText.mark .answer = .contained := rfl
+example : DirectText.mark .emergence = .contained := rfl
+example : DirectText.mark .afterComing = .contained := rfl
+example : DirectText.mark .received = .extra := rfl
+example : DirectText.mark .entry = .contained := rfl
+example : DirectText.mark .noExile = .contained := rfl
+example : DirectText.mark .inhabit = .contained := rfl
+example : DirectText.mark .noTears = .contained := rfl
+example : DirectText.mark .noDeath = .contained := rfl
+example : Role.menu = [Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.seen,Key.unseen,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.notBorn,Key.notOwnSource,Key.notOwnSender,Key.relations,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.bodily,Key.restDay,Key.resurrection,Key.alreadyBorn,Key.divineLife,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.afterThird,Key.succession,Key.lordName,Key.guest,Key.renew,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Role.extras = [Key.bare,Key.earlier,Key.presence,Key.notOwnSource,Key.notOwnSender,Key.license,Key.embodied,Key.sonAlone,Key.later,Key.covered,Key.report,Key.bodily,Key.alreadyBorn,Key.divineLife,Key.everyone,Key.arrive,Key.afterThird,Key.lordName,Key.guest,Key.chainText,Key.apostle,Key.firstField,Key.connected,Key.received] := rfl
+example : Role.mark .via = .contained := rfl
+example : Role.mark .selfBan = .contained := rfl
+example : Role.mark .meet = .contained := rfl
+example : Role.mark .bare = .extra := rfl
+example : Role.mark .inhabitedWorld = .contained := rfl
+example : Role.mark .goodExample = .contained := rfl
+example : Role.mark .earlier = .extra := rfl
+example : Role.mark .ourFather = .contained := rfl
+example : Role.mark .sameAddress = .contained := rfl
+example : Role.mark .separate = .contained := rfl
+example : Role.mark .seen = .contained := rfl
+example : Role.mark .unseen = .contained := rfl
+example : Role.mark .namesake = .contained := rfl
+example : Role.mark .onlySon = .contained := rfl
+example : Role.mark .formerGlory = .contained := rfl
+example : Role.mark .presence = .extra := rfl
+example : Role.mark .icon = .contained := rfl
+example : Role.mark .notBorn = .contained := rfl
+example : Role.mark .notOwnSource = .extra := rfl
+example : Role.mark .notOwnSender = .extra := rfl
+example : Role.mark .relations = .contained := rfl
+example : Role.mark .given = .contained := rfl
+example : Role.mark .lifeGoal = .contained := rfl
+example : Role.mark .raiseGoal = .contained := rfl
+example : Role.mark .mother = .contained := rfl
+example : Role.mark .virgin = .contained := rfl
+example : Role.mark .early = .contained := rfl
+example : Role.mark .agency = .contained := rfl
+example : Role.mark .childWord = .contained := rfl
+example : Role.mark .ever = .contained := rfl
+example : Role.mark .begins = .contained := rfl
+example : Role.mark .divineBearer = .contained := rfl
+example : Role.mark .assumes = .contained := rfl
+example : Role.mark .twoKinds = .contained := rfl
+example : Role.mark .supply = .contained := rfl
+example : Role.mark .license = .extra := rfl
+example : Role.mark .embodied = .extra := rfl
+example : Role.mark .sonAlone = .extra := rfl
+example : Role.mark .finiteAgent = .contained := rfl
+example : Role.mark .divinity = .contained := rfl
+example : Role.mark .governor = .contained := rfl
+example : Role.mark .crucifixion = .contained := rfl
+example : Role.mark .death = .contained := rfl
+example : Role.mark .grave = .contained := rfl
+example : Role.mark .prisoner = .contained := rfl
+example : Role.mark .sameVictim = .contained := rfl
+example : Role.mark .later = .extra := rfl
+example : Role.mark .trulyDead = .contained := rfl
+example : Role.mark .atoning = .contained := rfl
+example : Role.mark .covered = .extra := rfl
+example : Role.mark .benefit = .contained := rfl
+example : Role.mark .report = .extra := rfl
+example : Role.mark .bodily = .extra := rfl
+example : Role.mark .restDay = .contained := rfl
+example : Role.mark .resurrection = .contained := rfl
+example : Role.mark .alreadyBorn = .extra := rfl
+example : Role.mark .divineLife = .extra := rfl
+example : Role.mark .permanent = .contained := rfl
+example : Role.mark .ascentRecord = .contained := rfl
+example : Role.mark .honor = .contained := rfl
+example : Role.mark .installation = .contained := rfl
+example : Role.mark .returnPledge = .contained := rfl
+example : Role.mark .living = .contained := rfl
+example : Role.mark .everyone = .extra := rfl
+example : Role.mark .arrive = .extra := rfl
+example : Role.mark .jurisdiction = .context := rfl
+example : Role.mark .afterThird = .extra := rfl
+example : Role.mark .succession = .contained := rfl
+example : Role.mark .lordName = .extra := rfl
+example : Role.mark .guest = .extra := rfl
+example : Role.mark .renew = .contained := rfl
+example : Role.mark .sourceHelp = .contained := rfl
+example : Role.mark .sourceSpirit = .contained := rfl
+example : Role.mark .sendHelp = .contained := rfl
+example : Role.mark .revere = .contained := rfl
+example : Role.mark .praise = .contained := rfl
+example : Role.mark .utter = .contained := rfl
+example : Role.mark .inspire = .contained := rfl
+example : Role.mark .sourceText = .contained := rfl
+example : Role.mark .chainText = .extra := rfl
+example : Role.mark .keepBody = .contained := rfl
+example : Role.mark .different = .contained := rfl
+example : Role.mark .apostle = .extra := rfl
+example : Role.mark .dedicated = .context := rfl
+example : Role.mark .carry = .contained := rfl
+example : Role.mark .firstField = .extra := rfl
+example : Role.mark .connected = .extra := rfl
+example : Role.mark .oneRite = .contained := rfl
+example : Role.mark .penitent = .contained := rfl
+example : Role.mark .forgive = .contained := rfl
+example : Role.mark .deadWitness = .contained := rfl
+example : Role.mark .hearAll = .contained := rfl
+example : Role.mark .answer = .contained := rfl
+example : Role.mark .emergence = .contained := rfl
+example : Role.mark .afterComing = .contained := rfl
+example : Role.mark .received = .extra := rfl
+example : Role.mark .entry = .contained := rfl
+example : Role.mark .noExile = .contained := rfl
+example : Role.mark .inhabit = .contained := rfl
+example : Role.mark .noTears = .contained := rfl
+example : Role.mark .noDeath = .contained := rfl
+example : Rooted.menu = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.jurisdiction,Key.succession,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Rooted.extras = [Key.bare,Key.earlier,Key.embodied,Key.sonAlone,Key.later,Key.covered,Key.report,Key.permanent,Key.everyone,Key.chainText,Key.connected,Key.received] := rfl
+example : Rooted.mark .meet = .contained := rfl
+example : Rooted.mark .bare = .extra := rfl
+example : Rooted.mark .inhabitedWorld = .contained := rfl
+example : Rooted.mark .goodExample = .contained := rfl
+example : Rooted.mark .earlier = .extra := rfl
+example : Rooted.mark .ourFather = .contained := rfl
+example : Rooted.mark .sameAddress = .contained := rfl
+example : Rooted.mark .separate = .contained := rfl
+example : Rooted.mark .namesake = .contained := rfl
+example : Rooted.mark .onlySon = .contained := rfl
+example : Rooted.mark .formerGlory = .contained := rfl
+example : Rooted.mark .presence = .contained := rfl
+example : Rooted.mark .icon = .contained := rfl
+example : Rooted.mark .given = .contained := rfl
+example : Rooted.mark .lifeGoal = .contained := rfl
+example : Rooted.mark .raiseGoal = .contained := rfl
+example : Rooted.mark .mother = .contained := rfl
+example : Rooted.mark .virgin = .contained := rfl
+example : Rooted.mark .early = .contained := rfl
+example : Rooted.mark .agency = .contained := rfl
+example : Rooted.mark .childWord = .contained := rfl
+example : Rooted.mark .ever = .contained := rfl
+example : Rooted.mark .begins = .contained := rfl
+example : Rooted.mark .divineBearer = .contained := rfl
+example : Rooted.mark .assumes = .contained := rfl
+example : Rooted.mark .twoKinds = .contained := rfl
+example : Rooted.mark .supply = .contained := rfl
+example : Rooted.mark .license = .context := rfl
+example : Rooted.mark .embodied = .extra := rfl
+example : Rooted.mark .sonAlone = .extra := rfl
+example : Rooted.mark .finiteAgent = .contained := rfl
+example : Rooted.mark .divinity = .contained := rfl
+example : Rooted.mark .governor = .contained := rfl
+example : Rooted.mark .crucifixion = .contained := rfl
+example : Rooted.mark .death = .contained := rfl
+example : Rooted.mark .grave = .contained := rfl
+example : Rooted.mark .prisoner = .contained := rfl
+example : Rooted.mark .sameVictim = .contained := rfl
+example : Rooted.mark .later = .extra := rfl
+example : Rooted.mark .trulyDead = .contained := rfl
+example : Rooted.mark .atoning = .contained := rfl
+example : Rooted.mark .covered = .extra := rfl
+example : Rooted.mark .benefit = .contained := rfl
+example : Rooted.mark .report = .extra := rfl
+example : Rooted.mark .permanent = .extra := rfl
+example : Rooted.mark .ascentRecord = .contained := rfl
+example : Rooted.mark .honor = .contained := rfl
+example : Rooted.mark .installation = .contained := rfl
+example : Rooted.mark .returnPledge = .contained := rfl
+example : Rooted.mark .living = .contained := rfl
+example : Rooted.mark .everyone = .extra := rfl
+example : Rooted.mark .jurisdiction = .contained := rfl
+example : Rooted.mark .succession = .contained := rfl
+example : Rooted.mark .sourceHelp = .contained := rfl
+example : Rooted.mark .sourceSpirit = .contained := rfl
+example : Rooted.mark .sendHelp = .contained := rfl
+example : Rooted.mark .revere = .contained := rfl
+example : Rooted.mark .praise = .contained := rfl
+example : Rooted.mark .utter = .contained := rfl
+example : Rooted.mark .inspire = .contained := rfl
+example : Rooted.mark .sourceText = .contained := rfl
+example : Rooted.mark .chainText = .extra := rfl
+example : Rooted.mark .keepBody = .contained := rfl
+example : Rooted.mark .different = .contained := rfl
+example : Rooted.mark .apostle = .context := rfl
+example : Rooted.mark .dedicated = .context := rfl
+example : Rooted.mark .carry = .contained := rfl
+example : Rooted.mark .firstField = .contained := rfl
+example : Rooted.mark .connected = .extra := rfl
+example : Rooted.mark .oneRite = .contained := rfl
+example : Rooted.mark .penitent = .contained := rfl
+example : Rooted.mark .forgive = .contained := rfl
+example : Rooted.mark .deadWitness = .contained := rfl
+example : Rooted.mark .hearAll = .contained := rfl
+example : Rooted.mark .answer = .contained := rfl
+example : Rooted.mark .emergence = .contained := rfl
+example : Rooted.mark .afterComing = .contained := rfl
+example : Rooted.mark .received = .extra := rfl
+example : Rooted.mark .entry = .contained := rfl
+example : Rooted.mark .noExile = .contained := rfl
+example : Rooted.mark .inhabit = .contained := rfl
+example : Rooted.mark .noTears = .contained := rfl
+example : Rooted.mark .noDeath = .contained := rfl
+example : ∀ v : Setting, DirectText.check v .meet = ((Source.four v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .bare = ((Source.basic v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .inhabitedWorld = (let a := v.a; (∀ w, ∃ x, a.real w x)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .goodExample = (let a := v.a; (∀ g, a.positive g → ∃ x, g x)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .earlier = ((Transport.parent v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .ourFather = (let a := v.a; (a.address a.first = a.father)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sameAddress = (let a := v.a; (∀ i j, a.sends i j → a.address i = a.address j)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .separate = (let a := v.a; (∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .namesake = (let a := v.a; (a.named a.conceived = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .onlySon = (let a := v.a; (∀ p q, a.begotten p → a.begotten q → p = q)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .formerGlory = (let a := v.a; (∃ w, a.prior w ∧ a.gloryBefore w a.father a.word)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .presence = (let a := v.a; (∀ w p, a.real w (a.essence p) → a.present w p)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .icon = (let a := v.a; (∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .given = (let a := v.a; (∃ i, a.people i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .lifeGoal = (let a := v.a; (∀ i, a.people i → a.goalLife a.word i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .raiseGoal = (let a := v.a; (∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .mother = (let a := v.a; (a.mother a.delivered = a.mary)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .virgin = (let a := v.a; (a.virgin a.mary a.delivered)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .early = (let a := v.a; (a.beforeUnion a.delivered)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .agency = (let a := v.a; (a.source a.delivered = a.helper)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .childWord = (let a := v.a; (a.named a.conceived = some a.word)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .ever = (let a := v.a; (a.eternal a.deity)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .begins = (let a := v.a; (¬a.eternal a.humanity)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .divineBearer = (let a := v.a; (∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .assumes = (let a := v.a; (∀ t, a.start ≤ t → a.bears a.word a.humanity t)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .twoKinds = (let a := v.a; (∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .supply = ((Finite.joint v.a.Repairs)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .license = (let a := v.a; (∀ p, a.authorized p 0 → a.human p)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .embodied = (let a := v.a; (∀ p, a.human (some p) → ∃ t, a.bears p a.humanity t)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sonAlone = (let a := v.a; (∀ p t, a.bears p a.humanity t → a.begotten p)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .finiteAgent = ((Finite.outside v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .divinity = (let a := v.a; (∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p))) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .governor = (let a := v.a; (a.pilate a.order)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .crucifixion = (let a := v.a; (a.crucified a.cross)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .death = (let a := v.a; (a.deadAt a.expiry)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .grave = (let a := v.a; (a.buried a.grave)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .prisoner = (let a := v.a; (a.who a.order = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sameVictim = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.who x = a.who y)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .later = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.tick x < a.tick y)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .trulyDead = (let a := v.a; (∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .atoning = (let a := v.a; (a.forSins a.expiry)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .covered = (let a := v.a; (∀ i, a.people i → a.included i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .benefit = (let a := v.a; (∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .report = ((Short.breath v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .permanent = ((Short.undying v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .ascentRecord = (let a := v.a; (a.ascends a.word a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .honor = (let a := v.a; (a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .installation = (let a := v.a; (a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .returnPledge = (let a := v.a; (a.ascends a.jesus a.ascent → a.appears a.jesus a.coming)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .living = (let a := v.a; (∃ i, a.live i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .everyone = (let a := v.a; (∀ i, a.live i ∨ a.dead i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .arrive = (let a := v.a; (a.ascent ≤ a.coming)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .jurisdiction = (let a := v.a; (∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .succession = (let a := v.a; (∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sourceHelp = (let a := v.a; (a.origin a.father a.helper)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sourceSpirit = (let a := v.a; (∀ x, a.origin a.father x → a.mission a.jesus x → x = a.spirit)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sendHelp = (let a := v.a; (a.mission a.jesus a.helper)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .revere = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.Common (a.essence p) → a.worship p)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .praise = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .utter = (let a := v.a; (a.speaks a.prophet a.firstWord)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .inspire = (let a := v.a; (a.moved a.helper a.prophet)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .sourceText = (let a := v.a; (a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .chainText = ((Transport.record v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .keepBody = ((Source.internal v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .different = (let a := v.a; (∃ i, a.member i ∧ a.gift i ≠ a.gift a.first)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .apostle = (let a := v.a; (a.apostolic a.first)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .dedicated = (let a := v.a; (a.setApart a.first)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .carry = (let a := v.a; (∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .firstField = (let a := v.a; (a.membersSent a.first v.field)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .connected = ((Transport.mission v)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .oneRite = (let a := v.a; (∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .penitent = (let a := v.a; (∃ i, a.member i ∧ a.turns i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .forgive = (let a := v.a; (∀ i, a.member i → a.turns i → a.forgiven i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .deadWitness = (let a := v.a; (∃ i, a.dead i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .hearAll = (let a := v.a; (∀ i, a.dead i → a.hears i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .answer = (let a := v.a; (∀ i, a.dead i → a.hears i → a.emerges i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .emergence = (let a := v.a; (∀ i, a.dead i → a.emerges i → a.raised i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .afterComing = (let a := v.a; (a.coming ≤ a.beginning)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .received = (let a := v.a; (∃ i, a.welcomed i)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .entry = (let a := v.a; (∀ i, a.welcomed i → a.home i a.beginning)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .noExile = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1))) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .inhabit = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .noTears = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t)) := by intro v; rfl
+example : ∀ v : Setting, DirectText.check v .noDeath = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.perishes i t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .via = (let a := v.a; (∀ e, a.made e → a.through a.word e)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .selfBan = (let a := v.a; (∀ p, a.made (a.essence p) → ¬a.through p (a.essence p))) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .meet = ((Source.four v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .bare = ((Source.basic v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .inhabitedWorld = (let a := v.a; (∀ w, ∃ x, a.real w x)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .goodExample = (let a := v.a; (∀ g, a.positive g → ∃ x, g x)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .earlier = ((Transport.parent v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .ourFather = (let a := v.a; (a.address a.first = a.father)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sameAddress = (let a := v.a; (∀ i j, a.sends i j → a.address i = a.address j)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .separate = (let a := v.a; (∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .seen = (let a := v.a; (∃ e, a.visible e ∧ a.made e)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .unseen = (let a := v.a; (∃ e, ¬a.visible e ∧ a.made e)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .namesake = (let a := v.a; (a.named a.conceived = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .onlySon = ((Role.separates v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .formerGlory = (let a := v.a; (∃ w, a.prior w ∧ a.gloryBefore w a.father a.word)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .presence = (let a := v.a; (∀ w p, a.real w (a.essence p) → a.present w p)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .icon = (let a := v.a; (∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .notBorn = (let a := v.a; (¬a.begotten a.father)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .notOwnSource = (let a := v.a; (¬a.origin a.father a.father)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .notOwnSender = (let a := v.a; (¬a.mission a.jesus a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .relations = (let a := v.a; (a.jesus ≠ a.spirit)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .given = (let a := v.a; (∃ i, a.people i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .lifeGoal = (let a := v.a; (∀ i, a.people i → a.goalLife a.word i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .raiseGoal = (let a := v.a; (∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .mother = (let a := v.a; (a.mother a.delivered = a.mary)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .virgin = (let a := v.a; (a.virgin a.mary a.delivered)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .early = (let a := v.a; (a.beforeUnion a.delivered)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .agency = (let a := v.a; (a.source a.delivered = a.helper)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .childWord = (let a := v.a; (a.named a.conceived = some a.word)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .ever = (let a := v.a; (a.eternal a.deity)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .begins = (let a := v.a; (¬a.eternal a.humanity)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .divineBearer = (let a := v.a; (∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .assumes = (let a := v.a; (∀ t, a.start ≤ t → a.bears a.word a.humanity t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .twoKinds = (let a := v.a; (∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .supply = (let a := v.a; (Role.four a.Repairs)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .license = (let a := v.a; (∀ p, a.Repairs (some p) 0 → a.human (some p))) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .embodied = (let a := v.a; (∀ p, a.human (some p) → ¬a.begotten p → ∃ n, ¬a.authorized (some p) n)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sonAlone = (let a := v.a; (∀ p, a.bears p a.humanity a.start → a.begotten p)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .finiteAgent = ((Finite.outside v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .divinity = (let a := v.a; (∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p))) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .governor = (let a := v.a; (a.pilate a.order)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .crucifixion = (let a := v.a; (a.crucified a.cross)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .death = (let a := v.a; (a.deadAt a.expiry)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .grave = (let a := v.a; (a.buried a.grave)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .prisoner = (let a := v.a; (a.who a.order = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sameVictim = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.who x = a.who y)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .later = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.tick x < a.tick y)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .trulyDead = (let a := v.a; (∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .atoning = (let a := v.a; (a.forSins a.expiry)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .covered = (let a := v.a; (∀ i, a.people i → a.included i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .benefit = (let a := v.a; (∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .report = (let a := v.a; (∃ t, a.died < t ∧ t ≤ a.third ∧ v.testimony a.jesus t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .bodily = (let a := v.a; (∀ p t, v.testimony p t → a.lives p t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .restDay = (let a := v.a; (¬a.lives a.jesus (a.died + 1))) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .resurrection = (let a := v.a; (∀ t, a.died < t → a.lives a.jesus t → a.event)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .alreadyBorn = (let a := v.a; (a.start ≤ a.died)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .divineLife = (let a := v.a; (∀ p t, a.bears p a.deity t → a.livesAs p a.deity t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .permanent = (let a := v.a; (∀ t, a.died < t → a.lives a.jesus t → a.lives a.jesus (t+1))) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .ascentRecord = (let a := v.a; (a.ascends a.word a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .honor = (let a := v.a; (a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .installation = (let a := v.a; (a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .returnPledge = (let a := v.a; (a.ascends a.jesus a.ascent → a.appears a.jesus a.coming)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .living = (let a := v.a; (∃ i, a.live i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .everyone = (let a := v.a; (∀ i, a.live i ∨ a.dead i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .arrive = (let a := v.a; (a.ascent ≤ a.coming)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .jurisdiction = (let a := v.a; (∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .afterThird = (let a := v.a; (a.third ≤ a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .succession = (let a := v.a; (∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .lordName = (let a := v.a; (∀ p, a.worship p → a.lord p)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .guest = (let a := v.a; (∀ i, a.people i → a.dwells a.spirit i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .renew = (let a := v.a; (a.event → ∀ i, a.dwells a.spirit i → a.revives a.father a.spirit i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sourceHelp = (let a := v.a; (a.origin a.father a.helper)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sourceSpirit = (let a := v.a; (a.father ≠ a.spirit)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sendHelp = (let a := v.a; (a.mission a.jesus a.helper)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .revere = ((Source.esteem v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .praise = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .utter = (let a := v.a; (a.speaks a.prophet a.firstWord)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .inspire = (let a := v.a; (a.moved a.helper a.prophet)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .sourceText = (let a := v.a; (a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .chainText = ((Transport.record v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .keepBody = ((Source.internal v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .different = (let a := v.a; (∃ i, a.member i ∧ a.gift i ≠ a.gift a.first)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .apostle = (let a := v.a; (a.apostolic a.first)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .dedicated = (let a := v.a; (a.setApart a.first)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .carry = (let a := v.a; (∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .firstField = (let a := v.a; (a.membersSent a.first v.field)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .connected = ((Transport.mission v)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .oneRite = (let a := v.a; (∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .penitent = (let a := v.a; (∃ i, a.member i ∧ a.turns i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .forgive = (let a := v.a; (∀ i, a.member i → a.turns i → a.forgiven i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .deadWitness = (let a := v.a; (∃ i, a.dead i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .hearAll = (let a := v.a; (∀ i, a.dead i → a.hears i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .answer = (let a := v.a; (∀ i, a.dead i → a.hears i → a.emerges i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .emergence = (let a := v.a; (∀ i, a.dead i → a.emerges i → a.raised i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .afterComing = (let a := v.a; (a.coming ≤ a.beginning)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .received = (let a := v.a; (∃ i, a.welcomed i)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .entry = (let a := v.a; (∀ i, a.welcomed i → a.home i a.beginning)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .noExile = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1))) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .inhabit = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .noTears = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .noDeath = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.perishes i t)) := by intro v; rfl
+example : ∀ v : Setting, Role.check v .son = (let a := v.a; (a.begotten a.word)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .meet = ((Source.four v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .bare = ((Source.basic v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .inhabitedWorld = (let a := v.a; (∀ w, ∃ x, a.real w x)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .goodExample = (let a := v.a; (∀ g, a.positive g → ∃ x, g x)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .earlier = ((Rooted.network v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .ourFather = (let a := v.a; (a.address a.first = a.father)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sameAddress = (let a := v.a; (∀ i j, a.sends i j → a.address i = a.address j)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .separate = (let a := v.a; (∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .namesake = (let a := v.a; (a.named a.conceived = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .onlySon = (let a := v.a; (∀ p q, a.begotten p → a.begotten q → p = q)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .formerGlory = ((Rooted.share v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .presence = ((Rooted.attendance v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .icon = (let a := v.a; (∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .given = (let a := v.a; (∃ i, a.people i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .lifeGoal = (let a := v.a; (∀ i, a.people i → a.goalLife a.word i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .raiseGoal = (let a := v.a; (∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .mother = (let a := v.a; (a.mother a.delivered = a.mary)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .virgin = (let a := v.a; (a.virgin a.mary a.delivered)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .early = (let a := v.a; (a.beforeUnion a.delivered)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .agency = (let a := v.a; (a.source a.delivered = a.helper)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .childWord = (let a := v.a; (a.named a.conceived = some a.word)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .ever = (let a := v.a; (a.eternal a.deity)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .begins = (let a := v.a; (¬a.eternal a.humanity)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .divineBearer = (let a := v.a; (∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .assumes = (let a := v.a; (∀ t, a.start ≤ t → a.bears a.word a.humanity t)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .twoKinds = (let a := v.a; (∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .supply = ((Rooted.trial v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .license = ((Rooted.human v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .embodied = ((Rooted.represent v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sonAlone = (let a := v.a; (∀ p t, a.bears p a.humanity t → a.begotten p)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .finiteAgent = ((Finite.outside v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .divinity = (let a := v.a; (∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p))) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .governor = (let a := v.a; (a.pilate a.order)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .crucifixion = (let a := v.a; (a.crucified a.cross)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .death = (let a := v.a; (a.deadAt a.expiry)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .grave = (let a := v.a; (a.buried a.grave)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .prisoner = (let a := v.a; (a.who a.order = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sameVictim = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.who x = a.who y)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .later = (let a := v.a; (∀ x y, DirectText.adjacent v x y → a.tick x < a.tick y)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .trulyDead = (let a := v.a; (∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .atoning = (let a := v.a; (a.forSins a.expiry)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .covered = ((Rooted.somePatient v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .benefit = (let a := v.a; (∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .report = ((Short.breath v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .permanent = ((Short.undying v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .ascentRecord = (let a := v.a; (a.ascends a.word a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .honor = (let a := v.a; (a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .installation = (let a := v.a; (a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .returnPledge = (let a := v.a; (a.ascends a.jesus a.ascent → a.appears a.jesus a.coming)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .living = (let a := v.a; (∃ i, a.live i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .everyone = (let a := v.a; (∀ i, a.live i ∨ a.dead i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .jurisdiction = ((Rooted.returnCourt v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .succession = (let a := v.a; (∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sourceHelp = (let a := v.a; (a.origin a.father a.helper)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sourceSpirit = (let a := v.a; (∀ x, a.origin a.father x → a.mission a.jesus x → x = a.spirit)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sendHelp = (let a := v.a; (a.mission a.jesus a.helper)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .revere = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.Common (a.essence p) → a.worship p)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .praise = (let a := v.a; (∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .utter = (let a := v.a; (a.speaks a.prophet a.firstWord)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .inspire = (let a := v.a; (a.moved a.helper a.prophet)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .sourceText = (let a := v.a; (a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .chainText = ((Transport.record v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .keepBody = ((Source.internal v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .different = (let a := v.a; (∃ i, a.member i ∧ a.gift i ≠ a.gift a.first)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .apostle = ((Rooted.line v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .dedicated = (let a := v.a; (a.setApart a.first)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .carry = (let a := v.a; (∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .firstField = ((Rooted.start v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .connected = ((Transport.mission v)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .oneRite = (let a := v.a; (∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .penitent = (let a := v.a; (∃ i, a.member i ∧ a.turns i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .forgive = (let a := v.a; (∀ i, a.member i → a.turns i → a.forgiven i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .deadWitness = (let a := v.a; (∃ i, a.dead i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .hearAll = (let a := v.a; (∀ i, a.dead i → a.hears i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .answer = (let a := v.a; (∀ i, a.dead i → a.hears i → a.emerges i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .emergence = (let a := v.a; (∀ i, a.dead i → a.emerges i → a.raised i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .afterComing = (let a := v.a; (a.coming ≤ a.beginning)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .received = (let a := v.a; (∃ i, a.welcomed i)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .entry = (let a := v.a; (∀ i, a.welcomed i → a.home i a.beginning)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .noExile = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1))) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .inhabit = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .noTears = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t)) := by intro v; rfl
+example : ∀ v : Setting, Rooted.check v .noDeath = (let a := v.a; (∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.perishes i t)) := by intro v; rfl
+example : Role.otherMenu = [Key.son,Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.earlier,Key.ourFather,Key.sameAddress,Key.separate,Key.seen,Key.unseen,Key.namesake,Key.onlySon,Key.formerGlory,Key.presence,Key.icon,Key.notBorn,Key.notOwnSource,Key.notOwnSender,Key.relations,Key.given,Key.lifeGoal,Key.raiseGoal,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.supply,Key.license,Key.embodied,Key.finiteAgent,Key.divinity,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.sameVictim,Key.later,Key.trulyDead,Key.atoning,Key.covered,Key.benefit,Key.report,Key.bodily,Key.restDay,Key.resurrection,Key.alreadyBorn,Key.divineLife,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.afterThird,Key.succession,Key.lordName,Key.guest,Key.renew,Key.sourceHelp,Key.sourceSpirit,Key.sendHelp,Key.revere,Key.praise,Key.utter,Key.inspire,Key.sourceText,Key.chainText,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.oneRite,Key.penitent,Key.forgive,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence,Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Role.fewer = [Key.bare,Key.earlier,Key.presence,Key.notOwnSource,Key.notOwnSender,Key.license,Key.embodied,Key.later,Key.covered,Key.report,Key.bodily,Key.alreadyBorn,Key.divineLife,Key.everyone,Key.arrive,Key.afterThird,Key.lordName,Key.guest,Key.chainText,Key.apostle,Key.firstField,Key.connected,Key.received] := rfl
+example : Bethlehem.wordAndName = [.word,.retold,.pointing,.child,.naming] := rfl
+example : Bethlehem.source = [.word,.sense,.event,.commission,.copy,.delivery,.honest,.knowledge] := rfl
+example : Bethlehem.lasting = [.alive,.remains,.retain,.david] := rfl
+example : Bethlehem.starts = [.rise,.honor,.enter] := rfl
+example : Bethlehem.restrictions = [.king,.later] := rfl
+example : Bethlehem.byLife = Bethlehem.withName ++ Bethlehem.rules ++ Bethlehem.future ++ [.identify] := rfl
+example : Bethlehem.Components.order = [.word,.retold,.pointing,.child,.naming,.sense,.event,.commission,.copyWhat,.copyWho,.gaveWhat,.gaveWho,.honest,.knowledge] := rfl
+example : Christmas.links = [.time .david,.time .king,.time .later] := rfl
+example : SixCases.earlier = [.s0,.d1,.f1] := rfl
+example : SixCases.middle = [.d0,.s1,.f1] := rfl
+example : SixCases.later = [.d0,.f0,.s2] := rfl
+example : SixCases.edges.map SixCases.tail = [.first,.aided,.first,.chair,.finalOnly,.chair,.both] := rfl
+example : SixCases.edges.map SixCases.head = [.chair,.both,.aided,.both,.finalBoth,.finalOnly,.finalBoth] := rfl
+example : Replies.writing = [.word,.sense,.link,.yes,.name] := rfl
+example : Replies.later = [.event,.person,.copy] := rfl
+example : Replies.shared = [.uptake,.honest,.discerning] := rfl
+example : Replies.route .well = [.uptake,.atPlace .well .word,.atPlace .well .sense,.atPlace .well .link,.atPlace .well .yes,.atPlace .well .name,.atPlace .well .event,.atPlace .well .person,.atPlace .well .copy,.honest,.discerning] := rfl
+example : Replies.route .court = [.uptake,.atPlace .court .word,.atPlace .court .sense,.atPlace .court .link,.atPlace .court .yes,.atPlace .court .name,.atPlace .court .event,.atPlace .court .person,.atPlace .court .copy,.honest,.discerning] := rfl
+example : Replies.term .court = "基督" := rfl
+example : Replies.term .well = "弥赛亚" := rfl
+example : ReplyTexts.forms = [["Ἐγώ","εἰμι"],["Ἐγώ","εἰμι"],["Ἐγώ","εἰμι"],["Ἐγώ","εἰμι"],["ἐγώ","εἰμι"],["Ἐγώ","εἰμι"]] := rfl
+example : Focus.route .t01 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.formerGlory] := rfl
+example : Focus.route .t02 = [Key.earlier,Key.ourFather,Key.sameAddress] := rfl
+example : Focus.route .t03 = [Key.meet,Key.bare,Key.separate] := rfl
+example : Focus.route .t04 = [Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.seen,Key.unseen,Key.namesake,Key.sameChild,Key.formerGlory,Key.childWord] := rfl
+example : Focus.route .t05 = [Key.namesake,Key.sameChild,Key.onlySon,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Focus.route .t06 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.presence,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Focus.other6 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.presence,Key.childWord,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent] := rfl
+example : Focus.route .t07 = [Key.meet,Key.bare,Key.separate,Key.namesake,Key.sameChild,Key.icon,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Focus.route .t08 = [Key.meet,Key.bare,Key.inhabitedWorld,Key.goodExample,Key.namesake,Key.sameChild,Key.onlySon,Key.formerGlory,Key.notBorn,Key.notOwnSource,Key.notOwnSender,Key.relations,Key.childWord,Key.assumes,Key.sonAlone,Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp] := rfl
+example : Focus.route .t09 = [Key.via,Key.selfBan,Key.namesake,Key.sameChild,Key.childWord,Key.assumes,Key.sonAlone] := rfl
+example : Focus.route .t10 = [Key.via,Key.namesake,Key.sameChild,Key.childWord] := rfl
+example : Focus.route .t11 = [Key.namesake,Key.sameChild,Key.onlySon,Key.given,Key.lifeGoal,Key.raiseGoal,Key.childWord,Key.assumes,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.penitent] := rfl
+example : Focus.route .t12 = [Key.sameChild,Key.mother,Key.virgin,Key.early,Key.agency,Key.childWord,Key.sourceHelp,Key.sourceSpirit,Key.justOne] := rfl
+example : Focus.route .t13 = [Key.namesake,Key.sameChild,Key.childWord,Key.ever,Key.begins,Key.divineBearer,Key.assumes,Key.twoKinds,Key.sonAlone] := rfl
+example : Focus.route .t14 = [Key.namesake,Key.sameChild,Key.onlySon,Key.childWord,Key.divineBearer,Key.assumes,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.divinity] := rfl
+example : Focus.route .t15 = [Key.namesake,Key.sameChild,Key.childWord,Key.governor,Key.crucifixion,Key.death,Key.grave,Key.prisoner,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.later,Key.deathIndex,Key.trulyDead] := rfl
+example : Focus.route .t16 = [Key.namesake,Key.sameChild,Key.onlySon,Key.given,Key.childWord,Key.assumes,Key.supply,Key.license,Key.embodied,Key.sonAlone,Key.finiteAgent,Key.grave,Key.prisoner,Key.toCross,Key.toDeath,Key.toBurial,Key.sameVictim,Key.atoning,Key.covered,Key.benefit,Key.penitent] := rfl
+example : Focus.route .t17 = [Key.report,Key.bodily,Key.restDay,Key.resurrection] := rfl
+example : Focus.route .t18 = [Key.namesake,Key.sameChild,Key.childWord,Key.divineBearer,Key.assumes,Key.sonAlone,Key.death,Key.prisoner,Key.toCross,Key.toDeath,Key.sameVictim,Key.deathIndex,Key.trulyDead,Key.report,Key.bodily,Key.alreadyBorn,Key.divineLife,Key.permanent] := rfl
+example : Focus.route .t19 = [Key.namesake,Key.sameChild,Key.childWord,Key.ascentRecord,Key.honor,Key.installation,Key.returnPledge] := rfl
+example : Focus.route .t20 = [Key.namesake,Key.sameChild,Key.childWord,Key.report,Key.bodily,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.living,Key.everyone,Key.arrive,Key.jurisdiction,Key.afterThird,Key.succession,Key.different,Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Focus.route .t21 = [Key.namesake,Key.sameChild,Key.childWord,Key.report,Key.bodily,Key.permanent,Key.ascentRecord,Key.honor,Key.installation,Key.afterThird,Key.succession] := rfl
+example : Focus.route .t22 = [Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.formerGlory,Key.notOwnSender,Key.lordName,Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp,Key.revere] := rfl
+example : Focus.route .t23 = [Key.given,Key.report,Key.bodily,Key.resurrection,Key.guest,Key.renew,Key.penitent] := rfl
+example : Focus.route .t24 = [Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.sendHelp] := rfl
+example : Focus.route .t25 = [Key.via,Key.selfBan,Key.meet,Key.bare,Key.inhabitedWorld,Key.formerGlory,Key.revere,Key.praise] := rfl
+example : Focus.route .t26 = [Key.sourceHelp,Key.sourceSpirit,Key.justOne,Key.utter,Key.inspire,Key.sourceText,Key.chainText] := rfl
+example : Focus.route .t27 = [Key.earlier,Key.keepBody,Key.different] := rfl
+example : Focus.route .t28 = [Key.earlier,Key.keepBody,Key.different,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected] := rfl
+example : Focus.second = [Key.earlier,Key.keepBody,Key.apostle,Key.dedicated,Key.carry,Key.firstField,Key.connected,Key.penitent] := rfl
+example : Focus.route .t29 = [Key.earlier,Key.keepBody,Key.oneRite,Key.penitent,Key.forgive] := rfl
+example : Focus.route .t30 = [Key.deadWitness,Key.hearAll,Key.answer,Key.emergence] := rfl
+example : Focus.route .t31 = [Key.afterComing,Key.received,Key.entry,Key.noExile,Key.inhabit,Key.noTears,Key.noDeath] := rfl
+example : Evidence.laws = [([.ascended,.honored,.installed,.alive,.deathless,.continued],.crown),([.b,.c,.h,.o],.a),([.a,.c,.h,.o],.b),([.a,.b,.h,.o],.c),([.a,.b,.c,.o],.h),([.a,.b,.c,.h],.o),([.k,.a,.b,.c,.two],.crown),([.k,.a,.b,.c,.crown],.two),([.k,.h,.o,.two],.crown),([.k,.h,.o,.crown],.two),([.s,.o,.eighteen],.crown),([.s,.o,.crown],.eighteen),([.s,.h,.a,.b,.c,.eighteen],.crown),([.s,.h,.a,.b,.c,.crown],.eighteen),([.k,.s,.h,.two],.eighteen),([.k,.s,.h,.eighteen],.two),([.k,.s,.a,.b,.c,.o,.two],.eighteen),([.k,.s,.a,.b,.c,.o,.eighteen],.two),([.first,.second,.exchange],.called)] := rfl
+example : Evidence.Min.core = [([.ascended,.honored,.installed,.alive,.deathless,.continued],.crown),([.b,.c,.h,.o],.a),([.a,.c,.h,.o],.b),([.a,.b,.h,.o],.c),([.a,.b,.c,.o],.h),([.a,.b,.c,.h],.o),([.k,.a,.b,.c,.two],.crown),([.k,.a,.b,.c,.crown],.two),([.k,.h,.o,.two],.crown),([.k,.h,.o,.crown],.two),([.s,.o,.eighteen],.crown),([.s,.o,.crown],.eighteen),([.k,.s,.h,.two],.eighteen),([.k,.s,.h,.eighteen],.two),([.first,.second,.exchange],.called)] := rfl
+example : Pair.all = [.expected,.royal,.david,.overIsrael,.granted,.just,.enduring,.spirit,.purge,.gather,.divide,.judge,.arms,.dynasty,.staff] := rfl
+example : (Pair.psalms .expected) := by unfold Pair.psalms; decide
+example : (Pair.qumran .expected) := by unfold Pair.qumran; decide
+example : (Pair.later .expected) := by unfold Pair.later; decide
+example : (Pair.psalms .royal) := by unfold Pair.psalms; decide
+example : (Pair.qumran .royal) := by unfold Pair.qumran; decide
+example : (Pair.later .royal) := by unfold Pair.later; decide
+example : (Pair.psalms .david) := by unfold Pair.psalms; decide
+example : (Pair.qumran .david) := by unfold Pair.qumran; decide
+example : (Pair.later .david) := by unfold Pair.later; decide
+example : (Pair.psalms .overIsrael) := by unfold Pair.psalms; decide
+example : (Pair.qumran .overIsrael) := by unfold Pair.qumran; decide
+example : (Pair.later .overIsrael) := by unfold Pair.later; decide
+example : (Pair.psalms .granted) := by unfold Pair.psalms; decide
+example : (Pair.qumran .granted) := by unfold Pair.qumran; decide
+example : (Pair.later .granted) := by unfold Pair.later; decide
+example : (Pair.psalms .just) := by unfold Pair.psalms; decide
+example : (Pair.qumran .just) := by unfold Pair.qumran; decide
+example : (Pair.later .just) := by unfold Pair.later; decide
+example : (Pair.psalms .enduring) := by unfold Pair.psalms; decide
+example : (Pair.qumran .enduring) := by unfold Pair.qumran; decide
+example : (Pair.later .enduring) := by unfold Pair.later; decide
+example : (Pair.psalms .spirit) := by unfold Pair.psalms; decide
+example : ¬ (Pair.qumran .spirit) := by unfold Pair.qumran; decide
+example : (Pair.later .spirit) := by unfold Pair.later; decide
+example : (Pair.psalms .purge) := by unfold Pair.psalms; decide
+example : ¬ (Pair.qumran .purge) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .purge) := by unfold Pair.later; decide
+example : (Pair.psalms .gather) := by unfold Pair.psalms; decide
+example : ¬ (Pair.qumran .gather) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .gather) := by unfold Pair.later; decide
+example : (Pair.psalms .divide) := by unfold Pair.psalms; decide
+example : ¬ (Pair.qumran .divide) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .divide) := by unfold Pair.later; decide
+example : (Pair.psalms .judge) := by unfold Pair.psalms; decide
+example : ¬ (Pair.qumran .judge) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .judge) := by unfold Pair.later; decide
+example : (Pair.psalms .arms) := by unfold Pair.psalms; decide
+example : ¬ (Pair.qumran .arms) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .arms) := by unfold Pair.later; decide
+example : ¬ (Pair.psalms .dynasty) := by unfold Pair.psalms; decide
+example : (Pair.qumran .dynasty) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .dynasty) := by unfold Pair.later; decide
+example : ¬ (Pair.psalms .staff) := by unfold Pair.psalms; decide
+example : (Pair.qumran .staff) := by unfold Pair.qumran; decide
+example : ¬ (Pair.later .staff) := by unfold Pair.later; decide

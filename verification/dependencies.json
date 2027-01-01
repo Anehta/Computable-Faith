@@ -1,0 +1,5480 @@
+{
+  "Logos.Account.reliability_price": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Account.identical_background": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Account.integrated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Account.example_run": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Activity.test_count": [
+    "propext"
+  ],
+  "Logos.Activity.witnesses": [
+    "propext"
+  ],
+  "Logos.Activity.best_of_check": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Activity.best_of_base": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Activity.limits": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Activity.event_named": [],
+  "Logos.Activity.exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Activity.never_all": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Adaptation.ability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Adaptation.image": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Adaptation.honour": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Adaptation.throne": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Adaptation.name_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.all_suffice": [
+    "propext"
+  ],
+  "Logos.Alternatives.indeed_missing": [
+    "propext"
+  ],
+  "Logos.Alternatives.four": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.need_move": [],
+  "Logos.Alternatives.need_symmetry": [],
+  "Logos.Alternatives.need_diagonal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.still_cancellative": [
+    "propext"
+  ],
+  "Logos.Alternatives.need_recovery": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.nine_not_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.grid_same": [],
+  "Logos.Alternatives.grid_both": [],
+  "Logos.Alternatives.grid_reverse": [],
+  "Logos.Alternatives.grid_generate": [],
+  "Logos.Alternatives.need_reflection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.need_compatibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.need_generation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Alternatives.independent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.event_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.removing_instance": [
+    "propext"
+  ],
+  "Logos.Antecedents.negative_models": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.valid": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.activates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.link": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.needed": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Antecedents.every_trigger": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ArchiveProof.jointly_true": [
+    "propext"
+  ],
+  "Logos.ArchiveProof.absent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ArchiveProof.extension": [],
+  "Logos.ArchiveProof.viable_iff": [],
+  "Logos.ArchiveProof.one_claim": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ArchiveProof.whole": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ArchiveProof.requires_consistency": [
+    "propext"
+  ],
+  "Logos.ArchiveProof.common_failure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ArchiveProof.perfect_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ArchiveProof.exact_reading_obstruction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.event_of": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.apart": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.covers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.identities": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.same_bearer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.source_of_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.role_unique": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.World.other_than_both": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.believeSample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.unconfirmed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.unchanged_testimony": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article27": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article28": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article29": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article31": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.guests_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.census_size": [],
+  "Logos.Joint.joint_model": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.alternate_model": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.same_witnesses": [
+    "propext"
+  ],
+  "Logos.Attributes.all_answers_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Attributes.all_answers_at_source": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Attributes.root_not_automatically_informed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Attributes.all_outcomes_iff": [],
+  "Logos.Attributes.power_at_source": [],
+  "Logos.Attributes.impossible_target": [],
+  "Logos.Attributes.power_not_automatic": [],
+  "Logos.Attributes.knowledge_power_do_not_fix_choice": [],
+  "Logos.Attributes.distributive_gap": [],
+  "Logos.Basis.ordered": [
+    "propext"
+  ],
+  "Logos.Basis.disjoint": [
+    "propext"
+  ],
+  "Logos.Basis.shared": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Basis.singles": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Basis.passed": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Basis.every_choice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Basis.smallest": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Basis.counts": [],
+  "Logos.Joint.bindings_sound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.size": [
+    "propext"
+  ],
+  "Logos.Bits.no_repeat": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.cons_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.cut": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.cat": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.arbitrary": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.prescribe": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Bits.included": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Bits.capacity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Bridges.limits": [],
+  "Logos.Bridges.will": [],
+  "Logos.Bridges.naming": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Bridges.wage": [],
+  "Logos.Bridges.circumstances": [],
+  "Logos.Bridges.summons": [],
+  "Logos.Bridges.not_empty": [],
+  "Logos.Bridges.not_one_scope": [],
+  "Logos.Bridges.word": [],
+  "Logos.Bridges.one_meal": [],
+  "Logos.Bridges.no_unanimity": [],
+  "Logos.Bridges.later": [],
+  "Logos.Bridges.realized": [
+    "propext"
+  ],
+  "Logos.Christology.unique_reference": [],
+  "Logos.Christology.uncreated_word": [],
+  "Logos.Christology.scope_counterexample": [],
+  "Logos.Christology.same_person": [],
+  "Logos.Christology.not_confused": [],
+  "Logos.Christology.two_natures": [],
+  "Logos.Christology.undivided_subject": [],
+  "Logos.Christology.two_respects": [],
+  "Logos.Christology.no_flattening": [],
+  "Logos.Christology.one_through_death": [],
+  "Logos.Christology.incarnation_alone": [],
+  "Logos.Chronology.obstruction": [],
+  "Logos.Chronology.included": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Chronology.increasing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Chronology.exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Chronology.finiteness_matters": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Citations.numbered": [],
+  "Logos.Citations.checked": [],
+  "Logos.Citations.correct_refs": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Citations.aligned": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.owns": [
+    "propext"
+  ],
+  "Logos.Clean.from_bank": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Clean.internal": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Clean.no_duplicates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.repaired": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.direct_must_go": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.pairs": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.six": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.lower_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Clean.optimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Codex.lines_follow": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Codex.partition": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Codex.align": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Codex.alignLines": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Codex.merged_not_two_lines": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Codex.gap_excludes_main": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.read_bit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.yes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.timing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.ending": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.classified": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.record_ok": [],
+  "Logos.Combinations.protected_report": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.observation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.rest_in": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.visit_in": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.realize": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.arbitrary_end": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.complete": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.count": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.all_pass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Combinations.cannot_drop": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.at_least_three": [],
+  "Logos.Communion.triple_closed": [],
+  "Logos.Communion.from_minimality": [],
+  "Logos.Communion.profile_exhaustion": [
+    "propext"
+  ],
+  "Logos.Communion.profiles_cover": [
+    "propext"
+  ],
+  "Logos.Communion.from_relations": [
+    "propext"
+  ],
+  "Logos.Communion.full_from_sharing": [
+    "propext"
+  ],
+  "Logos.Communion.three_is_minimal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.price_of_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.complete_graph": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.fourth_not_excluded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.community_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.two_not_enough": [
+    "propext"
+  ],
+  "Logos.Communion.unity": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Communion.same_essence_distinct_person": [],
+  "Logos.Communion.naive_identity_fails": [],
+  "Logos.Compact.unchanged": [
+    "propext"
+  ],
+  "Logos.Compact.overwrite": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Compact.dead_end": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.extend": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.consistent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.compact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.finite_obstruction": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.represented": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.coherent_ideal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.compact_origin": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.finite_upper": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Compact.compact_mediator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Compact.finite_is_not_enough": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.all_text": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.anchors": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.restrict": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.over": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.realize": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.all_sheets": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.twins": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Concordance.actions": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.affirmative": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.negative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.criterion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.alternative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.identical_reports_different_result": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.conflicting_sources": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.combined": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Consequence.instance_model": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.aligned": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.after_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.statements_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.main_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.can_restore": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.test_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.exceptions": [
+    "propext"
+  ],
+  "Logos.Contexts.has_trigger": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.special_live": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.subtheory": [],
+  "Logos.Contexts.repaired": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contexts.two_witnesses": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.one_row": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.rows": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.uniform_policy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.fixed_payoff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.cutoff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.full_support": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Contingent.reveals": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Continuity.through_chain": [],
+  "Logos.Continuity.membership_preserved": [
+    "propext"
+  ],
+  "Logos.Continuity.criterion": [
+    "propext"
+  ],
+  "Logos.Continuity.from_common_past": [],
+  "Logos.Continuity.time_not_space": [
+    "propext"
+  ],
+  "Logos.Continuity.across_space_and_time": [],
+  "Logos.Continuity.common_parent_gap": [],
+  "Logos.Continuity.representation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Convergence.cover_iff": [],
+  "Logos.Convergence.knowledge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Convergence.opportunity": [
+    "propext"
+  ],
+  "Logos.Convergence.price": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Convergence.also_necessary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Convergence.two_facilities": [],
+  "Logos.Convergence.still_open": [
+    "propext"
+  ],
+  "Logos.Counterfactual.outside": [
+    "propext"
+  ],
+  "Logos.Counterfactual.stable_background": [
+    "propext"
+  ],
+  "Logos.Counterfactual.keep_record": [
+    "propext"
+  ],
+  "Logos.Counterfactual.works": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.forced": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.minimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.best": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.triggers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.suspension": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.valid_tests": [],
+  "Logos.Counterfactual.in_main": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.all_live": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Counterfactual.changes": [
+    "propext"
+  ],
+  "Logos.Counterfactual.changes_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Creed.inventory": [
+    "propext"
+  ],
+  "Logos.Creed.together": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Creed.acceptable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Creed.inhabited": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Creed.freedom": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Creed.two_interpretations": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Creed.no_readout": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.reference_chain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article15": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article16": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decision.reads_only": [
+    "propext"
+  ],
+  "Logos.Decision.build": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decision.sound": [
+    "propext"
+  ],
+  "Logos.Decision.check_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decision.definability": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decision.two_models": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decision.infinite_target": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.positive_term": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.indicator_sum": [
+    "propext"
+  ],
+  "Logos.Decomposition.change_variables": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.closed_both_ways": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.return_path": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.from_undirected": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.changed_on_trail": [
+    "propext"
+  ],
+  "Logos.Decomposition.follow": [
+    "propext"
+  ],
+  "Logos.Decomposition.trail_invariant": [
+    "propext"
+  ],
+  "Logos.Decomposition.augment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.matching": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.subtract_row": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.birkhoff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.supported_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.accessible_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.presentation_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.characterization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.status_and_mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Decomposition.one_person_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.cone_positive": [],
+  "Logos.Derivation.ideal_is_source": [],
+  "Logos.Derivation.package_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.independent_iff": [],
+  "Logos.Derivation.source_root": [],
+  "Logos.Derivation.distinguished": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.role_word": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.four_classes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.identification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.naming_and_natures": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Derivation.integrated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Determination.distinguish": [],
+  "Logos.Determination.reconstruction": [],
+  "Logos.Determination.purpose": [
+    "propext"
+  ],
+  "Logos.Determination.unbounded": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Determination.no_date": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Determination.baptism": [],
+  "Logos.Determination.before_is_not_always": [],
+  "Logos.Determination.sending": [
+    "propext"
+  ],
+  "Logos.Determination.foresight": [],
+  "Logos.Determination.image": [],
+  "Logos.Determination.designation": [],
+  "Logos.Determination.third_case": [],
+  "Logos.Determination.life": [],
+  "Logos.Determination.unity": [
+    "propext"
+  ],
+  "Logos.Determination.ordering": [],
+  "Logos.Determination.two_glosses": [],
+  "Logos.Directory.aligned": [],
+  "Logos.Directory.sizes": [],
+  "Logos.Discipleship.least": [],
+  "Logos.Discipleship.closure_iff": [],
+  "Logos.Discipleship.no_seed": [],
+  "Logos.Discipleship.from_one": [
+    "propext"
+  ],
+  "Logos.Discipleship.opposite_policies": [],
+  "Logos.Discipleship.recognized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.only_reciprocity_fails": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.prayer_and_regard": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.two_loves": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.reach_of_command": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.bridge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.one_observation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.regard_without_equal_frequencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Discipleship.one_constant_does_not_decide": [],
+  "Logos.Distinctions.purpose": [],
+  "Logos.Distinctions.neither": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Distinctions.no_license": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Distinctions.hospitality": [],
+  "Logos.Distinctions.two_guests": [],
+  "Logos.Distinctions.consistency": [],
+  "Logos.Distinctions.distinct": [],
+  "Logos.Distinctions.over_time": [],
+  "Logos.Distinctions.limited_transfer": [],
+  "Logos.Dual.from_without": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dual.from_remove": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dual.empty": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dual.done_ok": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dual.covers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Dual.minimal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.mass_step": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.state_mass": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.history_mass": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.average_linear": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.telescope": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.gap_sum": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.edge_estimate": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.path_estimate": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.uniform_bound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.cost_mono": [],
+  "Logos.Dynamics.finite_error": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Dynamics.cesaro_equalization": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.mass": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.forward_limit": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.eventually_once": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.missed": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.lower": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.forces_paths": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.no_excess": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.column_bound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.equal_columns": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.restrict_test": [],
+  "Logos.Equivalence.one_test_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Equivalence.exact_conditions": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Event.selected": [
+    "propext"
+  ],
+  "Logos.Event.protected_rest": [
+    "propext"
+  ],
+  "Logos.Event.split": [
+    "propext"
+  ],
+  "Logos.Event.list_and": [
+    "propext"
+  ],
+  "Logos.Event.all_and": [
+    "propext"
+  ],
+  "Logos.Event.relevant_iff": [
+    "propext"
+  ],
+  "Logos.Event.change_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Event.possibilities": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Event.verified": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Event.common_model": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Event.admits_both": [
+    "propext"
+  ],
+  "Logos.Event.change_event": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Event.all_other_atoms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Event.global_iff": [
+    "propext"
+  ],
+  "Logos.Event.identifies_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Event.explicit_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Event.strengthened_equivalence": [
+    "propext"
+  ],
+  "Logos.Event.strengthened_difference": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Experiment.state_iff": [
+    "propext"
+  ],
+  "Logos.Experiment.precise": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Experiment.settings_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Experiment.counts": [],
+  "Logos.Experiment.two_payoffs": [
+    "propext"
+  ],
+  "Logos.Expression.swap_pair": [],
+  "Logos.Expression.all_edges": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.nothing_forces_love": [],
+  "Logos.Expression.stays": [],
+  "Logos.Expression.part_moves": [],
+  "Logos.Expression.exhaustive": [],
+  "Logos.Expression.internal_three": [
+    "propext"
+  ],
+  "Logos.Expression.all_give": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.before_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.one_essence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.root": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.sharing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.from_generator": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.single_interpretation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.extended": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.same_instance": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Expression.inhabited": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.reduces": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.base": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.lifted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.projection": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.conservative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.answer_space": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Extension.trial_answers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.honors": [],
+  "Logos.Fidelity.own": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.others": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.fits": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.bounded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.maximizes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.unique": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.optimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.cost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.surplus": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.stands_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.best_original": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.survival": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.durable_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fidelity.in_context": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Finite.total_const": [
+    "propext"
+  ],
+  "Logos.Finite.total_congr": [
+    "propext"
+  ],
+  "Logos.Finite.total_add": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Finite.total_mul": [
+    "propext"
+  ],
+  "Logos.Finite.mul_total": [
+    "propext"
+  ],
+  "Logos.Finite.commute": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Finite.total_mono": [
+    "propext"
+  ],
+  "Logos.Finite.le_total": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Finite.total_strict": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Finite.at_max": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Finite.maximum": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Finite.minimum": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.intersect": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.relative": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.honors_closed": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.joint_witness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.checkable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.not_closed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.infinite_targets": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.FiniteEvidence.audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Flow.reverse_walk": [],
+  "Logos.Flow.reverse_connected": [],
+  "Logos.Flow.extreme_propagates": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.harmonic_rigidity": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.stationary_uniform": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.constant_is_stationary": [
+    "propext"
+  ],
+  "Logos.Flow.uniform_iff_balance": [
+    "propext"
+  ],
+  "Logos.Flow.steady_iff_constant": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.uniform_mass": [
+    "propext"
+  ],
+  "Logos.Flow.positive_and_equal": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.reciprocity_balances": [
+    "propext"
+  ],
+  "Logos.Flow.equal_concern": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.one_distribution": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Flow.without_balance": [
+    "propext"
+  ],
+  "Logos.Flow.without_connection": [
+    "propext"
+  ],
+  "Logos.Flow.without_stability": [
+    "propext"
+  ],
+  "Logos.Flow.indifference": [
+    "propext"
+  ],
+  "Logos.Focus.index": [],
+  "Logos.Focus.tags": [
+    "propext"
+  ],
+  "Logos.Focus.aligned": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Focus.stated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Focus.two_readings": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fold.cost_unique": [],
+  "Logos.Fold.constant_cost": [
+    "propext"
+  ],
+  "Logos.Fold.constant_power_cost": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Fold.trichotomy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fold.cast_sym": [],
+  "Logos.Fold.self_and_rank": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fold.distributed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Fold.from_one_self": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Foreknowledge.open_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Foreknowledge.known_but_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Foreknowledge.same_information": [],
+  "Logos.Foreknowledge.private_example": [],
+  "Logos.Foreknowledge.silence_suffices": [],
+  "Logos.Foreknowledge.opposite_response": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Foreknowledge.universal_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Foreknowledge.full_disclosure": [],
+  "Logos.Freedom.order_by_every_goal": [],
+  "Logos.Freedom.improvement_trans": [],
+  "Logos.Freedom.conflicting_capabilities": [
+    "propext"
+  ],
+  "Logos.Freedom.moral_reversal": [
+    "propext"
+  ],
+  "Logos.Freedom.trust_optimal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Freedom.profitable_misleading": [],
+  "Logos.Freedom.rational_signal_game": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Freedom.detected_source": [],
+  "Logos.Freedom.truth_possible": [],
+  "Logos.Freedom.tempter_underdetermined": [],
+  "Logos.Freedom.absence_is_not_itself_a_defect": [],
+  "Logos.Generation.term_closed": [],
+  "Logos.Generation.term_least": [],
+  "Logos.Generation.generation_iff": [],
+  "Logos.Generation.separate": [],
+  "Logos.Generation.three_witnesses": [],
+  "Logos.Generation.reflection_fixes_third": [],
+  "Logos.Generation.closed_triple": [
+    "propext"
+  ],
+  "Logos.Generation.normal_forms": [
+    "propext"
+  ],
+  "Logos.Generation.when_fixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Generation.one_or_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Generation.three_of_generation": [
+    "propext"
+  ],
+  "Logos.Generation.canonical_derived": [
+    "propext"
+  ],
+  "Logos.Generation.unique_fixed": [
+    "propext"
+  ],
+  "Logos.GoldenRule.classification": [],
+  "Logos.GoldenRule.diagonal": [],
+  "Logos.GoldenRule.exactly_two_behaviors": [],
+  "Logos.GoldenRule.simultaneous_ideal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.GoldenRule.one_disagreement_suffices": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.GoldenRule.copies_are_insufficient": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.GoldenRule.scarcity": [],
+  "Logos.GoldenRule.independent_response": [],
+  "Logos.GoldenRule.inefficient_equilibrium": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Grace.gift_size": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Grace.costly_mercy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Grace.alternative_release": [],
+  "Logos.Grace.same_observations": [],
+  "Logos.Grace.causal_difference": [],
+  "Logos.Grace.observing_is_not_intervening": [
+    "Quot.sound"
+  ],
+  "Logos.Grace.fruit_not_price": [],
+  "Logos.Grace.without_quota": [],
+  "Logos.Grace.no_last_case": [],
+  "Logos.Grace.mercy_does_not_erase_history": [],
+  "Logos.Grace.forgive_with_boundary": [],
+  "Logos.Grace.arbitrary_quota": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Grace.public_good_private_motive": [],
+  "Logos.Grace.outward_action_not_enough": [],
+  "Logos.Grace.faithful_report_of_opposites": [],
+  "Logos.Ground.necessary_below": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Ground.recourse_for_contingent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Ground.necessary_if_independent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Ground.one_necessary_ground": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Ground.collapse_if_inherited": [],
+  "Logos.Ground.actual_world": [],
+  "Logos.Ground.sufficient_world": [],
+  "Logos.Ground.ground_without_collapse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Ground.infinite_regress": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Ground.independent_need_not_be_necessary": [],
+  "Logos.Ground.common_bearer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.four_routes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.silent_eq": [
+    "propext"
+  ],
+  "Logos.Joint.exactly_when": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.retained_after_drop": [
+    "propext"
+  ],
+  "Logos.Joint.restrict_fit": [
+    "propext"
+  ],
+  "Logos.Joint.all_switches_satisfiable": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.same_reports_different_worlds": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.not_refutation": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article19": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article21": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article30": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article20": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.tenure_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.tenureSample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.throne_can_end": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.unbounded_date": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Layers.as_entered": [
+    "propext"
+  ],
+  "Logos.Layers.frequencies": [
+    "propext"
+  ],
+  "Logos.Layers.sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Layers.tallies": [
+    "propext"
+  ],
+  "Logos.Layers.antichains": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Layers.no_proof_by_conflict": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Layers.open_means_both": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Logic.Expr.local_test": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Logic.Expr.corresponds": [
+    "propext"
+  ],
+  "Logos.Logic.exhaust_exact": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Logic.valid_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Logic.assumptions_exact": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Logic.smaller_fails": [],
+  "Logos.Logic.bits_exact": [
+    "propext"
+  ],
+  "Logos.Logic.models_sound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Logic.certify": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Logic.certify_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Logic.open_not_entailed": [],
+  "Logos.Articles.article01": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article05": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article08": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article03": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article07": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article06": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.original_agent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article10": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article09": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article04": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article02": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.powersComparison": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.image_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.finite_limit": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.two_requirements": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.one_for_all": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.both_natures_required": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.identify": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.infinite_pool_counterexample": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Mediator.no_monotonicity": [],
+  "Logos.Merging.same": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Merging.zero": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Merging.common_value": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Merging.duplication": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Merging.others_receive_zero": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Merging.all_retained": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Merging.classification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Merging.not_equal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Merging.witness": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.realized": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.local_existence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.representation": [],
+  "Logos.Modal.principal_core": [],
+  "Logos.Modal.principal_package": [],
+  "Logos.Modal.exact_strength": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.no_joint_witness": [],
+  "Logos.Modal.multiple_perfect": [],
+  "Logos.Modal.unique_if_decided": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.necessary_existence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.no_modal_collapse": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.rigid_if_preserved": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Modal.empty_frame": [],
+  "Logos.Modal.root_bridge": [],
+  "Logos.Modal.unique_source_if_linked": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Model.example_inhabited": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Model.nontrivial": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Model.same_structure_opposite_event": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Model.precise_hinge": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Model.testimony_alone_with_trust": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Morning.peter_loop": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.necessary": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.construct": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.compatible_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.two_schedules": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.schedules_and_history": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.counting_meaning": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Morning.count": [],
+  "Logos.Numbers.age01": [],
+  "Logos.Numbers.age02": [],
+  "Logos.Numbers.age03": [],
+  "Logos.Numbers.age04": [],
+  "Logos.Numbers.age05": [],
+  "Logos.Numbers.age06": [],
+  "Logos.Numbers.age07": [],
+  "Logos.Numbers.age08": [],
+  "Logos.Numbers.age09": [],
+  "Logos.Numbers.age10": [],
+  "Logos.Numbers.age11": [],
+  "Logos.Numbers.gen01": [],
+  "Logos.Numbers.gen02": [],
+  "Logos.Numbers.gen03": [],
+  "Logos.Numbers.gen04": [],
+  "Logos.Numbers.gen05": [],
+  "Logos.Numbers.jubilee": [],
+  "Logos.Numbers.silver": [],
+  "Logos.Numbers.seats": [],
+  "Logos.Numbers.census1": [],
+  "Logos.Numbers.censusX": [],
+  "Logos.Numbers.camp1": [],
+  "Logos.Numbers.camp2": [],
+  "Logos.Numbers.camp3": [],
+  "Logos.Numbers.camp4": [],
+  "Logos.Numbers.camps": [],
+  "Logos.Numbers.levites": [],
+  "Logos.Numbers.firstborn": [],
+  "Logos.Numbers.remainder": [],
+  "Logos.Numbers.service": [],
+  "Logos.Numbers.silverDishes": [],
+  "Logos.Numbers.goldDishes": [],
+  "Logos.Numbers.census2": [],
+  "Logos.Numbers.towns": [],
+  "Logos.Numbers.david": [],
+  "Logos.Numbers.parallel1": [],
+  "Logos.Numbers.parallel2": [],
+  "Logos.Numbers.parallel3": [],
+  "Logos.Numbers.parallel4": [],
+  "Logos.Numbers.parallel5": [],
+  "Logos.Numbers.parallel6": [],
+  "Logos.Numbers.returnTotal": [],
+  "Logos.Numbers.returnEzra": [],
+  "Logos.Numbers.returnNeh": [],
+  "Logos.Numbers.bread1a": [],
+  "Logos.Numbers.bread1b": [],
+  "Logos.Numbers.bread2a": [],
+  "Logos.Numbers.bread2b": [],
+  "Logos.Numbers.bread3a": [],
+  "Logos.Numbers.bread3b": [],
+  "Logos.Numbers.bread4a": [],
+  "Logos.Numbers.bread4b": [],
+  "Logos.Numbers.bread5a": [],
+  "Logos.Numbers.bread5b": [],
+  "Logos.Numbers.bread6a": [],
+  "Logos.Numbers.bread6b": [],
+  "Logos.Numbers.sealed": [],
+  "Logos.Numbers.gates": [],
+  "Logos.Numeral.examples": [],
+  "Logos.Numeral.implied_conversion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Numeral.required_adjustment": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Numeral.incompatible_reports": [],
+  "Logos.Obligation.finite_compatibility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.compatibility_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.best_permitted": [],
+  "Logos.Obligation.cover_every_person": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.sufficient_and_necessary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.consistent_duty": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.as_yourself": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.aid_even_to_an_enemy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Obligation.equivalent_by_every_goal": [],
+  "Logos.Obligation.scarce_counterexample": [],
+  "Logos.Obligation.redistribution_limit": [],
+  "Logos.Origin.finite_cone": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Origin.shared_origin": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Origin.exact_price": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Origin.no_earlier": [],
+  "Logos.Origin.no_first_in_integer_time": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Origin.disconnected": [
+    "propext"
+  ],
+  "Logos.Origin.rooted_without_a_mind": [],
+  "Logos.Origin.roots_coincide": [],
+  "Logos.Origin.separate_roots": [
+    "propext"
+  ],
+  "Logos.Articles.days": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.no_earlier": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.earliest_visit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.interval_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.at_first_unique": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article17": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.permanent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article18": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.within_dates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.open_first": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.calendar_independence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Passages.correct": [
+    "propext"
+  ],
+  "Logos.Passages.marked": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.no_hit": [
+    "propext"
+  ],
+  "Logos.Perspectives.unique_hit": [
+    "propext"
+  ],
+  "Logos.Perspectives.invert_hit": [
+    "propext"
+  ],
+  "Logos.Perspectives.row": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.balance": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.connected": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.from_any_self": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.aid_from_any_self": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.unequal_families": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Perspectives.erasure_not_a_move": [],
+  "Logos.Powers.grid_size": [
+    "propext"
+  ],
+  "Logos.Powers.grid_mem": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Powers.grid_distinct": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Powers.over_append": [
+    "propext"
+  ],
+  "Logos.Powers.over_map": [
+    "propext"
+  ],
+  "Logos.Powers.over_grid": [
+    "propext"
+  ],
+  "Logos.Powers.product_full": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Powers.word_count": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Powers.power_full": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Powers.power_cost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Powers.anonymous_powers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Powers.nonsingular_rows": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Powers.robust_power": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Powers.doubled": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Powers.constant_power": [
+    "propext"
+  ],
+  "Logos.Powers.no_distinction": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Practice.many_close_rows": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Practice.ratio_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Practice.eventual_help": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Practice.enemy_not_excluded": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Practice.equal_cost_tie": [
+    "propext"
+  ],
+  "Logos.Practice.equality_not_unlimited_sacrifice": [
+    "propext"
+  ],
+  "Logos.Practice.desire_not_duty": [],
+  "Logos.Practice.no_double_standard": [],
+  "Logos.Practice.shared_policy": [],
+  "Logos.Practice.diagonal_data_incomplete": [],
+  "Logos.Practice.oscillating": [
+    "propext"
+  ],
+  "Logos.Profiles.on_iff": [
+    "propext"
+  ],
+  "Logos.Profiles.real_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.records": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.key_exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.end_iff": [
+    "propext"
+  ],
+  "Logos.Profiles.inside": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.prescribe_answers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.described": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.counted": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.lossless": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.schedule": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.necessary_width": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Profiles.sharp": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.linear": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.saturation": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.accumulated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.supporting_line": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.touching": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.only_top": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.no_gap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.weighted_line": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.sufficient": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.characterization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.caps_are_complete": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.enough": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.full_classification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.exact_shares": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.divisible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Prudence.two_traces": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.question_addresses": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.agrees_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.ordinary_safe": [
+    "propext"
+  ],
+  "Logos.Joint.special_safe": [
+    "propext"
+  ],
+  "Logos.Joint.where_editable": [
+    "propext"
+  ],
+  "Logos.Joint.wisdom_fit": [
+    "propext"
+  ],
+  "Logos.Joint.still_compatible": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.realizes_answers": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.word_not_created": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.all_answers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Rank.agree": [
+    "propext"
+  ],
+  "Logos.Rank.zeros": [
+    "propext"
+  ],
+  "Logos.Rank.addition": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.subtract": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.mul_left": [
+    "propext"
+  ],
+  "Logos.Rank.mul_right": [
+    "propext"
+  ],
+  "Logos.Rank.exchange": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.composite_independent": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.pivot": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Rank.estimate": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.eliminate": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Rank.rows_le_columns": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Rank.cost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Rank.constant": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.cancel": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.isolate": [
+    "propext"
+  ],
+  "Logos.Rank.column": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.full": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.direct": [
+    "propext"
+  ],
+  "Logos.Rank.at_least_two": [
+    "propext"
+  ],
+  "Logos.Rank.mass_nonzero": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Rank.compression_forces_equality": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Rank.one_suffices": [
+    "propext"
+  ],
+  "Logos.Rank.exact_dichotomy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B04_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B11_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.B14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N02_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N04_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N11_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N15_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.N16_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V09_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.V10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C05_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.C08_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D04_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D10_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D13_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.D14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J06_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J11_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J15_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J16_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J17_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.J18_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F03_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F10_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.F12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A06_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A15_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A16_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A17_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A18_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A19_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A20_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A21_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A22_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A23_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A24_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.A25_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G12_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.G13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.H09_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.E14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M04_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.M15_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L03_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L15_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L16_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L17_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L18_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.L19_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K08_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.K12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R07_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R09_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.R13_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P10_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.P15_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q12_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q13_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q14_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q15_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q16_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q17_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q18_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q19_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.Q20_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W01_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W04_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W05_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.W07_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T01_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T02_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T03_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T04_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T05_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T06_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T07_open": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T08_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T09_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T10_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Readings.T11_audit": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ReadingSpace.reference": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ReadingSpace.dilemma": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ReadingSpace.two_aims": [],
+  "Logos.ReadingSpace.available": [],
+  "Logos.ReadingSpace.response": [],
+  "Logos.ReadingSpace.remainder": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.ReadingSpace.possibilities": [
+    "propext"
+  ],
+  "Logos.Realization.late_enough": [
+    "propext"
+  ],
+  "Logos.Realization.activated": [
+    "propext"
+  ],
+  "Logos.Realization.inhabited": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Realization.still_conditional": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Realization.same_ethics_different_event": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.compatible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.least_radius": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.exact_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.tolerances": [],
+  "Logos.Reconciliation.no_exact_identification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.extra_phrases": [],
+  "Logos.Reconciliation.household": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.ledger": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.levite_options": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.other_clans": [],
+  "Logos.Reconciliation.ahaziah": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.accession": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.sea_ratio": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.sea_minimum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.no_uniform_enlargement": [],
+  "Logos.Reconciliation.census": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.census_cost": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.singers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.shortfalls": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.rolls": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.overlap": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reconciliation.exhausted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article13": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article14": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article11": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article24": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article12": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.procession_open": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.list_matches": [],
+  "Logos.Refinement.bit_spec": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.yes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.no": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.pairing": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.translation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.bit_eq": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.any_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.keys": [
+    "propext"
+  ],
+  "Logos.Refinement.count": [],
+  "Logos.Refinement.suffix": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.same_record": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Refinement.eight": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.not_self": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.diag_off": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.diagonal": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.outside": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.excess": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.formula": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.product_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.forces_equality": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.both_pass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.dichotomy": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.exact_equal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.no_transfer": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Reflection.no_uniform_symmetry": [
+    "propext"
+  ],
+  "Logos.Reflection.no_self_check": [
+    "propext"
+  ],
+  "Logos.Repair.sizes": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Repair.recovered": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Repair.equivalent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Repair.exactly_the_same": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Repair.singles": [],
+  "Logos.Repair.thorough": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Repair.substantive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Repair.single_never_enough": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.credible_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.title_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.necessary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.irrelevant": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.sufficient": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.criterion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.checked": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Requirements.stronger_than_needed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Response.separate": [
+    "propext"
+  ],
+  "Logos.Response.locate": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Response.limits": [
+    "propext"
+  ],
+  "Logos.Response.here": [
+    "propext"
+  ],
+  "Logos.Response.keep": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Response.rows": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.member": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.listed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.mass": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.necessary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.small": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.nonempty": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.divide": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.cutoff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scarcity.covered": [],
+  "Logos.Scarcity.all_budgets": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scope.inside_sound": [
+    "propext"
+  ],
+  "Logos.Scope.disjoint_seen": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Scope.disjoint": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Scope.projected": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Scope.test_at": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Scope.extend_model": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scope.exact": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scope.minimal_sets": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scope.all_minima": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Scope.every_entry": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Selections.listing": [
+    "propext"
+  ],
+  "Logos.Selections.pointwise": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.criterion": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.foreground": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.complete": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Selections.same": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.any_word": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.number": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.indices": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Selections.classification": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.open_values": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Selections.tallies": [
+    "propext"
+  ],
+  "Logos.Selections.partition": [
+    "propext"
+  ],
+  "Logos.Selections.optimal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Separation.semantics": [
+    "propext"
+  ],
+  "Logos.Separation.same_iff": [],
+  "Logos.Separation.projections": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Separation.twice_iff": [
+    "propext"
+  ],
+  "Logos.Separation.agrees_iff": [
+    "propext"
+  ],
+  "Logos.Separation.merge_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Separation.reduced": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.all_persons_all_goals": [],
+  "Logos.Sharing.nonrival": [],
+  "Logos.Sharing.least_role": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.many_transfers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.integer_obstruction": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.one_unit": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.transfer": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.attainable": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Sharing.anonymous_divergence": [],
+  "Logos.Sharing.overreach": [],
+  "Logos.Articles.by_essence": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article22": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article25": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.divine_only_insufficient": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article23": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.article26": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Articles.sampleLordAt": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Walk.chain": [],
+  "Logos.Walk.transport": [],
+  "Logos.Walk.strictly_fewer_futures": [],
+  "Logos.Walk.indistinguishable_futures": [],
+  "Logos.Capacity.all_goals": [],
+  "Logos.Capacity.all_strategic_goals": [],
+  "Logos.Capacity.participation_vs_guarantee": [],
+  "Logos.Information.constant_on_fibers": [],
+  "Logos.Information.identifiable_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Information.postprocess": [],
+  "Logos.Information.independent_extension": [],
+  "Logos.Information.no_decision_from_same_observation": [],
+  "Logos.Subject.same_dynamics": [
+    "propext"
+  ],
+  "Logos.Subject.equivalent_copies_distinct": [
+    "propext"
+  ],
+  "Logos.Subject.no_unpointed_choice": [],
+  "Logos.Subject.no_natural_selector": [],
+  "Logos.Subject.split_not_identity": [],
+  "Logos.Subject.cancel": [],
+  "Logos.Subject.branch_equality": [],
+  "Logos.Subject.fixed_observer_not_its_neighbor": [],
+  "Logos.Subject.swap_left": [
+    "propext"
+  ],
+  "Logos.Subject.swap_right": [
+    "propext"
+  ],
+  "Logos.Subject.swap_fixes": [
+    "propext"
+  ],
+  "Logos.Subject.swap_twice": [
+    "propext"
+  ],
+  "Logos.Subject.levels_anonymous": [
+    "propext"
+  ],
+  "Logos.Subject.classification": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Subject.selfish_is_anonymous": [
+    "propext"
+  ],
+  "Logos.Subject.single_identification": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Subject.fork_example": [],
+  "Logos.Support.goal_semantics": [
+    "propext"
+  ],
+  "Logos.Support.all_accepted": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Support.compact_sound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Support.positive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Support.negative": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Support.certified": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Survey.verified_tail": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Survey.unique_sound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Survey.permutation": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Survey.inventory": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Survey.in_regular": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Survey.fixed_goal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Survey.ordinary_answers": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Survey.fruit": [
+    "propext"
+  ],
+  "Logos.Survey.necessary": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Survey.extra_ok": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Survey.choice_of_base": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Survey.construct": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Survey.all_265": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Synthesis.one_and_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Synthesis.induced_ground_conditions": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Synthesis.mediator_and_incarnation": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Synthesis.event_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Synthesis.confession": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.single_zero": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.diagonal_det": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.one_channel_iff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.expand": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.cross_scale": [
+    "propext"
+  ],
+  "Logos.Tensor.det_scale": [
+    "propext"
+  ],
+  "Logos.Tensor.multiple": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.product_bound": [
+    "propext"
+  ],
+  "Logos.Tensor.mixed_bound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.perturbation": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.small_multiple_zero": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.two_error_nonsingular": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.two_error_obstruction": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.example_16_4": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Tensor.restrict_single": [
+    "propext"
+  ],
+  "Logos.Tensor.anonymous_factorization": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Testimony.direct_under_reliability": [],
+  "Logos.Testimony.exact_identification": [
+    "propext"
+  ],
+  "Logos.Testimony.two_completions": [],
+  "Logos.Testimony.text_alone": [],
+  "Logos.Testimony.repeated": [
+    "propext"
+  ],
+  "Logos.Testimony.evidence_increases_odds": [],
+  "Logos.Testimony.finite_support_not_certainty": [],
+  "Logos.Testimony.priors_matter": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Testimony.inconsistency_trap": [],
+  "Logos.Theory.closed_formula": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Theory.representable": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Theory.consistent_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Theory.finite_core": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Theory.finite_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Theory.unused": [],
+  "Logos.Theory.two_worlds": [
+    "propext"
+  ],
+  "Logos.Theory.any_sound_system": [
+    "propext"
+  ],
+  "Logos.Theory.some_actual_constraint": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.covers_of_fixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.fixed_of_covers": [],
+  "Logos.Third.one_pair_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.no_unmarked_choice": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.one_name_insufficient": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.marked": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.separates": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.any_three_cover": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.shared_characterization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.four_has_no_canonical_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Third.names_after_pair": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Triangle.obeys": [],
+  "Logos.Triangle.change": [],
+  "Logos.Triangle.reaches": [
+    "propext"
+  ],
+  "Logos.Triangle.natural": [],
+  "Logos.Triangle.determined": [
+    "Quot.sound"
+  ],
+  "Logos.Triangle.realizes": [],
+  "Logos.Triangle.initial": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Triangle.faithful": [
+    "propext"
+  ],
+  "Logos.Triangle.range_iff": [
+    "propext"
+  ],
+  "Logos.Triangle.isomorphism": [
+    "propext"
+  ],
+  "Logos.Triangle.completeness": [
+    "propext"
+  ],
+  "Logos.Triangle.same_equations": [
+    "propext"
+  ],
+  "Logos.Triangle.test_exact": [
+    "propext"
+  ],
+  "Logos.Triangle.rigid": [
+    "Quot.sound"
+  ],
+  "Logos.Union.exact_test": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.after_receiving": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.integrated": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.seen": [],
+  "Logos.Union.early": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.paths": [],
+  "Logos.Union.cup": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.run": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.distribution": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Union.models": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Variants.source": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Variants.guest": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Variants.laws": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Variants.freedom": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Joint.untouched_sound": [
+    "propext"
+  ],
+  "Logos.Joint.preserve": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Joint.asks_sound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Veil.signal": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.signal_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.hidden_then_revealed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.monotone": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.only_one": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.incompatible": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.small": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Veil.cutoff": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Veil.certain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.arbitrary_utility": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Veil.ninety_ten": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.same_prior": [
+    "propext"
+  ],
+  "Logos.Water.fixed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.fair": [
+    "propext"
+  ],
+  "Logos.Water.alternatives": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.prices": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.threshold": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.nine": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.live": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.perfectly_informed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.same_marginals_opposite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.compares": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.follow_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Water.tie": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.when_true": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Witness.when_false": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.exact_price": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.exhaustive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.forces": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.common_origin": [],
+  "Logos.Witness.length_bound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Witness.protection": [
+    "propext",
+    "Quot.sound"
+  ],
+  "Logos.Witness.many_reports": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.unanimous": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.distinct_case": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.same_words": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.both_blocked": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Logos.Witness.overlapping_routes": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

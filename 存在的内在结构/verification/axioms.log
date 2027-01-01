@@ -1,0 +1,314 @@
+'Eidos.Again.earliest' does not depend on any axioms
+'Eidos.Again.minimal' does not depend on any axioms
+'Eidos.Again.admissible' does not depend on any axioms
+'Eidos.Again.at_time' does not depend on any axioms
+'Eidos.Again.infinitely' depends on axioms: [propext, Quot.sound]
+'Eidos.Again.weak' depends on axioms: [propext, Quot.sound]
+'Eidos.Again.often_iff' depends on axioms: [propext, Quot.sound]
+'Eidos.Again.after_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Again.relapse' depends on axioms: [propext, Quot.sound]
+'Eidos.Again.incompatible' depends on axioms: [propext, Quot.sound]
+'Eidos.Again.no_law' depends on axioms: [propext, Quot.sound]
+'Eidos.Again.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Answer.order' depends on axioms: [propext, Quot.sound]
+'Eidos.Answer.pinpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Answer.identifiable' does not depend on any axioms
+'Eidos.Answer.exact_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Answer.coverage' depends on axioms: [propext, Quot.sound]
+'Eidos.Answer.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Answer.no_privilege' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Answer.diagonal' does not depend on any axioms
+'Eidos.Bearer.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Bearer.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Bearer.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Bearer.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Bearer.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Bearer.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Bearer.conjunction' does not depend on any axioms
+'Eidos.Bearer.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Before.disjoint' depends on axioms: [propext, Quot.sound]
+'Eidos.Before.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Before.on_time' depends on axioms: [propext, Quot.sound]
+'Eidos.Before.waits' depends on axioms: [propext, Quot.sound]
+'Eidos.Before.range' depends on axioms: [propext, Quot.sound]
+'Eidos.Before.later' depends on axioms: [propext, Quot.sound]
+'Eidos.Before.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Before.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Before.zero_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Before.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.transport' does not depend on any axioms
+'Eidos.Cardinal.any_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.exact_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.few_names' depends on axioms: [propext]
+'Eidos.Cardinal.not_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.actual_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Cardinal.single_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Iso.injective' does not depend on any axioms
+'Eidos.Iso.onto' does not depend on any axioms
+'Eidos.Iso.same' depends on axioms: [Quot.sound]
+'Eidos.Change.identity_only' does not depend on any axioms
+'Eidos.Change.center' depends on axioms: [Quot.sound]
+'Eidos.Change.erases' does not depend on any axioms
+'Eidos.Change.represented' does not depend on any axioms
+'Eidos.Change.reset_inj' does not depend on any axioms
+'Eidos.Change.points' does not depend on any axioms
+'Eidos.Change.composition' does not depend on any axioms
+'Eidos.Change.determined' depends on axioms: [Quot.sound]
+'Eidos.Change.closed' does not depend on any axioms
+'Eidos.Change.least' does not depend on any axioms
+'Eidos.Change.exceptional' depends on axioms: [Quot.sound]
+'Eidos.Change.collision' depends on axioms: [Quot.sound]
+'Eidos.Common.offset' depends on axioms: [propext, Quot.sound]
+'Eidos.Common.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Common.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Common.extinguished' depends on axioms: [propext, Quot.sound]
+'Eidos.Common.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Common.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Common.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Common.against_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Common.seven_or_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Conjunction.finite_list' depends on axioms: [propext, Quot.sound]
+'Eidos.Conjunction.finite_scene' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Conjunction.finite_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Conjunction.filled' does not depend on any axioms
+'Eidos.Conjunction.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Conjunction.jointly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Conjunction.none_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Conjunction.finite_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Diverge.mismatch' depends on axioms: [propext, Quot.sound]
+'Eidos.Diverge.bad_segment' depends on axioms: [propext, Quot.sound]
+'Eidos.Diverge.aligned' depends on axioms: [propext, Quot.sound]
+'Eidos.Diverge.apart' depends on axioms: [propext, Quot.sound]
+'Eidos.Diverge.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Evidence.sample_of_pattern' depends on axioms: [propext, Quot.sound]
+'Eidos.Evidence.possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Evidence.useful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Evidence.least_days' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Evidence.every_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Evidence.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Hidden.orbit' does not depend on any axioms
+'Eidos.Hidden.reversible' depends on axioms: [propext]
+'Eidos.Hidden.state_at' does not depend on any axioms
+'Eidos.Hidden.twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Hidden.both_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Hidden.two_outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Hidden.same_full_state' does not depend on any axioms
+'Eidos.Hidden.externally_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Identify.source' does not depend on any axioms
+'Eidos.Identify.one_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Identify.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Identify.known_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Identify.zero_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Inside.fixed' does not depend on any axioms
+'Eidos.Inside.smaller' does not depend on any axioms
+'Eidos.Inside.two_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Inside.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Inside.cannot_close' does not depend on any axioms
+'Eidos.Inside.self_allowed' does not depend on any axioms
+'Eidos.Inside.outside' does not depend on any axioms
+'Eidos.Intrinsic.table_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Intrinsic.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Intrinsic.two_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Intrinsic.flip_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Judgment.range_test' depends on axioms: [propext, Quot.sound]
+'Eidos.Judgment.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Judgment.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Judgment.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Judgment.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Judgment.some_rule' does not depend on any axioms
+'Eidos.Judgment.all_rule' does not depend on any axioms
+'Eidos.Judgment.reversal_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Lists.unnamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Lists.extra_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Lists.generic' depends on axioms: [propext]
+'Eidos.Lists.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Lists.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Lists.no_accidental_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Lists.unique_positions' depends on axioms: [propext, Quot.sound]
+'Eidos.Minimal.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Minimal.path' depends on axioms: [propext, Quot.sound]
+'Eidos.Minimal.actual' depends on axioms: [propext, Quot.sound]
+'Eidos.Minimal.reduced' depends on axioms: [propext, Quot.sound]
+'Eidos.Minimal.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Minimal.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Minimal.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Minimal.exact_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Minimal.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Minimal.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Names.labels' depends on axioms: [propext, Classical.choice]
+'Eidos.Names.match_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Names.two_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Names.one_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Names.operation_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Names.order_matters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Observer.suffix' depends on axioms: [Quot.sound]
+'Eidos.Observer.shift' depends on axioms: [Quot.sound]
+'Eidos.Observer.preserves' depends on axioms: [propext, Quot.sound]
+'Eidos.Observer.agreement' depends on axioms: [propext, Quot.sound]
+'Eidos.Observer.route' does not depend on any axioms
+'Eidos.Observer.one_route' depends on axioms: [Quot.sound]
+'Eidos.Observer.into_reduced' depends on axioms: [Classical.choice, Quot.sound]
+'Eidos.Options.inclusive' does not depend on any axioms
+'Eidos.Options.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Options.outsiders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Options.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Options.single' depends on axioms: [Classical.choice]
+'Eidos.Options.no_input_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Options.no_enlarging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.neither' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.no_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.trio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.nonassoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pairing.no_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pick.impartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pick.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pick.no_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Pick.unpointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Policy.clock' does not depend on any axioms
+'Eidos.Policy.all_numbers' does not depend on any axioms
+'Eidos.Policy.not_forced' depends on axioms: [propext, Quot.sound]
+'Eidos.Policy.double' depends on axioms: [propext, Quot.sound]
+'Eidos.Policy.neutral_pace' depends on axioms: [propext, Quot.sound]
+'Eidos.Readout.recode_iff' does not depend on any axioms
+'Eidos.Readout.reports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Readout.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Readout.reverse_comp' does not depend on any axioms
+'Eidos.Recognition.fits' does not depend on any axioms
+'Eidos.Recognition.distinguishes' depends on axioms: [propext, Quot.sound]
+'Eidos.Recognition.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Recognition.demo_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Recognition.demo_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Recognition.demo_identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Recover.reverse' does not depend on any axioms
+'Eidos.Recover.carries' does not depend on any axioms
+'Eidos.Recover.transports' does not depend on any axioms
+'Eidos.Recover.decoder_left' does not depend on any axioms
+'Eidos.Recover.acts' does not depend on any axioms
+'Eidos.Recover.unique' depends on axioms: [Quot.sound]
+'Eidos.Recover.reconstruction' depends on axioms: [Quot.sound]
+'Eidos.Recover.lifting' depends on axioms: [propext, Quot.sound]
+'Eidos.Recover.forced' depends on axioms: [propext, Quot.sound]
+'Eidos.Recover.exact_correspondence' depends on axioms: [propext, Quot.sound]
+'Eidos.Resolution.image' does not depend on any axioms
+'Eidos.Resolution.class_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Resolution.recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Resolution.blurred' does not depend on any axioms
+'Eidos.Resolution.bare' does not depend on any axioms
+'Eidos.Resolution.everybody' does not depend on any axioms
+'Eidos.Resolution.unavoidable_person' does not depend on any axioms
+'Eidos.Resolution.no_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Restoration.unpack' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.forbid' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.optimistic' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.pessimistic' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.criterion' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.eventual' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Restoration.never_compelled' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.all_lengths' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.shorter' depends on axioms: [propext, Quot.sound]
+'Eidos.Restoration.boundary' depends on axioms: [propext, Quot.sound]
+'Eidos.Scenes.generated' does not depend on any axioms
+'Eidos.Scenes.robust' does not depend on any axioms
+'Eidos.Scenes.unbounded' depends on axioms: [propext, Quot.sound]
+'Eidos.Scenes.separated' does not depend on any axioms
+'Eidos.Scenes.common' depends on axioms: [propext]
+'Eidos.Scenes.exact_copies' depends on axioms: [propext, Classical.choice]
+'Eidos.Scope.renames' depends on axioms: [propext]
+'Eidos.Scope.test' depends on axioms: [propext, Quot.sound]
+'Eidos.Scope.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Scope.two_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Scope.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Scope.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Scope.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Scope.selfish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Scope.others_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Shift.reversible' depends on axioms: [propext, Quot.sound]
+'Eidos.Shift.forwards' depends on axioms: [propext, Quot.sound]
+'Eidos.Shift.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Shift.commutant' depends on axioms: [propext, Quot.sound]
+'Eidos.Shift.rigid' depends on axioms: [propext, Quot.sound]
+'Eidos.Shift.without_origin' depends on axioms: [propext, Quot.sound]
+'Eidos.Shift.template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Shift.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Shift.any_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Shift.unforced' depends on axioms: [propext, Quot.sound]
+'Eidos.Size.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.grow' depends on axioms: [propext, Quot.sound]
+'Eidos.Size.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.forced_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.two_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.merging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Size.autonomous_cover' depends on axioms: [propext, Quot.sound]
+'Eidos.Size.exact_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Step.add' does not depend on any axioms
+'Eidos.Step.move' does not depend on any axioms
+'Eidos.Step.push' does not depend on any axioms
+'Eidos.Step.count' does not depend on any axioms
+'Eidos.Step.injective' does not depend on any axioms
+'Eidos.Step.forward' depends on axioms: [propext, Quot.sound]
+'Eidos.Step.no_early_repeat' depends on axioms: [propext, Quot.sound]
+'Eidos.Step.cycle' depends on axioms: [propext, Quot.sound]
+'Eidos.Step.far' depends on axioms: [propext, Quot.sound]
+'Eidos.Step.rare' depends on axioms: [propext, Quot.sound]
+'Eidos.Support.chain' does not depend on any axioms
+'Eidos.Support.profiles' depends on axioms: [propext, Quot.sound]
+'Eidos.Support.ground' does not depend on any axioms
+'Eidos.Support.prevailing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Support.climb_from' depends on axioms: [Classical.choice]
+'Eidos.Support.either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Support.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Support.one_profile' depends on axioms: [propext, Quot.sound]
+'Eidos.Support.individuals' does not depend on any axioms
+'Eidos.Support.collapse' does not depend on any axioms
+'Eidos.Symmetry.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.equal_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.distinct_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.no_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Symmetry.no_favorite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Trace.test' depends on axioms: [propext]
+'Eidos.Trace.unrestricted' depends on axioms: [propext]
+'Eidos.Trace.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Trace.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Trace.reachable_known' does not depend on any axioms
+'Eidos.Wheel.position' depends on axioms: [propext]
+'Eidos.Wheel.wheel_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Wheel.sample' depends on axioms: [propext, Quot.sound]
+'Eidos.Wheel.fails_next' depends on axioms: [propext, Quot.sound]
+'Eidos.Wheel.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Wheel.stops' depends on axioms: [propext, Quot.sound]
+'Eidos.Wheel.lasts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Wheel.hold_size' depends on axioms: [propext, Quot.sound]
+'Eidos.Wheel.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Wheel.twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Wheel.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Window.from_forever' depends on axioms: [propext, Quot.sound]
+'Eidos.Window.across' depends on axioms: [propext, Quot.sound]
+'Eidos.Window.loop' depends on axioms: [propext, Quot.sound]
+'Eidos.Window.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Window.guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Window.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Window.three_observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Word.commutes' does not depend on any axioms
+'Eidos.Word.universal' depends on axioms: [Quot.sound]
+'Eidos.Word.remembers' does not depend on any axioms
+'Eidos.Word.read' does not depend on any axioms
+'Eidos.Word.action' does not depend on any axioms
+'Eidos.Word.every_word' does not depend on any axioms
+'Eidos.Word.rename' does not depend on any axioms
+'Eidos.Word.only_silence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eidos.Word.no_labels' does not depend on any axioms

@@ -1,0 +1,140 @@
+/* The portable booklet works without a connection or a server. */
+body.booklet {--measure:1160px;--gutter:clamp(1rem,4vw,4.6rem);overflow-wrap:anywhere}
+.booklet #header,.booklet #footer {background:transparent;border:none}
+.booklet #main {padding:0 0 1.1rem;flex:1}
+.booklet #header .mast {display:flex;gap:1rem;border-bottom:1px solid var(--line);padding-block:.98rem}
+.booklet #header .wordmark {font-size:2rem;display:flex}
+.booklet #header .wordmark .icon {width:1.7rem;height:2.1rem}
+.brief-name {flex:1;font:600 1.05rem/1.35 var(--serif);color:var(--pine)}
+.brief-name>small {display:block;font:600 .76rem/1.35 var(--sans);color:var(--rust);margin-top:.18rem}
+.brief-name>small span {display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.brief-study .passage .english {display:block;text-align:start;unicode-bidi:isolate}
+.booklet .picker-key:has(.english) {flex-wrap:nowrap;gap:.32rem}
+.booklet .picker-key .english {min-width:0}
+.booklet .picker-key>.icon {flex-shrink:0}
+.group-proof {margin:0 0 1.15rem;border-inline-start:3px solid var(--rust);padding:.72em 1em;background:var(--glass);font-size:.9rem;break-inside:avoid}
+.group-proof strong {display:block;color:var(--rust);font-weight:700}
+.group-proof .passage p {margin:.3rem 0 0}
+.brief-tools {display:flex;align-items:center;gap:.25rem}
+.booklet .icon-button {display:inline-flex;align-items:center;justify-content:center;background:none;color:var(--deep);width:2.75rem;height:2.75rem;border-radius:50%;padding:.6rem}
+.booklet .icon-button:hover {background:var(--wash)}
+.booklet .icon-button .icon {width:1.38rem;height:1.38rem}
+.brief-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.5rem,1.5vw,1rem);padding-top:1.3rem}
+.brief-picker {border:1px solid var(--line);background:var(--sheet);border-radius:.85rem;color:var(--deep);text-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);align-items:center;gap:.7rem;padding:.78rem 1.1rem}
+.brief-picker:hover {background:var(--glass);border-color:var(--pine)}
+.brief-compare {display:flex;align-items:center;flex-wrap:wrap;gap:.3rem;margin-top:.45rem}
+.brief-compare .link-button {display:block;overflow-wrap:anywhere;max-width:100%;min-height:2.45rem;padding:.2rem .4rem}
+.brief-compare .i-compare {vertical-align:-.18rem;margin-inline-end:.5rem}
+.brief-compare .link-button bdi {color:var(--deep);font-weight:650}
+.booklet .quality .passage,.booklet .quality .passage>p:first-child {margin:0;line-height:1.55}
+.picker-key,.picker-value {display:flex;flex-wrap:wrap;align-items:center;gap:.48rem;min-width:0;line-height:1.45}
+.picker-key {font-size:.86rem;color:var(--muted);font-weight:500}
+.brief-count {font:500 .76rem/1.35 var(--sans);color:var(--pine);background:var(--glass);padding:.1em .48em;border-radius:1em;letter-spacing:.015em}
+.picker-value {font:600 1.17rem/1.4 var(--serif);justify-content:flex-end;flex-wrap:nowrap}
+.picker-value bdi {min-width:0}
+.picker-value .icon {width:1rem;flex:none}
+.booklet .picture-tabs {margin:1rem 0 0;font-size:1.05rem}
+.booklet .picture-tabs .no-reading:not([aria-current]) {opacity:.68}
+.booklet .picture-tabs .no-reading svg {stroke-dasharray:3 2}
+.brief-study {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start;gap:clamp(1.4rem,4vw,4.5rem);padding:clamp(1.7rem,4vw,3.2rem) 0 1.65rem}
+.brief-study .eyebrow {line-height:1.5;letter-spacing:.025em}
+.brief-left {padding-top:.9em}
+.brief-study h1 {margin:.42em 0 .6em;font:500 clamp(2.35rem,3.8vw,3.65rem)/1.16 var(--serif);color:var(--deep);letter-spacing:-.024em;text-wrap:balance}
+.brief-study :lang(ar) h1,.brief-study h1:is(:lang(ar),:lang(ur),:lang(fa),:lang(hi),:lang(th),:lang(km),:lang(my)) {letter-spacing:normal;line-height:1.48}
+.booklet .opening-reading {padding-inline-start:1.32rem;margin-block:1.7rem 0}
+.booklet .opening-reading .verses {font-size:clamp(1.16rem,1.7vw,1.44rem);margin-block:.3em .55em;line-height:1.72}
+.booklet .opening-reading .verses:lang(arb),.booklet .opening-reading .verses:lang(urd),.booklet .opening-reading .verses:lang(heb) {line-height:2}
+.booklet .opening-reading .verse-title {font-size:1.08rem}
+.booklet .opening-reading .verse-title a {font-weight:600;font-size:1.02em;color:var(--gold);text-decoration:none}
+.booklet .opening-reading .verse-title:after {max-width:2.8rem;flex-shrink:1}
+.booklet .opening-reading .credit {margin:.1em 0;display:flex;gap:.45em}
+.booklet .opening-reading .credit .code {font-size:1em}
+.booklet .bible-notice pre {font-size:.83rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.booklet .study-card {padding:clamp(1rem,2.5vw,2.1rem);border:1px solid var(--line);border-radius:1.32rem;background:var(--sheet);font-size:1.065rem}
+.booklet .study-card>.passage:first-child {font-weight:500;color:var(--deep);margin-top:0}
+.booklet .study-card .passage {line-height:1.78}
+.brief-anchor {font-size:.88em;color:var(--muted);margin-bottom:.85em;padding-bottom:.75em;border-block-end:1px solid var(--line)}
+.brief-anchor .icon {color:var(--gold);vertical-align:middle}
+.booklet .study-card .scenes {margin:1.3rem 0;gap:.96rem}
+.booklet .study-card .scene-numbers {font-size:1.33rem}
+.booklet .study-card .scene-people {font-size:.9rem}
+.booklet .brief-right .quality {font-size:.84rem;margin:0 0 1rem;padding:0}
+.booklet .brief-reflection {padding-top:1.1rem;margin-top:1.35rem;border-top:1px solid var(--line);display:flex;gap:.7rem;align-items:flex-start;color:var(--pine);font-weight:600}
+.brief-reflection>.icon {color:var(--ochre);flex:none;margin-top:.25em;width:1.26em;height:1.26em}
+.booklet .picture-footer {margin:0;padding-block:1.05rem;gap:1rem}
+.booklet .picture-footer .button {flex-shrink:1}
+.booklet #footer {color:var(--muted);font-size:.9rem;padding-block:0 1.8rem}
+.booklet #footer .spread {margin:.25em 0 1.1rem}
+.booklet #footer .spread .row {margin:0;gap:1rem}
+.booklet #footer .spread>.row .icon {vertical-align:middle}
+.brief-license {font-weight:600;color:var(--rust);margin-bottom:.75em}
+.booklet .brief-credits pre {white-space:pre-wrap;overflow-wrap:anywhere}
+.booklet dialog .option {overflow-wrap:anywhere}
+.booklet .dialog-body .option-grid {gap:.55rem}
+.booklet .unavailable {background:var(--wash);color:var(--deep);border-radius:.75em;padding:1em}
+.booklet .unavailable .refs {margin:.6em 0 1em}
+@media (max-width:940px) {
+ .brief-picker {grid-template-columns:minmax(0,1fr);gap:.3rem}
+ .picker-value {justify-content:space-between}
+ .brief-study {grid-template-columns:minmax(0,1fr);gap:1.65rem}
+ .brief-left {padding:0}
+ .booklet .wrap {max-width:42rem}
+ .brief-study h1 {font-size:clamp(2rem,6.1vw,2.85rem)}
+}
+@media (max-width:580px) {
+ .booklet .brief-name>small {font-size:.72rem}
+ .booklet .brief-name>small>span {display:block}
+ .booklet .brief-name>small .long-nc {display:none}
+ .booklet #header .mast {padding:.5rem 0;gap:.72rem}
+ .booklet #header .wordmark {font-size:1.57rem;gap:.4rem}
+ .booklet #header .wordmark .icon {width:1.42rem;height:1.7rem}
+ .booklet .brief-name {font-size:.82rem}
+ .booklet .icon-button {width:2.35rem;height:2.55rem;padding:.5rem}
+ .booklet .icon-button .icon {height:1.17rem;width:1.17rem}
+ .brief-tools {gap:.05rem}
+ .brief-choices {padding-top:.88rem}
+ .brief-picker {padding:.67rem .68rem;align-content:space-between;gap:.45em}
+ .picker-key {font-size:.78rem;gap:.25rem;line-height:1.34}
+ .picker-key>.icon {display:none}
+ .picker-value {font-size:1rem;text-wrap:pretty}
+ .picker-value .icon {width:.86rem}
+ .brief-count {font-size:.67rem}
+ .booklet .picture-tabs {margin-top:.68rem}
+ .brief-study {padding:1.44rem 0 1.24rem;gap:1.4rem}
+ .booklet .opening-reading {margin-top:1.3rem;padding-inline-start:.9rem}
+ .booklet .opening-reading .verses {font-size:1.14rem}
+ .brief-study .eyebrow {font-size:.79rem}
+ .brief-study h1 {margin-top:.38em}
+ .booklet .study-card {font-size:1rem}
+ .booklet .study-card .scenes {gap:.47rem}
+ .booklet .picture-footer {font-size:.93rem}
+}
+@media (max-width:355px) {
+ .booklet #header .mast {gap:.48rem}
+ .booklet .brief-name {font-size:.71rem}
+ .booklet .brief-tools {gap:0}
+ .booklet .icon-button {width:2.23rem}
+ .brief-count {display:none}
+}
+@media print {
+ .brief-compare {display:none!important}
+ .booklet:has(.study-card .other) .study-card {break-inside:auto}
+ .brief-tools,.brief-choices,.booklet .picture-tabs,.booklet .picture-footer,.booklet #footer details,.booklet #footer .row {display:none!important}
+ .booklet .wrap {width:100%;max-width:none}
+ .booklet .brief-study {display:block;padding:0}
+ .booklet #header .mast {padding:0 0 3mm}
+ .booklet .brief-left {padding-top:2mm}
+ .booklet .brief-study h1 {font-size:19pt;margin:2mm 0 3mm}
+ .booklet .study-card {break-inside:avoid;font-size:10.5pt;margin-top:3mm;padding:3mm 4mm}
+ .booklet .study-card .passage {line-height:1.5}
+ .booklet .study-card .scenes {max-width:102mm;margin:2mm auto}
+ .booklet .lesson-art {max-width:97mm;margin:3mm auto}
+ .booklet .opening-reading {margin:2mm 0 3mm}
+ .booklet .opening-reading .verses {font-size:11.6pt;line-height:1.5}
+ .booklet .brief-right .quality {font-size:8pt;margin-bottom:2mm}
+ .booklet .brief-reflection {margin-top:2mm;padding-top:2mm}
+ .booklet .opening-reading a.out::after {content:""}
+ .booklet .opening-reading .credit a[href*="creativecommons"]::after {content:" (" attr(href) ")"}
+ .booklet .opening-reading .credit a[href*="ebible.org"]::after {content:" (" attr(href) ")"}
+ .booklet #footer {font-size:8pt;padding:0}
+}

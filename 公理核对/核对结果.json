@@ -1,0 +1,238 @@
+{
+  "inputs": {
+    "local": 544,
+    "older": 185,
+    "data": 25
+  },
+  "dependencies": 37,
+  "runs": {
+    "kernel": {
+      "PROJECT_MODULES": 11,
+      "PROJECT_CONSTANTS": 685,
+      "IDENTICAL_AUX_COUNT": 0,
+      "REPLAY_SKIPPED": 375,
+      "PARTIAL_COMPILER_HELPERS": 1,
+      "REPLAYED_THEOREM_CONSTANTS": 184,
+      "REPLAYED_SAFE_CONSTANTS": 310,
+      "NEW_LOGICAL_AXIOMS": 0
+    },
+    "whole": {
+      "PROJECT_MODULES": 651,
+      "PROJECT_CONSTANTS": 59893,
+      "IDENTICAL_AUX_COUNT": 43,
+      "REPLAY_SKIPPED": 39864,
+      "PARTIAL_COMPILER_HELPERS": 35,
+      "REPLAYED_THEOREM_CONSTANTS": 10451,
+      "REPLAYED_SAFE_CONSTANTS": 20029,
+      "NEW_LOGICAL_AXIOMS": 0
+    }
+  },
+  "date": "2026.12.29",
+  "pdf": [
+    {
+      "page": 1,
+      "chars": 663,
+      "same": true,
+      "links": 17,
+      "gap_mm": 4.52
+    },
+    {
+      "page": 2,
+      "chars": 699,
+      "same": true,
+      "links": 2,
+      "gap_mm": 7.17
+    },
+    {
+      "page": 3,
+      "chars": 800,
+      "same": true,
+      "links": 2,
+      "gap_mm": 15.18
+    },
+    {
+      "page": 4,
+      "chars": 753,
+      "same": true,
+      "links": 2,
+      "gap_mm": 14.85
+    },
+    {
+      "page": 5,
+      "chars": 726,
+      "same": true,
+      "links": 2,
+      "gap_mm": 17.76
+    },
+    {
+      "page": 6,
+      "chars": 629,
+      "same": true,
+      "links": 2,
+      "gap_mm": 18.19
+    },
+    {
+      "page": 7,
+      "chars": 537,
+      "same": true,
+      "links": 2,
+      "gap_mm": 15.67
+    },
+    {
+      "page": 8,
+      "chars": 581,
+      "same": true,
+      "links": 2,
+      "gap_mm": 12.43
+    },
+    {
+      "page": 9,
+      "chars": 568,
+      "same": true,
+      "links": 2,
+      "gap_mm": 15.67
+    },
+    {
+      "page": 10,
+      "chars": 545,
+      "same": true,
+      "links": 2,
+      "gap_mm": 19.4
+    },
+    {
+      "page": 11,
+      "chars": 586,
+      "same": true,
+      "links": 2,
+      "gap_mm": 21.31
+    },
+    {
+      "page": 12,
+      "chars": 675,
+      "same": true,
+      "links": 2,
+      "gap_mm": 17.94
+    },
+    {
+      "page": 13,
+      "chars": 763,
+      "same": true,
+      "links": 2,
+      "gap_mm": 24.41
+    },
+    {
+      "page": 14,
+      "chars": 705,
+      "same": true,
+      "links": 2,
+      "gap_mm": 16.12
+    },
+    {
+      "page": 15,
+      "chars": 817,
+      "same": true,
+      "links": 2,
+      "gap_mm": 20.12
+    },
+    {
+      "page": 16,
+      "chars": 720,
+      "same": true,
+      "links": 2,
+      "gap_mm": 31.69
+    },
+    {
+      "page": 17,
+      "chars": 811,
+      "same": true,
+      "links": 2,
+      "gap_mm": 11.69
+    },
+    {
+      "page": 18,
+      "chars": 961,
+      "same": true,
+      "links": 2,
+      "gap_mm": 24.0
+    },
+    {
+      "page": 19,
+      "chars": 724,
+      "same": true,
+      "links": 2,
+      "gap_mm": 24.65
+    },
+    {
+      "page": 20,
+      "chars": 780,
+      "same": true,
+      "links": 2,
+      "gap_mm": 19.76
+    }
+  ],
+  "interactive": {
+    "final": 122,
+    "literal": 121,
+    "catalogue": 142,
+    "waiting": 123,
+    "broad": 114,
+    "title": 107,
+    "base": 102,
+    "alternative": 102,
+    "royal": 106,
+    "royalunique": 108,
+    "jordan": 109,
+    "earlier": 120,
+    "short": 83,
+    "answer": 96,
+    "old48": 48,
+    "old33": 33,
+    "plan110": 122,
+    "plan101": 122,
+    "plan111": 122,
+    "plan010": 121,
+    "plan001": 121,
+    "plan011": 121
+  },
+  "selection_tests": 12591,
+  "file_hashes": {
+    "公理核对/Audit.lean": "cea3afd502f37cfeb4aec9e16d68c906dd9215ea576ef7236c173c45e74ed7dc",
+    "公理核对/Reverse.lean": "fa81749a03f2091d7f0065119cafc56c56856d0601e2a7728224ea81519b6819",
+    "公理核对/Coming.lean": "1e5e0cc99808be03f452feab81ad1288a0b4d5dda84ecfcb9c4350a91d61ae30",
+    "公理核对/Refine.lean": "5a60bc75da3ceda2b0e09bcf8e843f2ff931e3cb22a72cb5d00c38ae4c2aa2fb",
+    "公理核对/Scope.lean": "21a081b5b953cf0edab9e6ba4c84d4bc7a4bd06a6730750c35199042f72ad2a6",
+    "公理核对/Bridge.lean": "e0a1b088a64efc82b31480d43badf9b88a018cf82870e6d04ae7be0f0b633d88",
+    "公理核对/Cases.lean": "d4a39bf18cdeb576d1ec6fd871ea8bde5c08748b256e8dce8b3710752c9b7a06",
+    "公理核对/Minimum.lean": "44858dce984c16b6a5902a03d38033941a7eb356715a8498f8a8647f047daf20",
+    "公理核对/Routes.lean": "adb27ebf993be3b6796a7f50622df5ff1d3f87dfa29650b816ad9621483edf55",
+    "公理核对/Closed.lean": "16bdc5056aaf0f8b9e162b7cd1f1c1370d47370ab21927b214ffe68cb2603bd5",
+    "公理核对/Witness.lean": "7518f363e0035e9969e53c239f8eb88e02b67e5b49ddf605f95e64e726e072ec",
+    "公理核对/Export.lean": "bced406cae6bd1bf6987ffef53c970c61488f90eded449676b4d10b2eb6e50e2",
+    "公理核对/Replay.lean": "0b2e806fc595295f53f8ce69396ceb167480b514051d7d34886327a6ced7c346",
+    "公理核对/inventory.py": "8c56536742e99656dd8305998b844fcc16f51c3f93e8b6ef6035cd63df46b502",
+    "公理核对/verify.py": "a328eb8ce8224c702326ded55c36157def599e5f98e0570675ad3e0aaf454f2c",
+    "公理核对/pages.py": "a6ac8f54ec4b0fde1c2116d82d8f082aee38fe70da8812f8e4a3ab426ad46ced",
+    "公理核对/build.py": "1ccc2364f5cab66d7ca5a1b8ea2353a8b714553d72e0a566f652d773916cebea",
+    "公理核对/style.css": "65cb6d9329da52ca34653530fc8c79c4045a39c8b48e13be869501c49b7a5f19",
+    "公理核对/template.html": "43f8885c0032679681f1ef35a2dec43f45817ddbf57a192705b2bd17530c228b",
+    "公理核对/kernel.log": "c89e0738cf43652805e08ff8a5cc146f30487d7acaa9db2b380829adcb458656",
+    "公理核对/whole.log": "e93ae82cf80a6cc041584bdeedf0f754e150de9ebf73499a1a385e9afd7a2967",
+    "公理核对/lean.txt": "a58feda2c1a728ee567ff596c9c335e635d95693cfbe3721ba7692b05a7b7ee0",
+    "公理核对/公理清单.html": "3b1613644da9e4bb76b8164f0589e32b807e5c096375fc151efdcb168b5a1a0c",
+    "output/pdf/我们的公理清单.pdf": "dea2560c66069a79a0c7850c2e4c2c55b37ad7c21a38fb7d7c336818f1369462",
+    "公理核对/公理清单_122项.csv": "7adeba494b6484f202f2f7a7acd3f270f683989a320790414b5e01e025515d21",
+    "公理核对/公理清单_121项.csv": "14e745759442fd72007adcb9ddde5a42b494102acba844c4865f2058eaf723b8",
+    "公理核对/全部候选_142项.csv": "d9deb7be4ad327438f47d5d703e8122a7806d351b9d161e9265591c0bde3a01d",
+    "公理核对/正文逐条版.md": "b4ccdd693cceeac23e0babbc9d6a7896a1afcf5fa1826252f10ed71fbcd5ba32",
+    "公理核对/公理清单.csv": "25a5862fd69e708bb63dc918e16873cc7f9a4146c2b059b2f437c6f140539d41",
+    "公理核对/README.md": "55000221c61191fd7cd79e637eaf6cd44deadbe6fb43c570686cddd66a4dd964",
+    "公理核对/pack.py": "49e04dd5342c9597cc7a101c47e5f480041739e7e8c9a0c0e4039de975bcb9cb",
+    "公理核对/复验.cmd": "31b48a5796a4bdb316dd08d86a39785f710279514a2cdc3979cc34a58e765f91",
+    "认出基督/verification/inputs.json": "0439d138b97215a8a4f36abc436734d1ff849886904f2cd550166b21cfda8ca9",
+    "认出基督/docs/问题.json": "c9528a9afc64ba6dc649ad03ad3606aea862d06f74f6a112d4b9383705667aee",
+    "认出基督/tools/localbrowser.py": "f3142258b24b09c4a413e96b988c829ff8d8a30d9a6a6079d9ea2a117aaf704d",
+    "少量公理与教义/docs/候选.txt": "7380146d0e0ab9228f152115b6d8df4febe25714e8369fc56cd211caa2e6a6e6",
+    "少量公理与教义/verification/全题方案.tsv": "420d0e93cdcdd1238f1bd83210e91cc6f880420c288a9fdf4cd947e3d91adb48",
+    "少量公理与教义/verification/位格方案.tsv": "ad1b57f8b4393f2b85e464a7f5604befc3fe4c6649e9b90891257698462149cc"
+  }
+}

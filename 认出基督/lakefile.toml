@@ -1,0 +1,14 @@
+name = "basis"
+version = "1.0.0"
+defaultTargets = ["Basis"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "canon"
+path = "../少量公理与教义"
+
+[[lean_lib]]
+name = "Basis"

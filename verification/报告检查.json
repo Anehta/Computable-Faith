@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "pages": 69,
+  "plain_explanations": 36,
+  "screen_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "html_links": 652,
+  "proof_links": 251,
+  "pdf_links": 215,
+  "unique_reference_urls": 24,
+  "bookmarks": 186,
+  "pdf_bytes": 6956321,
+  "pdf_sha256": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+  "html_sha256": "64fbc1c8126991c59a4f4d00a1bcec33856638379a64cd109912b3d05cd2c77b",
+  "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+}

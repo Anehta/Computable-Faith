@@ -1,0 +1,25 @@
+﻿已给第20项与适用对象	方案	新增条数	全部编号
+双称号	T01	4	D.reading D.valid H.anointed H.sole
+双称号	T02	5	H.anointed H.sole H.title H.purpose H.realized
+双称号	T03	6	Q.second Q.transmitted Q.sincere Q.correct H.anointed H.sole
+双称号	T04	6	D.reading D.valid Q.first Q.transmitted Q.sincere Q.correct
+双称号	T05	7	Q.first Q.transmitted Q.sincere Q.correct H.title H.purpose H.realized
+双称号	T06	5	Q.first Q.transmitted Q.sincere Q.correct Q.second
+双称号	T07	6	A.title A.introduce A.encounter A.reliable D.reading D.valid
+双称号	T08	7	A.title A.introduce A.encounter A.reliable H.title H.purpose H.realized
+双称号	T09	8	A.title A.introduce A.encounter A.reliable Q.second Q.transmitted Q.sincere Q.correct
+双称号	T10	7	S.report S.accurate S.criterion S.sole S.promise D.reading D.valid
+双称号	T11	8	S.report S.accurate S.criterion S.sole S.promise H.title H.purpose H.realized
+双称号	T12	9	S.report S.accurate S.criterion S.sole S.promise Q.second Q.transmitted Q.sincere Q.correct
+双称号和主权及于该人	M01	6	D.reading D.valid H.anointed H.sole H.purpose H.realized
+双称号和主权及于该人	M02	5	H.anointed H.sole H.title H.purpose H.realized
+双称号和主权及于该人	M03	8	Q.second Q.transmitted Q.sincere Q.correct H.anointed H.sole H.purpose H.realized
+双称号和主权及于该人	M04	8	D.reading D.valid Q.first Q.transmitted Q.sincere Q.correct H.purpose H.realized
+双称号和主权及于该人	M05	7	Q.first Q.transmitted Q.sincere Q.correct H.title H.purpose H.realized
+双称号和主权及于该人	M06	7	Q.first Q.transmitted Q.sincere Q.correct Q.second H.purpose H.realized
+双称号和主权及于该人	M07	8	A.title A.introduce A.encounter A.reliable D.reading D.valid H.purpose H.realized
+双称号和主权及于该人	M08	7	A.title A.introduce A.encounter A.reliable H.title H.purpose H.realized
+双称号和主权及于该人	M09	10	A.title A.introduce A.encounter A.reliable Q.second Q.transmitted Q.sincere Q.correct H.purpose H.realized
+双称号和主权及于该人	M10	9	S.report S.accurate S.criterion S.sole S.promise D.reading D.valid H.purpose H.realized
+双称号和主权及于该人	M11	8	S.report S.accurate S.criterion S.sole S.promise H.title H.purpose H.realized
+双称号和主权及于该人	M12	11	S.report S.accurate S.criterion S.sole S.promise Q.second Q.transmitted Q.sincere Q.correct H.purpose H.realized

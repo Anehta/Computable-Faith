@@ -1,0 +1,7 @@
+﻿方案	条目数	编号
+S1	5	Q.first Q.second Q.transmitted Q.sincere Q.correct
+S2	6	D.reading D.valid Q.first Q.transmitted Q.sincere Q.correct
+S3	6	D.reading D.valid A.title A.introduce A.encounter A.reliable
+S4	7	D.reading D.valid S.report S.accurate S.criterion S.sole S.promise
+S5	8	A.title A.introduce A.encounter A.reliable Q.second Q.transmitted Q.sincere Q.correct
+S6	9	S.report S.accurate S.criterion S.sole S.promise Q.second Q.transmitted Q.sincere Q.correct

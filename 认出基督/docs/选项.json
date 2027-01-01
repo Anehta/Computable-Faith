@@ -1,0 +1,132 @@
+{
+  "urls": {
+    "sam": "https://bible.usccb.org/bible/2samuel/22",
+    "acts2": "https://bible.usccb.org/bible/acts/2",
+    "acts3": "https://bible.usccb.org/bible/acts/3",
+    "acts13": "https://bible.usccb.org/bible/acts/13?29=",
+    "heb1": "https://bible.usccb.org/bible/hebrews/1",
+    "heb4": "https://bible.usccb.org/bible/hebrews/4",
+    "heb7": "https://bible.usccb.org/bible/hebrews/7",
+    "heb12": "https://bible.usccb.org/bible/hebrews/12",
+    "luke4": "https://bible.usccb.org/bible/luke/4",
+    "luke8": "https://bible.usccb.org/bible/luke/8",
+    "luke23": "https://bible.usccb.org/bible/luke/23",
+    "ps2": "https://bible.usccb.org/bible/psalms/2",
+    "ps110": "https://bible.usccb.org/bible/psalms/110",
+    "mat27": "https://bible.usccb.org/bible/matthew/27",
+    "mat26": "https://bible.usccb.org/bible/matthew/26",
+    "mark14": "https://bible.usccb.org/bible/mark/14",
+    "ccc": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_2/ii_christ.index.html",
+    "heid": "https://www.crcna.org/sites/default/files/Heidelberg%20Catechism_old.pdf#page=6",
+    "pssol": "https://ccat.sas.upenn.edu/nets/edition/31-pssal-nets.pdf",
+    "greek": "https://www.die-bibel.de/en/bible/LXX/PSS.17",
+    "variant": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/christos-kyrios-in-pssol-1732-the-lords-anointed-reconsidered/6E6511A99DC97D024F0A6A0613137EB1",
+    "qumran": "https://era.ed.ac.uk/server/api/core/bitstreams/5bc8fbc9-b5bf-44cb-804a-3436ebfca7aa/content#page=35",
+    "messianic": "https://www.cambridge.org/highereducation/books/an-introduction-to-the-new-testament-and-the-origins-of-christianity/32A6751C4FE08D443DC4BDD934A3C343/jewish-messianic-hopes/8235199E884A04A24940F4E03C763B43",
+    "cuv": "https://ebible.org/bible/details.php?id=cmn-cu89s",
+    "edition": "https://ebible.org/study/content/texts/cmn-cu89s/about.html"
+  },
+  "eight": [
+    [
+      "所选的升天日，离去的这位是耶稣。",
+      "徒 1:9、11"
+    ],
+    [
+      "不借助称号，承认当天耶稣按人性活着。",
+      "徒 1:3、9"
+    ],
+    [
+      "自该日起，耶稣今天活着，明天也活着。",
+      "罗 6:9"
+    ],
+    [
+      "这一天的升天者同时获得所说的尊荣。",
+      "徒 2:32–33"
+    ],
+    [
+      "这次尊荣使受尊荣者当天实际在位。",
+      "来 12:2"
+    ],
+    [
+      "若在位者次日仍活着，同一王位就不换人。",
+      "路 1:32–33"
+    ],
+    [
+      "诗十八所写的受膏王职是大卫的王位。",
+      "诗 18:50"
+    ],
+    [
+      "大卫王位与这次高举的职分相同。",
+      "徒 2:30–35"
+    ]
+  ],
+  "extra": [
+    [
+      "这位受圣灵的能力承担所论使命。",
+      "路 4:14–15"
+    ],
+    [
+      "这位受差去传神国的福音。",
+      "路 4:43"
+    ],
+    [
+      "这位实际宣讲了这项使命的信息。",
+      "路 8:1"
+    ],
+    [
+      "指定日这位已任祭司。",
+      "来 4:14"
+    ],
+    [
+      "从那天起，这位祭司次日仍活着就继续任职。",
+      "来 7:23–25"
+    ]
+  ],
+  "facts": {
+    "ascended": "这天耶稣升天",
+    "alive": "这天按人性活着",
+    "deathless": "此后生命逐日延续",
+    "honored": "升天带来尊荣",
+    "installed": "尊荣带来登位",
+    "continued": "在生便不更替",
+    "k": "K　受膏王就是锡安王职",
+    "a": "A　锡安王职与权杖相同",
+    "b": "B　权杖与右边受邀者同职",
+    "c": "C　受邀者与被高举者同职",
+    "h": "H　锡安王职即大卫王位",
+    "o": "O　大卫王位是高举之职",
+    "s": "S　诗十八受膏王职即大卫王位",
+    "crown": "最终持续任高举之职",
+    "two": "最终承担诗二的王职",
+    "eighteen": "最终承担诗十八的王职",
+    "first": "接受所罗门诗篇样本",
+    "second": "接受昆兰样本",
+    "exchange": "接受整组交换规则",
+    "called": "称号适用于后来描述",
+    "bare": "耶稣是基督（独立称号）"
+  },
+  "was": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ]
+}

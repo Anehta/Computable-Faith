@@ -1,0 +1,19 @@
+ascended honored installed alive deathless continued|crown
+b c h o|a
+a c h o|b
+a b h o|c
+a b c o|h
+a b c h|o
+k a b c two|crown
+k a b c crown|two
+k h o two|crown
+k h o crown|two
+s o eighteen|crown
+s o crown|eighteen
+s h a b c eighteen|crown
+s h a b c crown|eighteen
+k s h two|eighteen
+k s h eighteen|two
+k s a b c o two|eighteen
+k s a b c o eighteen|two
+first second exchange|called

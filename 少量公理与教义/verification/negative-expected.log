@@ -1,0 +1,132 @@
+<stdin>:4:30: error: tactic 'decide' proved that the proposition
+  0 ≠ 0
+is false
+<stdin>:5:45: error: tactic 'decide' proved that the proposition
+  Free.items.length = 18
+is false
+<stdin>:6:64: error: tactic 'decide' proved that the proposition
+  Menu.Paths.direct Menu.outside = 23
+is false
+<stdin>:7:48: error: tactic 'decide' proved that the proposition
+  Reference.four.length = 3
+is false
+<stdin>:8:101: error: tactic 'decide' proved that the proposition
+  (Reference.loss Reference.Key.same).former15 = (Reference.loss Reference.Key.same).former30
+is false
+<stdin>:9:45: error: tactic 'decide' proved that the proposition
+  Crown.seven.length = 6
+is false
+<stdin>:10:49: error: tactic 'decide' proved that the proposition
+  SelfReport.five.length = 4
+is false
+<stdin>:11:47: error: tactic 'decide' proved that the proposition
+  Court.further.length = 4
+is false
+<stdin>:12:45: error: tactic 'decide' proved that the proposition
+  Court.seven.length = 6
+is false
+<stdin>:13:44: error: tactic 'decide' proved that the proposition
+  Links.least false = 5
+is false
+<stdin>:14:65: error: tactic 'decide' proved that the proposition
+  Links.least true = Links.least false
+is false
+<stdin>:15:52: error: tactic 'decide' proved that the proposition
+  (Links.rows true).length = 11
+is false
+<stdin>:16:52: error: tactic 'decide' proved that the proposition
+  (Links.rows false).length = 1
+is false
+<stdin>:17:60: error: tactic 'decide' proved that the proposition
+  Detail.missing Detail.Key.cross Detail.Key.cross = true
+is false
+<stdin>:18:48: error: tactic 'decide' proved that the proposition
+  Detail.masks.length = 128
+is false
+<stdin>:19:47: error: tactic 'decide' proved that the proposition
+  Detail.needed.length = 5
+is false
+<stdin>:20:61: error: tactic 'decide' proved that the proposition
+  Detail.Key.words ∈ Detail.needed
+is false
+<stdin>:21:50: error: tactic 'decide' proved that the proposition
+  SelfReport.links.length = 1
+is false
+<stdin>:22:52: error: tactic 'decide' proved that the proposition
+  SelfReport.options.length = 5
+is false
+<stdin>:23:53: error: tactic 'decide' proved that the proposition
+  Menu.Paths.catalog.length = 83
+is false
+<stdin>:24:52: error: tactic 'decide' proved that the proposition
+  Menu.Paths.price true 31 = 29
+is false
+<stdin>:25:52: error: tactic 'decide' proved that the proposition
+  Logos.Refinement.options.length = 7
+is false
+<stdin>:26:48: error: tactic 'decide' proved that the proposition
+  List.length Logos.Repair.removed = 5
+is false
+<stdin>:27:59: error: tactic 'decide' proved that the proposition
+  Scripture.practicalNames.length = 31
+is false
+<stdin>:28:61: error: tactic 'decide' proved that the proposition
+  Exchange.cost false 24 false false = 4
+is false
+<stdin>:29:59: error: tactic 'decide' proved that the proposition
+  Exchange.textPrice false false = 529
+is false
+<stdin>:30:23: error: tactic 'decide' proved that the proposition
+  7 + 2 = 10
+is false
+<stdin>:31:60: error: tactic 'decide' proved that the proposition
+  Exchange.cost true 31 true false = 31
+is false
+<stdin>:32:70: error: tactic 'decide' proved that the proposition
+  Sovereignty.charge Sovereignty.double = 1
+is false
+<stdin>:33:69: error: tactic 'decide' proved that the proposition
+  Sovereignty.saved Sovereignty.common = 0
+is false
+<stdin>:34:52: error: tactic 'decide' proved that the proposition
+  Sovereignty.cells.length = 27
+is false
+<stdin>:35:54: error: tactic 'decide' proved that the proposition
+  Sovereignty.allKeys.length = 79
+is false
+<stdin>:36:50: error: tactic 'decide' proved that the proposition
+  Sovereignty.ways.length = 3
+is false
+<stdin>:37:49: error: tactic 'decide' proved that the proposition
+  Sovereignty.lossCost 1 = 3
+is false
+<stdin>:38:50: error: tactic 'decide' proved that the proposition
+  Sovereignty.lossCost 3 = 12
+is false
+<stdin>:39:50: error: tactic 'decide' proved that the proposition
+  Persons.positive.length = 5
+is false
+<stdin>:40:48: error: tactic 'decide' proved that the proposition
+  Persons.all85.length = 84
+is false
+<stdin>:41:51: error: tactic 'decide' proved that the proposition
+  Persons.variants.length = 56
+is false
+<stdin>:42:48: error: tactic 'decide' proved that the proposition
+  Persons.zeroRate true = 7
+is false
+<stdin>:43:52: error: tactic 'decide' proved that the proposition
+  Persons.oneRate true true = 9
+is false
+<stdin>:44:45: error: tactic 'decide' proved that the proposition
+  List.length Cuts.rows = 215
+is false
+<stdin>:45:45: error: tactic 'decide' proved that the proposition
+  List.length Cuts.small = 31
+is false
+<stdin>:46:49: error: tactic 'decide' proved that the proposition
+  Cuts.fortyFour.length = 45
+is false
+<stdin>:47:46: error: tactic 'decide' proved that the proposition
+  Cuts.unused.length > 11
+is false

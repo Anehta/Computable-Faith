@@ -1,0 +1,14 @@
+name = "canon"
+version = "1.0.0"
+defaultTargets = ["Canon"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "logos"
+path = ".."
+
+[[lean_lib]]
+name = "Canon"

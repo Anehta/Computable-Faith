@@ -1,0 +1,23 @@
+E01|speaker|人|祈求的人是所问的耶稣|JHN 11:41|先认人，无须先给称号。|d.petitioner = x w
+E02|publicAim|意|他公开说此举是为使人相信差遣|JHN 11:42|经文给出说话者宣明的目的。|d.announced d.petitioner d.plea
+E03|request|事|他呼唤那人出来|JHN 11:43|查是谁在何时呼唤谁。|d.calledBy d.petitioner d.called d.plea
+E04|continuity|人|所呼唤的和随后出来的是同一个人|JHN 11:43-44; JHN 12:2|第 44 节以那死人承接，没有重写拉撒路的名字。|d.called = d.returned
+E05|death|事|呼唤时那人确实已死|JHN 11:14; JHN 11:17|需要事实判断，四天是叙事背景。|d.dead d.called d.plea
+E06|alive|事|出来的那人确实活着|JHN 11:44; JHN 12:2|由行动和同席等作出的历史判断。|d.alive d.returned d.later
+E07|order|时|呼唤早于出来|JHN 11:43-44|有先后不能单独说明是谁造成。|d.plea < d.later
+E08|intent|解|差遣者有意回应这一请求|JHN 11:41-44|祈求者讲出目的，不能代替对回应者意图的判断。|d.deliberate d.petitioner d.called d.plea d.later
+E09|accredits|解|这样的公开请求若得到有意回应，就认可这位受差人|JHN 5:36; JHN 10:25; DEU 13:1-3|范围仅限前述条件。出现奇事不足以单独认证。|∀ p, answered d p → d.accredited p
+E10|began|时|作答时这次授权已经开始|JHN 4:25-26; MRK 14:61-62|井边在叙事中早于拉撒路事件，不可倒推任期。|d.starts ≤ d.time v
+E11|lasts|时|作答时授权尚未结束|JHN 4:25-26; MRK 14:61-62|受过差遣和当时仍有权回答是两回事。|d.time v ≤ d.ends
+E12|covers|权|所选现场的授权范围包括这道身份问题|JHN 10:24-25; JHN 12:49|受命行事不能自动推出有权回答一切问题。|d.answers v .messiah
+E13|fidelity|信|凡实际作出的受权答复，均把此人和所说职分原样传达为差遣者的信息|JHN 3:34; JHN 12:49|许可回答不保证所说正是受托内容。这里承担真实传达。|carries d w.d w.a.r
+E14|honest|信|差遣者不委托传达自己排斥的说法|—|判断真诚与判断正确要分开。|Bethlehem.sincere w.a.r
+E15|recognize|信|凡不实的职分说法，差遣者都排斥|—|管两类职分，不管出生。只给耶稣这一例的无误保证可能循环。|recognizes w.a.h.christ w.a.r
+T01|onFile|记录|每份实际发出的职分消息都有在用、同人同职的记录|—|有消息未必有记录，此项补足两者之间的联系。|∀ a, issued b a → ∃ n, r.live n ∧ label r n = a
+T02|source|记录|每份在用记录要么是原件，要么引用一份在用记录|—|不能停在无人负责的转述上。|∀ i, r.live i → r.original i ∨ ∃ j, r.refers i j ∧ r.live j
+T03|earlier|次序|每次在用引用都转向更小的自然数编号|—|要求每条引用都下降。能通向原件的必要条件更弱。|∀ i j, arrow r i j → r.rank j < r.rank i
+T04|samePerson|指认|每次在用引用都不换人|—|同一称号可能先后授给不同的人。|∀ i j, arrow r i j → r.person j = r.person i
+T05|samePost|指认|每次在用引用都不换职分|PSA 2:6-7; ACT 13:33|援引儿子一句不自动等于援引立王一句。|∀ i j, arrow r i j → r.post j = r.post i
+T06|authority|权限|每一在用原件的发布者有授职权|—|不能拿无权的转述当任命。|∀ n, origin r n → r.entitled n
+T07|performance|行为|每一在用原件确实执行授职|PSA 2:6|记述任命和作出任命可以分离。|∀ n, origin r n → r.confers n
+T08|effect|效力|一切合格的职分授予都使这人实际拥有所授职分|—|若只为耶稣这一例宣布有效，仍有把答案当前提的风险。|∀ n, proper r n → (label r n).1 ≠ .birth → Bethlehem.actual m b (label r n)

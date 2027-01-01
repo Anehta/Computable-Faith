@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "offline": true,
+  "errors": [],
+  "network": [],
+  "reader": "1e540fbb9d1e1474501a79c3dd5d907bcde2eb33c97f4787e5b7d01a8caae2aa",
+  "desk": "250a5668dadeef42fdb225fc8358a30eefeecb38e73ccc71186eb363ffdb4682",
+  "widths": [
+    1440,
+    1024,
+    390,
+    320
+  ],
+  "tabs": [
+    "hope",
+    "choice",
+    "screen",
+    "edit",
+    "court",
+    "seal",
+    "source",
+    "paired",
+    "jordan",
+    "local",
+    "voices",
+    "loop",
+    "exam",
+    "weight",
+    "sight",
+    "simeon",
+    "compare",
+    "separate",
+    "four",
+    "moves",
+    "title",
+    "roles",
+    "spectrum",
+    "cost",
+    "input",
+    "sense",
+    "bible",
+    "proof"
+  ],
+  "checked_links": 4756,
+  "reader_links": 3586,
+  "checks": {
+    "simeon": [
+      2048,
+      1536,
+      3071
+    ],
+    "title": [
+      8388608,
+      128,
+      1,
+      16
+    ],
+    "presets": 8,
+    "office": [
+      8192,
+      59415,
+      2912,
+      375
+    ],
+    "spectrum": [
+      128,
+      97,
+      1627389952
+    ],
+    "comparison": [
+      107,
+      94,
+      90,
+      77,
+      88
+    ],
+    "senses": [
+      4140,
+      260,
+      882
+    ],
+    "voices": [
+      2147483648,
+      2616833,
+      36,
+      768,
+      8192
+    ],
+    "moves": [
+      128,
+      64,
+      39,
+      3
+    ],
+    "versions": [
+      [
+        84,
+        65,
+        2,
+        17
+      ],
+      [
+        101,
+        75,
+        2,
+        24
+      ],
+      [
+        101,
+        76,
+        2,
+        23
+      ],
+      [
+        83,
+        68,
+        3,
+        12
+      ],
+      [
+        82,
+        69,
+        2,
+        11
+      ]
+    ],
+    "needs": [
+      32768,
+      1024
+    ],
+    "mission": [
+      12032,
+      35840,
+      4592,
+      3646,
+      1823,
+      946
+    ],
+    "drop": 332,
+    "errors": [
+      3328,
+      1117
+    ],
+    "bounds": 2662,
+    "current": {
+      "edits": 3072,
+      "courts": 22627,
+      "walks": 4096,
+      "seal": 259,
+      "shared": 22,
+      "routes": 10,
+      "chart": 23,
+      "losses": 328
+    },
+    "hope": {
+      "masks": 4096,
+      "checks": 12288,
+      "hits": [
+        256,
+        128,
+        8,
+        2,
+        1
+      ],
+      "verses": 24
+    },
+    "proofs": 3751,
+    "verses": 2304
+  },
+  "pages": 283,
+  "pdf": "a6243134d3bdf4f5147814ff26bd5953a6f6f323aaff91a930854588287e0295",
+  "verification": "00036ac38ec2f15040e4a81abcfde34402ee1458b205b34077976ec091436c05"
+}

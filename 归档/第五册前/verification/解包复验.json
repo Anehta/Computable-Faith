@@ -1,0 +1,651 @@
+{
+  "status": "PASS",
+  "checked": "2026-12-28T06:55:09+08:00",
+  "package": {
+    "result": "PASS",
+    "files": 610,
+    "verified": 609,
+    "bytes": 28115804,
+    "expanded": 63439696,
+    "sha256": "3dad5e3d2394f569f84369c779f5849e558bf02bd42800a6633df7fa64bd3f18",
+    "manifest": 61069
+  },
+  "files": {
+    "README.md": "6309fc792d581d05e8fffcea677ce27b3c428bd2d711cbb84caa03d8c5e801b9",
+    "output/pdf/从存在到基督.pdf": "79831956badb27d93a59aef24260e9cb31f15a5c4477277e27ea207a036602a0",
+    "output/pdf/从我到邻舍.pdf": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+    "output/pdf/存在的内在结构.pdf": "bf2e02862d3ddfedae0e46fdf2236f0898f6bfccbcde9aeb0b49599206c8aa15",
+    "output/pdf/少量公理与教义.pdf": "c2aa666a9c3bb9fd2ce22b48c61274229f00c2927d95f0688b95bc6af0e6069d",
+    "从存在出发/README.md": "536c87ac2200336f63d89d14155d99a0917d345dcab549418a40673d9c6ac034",
+    "从存在出发/开始阅读.html": "0f37f3f593e72157429ad9bc69d1ec77680b317ebf3112777d1c9c9b06b680b5",
+    "四册复验.cmd": "93d95915b038aecc82589cd399fe9042dcf0d9b75f037df0e5b8b37bd3993c94",
+    "存在的内在结构/README.md": "a6c9d01228d22761fe5636078ae86abfa7ec3ca8f65f0d07e47760d1d256dbfb",
+    "存在的内在结构/开始阅读.html": "9305de7b8ffa5d04ceeeded1ff36154f6866e7f114760d1c4a344068aa1d7636",
+    "存在的内在结构/记录/进度.jsonl": "2448bcb4b0f7dcc3bed1d6418c70b2094c6516ddf99b1f9c72d4e76da1552d8f",
+    "少量公理与教义/README.md": "0762cf9c3f4396a3438df770e11e9e63bfd24627bd724cd4b8d42d64e1006909",
+    "少量公理与教义/verification/不可同弃.tsv": "e044075da1b5d0631a35033cf6b11138e6c9c7934babb3f1dbe9565b1e42defd",
+    "少量公理与教义/verification/位格方案.tsv": "ad1b57f8b4393f2b85e464a7f5604befc3fe4c6649e9b90891257698462149cc",
+    "少量公理与教义/verification/逐项恢复.tsv": "405de50a81740b52a5a98d8d8e9794f324121a4c889d6af60879993c6038788a",
+    "少量公理与教义/开始阅读.html": "eafdda854b4e7d6f60dc13175f7e0f5cbd541cf9f8de87f790660fb8fa3e4eb1",
+    "开始阅读.html": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5",
+    "研究进度.html": "3adc2297383bf8004effd9c90843f7a98b5f60102f11c19a5909f469f1559a5f",
+    "研究进度.md": "dd200db90badcc592afe8136c521efecc41caffe432fde540837a2fc599caef9",
+    "本地成果包.zip": "3dad5e3d2394f569f84369c779f5849e558bf02bd42800a6633df7fa64bd3f18",
+    "verification/全选择核对.py": "211511c4836a9e82094d250b1fdc819da399401c20f137e379fffcc881b07e48"
+  },
+  "verifiedInNewFolder": true,
+  "temporaryCopyWithChineseAndSpaces": true,
+  "leanCacheInArchive": false,
+  "markdownLinks": 7285,
+  "fourVolumeCommand": "四册复验.cmd --no-pause",
+  "commandExit": 0,
+  "inventoryBefore": {
+    "status": "PASS",
+    "mode": "inventory",
+    "inventory_sha256": "c8a5272f6eb7ee1b1f5b1819d0db95bc1f9a1a96cfada93148ebf31168a55abe",
+    "listed": 609,
+    "same_bytes": 609
+  },
+  "readerCopyAfter": {
+    "status": "PASS",
+    "mode": "inventory",
+    "inventory_sha256": "c8a5272f6eb7ee1b1f5b1819d0db95bc1f9a1a96cfada93148ebf31168a55abe",
+    "listed": 609,
+    "same_bytes": 609
+  },
+  "after": {
+    "status": "PASS",
+    "mode": "after",
+    "inventory_sha256": "c8a5272f6eb7ee1b1f5b1819d0db95bc1f9a1a96cfada93148ebf31168a55abe",
+    "listed": 609,
+    "same_bytes": 598,
+    "archive_sha256": "3dad5e3d2394f569f84369c779f5849e558bf02bd42800a6633df7fa64bd3f18",
+    "changed_logs": [
+      "verification/lake-build.log",
+      "verification/result.json",
+      "verification/本机复验.md",
+      "从存在出发/verification/build.log",
+      "从存在出发/verification/older-build.log",
+      "从存在出发/verification/result.json",
+      "存在的内在结构/verification/build.log",
+      "存在的内在结构/verification/older-build.log",
+      "存在的内在结构/verification/result.json",
+      "少量公理与教义/verification/build.log",
+      "少量公理与教义/verification/result.json"
+    ],
+    "compared_except": [
+      "started",
+      "finished",
+      "duration",
+      "seconds"
+    ],
+    "volumes": {
+      "Logos": {
+        "started": "2026-12-28T06:39:53+08:00",
+        "finished": "2026-12-28T06:42:52+08:00",
+        "seconds": 178.44,
+        "modules": 132,
+        "named": 1421,
+        "comparison": 0,
+        "rejected": 33,
+        "replayed": 6526,
+        "comparison_replayed": 0,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "ad2477955c41f78a927e2b0dc95dc7198543cdbc4800ecedbfc36cce371d99c3",
+        "trace_sha256": "2dac42aaba91a13a4d8fe07009f727742e74f592c7b42f18d3d858ab2f34f464",
+        "result_sha256": "5fadb633ad2ab33de4e690d52d89f601cc97fa744d7d6d834513c99c8d04153b"
+      },
+      "Arche": {
+        "started": "2026-12-28T06:42:52+08:00",
+        "finished": "2026-12-28T06:44:12+08:00",
+        "seconds": 79.59,
+        "modules": 31,
+        "named": 317,
+        "comparison": 20,
+        "rejected": 16,
+        "replayed": 877,
+        "comparison_replayed": 30,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "b56ebef6fe0ebc5b89cd1c603a2741d8b06401209e253581f8fac9d169d0b723",
+        "trace_sha256": "2922e5d5885628a0c77292c7d0cea490c161199d5f5f7e86f8fb7930606f2c2f",
+        "result_sha256": "653131863f9d3604b508fabe98f42a8aaa443d9fffe8500d3d9c054bf7a7af6d"
+      },
+      "Eidos": {
+        "started": "2026-12-28T06:44:12+08:00",
+        "finished": "2026-12-28T06:45:31+08:00",
+        "seconds": 79.5,
+        "modules": 40,
+        "named": 314,
+        "comparison": 26,
+        "rejected": 18,
+        "replayed": 616,
+        "comparison_replayed": 32,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "c4cf6b694e1fff34cc8d733c1ccbd346241c14ab46736d0856a1cd85ee511169",
+        "trace_sha256": "013aa3b259aa50d34c957e23ff894daea3f19cb8f3596b3383fd59886c423efe",
+        "result_sha256": "5fa3c0feb9e009663971d335920f760ba68fdbf7ea4497d7f216cee24fb89318"
+      },
+      "Canon": {
+        "started": "2026-12-28T06:45:32+08:00",
+        "finished": "2026-12-28T06:54:52+08:00",
+        "seconds": 560.34,
+        "modules": 113,
+        "named": 878,
+        "comparison": 0,
+        "rejected": 44,
+        "replayed": 4016,
+        "comparison_replayed": 0,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "a44f1bf4a912c6f517ba0046848d49f8acdc9da28eb914a3cd1d45d0697287e3",
+        "trace_sha256": "2e9d1e3f43578f7125e81e51d8ef0d868dec5d508835157b3320a248a22fbbf5",
+        "result_sha256": "388902a1b81e5394307b8cd387809c953249c3f1e69bf0ef8f29e9fe250289ae",
+        "imported": 110,
+        "combined_replayed": 9544,
+        "checked_plans": 5040,
+        "minimal_losses": 216,
+        "return_examples": 749
+      }
+    }
+  },
+  "independentAudit": {
+    "status": "PASS",
+    "volumes": {
+      "Logos": {
+        "modules": 132,
+        "named": 1421,
+        "direct_named_references": 2021,
+        "extra_comparisons": 0,
+        "acyclic": true,
+        "direct_imports_by_namespace": {
+          "Logos": 242,
+          "Std": 5
+        }
+      },
+      "Arche": {
+        "modules": 31,
+        "named": 317,
+        "direct_named_references": 544,
+        "extra_comparisons": 20,
+        "acyclic": true,
+        "direct_imports_by_namespace": {
+          "Arche": 41,
+          "Std": 1
+        }
+      },
+      "Eidos": {
+        "modules": 40,
+        "named": 314,
+        "direct_named_references": 457,
+        "extra_comparisons": 26,
+        "acyclic": true,
+        "direct_imports_by_namespace": {
+          "Eidos": 59,
+          "Std": 1
+        }
+      },
+      "Canon": {
+        "modules": 113,
+        "named": 878,
+        "direct_named_references": 1503,
+        "extra_comparisons": 0,
+        "acyclic": true,
+        "direct_imports_by_namespace": {
+          "Canon": 138,
+          "Std": 2,
+          "Logos": 6
+        }
+      }
+    },
+    "menu": {
+      "plans": 5040,
+      "losses": 216,
+      "intersections": 1088640,
+      "deletions": 213900,
+      "restorations": 749,
+      "fixed": 22,
+      "dispensable": 11,
+      "replaceable": 52,
+      "with_existence": 33,
+      "ten_groups": [
+        "Z023",
+        "Z024",
+        "Z027",
+        "Z035",
+        "Z038",
+        "Z041",
+        "Z043",
+        "Z200",
+        "Z210",
+        "Z212"
+      ],
+      "narrow_with_existence": 48,
+      "common_in_narrow": 44,
+      "narrow_costs": {
+        "N4901": 48,
+        "N4902": 50,
+        "N4903": 50,
+        "N4904": 51,
+        "N5021": 48,
+        "N5022": 50,
+        "N5023": 50,
+        "N5024": 51
+      }
+    }
+  },
+  "allChoices": {
+    "truth_table_checks": 8192,
+    "orders": 3,
+    "negative_checks": 9,
+    "agreement": true,
+    "choices": "38685626227668133590597632",
+    "sufficient": "62717515583078400",
+    "insufficient": "38685626164950618007519232",
+    "budget_rows": 88,
+    "min_with_A0": [
+      "33",
+      2
+    ],
+    "min_without_B_at_22": [
+      "48",
+      2
+    ]
+  },
+  "readerChecks": {
+    "verification/报告检查.json": {
+      "status": "PASS",
+      "pages": 69,
+      "plain_explanations": 36,
+      "screen_widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "html_links": 652,
+      "proof_links": 251,
+      "pdf_links": 215,
+      "unique_reference_urls": 24,
+      "bookmarks": 186,
+      "pdf_bytes": 6956321,
+      "pdf_sha256": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+      "html_sha256": "64fbc1c8126991c59a4f4d00a1bcec33856638379a64cd109912b3d05cd2c77b",
+      "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+    },
+    "verification/阅读页检查.json": {
+      "structures": 104,
+      "fieldCount": 716,
+      "traced": 2021,
+      "cupModels": 32,
+      "twinChecks": 8,
+      "waterPairs": 99990,
+      "articles": 31,
+      "topicAnchors": 158,
+      "patterns": 384,
+      "accepted": 1,
+      "focusCases": 124,
+      "focusMarks": 66,
+      "cores": 278,
+      "cuts": 867,
+      "coreRows": 2852,
+      "witnesses": 15118,
+      "selectionsTried": 34,
+      "cfChecks": 16,
+      "cfAttempts": 6336,
+      "roundTrips": 1190,
+      "proofs": 1421,
+      "rows": 2496,
+      "drops": 539,
+      "conditional": 160,
+      "attempts": 4480,
+      "plans": 136962,
+      "pledges": 128,
+      "walks": 1085,
+      "networks": 10976,
+      "algebras": 8,
+      "schedules": 405,
+      "verses": 31021,
+      "chapters": 1189,
+      "cases": 265,
+      "numbers": 58,
+      "exactLookupTargets": 150,
+      "layouts": 185,
+      "local_links": 155,
+      "browser": "149.0.7827.55",
+      "network_requests": 0,
+      "console_errors": 0,
+      "status": "PASS",
+      "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+    },
+    "从存在出发/verification/报告检查.json": {
+      "pages": 72,
+      "bookmarks": 125,
+      "links": 474,
+      "destinations": 168,
+      "glyphs_checked": 46413,
+      "formula_explanations": 26,
+      "theorem_notes": 337,
+      "definition_page": 4,
+      "pdf_bytes": 5648081,
+      "pdf_sha256": "79831956badb27d93a59aef24260e9cb31f15a5c4477277e27ea207a036602a0",
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "opened_proofs": 337,
+      "third_day_matches": 18,
+      "experiments": {
+        "graph": 64,
+        "vote": 2048,
+        "delay": 18,
+        "shifts": 4,
+        "roads": 2,
+        "count": 1728
+      },
+      "html_bytes": 687623,
+      "html_sha256": "0f37f3f593e72157429ad9bc69d1ec77680b317ebf3112777d1c9c9b06b680b5",
+      "status": "PASS",
+      "network_requests": 0
+    },
+    "存在的内在结构/verification/报告检查.json": {
+      "pages": 92,
+      "bookmarks": 162,
+      "links": 636,
+      "destinations": 263,
+      "glyphs_checked": 55435,
+      "formula_explanations": 40,
+      "theorem_notes": 340,
+      "definition_page": 4,
+      "pdf_bytes": 6328147,
+      "pdf_sha256": "bf2e02862d3ddfedae0e46fdf2236f0898f6bfccbcde9aeb0b49599206c8aa15",
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "opened_proofs": 340,
+      "third_day_matches": 7,
+      "experiments": {
+        "scene": 512,
+        "trio": 6,
+        "care": 12,
+        "state": 256,
+        "wheel": 10,
+        "bound": 756,
+        "hidden": 14,
+        "line": 560
+      },
+      "html_bytes": 709110,
+      "html_sha256": "9305de7b8ffa5d04ceeeded1ff36154f6866e7f114760d1c4a344068aa1d7636",
+      "progress": {
+        "entries": 100,
+        "links": 410,
+        "file_sha256": "3adc2297383bf8004effd9c90843f7a98b5f60102f11c19a5909f469f1559a5f"
+      },
+      "status": "PASS",
+      "network_requests": 0
+    },
+    "少量公理与教义/verification/报告检查.json": {
+      "pages": 76,
+      "outline": 184,
+      "pdf_links": 91,
+      "pdf_characters": 34781,
+      "footer_gap_min_px": 26,
+      "pdf_sha256": "c2aa666a9c3bb9fd2ce22b48c61274229f00c2927d95f0688b95bc6af0e6069d",
+      "walk": true,
+      "theorem_notes": 878,
+      "opened_proofs": 878,
+      "proof_links": 226,
+      "experiments": {
+        "titles": {
+          "modes": {
+            "titles": [
+              6,
+              5
+            ],
+            "named": [
+              12,
+              4
+            ],
+            "personal": [
+              12,
+              5
+            ],
+            "solo": [
+              1,
+              7
+            ]
+          },
+          "tested": 259
+        },
+        "plans": {
+          "routes": 84,
+          "deleted": 2830,
+          "missing": 41,
+          "common": 24
+        },
+        "seven": [
+          80,
+          48
+        ],
+        "price_settings": 90
+      },
+      "bible": {
+        "questions": 265,
+        "slots": 605,
+        "banks": {
+          "whole": 605,
+          "filtered": 599,
+          "shortest": 529,
+          "alternate": 530,
+          "shared": 525,
+          "middle": 527,
+          "allOne": 596,
+          "allTwo": 596
+        },
+        "lost_one_at_a_time": {
+          "shortest": 529,
+          "alternate": 530,
+          "shared": 525,
+          "middle": 527
+        },
+        "answers": {
+          "肯定": 232,
+          "未决": 32,
+          "否定": 1
+        }
+      },
+      "joint": {
+        "lengths": [
+          2352,
+          2520,
+          1680,
+          420,
+          0
+        ],
+        "shapes": [
+          28,
+          30,
+          20,
+          5,
+          0
+        ],
+        "removed": [
+          95956,
+          110856,
+          80204,
+          21626,
+          0
+        ],
+        "singles": [
+          [
+            44,
+            42
+          ],
+          [
+            46,
+            44
+          ],
+          [
+            46,
+            44
+          ],
+          [
+            47,
+            45
+          ]
+        ],
+        "compared": 2352,
+        "budgets": 208
+      },
+      "persons": {
+        "deletions": [
+          213900,
+          253560,
+          182900,
+          49190,
+          0
+        ],
+        "lists": [
+          5040,
+          5544,
+          3696,
+          924,
+          0
+        ],
+        "parts": [
+          60,
+          66,
+          44,
+          11,
+          0
+        ],
+        "risk": [
+          [
+            0,
+            "U",
+            48,
+            8
+          ],
+          [
+            0,
+            "B",
+            46,
+            8
+          ],
+          [
+            1,
+            "U",
+            52,
+            12
+          ],
+          [
+            1,
+            "B",
+            50,
+            12
+          ],
+          [
+            2,
+            "U",
+            56,
+            8
+          ],
+          [
+            2,
+            "B",
+            54,
+            8
+          ],
+          [
+            3,
+            "U",
+            61,
+            2
+          ],
+          [
+            3,
+            "B",
+            59,
+            2
+          ],
+          [
+            4,
+            "U",
+            null,
+            0
+          ],
+          [
+            4,
+            "B",
+            null,
+            0
+          ]
+        ],
+        "compared": 5040,
+        "budgets": 88
+      },
+      "cuts": {
+        "groups": 216,
+        "plans": 5040,
+        "samples": 250,
+        "successes": 68,
+        "byHand": [
+          33,
+          48
+        ],
+        "restorations": 749
+      },
+      "widths": [
+        1440,
+        1100,
+        975,
+        831,
+        800,
+        390,
+        320
+      ],
+      "file_links": 23,
+      "status": "PASS",
+      "network_requests": 0,
+      "html_sha256": "eafdda854b4e7d6f60dc13175f7e0f5cbd541cf9f8de87f790660fb8fa3e4eb1",
+      "html_bytes": 1736796
+    }
+  },
+  "readerInvocations": [
+    {
+      "name": "tools/test_reader.py",
+      "result": 0
+    },
+    {
+      "name": "tools/test_report.py",
+      "result": 0
+    },
+    {
+      "name": "从存在出发/tools/test_book.py",
+      "result": 0
+    },
+    {
+      "name": "存在的内在结构/tools/test_book.py",
+      "result": 0
+    },
+    {
+      "name": "少量公理与教义/tools/test_book.py",
+      "result": 0
+    }
+  ],
+  "priorThreeVolumeSHA256": "75de45802d24261658aa6e986349d90a45055a19411d4dac3039ee1a00a0a327",
+  "priorFourVolumeSHA256": "b3c040c3e65a5cf2a8896b015fc486aa1a7361f3a6b7f63c3ecfd215b978e8bb",
+  "observations": {
+    "progressCount": 100,
+    "progressAsOf": "2026-12-28T06:39:31+08:00",
+    "scope": "限定 85 个候选、31 个原命题、耶稣的两个称号及对所论活人死人的主权。计入 A0。数字不代表教义的普遍公理数。",
+    "interpretation": "具名证明包含条件定理、反例、计数和辅助结论。验证依赖关系不检查神学或历史前提是否为真。",
+    "priorScope": "三册版和手算前的四册版各自保留在归档目录，本次比较只使用当前最终压缩包。"
+  }
+}

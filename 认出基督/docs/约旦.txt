@@ -1,0 +1,17 @@
+1|name|指认|约翰起首看见的人是这里所问的耶稣|JHN 1:29|不是先给他任何称号。|f.opening = x w
+2|refers|指认|降下并停留的叙述与起首所见指向同一个人|JHN 1:29-33|逐处核对“他”指谁，不能只靠句子接近。|f.seen = f.opening
+3|down|事件|确实看见圣灵降在这个人身上|JHN 1:32; LUK 3:21-22|已从记载跨到事件。|f.descend f.seen
+4|rests|事件|确实看见圣灵住在他身上|JHN 1:32|仅有降下不能代替停留。|f.remain f.seen
+5|sign|判准|凡有上述两个记号的人，都在河边那项使命中用圣灵施洗|JHN 1:33|须相信所述指示真实有效。没有在此处判定谁是基督。|∀ y, marked f y → f.spirit y (f.work .river)
+6|namedInActs|指认|彼得提到的耶稣就是所问的人|ACT 2:32|先认人，再问身份。|f.mentioned = x w
+7|pronoun|指认|下节所说的“他”仍指上节所提的人|ACT 2:32-33|须核对含有父与子的句子。|f.he = f.mentioned
+8|outpour|事件|这位确实浇灌所说的圣灵|ACT 2:32-33|把转述当作事实，另担理由。|f.pour f.he
+9|gift|解释|这样浇灌圣灵算在五旬节的使命中用圣灵施洗|ACT 11:15-16; ACT 2:33|彼得回忆洗与降临的联系，仍须解释行动者及本次事件。|∀ y, f.pour y → f.spirit y (f.work .day)
+10|likeness|事件|所见如火焰的舌头与这位所行的事对应|ACT 2:3-4; ACT 2:33|须把所见和彼得所指连起来。|f.likeFire f.he
+11|fireReading|争议|这样浇灌且有如火的景象，就算在五旬节使命中用火施洗|ACT 2:3-4; LUK 3:16|“如火”并没有直接说是火洗。|∀ y, f.pour y → f.likeFire y → f.fire y (f.work .day)
+12|divide|解释|凡审判所论全体的人都行分辨麦子和糠的工作|LUK 3:17; MAT 25:31-33|使用第 20 题中耶稣审判全体的部分。|∀ y, judge w y → f.sift y
+13|burn|争议|凡行此分辨者，在审判使命中算作用火施洗|LUK 3:16-17|把烧糠和火洗相连需要解释。|∀ y, f.sift y → f.fire y (f.work .court)
+14|riverDay|同一|河边所说与五旬节属于同一使命|JHN 1:33; ACT 11:15-16|只连这两处。|f.work .river = f.work .day
+15|riverCourt|同一|河边所说与末后审判属于同一使命|JHN 1:33; LUK 3:16-17|同一人可以承担不同使命。|f.work .river = f.work .court
+16|dayCourt|同一|五旬节与末后审判属于同一使命|ACT 2:33; LUK 3:16-17|说到火的两处未必在讲同一件事。|f.work .day = f.work .court
+17|title|争议|凡在同一使命下用圣灵与火施洗的人都是基督|LUK 3:15-17; MAT 11:2-6|这是足够条件。反向的必要条件不能替代。|license f w.a.h.christ

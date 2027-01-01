@@ -1,0 +1,317 @@
+'Arche.Archive.coding' depends on axioms: [propext]
+'Arche.Archive.key_read' depends on axioms: [propext]
+'Arche.Archive.read' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.key_iff' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.causal_iff' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.laws' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.role' depends on axioms: [propext]
+'Arche.Archive.active' depends on axioms: [propext]
+'Arche.Archive.fresh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Archive.recordable' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.no_public_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Archive.compatible_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Archive.remove_duplicates' does not depend on any axioms
+'Arche.Archive.nobody' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.stronger_target' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.existence_only' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.both_signs' depends on axioms: [propext, Quot.sound]
+'Arche.Archive.all_logs' depends on axioms: [propext, Quot.sound]
+'Arche.Unique.eq' does not depend on any axioms
+'Arche.Bare.start' does not depend on any axioms
+'Arche.Bare.genuine_input' does not depend on any axioms
+'Arche.Bare.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bare.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bare.no_distinction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bare.price_of_naming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bare.no_natural_choice' does not depend on any axioms
+'Arche.Bare.indistinguishable' does not depend on any axioms
+'Arche.Bare.any_sound_calculus' does not depend on any axioms
+'Arche.Bottleneck.flip' does not depend on any axioms
+'Arche.Bottleneck.backwards' does not depend on any axioms
+'Arche.Bottleneck.consolidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bottleneck.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bottleneck.lift' does not depend on any axioms
+'Arche.Bottleneck.base' does not depend on any axioms
+'Arche.Bottleneck.disjoint_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bottleneck.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bottleneck.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bottleneck.from_gate' does not depend on any axioms
+'Arche.Bottleneck.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Bottleneck.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Calendar.unique_time' does not depend on any axioms
+'Arche.Calendar.interval' does not depend on any axioms
+'Arche.Calendar.third_iff' depends on axioms: [propext, Quot.sound]
+'Arche.Calendar.date' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Calendar.inclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Calendar.dies' depends on axioms: [propext, Quot.sound]
+'Arche.Calendar.when' depends on axioms: [propext, Quot.sound]
+'Arche.Calendar.test_at' depends on axioms: [propext, Quot.sound]
+'Arche.Calendar.any_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Calendar.fixed_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Calendar.actual_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.died' depends on axioms: [propext]
+'Arche.Cases.recovered' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.still' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.old' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.newTrial' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.late_but_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.same_visible_history' does not depend on any axioms
+'Arche.Cases.output_is_sensitive' depends on axioms: [propext]
+'Arche.Cases.both' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.even_identified' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.strong_independence' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.stronger' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.from_existence' depends on axioms: [propext, Quot.sound]
+'Arche.Cases.next_life' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.no_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cases.same_records_different_gate' depends on axioms: [propext, Quot.sound]
+'Arche.Chain.le_self' does not depend on any axioms
+'Arche.Chain.antisym' depends on axioms: [propext, Quot.sound]
+'Arche.Chain.trans' does not depend on any axioms
+'Arche.Chain.member' does not depend on any axioms
+'Arche.Chain.extend' does not depend on any axioms
+'Arche.Chain.compareWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Chain.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Chain.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Chain.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Chain.induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Choices.more_mono' does not depend on any axioms
+'Arche.Choices.more_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Choices.table_result' depends on axioms: [propext]
+'Arche.Choices.without_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Choices.without_dual' depends on axioms: [propext, Quot.sound]
+'Arche.Choices.without_mono' depends on axioms: [propext, Quot.sound]
+'Arche.Choices.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Choices.joint_can_hide_backups' depends on axioms: [propext, Quot.sound]
+'Arche.Counting.shrink' does not depend on any axioms
+'Arche.Counting.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Counting.shorten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Counting.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Counting.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Coverage.sound' does not depend on any axioms
+'Arche.Coverage.range' does not depend on any axioms
+'Arche.Coverage.extremes' does not depend on any axioms
+'Arche.Coverage.complete' does not depend on any axioms
+'Arche.Coverage.forced' does not depend on any axioms
+'Arche.Coverage.excluded' does not depend on any axioms
+'Arche.Coverage.after_iff' does not depend on any axioms
+'Arche.Coverage.finite_limit' depends on axioms: [propext, Quot.sound]
+'Arche.Cuts.increasing' does not depend on any axioms
+'Arche.Cuts.presence' does not depend on any axioms
+'Arche.Cuts.all_or_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cuts.sole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cuts.exact_person' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cuts.dual_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cuts.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Cuts.no_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Path.one' does not depend on any axioms
+'Arche.Path.append' does not depend on any axioms
+'Arche.Path.along' does not depend on any axioms
+'Arche.Ground.pinned' does not depend on any axioms
+'Arche.Ground.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Ground.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Ground.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Ground.one_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Ground.near_forward' does not depend on any axioms
+'Arche.Ground.near_backward' does not depend on any axioms
+'Arche.Ground.conditions' does not depend on any axioms
+'Arche.Ground.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Ground.unique_primitive' does not depend on any axioms
+'Arche.Ground.rank' does not depend on any axioms
+'Arche.Equality.reverse' does not depend on any axioms
+'Arche.Equality.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.relabel' depends on axioms: [propext]
+'Arche.Equality.stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.small_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Forks.without_contact' does not depend on any axioms
+'Arche.Forks.without_join' depends on axioms: [propext]
+'Arche.Forks.without_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Forks.termination_not_required' does not depend on any axioms
+'Arche.Gift.singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Gift.strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Gift.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Gift.outcome' depends on axioms: [propext, Quot.sound]
+'Arche.Gift.offered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Gift.still_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Gift.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.History.view_iff' depends on axioms: [propext, Quot.sound]
+'Arche.History.causal' depends on axioms: [propext, Quot.sound]
+'Arche.History.lost_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.History.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.History.living_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.History.actual_again' does not depend on any axioms
+'Arche.History.same_bearer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.History.next_slot' depends on axioms: [propext, Quot.sound]
+'Arche.History.fresh_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Identification.utterance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Identification.earlier_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Identification.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Identification.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Identification.named_date' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Identification.named_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Info.readable_iff' does not depend on any axioms
+'Arche.Info.complete_iff' does not depend on any axioms
+'Arche.Info.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Info.source_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Info.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Info.frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Info.powers' does not depend on any axioms
+'Arche.Info.signal_not_control' does not depend on any axioms
+'Arche.Info.internal_limit' does not depend on any axioms
+'Arche.Info.two_laws' does not depend on any axioms
+'Arche.Info.need_local_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.overlap' depends on axioms: [propext]
+'Arche.Lists.not_single' does not depend on any axioms
+'Arche.Lists.past' does not depend on any axioms
+'Arche.Lists.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.personal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.before' depends on axioms: [propext]
+'Arche.Lists.repeated' depends on axioms: [propext, Quot.sound]
+'Arche.Lists.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.continued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Lists.relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Names.rev' does not depend on any axioms
+'Arche.Names.trans' does not depend on any axioms
+'Arche.Names.same' does not depend on any axioms
+'Arche.Names.conflict' does not depend on any axioms
+'Arche.Names.card' depends on axioms: [propext, Quot.sound]
+'Arche.Names.faithful' depends on axioms: [propext, Quot.sound]
+'Arche.Names.consistent' depends on axioms: [propext, Quot.sound]
+'Arche.Names.equality' depends on axioms: [propext, Quot.sound]
+'Arche.Names.fuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Names.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Names.can_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Names.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Names.undecided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Names.elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Network.aligns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Network.one' does not depend on any axioms
+'Arche.Network.both_teams' does not depend on any axioms
+'Arche.Network.weaker' does not depend on any axioms
+'Arche.Possibility.unavoidable' does not depend on any axioms
+'Arche.Possibility.necessary_iff' does not depend on any axioms
+'Arche.Possibility.one_necessary_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Possibility.path_characterization' does not depend on any axioms
+'Arche.Possibility.robust_necessity' does not depend on any axioms
+'Arche.Possibility.no_modal_shortcut' does not depend on any axioms
+'Arche.Possibility.shifting' does not depend on any axioms
+'Arche.Possibility.common_by_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Possibility.endless_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Possibility.indistinguishable_doubles' depends on axioms: [propext]
+'Arche.Presence.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Presence.iff_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Presence.unique_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Presence.unique_bearer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Presence.joint_room' does not depend on any axioms
+'Arche.Presence.necessary_room' does not depend on any axioms
+'Arche.Presence.mem_enum' depends on axioms: [propext, Quot.sound]
+'Arche.Presence.any_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Relay.src' does not depend on any axioms
+'Arche.Relay.graph' depends on axioms: [propext]
+'Arche.Relay.gate' does not depend on any axioms
+'Arche.Relay.short' does not depend on any axioms
+'Arche.Relay.unique_gate' does not depend on any axioms
+'Arche.Relay.first' does not depend on any axioms
+'Arche.Relay.signal' depends on axioms: [propext]
+'Arche.Relay.echo' depends on axioms: [propext]
+'Arche.Relay.causalPast' depends on axioms: [propext, Quot.sound]
+'Arche.Relay.laws' depends on axioms: [propext, Quot.sound]
+'Arche.Relay.original' depends on axioms: [propext]
+'Arche.Relay.channel' depends on axioms: [propext]
+'Arche.Relay.chosen_iff' depends on axioms: [propext]
+'Arche.Relay.timing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Relay.involved' depends on axioms: [propext]
+'Arche.Roster.sample' depends on axioms: [propext, Quot.sound]
+'Arche.Roster.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Roster.capacity_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Roster.finite_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Roster.test_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Route.start' does not depend on any axioms
+'Arche.Route.last' does not depend on any axioms
+'Arche.Route.relax' does not depend on any axioms
+'Arche.Route.prepend' does not depend on any axioms
+'Arche.Route.append' does not depend on any axioms
+'Arche.Route.plain' does not depend on any axioms
+'Arche.Route.paths' does not depend on any axioms
+'Arche.Route.tails' does not depend on any axioms
+'Arche.Route.trim' does not depend on any axioms
+'Arche.RouteOrder.closed' does not depend on any axioms
+'Arche.RouteOrder.lower_of_ne' does not depend on any axioms
+'Arche.RouteOrder.no_loop' does not depend on any axioms
+'Arche.RouteOrder.antisym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.RouteOrder.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.RouteOrder.self' does not depend on any axioms
+'Arche.RouteOrder.endpt' does not depend on any axioms
+'Arche.RouteOrder.transfer' does not depend on any axioms
+'Arche.RouteOrder.below' does not depend on any axioms
+'Arche.RouteOrder.comesAfter' does not depend on any axioms
+'Arche.RouteOrder.if_children' does not depend on any axioms
+'Arche.RouteOrder.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.RouteOrder.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Selection.endpoints' does not depend on any axioms
+'Arche.Selection.exclusive' does not depend on any axioms
+'Arche.Selection.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Selection.chain_limit' does not depend on any axioms
+'Arche.Selection.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Selection.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Selection.identity' does not depend on any axioms
+'Arche.Selection.exactly_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Selection.point_laws' does not depend on any axioms
+'Arche.Selection.as_point' depends on axioms: [propext, Quot.sound]
+'Arche.Selection.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Selection.no_anonymous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Sequence.earlier' depends on axioms: [propext, Quot.sound]
+'Arche.Sequence.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Sequence.past' does not depend on any axioms
+'Arche.Sequence.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Sequence.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Sequence.voice' depends on axioms: [propext]
+'Arche.Sequence.ask' depends on axioms: [propext, Quot.sound]
+'Arche.Sequence.repeated' depends on axioms: [propext, Quot.sound]
+'Arche.Sequence.achieved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Sequence.intermittence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.conjunction' depends on axioms: [propext]
+'Arche.Equality.no_quantifiers' depends on axioms: [propext]
+'Arche.Equality.distinct' depends on axioms: [propext]
+'Arche.Equality.fill_depth' depends on axioms: [propext]
+'Arche.Equality.makes_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.fill_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.atLeast_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.word_ok' depends on axioms: [propext]
+'Arche.Equality.yes_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.no_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.profile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.profile_depth' depends on axioms: [propext, Quot.sound]
+'Arche.Equality.sizes_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.formula_fixed' depends on axioms: [propext]
+'Arche.Equality.formulas_cannot_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.no_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.nat_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.no_finiteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.trace_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.carries_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.clarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.source_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.read_together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Transmission.no_visibility' does not depend on any axioms
+'Arche.Equality.someIndex_true' depends on axioms: [propext]
+'Arche.Equality.test_true' depends on axioms: [propext, Quot.sound]
+'Arche.Equality.onSize_true' depends on axioms: [propext, Quot.sound]
+'Arche.Equality.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.consequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arche.Equality.examples' depends on axioms: [propext]

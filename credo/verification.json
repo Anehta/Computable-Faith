@@ -1,0 +1,205 @@
+{
+  "readerSHA256": "04db071ada34fcb29922d1d8e1f6d6177bbb9c54859a78b3468d7e7f59b87776",
+  "bookletSHA256": "fed1e4579e2bdd9447f9eee757f6cb5575e8a2072e2c464ed77ad5bf102772da",
+  "coverageSHA256": "25740de527ef00be990604a96a4386e10fbe12aad387c8340e787294cacfb47c",
+  "historicalMatches": 1334,
+  "archivedLeanLogs": {
+    "kernel.log": {
+      "theorems": 597,
+      "safeConstants": 1057,
+      "newLogicalAxioms": 0,
+      "foundations": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "whole.log": {
+      "theorems": 10864,
+      "safeConstants": 20776,
+      "newLogicalAxioms": 0,
+      "foundations": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "keyCount": 3096,
+  "printedNumbers": {
+    "source": {
+      "reference": 415,
+      "power": 4,
+      "log": 30,
+      "route": 28,
+      "premises": 61
+    },
+    "allEditions": {
+      "reference": 18675,
+      "power": 180,
+      "log": 1350,
+      "route": 1260,
+      "premises": 2745
+    },
+    "outlineNumbers": 51,
+    "sourceLargeIntegers": 107,
+    "checkedLargeIntegers": 4815,
+    "checkedHeadings": 2295,
+    "checkedNumberContexts": 90,
+    "negativeTests": 16
+  },
+  "translationRegressions": {
+    "entries": 37,
+    "editions": 14
+  },
+  "books": {
+    "pageCount": 592,
+    "extractedTextKeys": 7653,
+    "editionsWithText": 45,
+    "externalPacks": 42,
+    "externalVersePacks": 434,
+    "allPages": 45
+  },
+  "textEntries": 768148,
+  "editions": 330,
+  "tagGroups": 317,
+  "fullyPopulated": 161,
+  "fullStudy": 164,
+  "fullGuide": 330,
+  "sources": {
+    "editorial": 1,
+    "source": 1,
+    "conversion": 1,
+    "assisted": 327
+  },
+  "links": {
+    "markdownFiles": 4401,
+    "localLinks": 1455658,
+    "readerLinks": 9185,
+    "illustratedLessonsInMarkdown": 1650,
+    "indexedBibleAddresses": 931,
+    "bibleBooksInMarkdown": 21780,
+    "markdownSectionLinks": 1287668,
+    "bookPagesInMarkdown": 26640,
+    "questionsInMarkdown": 87450,
+    "counterexamplesInMarkdown": 11220,
+    "differentLocalTargets": 27131,
+    "externalURLsListed": 4574,
+    "bibleChoices": 2567,
+    "externalAvailabilityChecked": false
+  },
+  "editTests": {
+    "preview": true,
+    "conflictsRejected": true,
+    "existingEdit": true,
+    "newEdition": true,
+    "bookChanges": true
+  },
+  "logic": {
+    "lessonIllustrations": 5,
+    "scripture": {
+      "questions": 265,
+      "established": 231,
+      "underdetermined": 34,
+      "subsets": 1384,
+      "assignments": 14368,
+      "closestPairs": 1153,
+      "offlinePassageEntries": 484593,
+      "illustratedReadings": 2095,
+      "offlineEditions": 434,
+      "references": 931,
+      "verseKeys": 1538
+    },
+    "bookTranslations": {
+      "editions": 44,
+      "matchedEntries": 336732,
+      "contentsLinks": 247,
+      "crossLinks": 1883
+    },
+    "christ": {
+      "commonOmissions": 12,
+      "combinations": 4096,
+      "both": 259,
+      "positiveOnly": 12,
+      "neither": 3825
+    },
+    "catalog": {
+      "editions": 330,
+      "urlFormatTests": 3162,
+      "formats": [
+        "TSV",
+        "VPL",
+        "basic USFM"
+      ]
+    },
+    "trial": {
+      "fixedPremises": 122,
+      "optionalPremises": 22,
+      "subsets": 4194304,
+      "counts41through49": [
+        3319288,
+        754744,
+        101302,
+        16467,
+        2041,
+        358,
+        88,
+        15,
+        1
+      ]
+    }
+  },
+  "browser": {
+    "offline": true,
+    "editionsTested": 330,
+    "checkedViews": 2691,
+    "allDetails": true,
+    "widths": [
+      320,
+      360,
+      375,
+      390,
+      768,
+      1440
+    ],
+    "externalRequests": 0,
+    "pageErrors": 0,
+    "smallerCopy": true,
+    "localFileIsolation": true,
+    "languageSwitch": true,
+    "bilingual": true,
+    "versePackMismatchRejected": true,
+    "versePackRetry": true,
+    "localGroupProof": true,
+    "groupProofCredits": true,
+    "groupProofFallback": true,
+    "fontFilesLoaded": 45,
+    "proposalRoundtrip": true,
+    "scriptureSelection": true,
+    "bookPagesTested": 592,
+    "translatedBooksSampled": 44,
+    "catalogFilter": true,
+    "bookCrossReferences": true,
+    "inlineQuoteReferences": true,
+    "illustratedLessons": 5,
+    "translatorNotesSeparated": true,
+    "bookProposal": true,
+    "illustratedBibleLanguages": 362,
+    "sharedLesson": true,
+    "offlineBiblePicker": 434
+  },
+  "bookletBrowser": {
+    "guides": 330,
+    "versions": 435,
+    "guideViews": 1650,
+    "scriptureViews": 2100,
+    "noncommercial": false,
+    "bilingualCopy": true,
+    "languagePreferences": 10,
+    "englishFirstStarts": 10,
+    "download": true,
+    "printStyle": true,
+    "networkRequests": 0,
+    "errors": 0
+  }
+}

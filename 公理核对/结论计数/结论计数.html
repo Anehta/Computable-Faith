@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>122 项前提推出了多少条结论？</title><style>@page{size:A4;margin:0}
+:root{--ink:#163c3d;--text:#202f31;--muted:#475f62;--rust:#8e4225;--rule:#c8d6d1;--soft:#eff5f1;--paper:#fffefa;--sans:"Microsoft YaHei","Noto Sans CJK SC","DengXian",sans-serif;--serif:"STSong","SimSun","Noto Serif CJK SC",serif;--fig:Cambria,Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--text);font-family:var(--sans);background:#eef0eb}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+button,select{cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c68135;outline-offset:3px}
+.sheet{position:relative;display:flex;flex-direction:column;background:var(--paper);width:210mm;height:297mm;padding:12mm 16.5mm 10mm;margin:8mm auto;overflow:visible;break-after:page;box-shadow:0 3px 18px #21403e19;font-size:11pt}
+.sheet:last-child{break-after:auto}
+.running,.folio{display:flex;align-items:center;justify-content:space-between;font-size:9pt;color:var(--muted);letter-spacing:.65pt;line-height:1.5}
+.running{border-top:1.8pt solid var(--ink);padding-top:2.8mm}
+.running a{font-weight:700;color:var(--ink)}
+.folio{position:absolute;bottom:10mm;left:16.5mm;right:16.5mm;border-top:.8pt solid #a8bdb7;padding-top:2.1mm;font-size:8.7pt}
+.folio strong{font:600 11pt var(--fig);color:var(--ink)}
+.sheet .content{margin-top:7.2mm}
+.sheet h1,.sheet h2,.sheet h3,.sheet h4,.sheet p,.sheet figure{margin:0}
+.sheet h1,.sheet h2,.sheet h3{font-weight:700;color:var(--ink);line-height:1.36}
+.sheet h1{font-size:26pt;letter-spacing:.1pt;margin-bottom:4.8mm}
+.sheet h2{font-size:20pt;margin-bottom:2.5mm}
+.sheet h3{font-size:13pt;margin:5.5mm 0 1.75mm}
+.sheet p,.sheet li{line-height:1.78;letter-spacing:.03pt}
+.sheet p+p{margin-top:2.1mm}
+.sheet p.lead{font-size:11.35pt;line-height:1.74;color:#344c4e;margin:0 0 4.3mm}
+.sheet p.small,.tiny{font-size:9.4pt;line-height:1.68;color:var(--muted)}
+.sheet strong{color:var(--ink)}
+.sheet em{font-style:normal;color:var(--rust);font-weight:700}
+.sheet a.goto{color:#1e5654;border-bottom:.6pt solid #7a9d94}
+.sheet .source{font-size:8.95pt;line-height:1.65;color:var(--muted);margin-top:3.7mm}
+.sheet .note{background:var(--soft);padding:3.6mm 4.7mm;border-left:2pt solid var(--ink);margin-top:5mm;font-size:10.4pt;line-height:1.72}
+.sheet .warm{background:#faf1e6;border-color:#ba7047;color:#583927}
+.sheet .note b{color:var(--ink)}
+.sheet .warm b{color:#793b20}
+.sheet .note p+p{margin-top:1.8mm}
+.sheet table{border-spacing:0;border-collapse:collapse;width:100%;font-size:10.45pt;line-height:1.6;table-layout:fixed}
+.sheet th,.sheet td{vertical-align:middle;text-align:left;padding:2.15mm 1.65mm;border-bottom:.55pt solid var(--rule);overflow-wrap:anywhere}
+.sheet thead th{font-size:9.3pt;line-height:1.5;color:#fff;font-weight:600;background:var(--ink);padding-top:2.1mm;padding-bottom:2.1mm}
+.sheet tbody td:first-child{color:var(--ink);font-weight:700;font-family:var(--fig),var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.18pt;font-size:11.3pt}
+.sheet tr:nth-child(even) td{background:#f5f7f3}
+.sheet table.cols td,.sheet table.cols th{padding-left:2.1mm;padding-right:2.1mm}
+.sheet table.ledger td{height:9.55mm;padding-top:1.7mm;padding-bottom:1.7mm}
+.sheet .ledger td:nth-child(2),.sheet .ledger td:last-child{font-size:9.75pt;color:var(--muted)}
+.sheet .ledger th:first-child,.sheet .ledger td:first-child{text-align:center}
+.sheet .ledger td:nth-child(2),.sheet .ledger tr th:nth-child(2),.sheet .ledger td:last-child,.sheet .ledger tr th:last-child{text-align:center}
+.sheet .ledger tr.xtra td:last-child{color:var(--rust);font-weight:700}
+.sheet .ledger tr.borrow td:last-child{color:#2b6469;font-weight:700}
+.sheet .ledger.fut td:nth-child(3){font-size:10.6pt;text-align:left;color:var(--text)}
+.sheet .goals td{padding:2.0mm 2mm;line-height:1.64}
+.sheet .goals td:nth-child(2){font-weight:600;font-size:10pt;color:#2b5051}
+.sheet .goals td:first-child,.sheet .goals th:first-child{text-align:center}
+.sheet .label{font-size:9.7pt;line-height:1.55;color:var(--rust);font-weight:700;letter-spacing:.85pt;margin-bottom:1.8mm}
+.sheet .choice{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:5mm}
+.sheet .choice>div{padding:4mm 4mm;border-top:1.2pt solid var(--ink);background:#f2f6f3}
+.sheet .choice h3{font-size:12pt;margin:0 0 1.5mm}
+.sheet .choice p{font-size:10.3pt;line-height:1.72}
+.sheet .mathline{font:600 19pt/1.3 var(--fig),var(--sans);color:var(--ink);letter-spacing:.4pt;margin-bottom:1.8mm}
+.sheet .mathline small{font:500 10pt var(--sans);letter-spacing:0;color:#536564}
+.sheet .proof{border-top:1pt solid var(--rule);display:grid;grid-template-columns:10mm 1fr;gap:2mm;padding:3mm 0}
+.sheet .proof .digit{font:600 15pt/1.4 var(--fig);color:var(--rust)}
+.sheet .proof h3{font-size:11.9pt;margin:0 0 1mm}
+.sheet .proof p{font-size:10.75pt;line-height:1.7}
+.sheet .hero{border-block:1pt solid var(--ink);display:flex;align-items:center;gap:7mm;padding:5mm 0;margin:5mm 0 5mm}
+.sheet .hero .number{font:600 54pt/1.07 var(--fig);color:var(--rust);white-space:nowrap;letter-spacing:-1pt}
+.sheet .hero .number span{font:600 14pt var(--sans)}
+.sheet .hero p{font-size:11pt;line-height:1.8}
+.sheet .cover .label{margin:1mm 0 3mm;letter-spacing:1.5pt}
+.sheet .ruler{width:100%;display:flex;align-items:stretch;margin:2mm 0 3mm}
+.sheet .ruler div{height:3.7mm;background:#236360}
+.sheet .ruler div:nth-child(2){background:#afc9c1}
+.sheet .ruler div:nth-child(3){background:#a4522e}
+.sheet .meter{font:600 23pt/1.2 var(--fig);color:var(--ink);white-space:nowrap}
+.sheet .meter b{font:600 10pt var(--sans);margin-left:1.8mm}
+.sheet .meterrow{display:flex;justify-content:space-between;margin:5mm 0 0}
+.sheet .compact td{padding-top:1.7mm;padding-bottom:1.7mm}
+.sheet .tight{margin-top:3.4mm}
+.sheet .route{font-size:10.4pt;margin:2.2mm 0 0}
+.sheet .route div{display:grid;grid-template-columns:14mm auto;padding:1.65mm 1.5mm;border-bottom:.5pt solid var(--rule);line-height:1.6}
+.sheet .route div b{color:var(--ink);font:600 11.2pt/1.6 var(--fig)}
+.sheet .index{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm;row-gap:0}
+.sheet .index a{display:flex;align-items:center;justify-content:space-between;padding:2mm 0;border-bottom:.65pt solid var(--rule);font-size:10.1pt;line-height:1.65}
+.sheet .index span{color:var(--rust);font:600 11pt var(--fig)}
+.sheet .mono,code{font-family:Consolas,"Courier New",var(--sans);font-size:.94em;overflow-wrap:anywhere}
+.sheet .sm{font-size:10pt}
+.sheet .sm td:first-child{font-size:10pt}
+.sheet .sm td{padding:2.25mm 1.9mm}
+.sheet .spaced td{padding-top:3mm;padding-bottom:3mm}
+.sheet .compact2 td{padding-top:1.6mm;padding-bottom:1.6mm}
+.sheet .extraList td{padding:3.1mm 2mm}
+.sheet .extraList td:first-child{font:700 10.5pt var(--sans)}
+#document{display:none}
+body.reading #document{display:block}
+body.reading 
+    #document{display:block}
+    .sheet .overview {margin-top:3.2mm;font-size:10.35pt}
+    .overview td:nth-child(2), .overview td:nth-child(3), .overview th:nth-child(2), .overview th:nth-child(3){text-align:center;font-weight:700}
+    .sheet .overview td:first-child{font:600 10.3pt var(--sans)}
+    .sheet .overview tr:last-child td {background:#e6eeea;color:var(--ink);font-weight:700}
+    .sheet .overview td{line-height:1.55;padding-block:1.8mm}
+    .sheet .hero .number{font-size:52pt}
+    .sheet .hero p{font-size:11.2pt;line-height:1.85}
+    .sheet .topics{font-size:10.05pt}
+    .sheet .topics td{line-height:1.55;padding:1.03mm 1.2mm}
+    .sheet .topics td:first-child,.sheet .topics th:first-child,.sheet .topics td:last-child,.sheet .topics th:last-child{text-align:center}
+    .sheet .topics td:first-child{font-size:10.65pt}
+    .sheet .topics td:nth-child(2){color:#224747;font-weight:600;font-size:9.85pt}
+    .sheet .topics td:last-child{font-size:9.3pt;color:#47605d}
+    .sheet .topics tr.again td:last-child{color:#8e4225;font-weight:700}
+    .sheet .topics tr.skip td{background:#fbf0e2;color:#774024}
+    .sheet .topics tr.skip td:last-child{font-weight:700}
+    .sheet .topics+.note {font-size:10.1pt;margin-top:4mm;padding:3mm 4mm}
+    .sheet .proof .digit{font-size:14.8pt}
+    @media print{html,body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact} .sheet{margin:0;box-shadow:none}}
+    </style></head><body class="reading"><main id="document"><article id="q1" class="sheet"><div class="running"><a href="#q1">道与证明　 /　结论计数</a><span>研究进度　 /　 计数结果</span></div><div class="content"><h2>122 项前提推出了多少条结论？</h2><div class="hero"><div class="number">41 <span>项</span></div><p class=""><b>按这套题目的分法，122 项前提可以推出 41 项有条件的结论。</b>把推导出来的结论单独列成一张表，最少保留其中 38 项，就能把另外 3 项推回来。</p></div><h3>先看我们到底问了什么</h3><p class="">保留原来的 31 道题，每题算一项。把增补问题按内容分开，又得到 13 项。Lean 核对了这 44 项与前册总目标的等价性。扣掉两条照用的前提和一条已经出现过的结论，留下 41 项。</p><table class="overview"><colgroup><col style="width:22%"><col style="width:10%"><col style="width:10%"><col style="width:58%"></colgroup><thead><tr><th>目标组别</th><th>原列</th><th>计入</th><th>这一组回答什么</th></tr></thead><tbody><tr class=""><td>原来 31 题</td><td>31</td><td>31</td><td>从共同根据、三位一体、受难和复活，到教会与新创造。</td></tr><tr class=""><td>基督的身份</td><td>2</td><td>2</td><td>耶稣是否是唯一的基督，西面生前是否见过他。</td></tr><tr class=""><td>职分与权柄</td><td>5</td><td>5</td><td>传讲、祭司、君王三项职分，以及主称和权柄。</td></tr><tr class=""><td>再来与亲见</td><td>5</td><td>3</td><td>计入今天以后、首次满足亲见条件、最终中保唯一。</td></tr><tr class=""><td>有人蒙接纳</td><td>1</td><td>0</td><td>前提 113 已经直接要求至少有一人蒙接纳。</td></tr><tr class=""><td>合计</td><td>44</td><td>41</td><td>第 2、3 页逐项列出。第 4 页解释哪些结论能互相推出。</td></tr></tbody></table><h3>为什么 121 项也能推出这 41 项？</h3><p class="">第 31 题承诺，凡蒙接纳的人都将同住、长存、无泪无死。假如无人蒙接纳，这句话仍然成立。第 31 题还说有人会长存，却没有说这人蒙了接纳。</p><aside class="note"><b>少一项的差别</b>　删去前提 113，余下 121 项已够，且在这套候选表里不能更少。若还要保证至少有一位蒙接纳者实际享有这份应许，连同 41 项一起证明，最少需要 122 项。</aside><h3>为什么不说一共只有 41 条定理？</h3><p class="">第 21 题说耶稣从升天日起天天在位。升天后第 1 天、第 2 天、任意第 n 天，都能单独写出一个结论。这样的实例有无限多个，这里只计为一道题。</p><p class="source">这次重放核对了 12 个模块中的 232 个定理声明，其中还包括辅助引理、反例和计数证明。一题可含多个判断，换一种分题方法，计数也会变。</p></div><div class="folio"><span>形式化圣经证明　 ·　 第五册补篇</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>01 / 04</strong></div></article><article id="q2" class="sheet"><div class="running"><a href="#q1">道与证明　 /　结论计数</a><span>逐项核对　 /　 01 至 22</span></div><div class="content"><h2>从共同根据到持续掌权</h2><p class="lead">“保留”表示列入可恢复全部 41 项的 38 项。“可推回”也计入 41 项，但只利用其他结论就能证明。每行是原题的短释，范围限于模型所讨论的对象。</p><table class="topics"><colgroup><col style="width:8%"><col style="width:15%"><col style="width:66%"><col style="width:11%"></colgroup><thead><tr><th>序号</th><th>主题</th><th>用日常话说</th><th>处理</th></tr></thead><tbody><tr class="keep"><td>01</td><td>共同根据</td><td>恰有一个共同根据，在所论情境中必然、完满，为各位格所共有。</td><td>保留</td></tr><tr class="keep"><td>02</td><td>称父</td><td>所有人的祷告都指向父，共同祈求的对象恰有一位。</td><td>保留</td></tr><tr class="keep"><td>03</td><td>辨知与能力</td><td>根源所见能分辨所论的是非问题，也能提供其他地方可给的选择。</td><td>保留</td></tr><tr class="keep"><td>04</td><td>创造的范围</td><td>根源先于且有别于受造物。可见和不可见之物各有藉耶稣而造的例子。</td><td>保留</td></tr><tr class="again"><td>05</td><td>耶稣与道</td><td>耶稣就是道。他受生，凡受生者都与他是同一位。</td><td>可推回</td></tr><tr class="keep"><td>06</td><td>创世以前</td><td>耶稣在各情境中都在场，创世前与父共享荣耀。受生者恰有一位。</td><td>保留</td></tr><tr class="keep"><td>07</td><td>受生者的像</td><td>按模型对“像”的定义，耶稣的像能分辨所论情境中的问题。</td><td>保留</td></tr><tr class="keep"><td>08</td><td>三位一体</td><td>父、耶稣、圣灵彼此有别，只有这三个位格，共有必然且完满的本体。</td><td>保留</td></tr><tr class="again"><td>09</td><td>受生与受造</td><td>耶稣受生，他的本体没有受造。</td><td>可推回</td></tr><tr class="keep"><td>10</td><td>藉子创造</td><td>每一个受造物都藉耶稣而有。</td><td>保留</td></tr><tr class="keep"><td>11</td><td>赐生命</td><td>确有人被托付给耶稣。他要使他们复起、赐生命，并能承担其需要。</td><td>保留</td></tr><tr class="keep"><td>12</td><td>童女与孩子</td><td>马利亚是童女，未同房已从圣灵怀孕。受孕记录中的孩子指向道。</td><td>保留</td></tr><tr class="keep"><td>13</td><td>一位两性</td><td>耶稣就是道，受生并兼具相异的两性。神性永恒，人性并非永恒。</td><td>保留</td></tr><tr class="keep"><td>14</td><td>唯一中保</td><td>只有耶稣获准且能承担各级需要，且他同时符合人性与神性两项判据。</td><td>保留</td></tr><tr class="keep"><td>15</td><td>受难与安葬</td><td>交付、受刑、断气、安葬指向同一位。他确实经历了人性上的死亡。</td><td>保留</td></tr><tr class="keep"><td>16</td><td>为罪与医治</td><td>为罪而死并受葬的是同一位。所指范围内的人都得医治，且确有其人。</td><td>保留</td></tr><tr class="keep"><td>17</td><td>复活日期</td><td>按所给见证和生命判据，耶稣死后首次重新活着，恰在所说的第三日。</td><td>保留</td></tr><tr class="keep"><td>18</td><td>两种生命</td><td>人性死亡当天神性生命仍在。从第三日起，他持续承载人性并活着。</td><td>保留</td></tr><tr class="keep"><td>19</td><td>升天与再来</td><td>耶稣升天、得荣、登位，在指定日显现。这题没有说那天晚于今天。</td><td>保留</td></tr><tr class="keep"><td>20</td><td>审判</td><td>耶稣审判所论每个人，其中确有彼此不同的活人和死者。</td><td>保留</td></tr><tr class="keep"><td>21</td><td>持续在位</td><td>从升天日开始，每一天在位的都是同一位耶稣。</td><td>保留</td></tr><tr class="keep"><td>22</td><td>主的称号</td><td>保惠师和圣灵都称为主。圣灵与耶稣有别，“主”可指不止一位。</td><td>保留</td></tr></tbody></table><aside class="note warm">第 08 项用“只有这三个位格”和“共有同一本体”表达三位一体。前提 21 已限制位格数。第 17 项也要用见证和生命判据。</aside></div><div class="folio"><span>形式化圣经证明　 ·　 第五册补篇</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>02 / 04</strong></div></article><article id="q3" class="sheet"><div class="running"><a href="#q1">道与证明　 /　结论计数</a><span>逐项核对　 /　 23 至 44</span></div><div class="content"><h2>从圣灵与教会到再来</h2><p class="lead">原来的 31 道题到第 31 项为止。第 39、44 项直接复述了前提。第 42 项已是第 19 项的一部分。这三项不再计数。</p><table class="topics"><colgroup><col style="width:8%"><col style="width:15%"><col style="width:66%"><col style="width:11%"></colgroup><thead><tr><th>序号</th><th>主题</th><th>用日常话说</th><th>处理</th></tr></thead><tbody><tr class="keep"><td>23</td><td>内住与复生</td><td>确有人由父藉圣灵复生。这也适用于每一位有圣灵内住的人。</td><td>保留</td></tr><tr class="keep"><td>24</td><td>保惠师</td><td>保惠师就是圣灵。从父出来又被耶稣差遣的，恰有一位。</td><td>保留</td></tr><tr class="keep"><td>25</td><td>敬拜与荣耀</td><td>父、耶稣、圣灵都配得敬拜与荣耀。</td><td>保留</td></tr><tr class="keep"><td>26</td><td>先知的言说</td><td>先知受圣灵感动发言。起始话语与末端传述都以圣灵为来源。</td><td>保留</td></tr><tr class="keep"><td>27</td><td>一个身体</td><td>所有成员共有一个身体。确有两人同属这身体，恩赐却不同。</td><td>保留</td></tr><tr class="keep"><td>28</td><td>差遣与各族</td><td>成员分别为圣，传授可追溯到使徒。各族都有同属一体的成员奉派前往。</td><td>保留</td></tr><tr class="keep"><td>29</td><td>洗礼与赦免</td><td>成员的洗礼同属一类。悔改的成员得赦，且确实有人悔改得赦。</td><td>保留</td></tr><tr class="keep"><td>30</td><td>死者复起</td><td>所论死者都听见、出来、复起，且至少有一位这样的死者。</td><td>保留</td></tr><tr class="keep"><td>31</td><td>新创造</td><td>新创造不早于再来。蒙接纳者同住、长存、无泪无死。另保证有人长存。</td><td>保留</td></tr><tr class="keep"><td>32</td><td>唯一基督</td><td>在所论人选中，耶稣是基督，凡是基督的都与他是同一位。</td><td>保留</td></tr><tr class="keep"><td>33</td><td>西面亲见</td><td>西面有离世之日，他在离世以前曾亲眼见过耶稣。</td><td>保留</td></tr><tr class="keep"><td>34</td><td>先知职分</td><td>耶稣在同一项传讲使命中得到能力、领受委派并传达了所托的信息。</td><td>保留</td></tr><tr class="keep"><td>35</td><td>祭司职分</td><td>从某一天起，耶稣每天都担任祭司。</td><td>保留</td></tr><tr class="keep"><td>36</td><td>君王职分</td><td>从某一天起，耶稣一直在诗篇所指的受膏王位上掌权。</td><td>保留</td></tr><tr class="keep"><td>37</td><td>主称</td><td>耶稣得称为主。</td><td>保留</td></tr><tr class="keep"><td>38</td><td>权柄</td><td>耶稣对每一位所论的活人或死者都有权柄。</td><td>保留</td></tr><tr class="skip"><td>39</td><td>升天时间</td><td>耶稣升天的日子不晚于今天。此项直接采用前提 F09。</td><td>前提</td></tr><tr class="keep"><td>40</td><td>未来的日期</td><td>所说的再来日严格晚于提问的今天。</td><td>保留</td></tr><tr class="keep"><td>41</td><td>首次亲见</td><td>再来日是第一次有这样的相见。有人在更新的人间亲见耶稣，从此长存，所论人群也从那天起不再有人死亡。</td><td>保留</td></tr><tr class="skip"><td>42</td><td>指定日显现</td><td>耶稣在指定的再来日显现。第 19 项已包含这句话。</td><td>重复</td></tr><tr class="again"><td>43</td><td>最终的中保</td><td>兼为普遍中保、又在未来满足第 41 项亲见与生命条件的，只有一位。</td><td>可推回</td></tr><tr class="skip"><td>44</td><td>蒙接纳者</td><td>至少有一人蒙接纳。此项直接采用前提 113。</td><td>前提</td></tr></tbody></table><aside class="note warm">第 32 项借助关于王位和西面的前提。B04 已经保证西面若离世，生前便见过某一位基督。第 41 项也要用 F07 对亲身相见的保证。</aside></div><div class="folio"><span>形式化圣经证明　 ·　 第五册补篇</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>03 / 04</strong></div></article><article id="q4" class="sheet"><div class="running"><a href="#q1">道与证明　 /　结论计数</a><span>推导与反例　 /　 核对方法</span></div><div class="content"><h2>少了哪三项，为什么还能推回来？</h2><p class="lead">这一步把 122 项前提暂时放在一边。假设手里只有第 2、3 页标为“保留”的 38 项结论，在符合它们的每个模型里，下面这三项也都成立。</p><div class="proof"><div class="digit">05</div><div><h3>第 06、13 项推出耶稣与道的关系</h3><p class="">第 13 项说耶稣就是道，并且受生。第 06 项说受生者只有一位。所以凡是受生者，都与耶稣是同一位。</p></div></div><div class="proof"><div class="digit">09</div><div><h3>第 04、08、13 项推出受生与受造的区别</h3><p class="">第 04 项把根源与一切受造物区分开。第 08 项说耶稣的本体就是这一根源，第 13 项说他受生。因此他受生，而他的本体没有受造。</p></div></div><div class="proof"><div class="digit">43</div><div><h3>第 14、40、41 项推出最终中保的唯一性</h3><p class="">第 14 项说普遍中保只有耶稣。第 40、41 项把合乎生命条件的亲见放在今天以后，并且指向耶稣。于是至少有一位符合两项要求，也不可能有第二位。</p></div></div><h3>再少一项会怎样？</h3><p class="">对其余 38 项中的每一项，Lean 都检查了一个反例。在这个例子里，另外 43 项全部成立，唯独所挑的那一项不成立。所以，只从这张清单里选结论，保留 37 项一定不够。</p><h3>一个时间条件为什么还得用？</h3><p class="">即使不把“升天不晚于今天”当成新结论，推导第 20 项审判仍需要时间顺序。在 142 项候选中，若既不选 F09，也不选前提 78，就能让再来日在第 9 天、升天在第 10 天。第 9 天王位空着，其余条件都成立，审判却可以不发生。数字仅用于构造反例。</p><aside class="note"><b>只给存在会怎样？</b>　有一个非空模型，44 项全部不成立。它说明单凭存在不能推出这些目标。另有模型满足全部 122 项前提和所有目标。这两次检验都不裁定现实中的历史事实。</aside><h3>为什么要做形式化证明？</h3><p class="">说一项结论“由这些前提推出”，意思是无论怎样设想一个世界，只要前提全都成立，那项结论就必须成立。Lean 帮我们检查这一步。至于前提本身是否可信，还要逐条考察见证和解释。</p><p class="source">Lean 4 核对位置　Consequences.lean 拆分目标　·　Separation.lean 构造反例　·　Tally.lean 证明最少项数　·　Price.lean 核对 121 与 122　·　Bare.lean 检验仅给存在的情形</p></div><div class="folio"><span>形式化圣经证明　 ·　 第五册补篇</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>04 / 04</strong></div></article></main></body></html>

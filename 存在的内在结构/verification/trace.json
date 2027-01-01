@@ -1,0 +1,4072 @@
+{
+  "Eidos.Again.admissible": {
+    "path": "Eidos/Again.lean",
+    "line": 33,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat}, Eidos.Again.PossibleGap f x k ↔ Eidos.Again.Delay f x k",
+    "uses": [
+      "Eidos.Again.earliest",
+      "Eidos.Again.minimal"
+    ],
+    "foundations": []
+  },
+  "Eidos.Again.after_loss": {
+    "path": "Eidos/Again.lean",
+    "line": 65,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X},\n  (∀ (L : X → Prop), L x → ¬L (f x) → ∃ n, 1 < n ∧ L (Eidos.Step.it f x n)) ↔ Eidos.Step.Returns f x",
+    "uses": [
+      "Eidos.Again.infinitely"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.at_time": {
+    "path": "Eidos/Again.lean",
+    "line": 38,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Again.Delay f x k → ∀ (n : Nat), (Eidos.Again.Forces f x k fun a => a n) ↔ Eidos.Step.it f x n = x",
+    "uses": [
+      "Eidos.Again.minimal"
+    ],
+    "foundations": []
+  },
+  "Eidos.Again.earliest": {
+    "path": "Eidos/Again.lean",
+    "line": 24,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat} {L : X → Prop},\n  Eidos.Again.Gap (Eidos.Trace.read f x L) k → Eidos.Again.Delay f x k",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Again.incompatible": {
+    "path": "Eidos/Again.lean",
+    "line": 85,
+    "module": "Eidos.Again",
+    "statement": "∀ {a : Eidos.Trace.Log}, (Eidos.Again.Often fun t => ¬a t) → ¬Eidos.Again.Lasting a",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.infinitely": {
+    "path": "Eidos/Again.lean",
+    "line": 47,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop},\n  L x → Eidos.Step.Returns f x → Eidos.Again.Often (Eidos.Trace.read f x L)",
+    "uses": [
+      "Eidos.Step.far"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.minimal": {
+    "path": "Eidos/Again.lean",
+    "line": 31,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Again.Delay f x k → Eidos.Again.Gap (Eidos.Trace.read f x (Eidos.Again.start x)) k",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Again.no_law": {
+    "path": "Eidos/Again.lean",
+    "line": 90,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  0 < k → Eidos.Again.Delay f x k → ¬Eidos.Again.Forces f x k Eidos.Again.Lasting",
+    "uses": [
+      "Eidos.Again.incompatible",
+      "Eidos.Again.minimal",
+      "Eidos.Again.relapse"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.often_iff": {
+    "path": "Eidos/Again.lean",
+    "line": 60,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Again.Delay f x k → (Eidos.Again.Forces f x k Eidos.Again.Often ↔ Eidos.Step.Returns f x)",
+    "uses": [
+      "Eidos.Again.infinitely",
+      "Eidos.Again.weak"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.relapse": {
+    "path": "Eidos/Again.lean",
+    "line": 75,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat} {L : X → Prop},\n  0 < k →\n    Eidos.Again.Gap (Eidos.Trace.read f x L) k →\n      Eidos.Step.Returns f x → Eidos.Again.Often fun t => ¬Eidos.Trace.read f x L t",
+    "uses": [
+      "Eidos.Step.far"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.split": {
+    "path": "Eidos/Again.lean",
+    "line": 97,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  0 < k →\n    Eidos.Again.Delay f x k →\n      (Eidos.Again.Forces f x k Eidos.Again.Often ∧ Eidos.Again.Forces f x k fun a => ¬Eidos.Again.Lasting a) ∨\n        ∃ L, Eidos.Again.Gap (Eidos.Trace.read f x L) k ∧ ¬Eidos.Again.Reappears (Eidos.Trace.read f x L) k",
+    "uses": [
+      "Eidos.Again.incompatible",
+      "Eidos.Again.minimal",
+      "Eidos.Again.often_iff",
+      "Eidos.Again.relapse"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Again.weak": {
+    "path": "Eidos/Again.lean",
+    "line": 52,
+    "module": "Eidos.Again",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Again.Delay f x k → ((Eidos.Again.Forces f x k fun a => Eidos.Again.Reappears a k) ↔ Eidos.Step.Returns f x)",
+    "uses": [
+      "Eidos.Again.infinitely",
+      "Eidos.Again.minimal"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Answer.coverage": {
+    "path": "Eidos/Answer.lean",
+    "line": 54,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} {A : Eidos.Answer.Desk X}, Eidos.Answer.Denial A → Eidos.Answer.Joins A → Eidos.Answer.Hit A",
+    "uses": [
+      "Eidos.Answer.order"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Answer.diagonal": {
+    "path": "Eidos/Answer.lean",
+    "line": 89,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} (c : X → X → Prop), ¬Eidos.Onto c",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Answer.exact_point": {
+    "path": "Eidos/Answer.lean",
+    "line": 46,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} {A : Eidos.Answer.Desk X},\n  Eidos.Answer.Denial A → Eidos.Answer.Monotone A → (Eidos.Answer.Hit A ↔ Eidos.One (Eidos.Answer.Says A))",
+    "uses": [
+      "Eidos.Answer.identifiable",
+      "Eidos.Answer.pinpoint"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Answer.identifiable": {
+    "path": "Eidos/Answer.lean",
+    "line": 43,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} {A : Eidos.Answer.Desk X} {x y : X}, Eidos.Answer.Says A x → Eidos.Answer.Says A y → x = y",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Answer.no_privilege": {
+    "path": "Eidos/Answer.lean",
+    "line": 75,
+    "module": "Eidos.Answer",
+    "statement": "∀ (X : Type), (∃ A, Eidos.Answer.Denial A ∧ Eidos.Answer.Joins A ∧ Eidos.Answer.Neutral A) ↔ Eidos.One fun x => True",
+    "uses": [
+      "Eidos.Answer.representation",
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Answer.order": {
+    "path": "Eidos/Answer.lean",
+    "line": 18,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} {A : Eidos.Answer.Desk X}, Eidos.Answer.Joins A → Eidos.Answer.Monotone A",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Answer.pinpoint": {
+    "path": "Eidos/Answer.lean",
+    "line": 33,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} {A : Eidos.Answer.Desk X},\n  Eidos.Answer.Denial A → Eidos.Answer.Monotone A → ∀ {x : X}, (A fun y => y = x) → Eidos.Answer.Says A x",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Answer.representation": {
+    "path": "Eidos/Answer.lean",
+    "line": 64,
+    "module": "Eidos.Answer",
+    "statement": "∀ {X : Type} (A : Eidos.Answer.Desk X), Eidos.Answer.Denial A ∧ Eidos.Answer.Joins A ↔ Eidos.One (Eidos.Answer.Says A)",
+    "uses": [
+      "Eidos.Answer.coverage",
+      "Eidos.Answer.exact_point",
+      "Eidos.Answer.order"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.characterization": {
+    "path": "Eidos/Bearer.lean",
+    "line": 36,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → ∀ (x : X), Eidos.Bearer.Bears V x ↔ Eidos.Bearer.Alone V x",
+    "uses": [
+      "Eidos.Bearer.excludes"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.conjunction": {
+    "path": "Eidos/Bearer.lean",
+    "line": 69,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop}, Eidos.Bearer.Complete V → Eidos.Bearer.Joint V",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Bearer.excludes": {
+    "path": "Eidos/Bearer.lean",
+    "line": 23,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} {x : X},\n  Eidos.Bearer.Filled V → ((¬Eidos.Bearer.Unavoidable V fun y => y ≠ x) ↔ Eidos.Bearer.Alone V x)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.fixed_iff": {
+    "path": "Eidos/Bearer.lean",
+    "line": 43,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} {x : X},\n  Eidos.Bearer.Filled V → (Eidos.Bearer.Fixed V x ↔ Eidos.Bearer.Always V x ∧ Eidos.Bearer.Alone V x)",
+    "uses": [
+      "Eidos.Bearer.characterization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.interchange": {
+    "path": "Eidos/Bearer.lean",
+    "line": 59,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → (Eidos.Bearer.Complete V ↔ ∀ (w : W), ∃ x, V w x ∧ Eidos.Bearer.Alone V x)",
+    "uses": [
+      "Eidos.Bearer.characterization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.one": {
+    "path": "Eidos/Bearer.lean",
+    "line": 47,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} {x : X},\n  Eidos.Bearer.Filled V → Eidos.Bearer.Fixed V x → ∀ (y : X), Eidos.Bearer.Always V y ↔ y = x",
+    "uses": [
+      "Eidos.Bearer.characterization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.uniform": {
+    "path": "Eidos/Bearer.lean",
+    "line": 74,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → (Eidos.One (Eidos.Bearer.Fixed V) ↔ ∃ x, ∀ (p : X → Prop), Eidos.Bearer.Unavoidable V p ↔ p x)",
+    "uses": [
+      "Eidos.Bearer.characterization",
+      "Eidos.Bearer.unique"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Bearer.unique": {
+    "path": "Eidos/Bearer.lean",
+    "line": 51,
+    "module": "Eidos.Bearer",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → (Eidos.One (Eidos.Bearer.Fixed V) ↔ ∃ x, Eidos.Bearer.Always V x ∧ Eidos.Bearer.Alone V x)",
+    "uses": [
+      "Eidos.Bearer.fixed_iff",
+      "Eidos.Bearer.one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.all_lengths": {
+    "path": "Eidos/Before.lean",
+    "line": 147,
+    "module": "Eidos.Before",
+    "statement": "∀ {k n : Nat}, 0 < k → ∀ (m : Nat), Eidos.Common.Ambiguous k m n ↔ (if m = 0 then k + 4 else 2 * k + m + 2) ≤ n",
+    "uses": [
+      "Eidos.Before.zero_boundary",
+      "Eidos.Common.sharp"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.cost": {
+    "path": "Eidos/Before.lean",
+    "line": 32,
+    "module": "Eidos.Before",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k n : Nat},\n  0 < k → Eidos.Diverge.Fork f x y L k 0 → Eidos.Diverge.Joint f x y n → k + 4 ≤ n",
+    "uses": [
+      "Eidos.Again.earliest",
+      "Eidos.Before.disjoint",
+      "Eidos.Restoration.criterion",
+      "Eidos.Size.count_bound",
+      "Eidos.Step.no_early_repeat"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.different": {
+    "path": "Eidos/Before.lean",
+    "line": 98,
+    "module": "Eidos.Before",
+    "statement": "∀ (k : Nat) (late : Bool) (t : Nat), Eidos.Before.other k late t ↔ t = 0 ∨ late = true ∧ k + 1 < t",
+    "uses": [
+      "Eidos.Before.later",
+      "Eidos.Before.range",
+      "Eidos.Before.waits"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.disjoint": {
+    "path": "Eidos/Before.lean",
+    "line": 9,
+    "module": "Eidos.Before",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k : Nat},\n  0 < k → Eidos.Diverge.Fork f x y L k 0 → ∀ {i j : Nat}, i < k + 2 → j < 2 → Eidos.Step.it f x i ≠ Eidos.Step.it f y j",
+    "uses": [
+      "Eidos.Diverge.mismatch",
+      "Eidos.Evidence.sample_of_pattern",
+      "Eidos.Hidden.same_full_state",
+      "Eidos.Window.from_forever"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.later": {
+    "path": "Eidos/Before.lean",
+    "line": 87,
+    "module": "Eidos.Before",
+    "statement": "∀ (k t : Nat), Eidos.Step.it (Eidos.Before.law k true) (k + 2) (t + 2) = min (t + 1) (k + 1)",
+    "uses": [
+      "Eidos.Before.on_time",
+      "Eidos.Before.waits",
+      "Eidos.Step.add"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.on_time": {
+    "path": "Eidos/Before.lean",
+    "line": 62,
+    "module": "Eidos.Before",
+    "statement": "∀ (k : Nat) (late : Bool) (t : Nat), Eidos.Step.it (Eidos.Before.law k late) 0 t = min t (k + 1)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.range": {
+    "path": "Eidos/Before.lean",
+    "line": 77,
+    "module": "Eidos.Before",
+    "statement": "∀ (k t : Nat), Eidos.Step.it (Eidos.Before.law k false) (k + 2) (t + 1) = k + 3",
+    "uses": [
+      "Eidos.Before.waits"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.waits": {
+    "path": "Eidos/Before.lean",
+    "line": 72,
+    "module": "Eidos.Before",
+    "statement": "∀ (k : Nat) (late : Bool), Eidos.Step.it (Eidos.Before.law k late) (k + 2) 1 = k + 3",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.witness": {
+    "path": "Eidos/Before.lean",
+    "line": 110,
+    "module": "Eidos.Before",
+    "statement": "∀ (k : Nat) (late : Bool),\n  Eidos.Diverge.Joint (Eidos.Before.law k late) 0 (k + 2) (k + 4) ∧\n    Eidos.Diverge.Fork (Eidos.Before.law k late) 0 (k + 2) (Eidos.Before.lit k) k 0",
+    "uses": [
+      "Eidos.Before.different",
+      "Eidos.Before.later",
+      "Eidos.Before.on_time",
+      "Eidos.Before.range",
+      "Eidos.Before.waits"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Before.zero_boundary": {
+    "path": "Eidos/Before.lean",
+    "line": 139,
+    "module": "Eidos.Before",
+    "statement": "∀ {k n : Nat}, 0 < k → (Eidos.Common.Ambiguous k 0 n ↔ k + 4 ≤ n)",
+    "uses": [
+      "Eidos.Before.cost",
+      "Eidos.Before.witness"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.actual_model": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 89,
+    "module": "Eidos.Cardinal",
+    "statement": "Eidos.Bearer.Filled (Eidos.Scenes.copies (Option Bool)) ∧\n  Eidos.Support.Shared (Eidos.Scenes.copies (Option Bool)) ∧\n    (¬∃ a, Eidos.Support.Climb (Eidos.Scenes.copies (Option Bool)) a) ∧\n      Eidos.Pairing.Three (Eidos.Support.Core (Eidos.Scenes.copies (Option Bool))) ∧ Eidos.One Eidos.Pairing.Law",
+    "uses": [
+      "Eidos.Cardinal.construct",
+      "Eidos.Cardinal.few_names",
+      "Eidos.Cardinal.transport",
+      "Eidos.Scenes.common",
+      "Eidos.Scenes.exact_copies"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.answer": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 25,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ {X : Type u}, Eidos.Pairing.Three X → ∀ (x y : X), Eidos.One (Eidos.Pairing.Returns x y)",
+    "uses": [
+      "Eidos.Cardinal.any_pair"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.any_pair": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 19,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ {X : Type u}, Eidos.Pairing.Three X → ∀ {x y : X}, x ≠ y → ∃ z, Eidos.Pairing.Trio x y z",
+    "uses": [
+      "Eidos.Cardinal.transport",
+      "Eidos.Symmetry.pair"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.construct": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 38,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ {X : Type u}, Eidos.Pairing.Three X → Eidos.One Eidos.Pairing.Law",
+    "uses": [
+      "Eidos.Cardinal.answer",
+      "Eidos.Iso.injective",
+      "Eidos.Pairing.determined"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.exact_three": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 59,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ {X : Type u}, Eidos.Pairing.Many X → ((∃ b, Eidos.Pairing.Law b) ↔ Eidos.Pairing.Three X)",
+    "uses": [
+      "Eidos.Cardinal.construct",
+      "Eidos.Pairing.size"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.few_names": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 74,
+    "module": "Eidos.Cardinal",
+    "statement": "Eidos.Pairing.Three (Option Bool)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Cardinal.independent": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 85,
+    "module": "Eidos.Cardinal",
+    "statement": "(∃ b, Eidos.Pairing.Comm b) ∧ (∃ b, Eidos.Pairing.Neutral b) ∧ ¬∃ b, Eidos.Pairing.Law b",
+    "uses": [
+      "Eidos.Cardinal.not_two"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.not_two": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 78,
+    "module": "Eidos.Cardinal",
+    "statement": "¬∃ b, Eidos.Pairing.Law b",
+    "uses": [
+      "Eidos.Pairing.neither"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.single_profile": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 100,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ {X : Type u} {Y : Type v} {V : Y → X → Prop},\n  Eidos.Pairing.Many (Eidos.Support.Core V) →\n    ∀ {b : Eidos.Pairing.Op (Eidos.Support.Core V)},\n      Eidos.Pairing.Law b →\n        (Eidos.One fun p => ∃ r, p = Eidos.Support.Profile V r.val) ∧\n          Eidos.Pairing.Three (Eidos.Support.Core V) ∧ ¬Eidos.One (Eidos.Bearer.Always V)",
+    "uses": [
+      "Eidos.Pairing.size",
+      "Eidos.Support.individuals",
+      "Eidos.Support.one_profile"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Cardinal.transport": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 9,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ {X : Type u} {Y : Type v} {a b c : X},\n  Eidos.Pairing.Trio a b c → ∀ (e : Eidos.Iso X Y), Eidos.Pairing.Trio (e.go a) (e.go b) (e.go c)",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Iso.onto"
+    ],
+    "foundations": []
+  },
+  "Eidos.Cardinal.unrestricted": {
+    "path": "Eidos/Cardinal.lean",
+    "line": 62,
+    "module": "Eidos.Cardinal",
+    "statement": "∀ (X : Type u), Eidos.One Eidos.Pairing.Law ↔ (∀ (x y : X), x = y) ∨ Eidos.Pairing.Three X",
+    "uses": [
+      "Eidos.Cardinal.construct",
+      "Eidos.Pairing.determined",
+      "Eidos.Pairing.size"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Change.center": {
+    "path": "Eidos/Change.lean",
+    "line": 65,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} (z : Eidos.Change.Endo X), Eidos.Change.Central z ↔ z = id",
+    "uses": [],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Change.closed": {
+    "path": "Eidos/Change.lean",
+    "line": 99,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u}, Nonempty X → Eidos.Change.Ideal Eidos.Change.Erases",
+    "uses": [
+      "Eidos.Change.erases",
+      "Eidos.Change.represented"
+    ],
+    "foundations": []
+  },
+  "Eidos.Change.collision": {
+    "path": "Eidos/Change.lean",
+    "line": 117,
+    "module": "Eidos.Change",
+    "statement": "(∃ i, ∀ (f g : Empty → Empty), i.go (f ∘ g) = i.go f ∘ i.go g) ∧ ¬Nonempty (Eidos.Iso Empty Unit)",
+    "uses": [],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Change.composition": {
+    "path": "Eidos/Change.lean",
+    "line": 88,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} (f : Eidos.Change.Endo X) (x : X), f ∘ Eidos.Change.reset x = Eidos.Change.reset (f x)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Change.determined": {
+    "path": "Eidos/Change.lean",
+    "line": 90,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} {f g : Eidos.Change.Endo X}, f = g ↔ ∀ (c : Eidos.Change.Endo X), Eidos.Change.Erases c → f ∘ c = g ∘ c",
+    "uses": [
+      "Eidos.Change.erases"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Change.erases": {
+    "path": "Eidos/Change.lean",
+    "line": 73,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} (x : X), Eidos.Change.Erases (Eidos.Change.reset x)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Change.exceptional": {
+    "path": "Eidos/Change.lean",
+    "line": 112,
+    "module": "Eidos.Change",
+    "statement": "Eidos.Change.Erases id ∧ ¬∃ x, id = Eidos.Change.reset x",
+    "uses": [],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Change.identity_only": {
+    "path": "Eidos/Change.lean",
+    "line": 61,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u}, Eidos.One Eidos.Change.UnitLaw",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Change.least": {
+    "path": "Eidos/Change.lean",
+    "line": 105,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} {S : Eidos.Change.Endo X → Prop},\n  Eidos.Change.Ideal S → ∀ (c : Eidos.Change.Endo X), Eidos.Change.Erases c → S c",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Change.points": {
+    "path": "Eidos/Change.lean",
+    "line": 80,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u},\n  Nonempty X → ∀ (c : Eidos.Change.Endo X), Eidos.Change.Erases c ↔ Eidos.One fun x => c = Eidos.Change.reset x",
+    "uses": [
+      "Eidos.Change.erases",
+      "Eidos.Change.represented",
+      "Eidos.Change.reset_inj"
+    ],
+    "foundations": []
+  },
+  "Eidos.Change.represented": {
+    "path": "Eidos/Change.lean",
+    "line": 75,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} (x : X) (c : Eidos.Change.Endo X), Eidos.Change.Erases c → c = Eidos.Change.reset (c x)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Change.reset_inj": {
+    "path": "Eidos/Change.lean",
+    "line": 78,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u}, Eidos.Inj Eidos.Change.reset",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Common.against_known": {
+    "path": "Eidos/Common.lean",
+    "line": 78,
+    "module": "Eidos.Common",
+    "statement": "∀ {k m n : Nat},\n  0 < k →\n    0 < m →\n      n < 2 * k + m + 2 →\n        ∀ {X : Type} {f : X → X} {x y : X} {L : X → Prop},\n          Eidos.Diverge.Joint f x y n →\n            Eidos.Restoration.Pattern k (Eidos.Trace.read f x L) →\n              Eidos.Window.Sample (Eidos.Trace.read f y L) k m → Eidos.Restoration.Pattern k (Eidos.Trace.read f y L)",
+    "uses": [
+      "Eidos.Diverge.cost"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.budget": {
+    "path": "Eidos/Common.lean",
+    "line": 62,
+    "module": "Eidos.Common",
+    "statement": "∀ {k m n : Nat}, 2 * k + m + 2 ≤ n → Eidos.Diverge.Joint (Eidos.Common.advance k m) (k + m) 0 n",
+    "uses": [
+      "Eidos.Common.offset",
+      "Eidos.Wheel.stops"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.early": {
+    "path": "Eidos/Common.lean",
+    "line": 36,
+    "module": "Eidos.Common",
+    "statement": "∀ (k m t : Nat), 0 < m → t ≤ k + m → (Eidos.Common.back k m t ↔ Eidos.Restoration.Template k t)",
+    "uses": [
+      "Eidos.Wheel.stops"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.extinguished": {
+    "path": "Eidos/Common.lean",
+    "line": 45,
+    "module": "Eidos.Common",
+    "statement": "∀ {k : Nat}, 0 < k → ∀ (m : Nat), ¬Eidos.Common.back k m (k + m + 1)",
+    "uses": [
+      "Eidos.Wheel.stops"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.offset": {
+    "path": "Eidos/Common.lean",
+    "line": 17,
+    "module": "Eidos.Common",
+    "statement": "∀ (k m t : Nat), Eidos.Step.it (Eidos.Common.advance k m) (k + m) t = k + m + min t (k + 1)",
+    "uses": [
+      "Eidos.Step.add",
+      "Eidos.Wheel.stops"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.persistent": {
+    "path": "Eidos/Common.lean",
+    "line": 27,
+    "module": "Eidos.Common",
+    "statement": "∀ (k m : Nat), Eidos.Restoration.Pattern k (Eidos.Common.front k m)",
+    "uses": [
+      "Eidos.Common.offset"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.seven_or_eight": {
+    "path": "Eidos/Common.lean",
+    "line": 85,
+    "module": "Eidos.Common",
+    "statement": "¬Eidos.Common.Ambiguous 2 2 7 ∧ Eidos.Common.Ambiguous 2 2 8",
+    "uses": [
+      "Eidos.Common.sharp"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.sharp": {
+    "path": "Eidos/Common.lean",
+    "line": 72,
+    "module": "Eidos.Common",
+    "statement": "∀ {k m n : Nat}, 0 < k → 0 < m → (Eidos.Common.Ambiguous k m n ↔ 2 * k + m + 2 ≤ n)",
+    "uses": [
+      "Eidos.Common.budget",
+      "Eidos.Common.witness",
+      "Eidos.Diverge.cost"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Common.witness": {
+    "path": "Eidos/Common.lean",
+    "line": 53,
+    "module": "Eidos.Common",
+    "statement": "∀ {k m : Nat}, 0 < k → 0 < m → Eidos.Diverge.Fork (Eidos.Common.advance k m) (k + m) 0 (Eidos.Common.lamp k m) k m",
+    "uses": [
+      "Eidos.Common.early",
+      "Eidos.Common.extinguished",
+      "Eidos.Common.persistent"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.eventually": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 72,
+    "module": "Eidos.Conjunction",
+    "statement": "∀ (p : Nat → Prop), Eidos.Bearer.Unavoidable Eidos.Conjunction.openWorld p ↔ ∃ b, ∀ (n : Nat), b ≤ n → p n",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.filled": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 67,
+    "module": "Eidos.Conjunction",
+    "statement": "Eidos.Bearer.Filled Eidos.Conjunction.openWorld",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Conjunction.finite_equivalence": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 53,
+    "module": "Eidos.Conjunction",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → (∀ (w : W), Eidos.Conjunction.Small V w) → (Eidos.Bearer.Joint V ↔ Eidos.Bearer.Complete V)",
+    "uses": [
+      "Eidos.Bearer.characterization",
+      "Eidos.Bearer.conjunction",
+      "Eidos.Bearer.interchange",
+      "Eidos.Conjunction.finite_scene"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.finite_list": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 10,
+    "module": "Eidos.Conjunction",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V →\n    Eidos.Bearer.Joint V →\n      ∀ (l : List (X → Prop)),\n        (∀ (p : X → Prop), p ∈ l → Eidos.Bearer.Unavoidable V p) →\n          Eidos.Bearer.Unavoidable V fun x => ∀ (p : X → Prop), p ∈ l → p x",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.finite_only": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 101,
+    "module": "Eidos.Conjunction",
+    "statement": "Eidos.Bearer.Joint Eidos.Conjunction.openWorld ∧ ¬Eidos.Bearer.Complete Eidos.Conjunction.openWorld",
+    "uses": [
+      "Eidos.Conjunction.jointly",
+      "Eidos.Conjunction.none_all"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.finite_scene": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 29,
+    "module": "Eidos.Conjunction",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V →\n    Eidos.Bearer.Joint V → ∀ (w : W), Eidos.Conjunction.Small V w → ∃ x, V w x ∧ Eidos.Bearer.Bears V x",
+    "uses": [
+      "Eidos.Bearer.characterization",
+      "Eidos.Bearer.excludes",
+      "Eidos.Conjunction.finite_list"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.jointly": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 89,
+    "module": "Eidos.Conjunction",
+    "statement": "Eidos.Bearer.Joint Eidos.Conjunction.openWorld",
+    "uses": [
+      "Eidos.Conjunction.eventually"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Conjunction.none_all": {
+    "path": "Eidos/Conjunction.lean",
+    "line": 95,
+    "module": "Eidos.Conjunction",
+    "statement": "∀ (x : Nat), ¬Eidos.Bearer.Bears Eidos.Conjunction.openWorld x",
+    "uses": [
+      "Eidos.Conjunction.eventually"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Diverge.aligned": {
+    "path": "Eidos/Diverge.lean",
+    "line": 41,
+    "module": "Eidos.Diverge",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k m i j : Nat},\n  Eidos.Diverge.Fork f x y L k m → j < k + m → i = j ∨ k < i → Eidos.Step.it f x i ≠ Eidos.Step.it f y j",
+    "uses": [
+      "Eidos.Hidden.same_full_state",
+      "Eidos.Window.from_forever"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Diverge.apart": {
+    "path": "Eidos/Diverge.lean",
+    "line": 53,
+    "module": "Eidos.Diverge",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k m i j : Nat},\n  Eidos.Diverge.Fork f x y L k m → 0 < k → 0 < m → i < k + 2 → j < k + m → Eidos.Step.it f x i ≠ Eidos.Step.it f y j",
+    "uses": [
+      "Eidos.Diverge.aligned",
+      "Eidos.Diverge.mismatch",
+      "Eidos.Evidence.sample_of_pattern"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Diverge.bad_segment": {
+    "path": "Eidos/Diverge.lean",
+    "line": 34,
+    "module": "Eidos.Diverge",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k m : Nat},\n  Eidos.Diverge.Fork f x y L k m → 0 < k → 0 < m → Eidos.Size.Separate (Eidos.Step.it f y) (k + m)",
+    "uses": [
+      "Eidos.Diverge.mismatch",
+      "Eidos.Window.loop"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Diverge.cost": {
+    "path": "Eidos/Diverge.lean",
+    "line": 63,
+    "module": "Eidos.Diverge",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k m n : Nat},\n  Eidos.Diverge.Fork f x y L k m → 0 < k → 0 < m → Eidos.Diverge.Joint f x y n → 2 * k + m + 2 ≤ n",
+    "uses": [
+      "Eidos.Diverge.apart",
+      "Eidos.Diverge.bad_segment",
+      "Eidos.Restoration.criterion",
+      "Eidos.Size.count_bound",
+      "Eidos.Step.no_early_repeat"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Diverge.mismatch": {
+    "path": "Eidos/Diverge.lean",
+    "line": 16,
+    "module": "Eidos.Diverge",
+    "statement": "∀ {X : Type u} {f : X → X} {x y : X} {L : X → Prop} {k i j p q : Nat},\n  Eidos.Window.Sample (Eidos.Trace.read f x L) k p →\n    Eidos.Window.Sample (Eidos.Trace.read f y L) k q →\n      0 < k → 0 < q → i ≤ k → i < j → j < k + q → Eidos.Step.it f x i ≠ Eidos.Step.it f y j",
+    "uses": [
+      "Eidos.Hidden.same_full_state"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Evidence.every_cut": {
+    "path": "Eidos/Evidence.lean",
+    "line": 48,
+    "module": "Eidos.Evidence",
+    "statement": "∀ {k m : Nat}, 0 < k → 0 < m → Eidos.Evidence.Feasible k m (k + m) ∧ ¬Eidos.Window.Enough k m (k + m)",
+    "uses": [
+      "Eidos.Evidence.possible",
+      "Eidos.Wheel.sharp"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Evidence.four": {
+    "path": "Eidos/Evidence.lean",
+    "line": 53,
+    "module": "Eidos.Evidence",
+    "statement": "Eidos.Evidence.Feasible 2 3 4 ∧ Eidos.Window.Enough 2 3 4 ∧ Eidos.Evidence.Feasible 2 2 4 ∧ ¬Eidos.Window.Enough 2 2 4",
+    "uses": [
+      "Eidos.Evidence.possible",
+      "Eidos.Wheel.threshold"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Evidence.least_days": {
+    "path": "Eidos/Evidence.lean",
+    "line": 33,
+    "module": "Eidos.Evidence",
+    "statement": "∀ {k n : Nat},\n  0 < k →\n    k + 2 ≤ n →\n      (Eidos.One fun m =>\n          (0 < m ∧ Eidos.Evidence.Feasible k m n ∧ Eidos.Window.Enough k m n) ∧\n            ∀ (j : Nat), 0 < j → j < m → ¬Eidos.Window.Enough k j n) ∧\n        Eidos.Evidence.Feasible k (n - k + 1) n ∧ Eidos.Window.Enough k (n - k + 1) n",
+    "uses": [
+      "Eidos.Evidence.useful",
+      "Eidos.Wheel.sharp"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Evidence.possible": {
+    "path": "Eidos/Evidence.lean",
+    "line": 14,
+    "module": "Eidos.Evidence",
+    "statement": "∀ {k m n : Nat}, 0 < k → 0 < m → (Eidos.Evidence.Feasible k m n ↔ k + min m 2 ≤ n)",
+    "uses": [
+      "Eidos.Evidence.sample_of_pattern",
+      "Eidos.Size.grow",
+      "Eidos.Size.minimum",
+      "Eidos.Wheel.hold_size",
+      "Eidos.Wheel.lasts",
+      "Eidos.Wheel.sample",
+      "Eidos.Wheel.wheel_size",
+      "Eidos.Window.cost"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Evidence.sample_of_pattern": {
+    "path": "Eidos/Evidence.lean",
+    "line": 11,
+    "module": "Eidos.Evidence",
+    "statement": "∀ {k m : Nat} {a : Eidos.Trace.Log}, Eidos.Restoration.Pattern k a → Eidos.Window.Sample a k m",
+    "uses": [
+      "Eidos.Restoration.unpack"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Evidence.useful": {
+    "path": "Eidos/Evidence.lean",
+    "line": 28,
+    "module": "Eidos.Evidence",
+    "statement": "∀ {k m n : Nat}, 0 < k → 0 < m → (Eidos.Evidence.Feasible k m n ∧ Eidos.Window.Enough k m n ↔ k + 2 ≤ n ∧ n < k + m)",
+    "uses": [
+      "Eidos.Evidence.possible",
+      "Eidos.Wheel.sharp"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Hidden.both_gaps": {
+    "path": "Eidos/Hidden.lean",
+    "line": 50,
+    "module": "Eidos.Hidden",
+    "statement": "∀ (k : Nat), Eidos.Again.Gap (Eidos.Hidden.history k true) k ∧ Eidos.Again.Gap (Eidos.Hidden.history k false) k",
+    "uses": [
+      "Eidos.Hidden.twin",
+      "Eidos.Restoration.unpack"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Hidden.externally_distinct": {
+    "path": "Eidos/Hidden.lean",
+    "line": 67,
+    "module": "Eidos.Hidden",
+    "statement": "∀ (k : Nat),\n  ¬∃ e,\n      Eidos.Step.Map Eidos.Hidden.next Eidos.Hidden.next e ∧\n        e (Eidos.Hidden.seed true) = Eidos.Hidden.seed false ∧\n          ∀ (z : Eidos.Hidden.State), Eidos.Hidden.alive k (e z) ↔ Eidos.Hidden.alive k z",
+    "uses": [
+      "Eidos.Hidden.twin",
+      "Eidos.Step.push"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Hidden.orbit": {
+    "path": "Eidos/Hidden.lean",
+    "line": 18,
+    "module": "Eidos.Hidden",
+    "statement": "∀ (b : Bool) (t : Int), Eidos.Hidden.next (Eidos.Hidden.past b t) = Eidos.Hidden.past b (t + 1)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Hidden.reversible": {
+    "path": "Eidos/Hidden.lean",
+    "line": 20,
+    "module": "Eidos.Hidden",
+    "statement": "Eidos.Inj Eidos.Hidden.next ∧ Eidos.Onto Eidos.Hidden.next",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Iso.onto"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Hidden.same_full_state": {
+    "path": "Eidos/Hidden.lean",
+    "line": 61,
+    "module": "Eidos.Hidden",
+    "statement": "∀ {X : Type u_1} (f : X → X) (L : X → Prop) {x y : X} {i j : Nat},\n  Eidos.Step.it f x i = Eidos.Step.it f y j →\n    ∀ (n : Nat), Eidos.Trace.read f x L (i + n) ↔ Eidos.Trace.read f y L (j + n)",
+    "uses": [
+      "Eidos.Step.add"
+    ],
+    "foundations": []
+  },
+  "Eidos.Hidden.state_at": {
+    "path": "Eidos/Hidden.lean",
+    "line": 25,
+    "module": "Eidos.Hidden",
+    "statement": "∀ (b : Bool) (n : Nat), Eidos.Step.it Eidos.Hidden.next (Eidos.Hidden.seed b) n = Eidos.Hidden.past b ↑n",
+    "uses": [
+      "Eidos.Hidden.orbit"
+    ],
+    "foundations": []
+  },
+  "Eidos.Hidden.twin": {
+    "path": "Eidos/Hidden.lean",
+    "line": 33,
+    "module": "Eidos.Hidden",
+    "statement": "∀ (k : Nat),\n  (∀ (t : Int),\n      t ≤ ↑k → (Eidos.Hidden.alive k (Eidos.Hidden.past true t) ↔ Eidos.Hidden.alive k (Eidos.Hidden.past false t))) ∧\n    Eidos.Restoration.Pattern k (Eidos.Hidden.history k true) ∧ ∀ (t : Nat), Eidos.Hidden.history k false t ↔ t = 0",
+    "uses": [
+      "Eidos.Hidden.state_at"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Hidden.two_outcomes": {
+    "path": "Eidos/Hidden.lean",
+    "line": 54,
+    "module": "Eidos.Hidden",
+    "statement": "∀ (k : Nat), Eidos.Again.Lasting (Eidos.Hidden.history k true) ∧ ¬Eidos.Again.Reappears (Eidos.Hidden.history k false) k",
+    "uses": [
+      "Eidos.Hidden.twin",
+      "Eidos.Restoration.unpack"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Identify.detect": {
+    "path": "Eidos/Identify.lean",
+    "line": 48,
+    "module": "Eidos.Identify",
+    "statement": "∀ {X Y S : Type} {a b : Y} {k m n : Nat} {T : Eidos.Identify.Study X S},\n  Eidos.Pairing.Three X →\n    Eidos.Pairing.Three Y →\n      a ≠ b →\n        0 < m →\n          Eidos.Identify.Small T n →\n            n < k + m →\n              ∀ (x : X),\n                Eidos.One (Eidos.Identify.Candidate x (Eidos.Identify.Pass T k m)) ↔\n                  Eidos.One (Eidos.Identify.Match x a b (Eidos.Identify.Target T k))",
+    "uses": [
+      "Eidos.Evidence.sample_of_pattern",
+      "Eidos.Identify.one_match",
+      "Eidos.Window.guarantee"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Identify.known_source": {
+    "path": "Eidos/Identify.lean",
+    "line": 56,
+    "module": "Eidos.Identify",
+    "statement": "∀ {X S : Type} {x : X} {k m n : Nat} {T : Eidos.Identify.Study X S},\n  0 < k →\n    0 < m →\n      Eidos.Identify.Together T x n →\n        n < 2 * k + m + 2 →\n          Eidos.One (Eidos.Identify.Candidate x (Eidos.Identify.Target T k)) →\n            Eidos.One (Eidos.Identify.Candidate x (Eidos.Identify.Pass T k m))",
+    "uses": [
+      "Eidos.Common.against_known",
+      "Eidos.Evidence.sample_of_pattern"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Identify.one_match": {
+    "path": "Eidos/Identify.lean",
+    "line": 19,
+    "module": "Eidos.Identify",
+    "statement": "∀ {X Y : Type} {a b : Y},\n  Eidos.Pairing.Three X →\n    Eidos.Pairing.Three Y →\n      a ≠ b →\n        ∀ (x : X) (P : X → Prop), Eidos.One (Eidos.Identify.Match x a b P) ↔ Eidos.One (Eidos.Identify.Candidate x P)",
+    "uses": [
+      "Eidos.Identify.source",
+      "Eidos.Names.two_anchors"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Identify.source": {
+    "path": "Eidos/Identify.lean",
+    "line": 14,
+    "module": "Eidos.Identify",
+    "statement": "∀ {X Y : Type} {x : X} {a b : Y} {p : Eidos.Iso X Y} {P : X → Prop},\n  a ≠ b → Eidos.Identify.Match x a b P p → Eidos.Identify.Candidate x P (p.back b)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Identify.zero_known": {
+    "path": "Eidos/Identify.lean",
+    "line": 63,
+    "module": "Eidos.Identify",
+    "statement": "∀ {X S : Type} {x : X} {k n : Nat} {T : Eidos.Identify.Study X S},\n  0 < k →\n    Eidos.Identify.Together T x n →\n      n < k + 4 →\n        Eidos.One (Eidos.Identify.Candidate x (Eidos.Identify.Target T k)) →\n          Eidos.One (Eidos.Identify.Candidate x (Eidos.Identify.Pass T k 0))",
+    "uses": [
+      "Eidos.Before.cost",
+      "Eidos.Evidence.sample_of_pattern"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Inside.cannot_close": {
+    "path": "Eidos/Inside.lean",
+    "line": 44,
+    "module": "Eidos.Inside",
+    "statement": "∀ {X : Type u} (D : Eidos.Inside.Family X) (t : X → X → Prop),\n  (∀ (q : X → Prop), D q → ∃ z, ∀ (x : X), t z x ↔ q x) → (∀ (q : X → Prop), D q → D fun z => ¬q z) → ¬D fun z => t z z",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Inside.capacity": {
+    "path": "Eidos/Inside.lean",
+    "line": 35,
+    "module": "Eidos.Inside",
+    "statement": "∀ {X : Type u} {B : Type v}, Nonempty X → ∀ (t : X → X → B), Eidos.Inside.Total t ↔ ∀ (a b : B), a = b",
+    "uses": [
+      "Eidos.Inside.two_answers"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Inside.fixed": {
+    "path": "Eidos/Inside.lean",
+    "line": 13,
+    "module": "Eidos.Inside",
+    "statement": "∀ {X : Type u} {B : Type v} {table : X → X → B} {k : B → B},\n  Eidos.Inside.Represents table (Eidos.Inside.Diag table k) → ∃ b, k b = b",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Inside.outside": {
+    "path": "Eidos/Inside.lean",
+    "line": 56,
+    "module": "Eidos.Inside",
+    "statement": "∀ (X : Type u), ∃ t, ∀ (q : X → Prop), ∃ z, t z = q",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Inside.self_allowed": {
+    "path": "Eidos/Inside.lean",
+    "line": 53,
+    "module": "Eidos.Inside",
+    "statement": "∀ {X : Type u} (x : X), Eidos.Inside.Own x x ∧ ∀ (y : X), Eidos.Inside.Own x y → y = x",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Inside.smaller": {
+    "path": "Eidos/Inside.lean",
+    "line": 18,
+    "module": "Eidos.Inside",
+    "statement": "∀ {X : Type u} {B : Type v} (table : X → X → B) {k : B → B},\n  (∀ (b : B), k b ≠ b) → ¬Eidos.Inside.Represents table (Eidos.Inside.Diag table k)",
+    "uses": [
+      "Eidos.Inside.fixed"
+    ],
+    "foundations": []
+  },
+  "Eidos.Inside.two_answers": {
+    "path": "Eidos/Inside.lean",
+    "line": 24,
+    "module": "Eidos.Inside",
+    "statement": "∀ {X : Type u} {B : Type v} {b c : B}, b ≠ c → ∀ (table : X → X → B), ¬Eidos.Inside.Total table",
+    "uses": [
+      "Eidos.Inside.smaller"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Intrinsic.choices": {
+    "path": "Eidos/Intrinsic.lean",
+    "line": 25,
+    "module": "Eidos.Intrinsic",
+    "statement": "∀ {X : Type u} (f : Eidos.Change.Endo X), Eidos.Intrinsic.Commutes f ↔ f = id ∨ Eidos.Intrinsic.Exchanges f",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Symmetry.distinct_cases",
+      "Eidos.Symmetry.equal_cases"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Intrinsic.flip_example": {
+    "path": "Eidos/Intrinsic.lean",
+    "line": 54,
+    "module": "Eidos.Intrinsic",
+    "statement": "Eidos.Intrinsic.Commutes not ∧ ¬Eidos.Change.Central not",
+    "uses": [
+      "Eidos.Change.center",
+      "Eidos.Intrinsic.choices"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Intrinsic.table_bound": {
+    "path": "Eidos/Intrinsic.lean",
+    "line": 15,
+    "module": "Eidos.Intrinsic",
+    "statement": "∀ {X : Type u} {P : Eidos.Change.Endo X → Eidos.Change.Endo X → Prop},\n  Eidos.Intrinsic.ByTable P → Eidos.Symmetry.Kind fun x y => P (Eidos.Change.reset x) (Eidos.Change.reset y)",
+    "uses": [
+      "Eidos.Recover.lifting",
+      "Eidos.Symmetry.classification"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Intrinsic.two_only": {
+    "path": "Eidos/Intrinsic.lean",
+    "line": 47,
+    "module": "Eidos.Intrinsic",
+    "statement": "∀ {X : Type u} {f : Eidos.Change.Endo X}, Eidos.Intrinsic.Exchanges f → ∀ (x : X), x ≠ f x ∧ ∀ (z : X), z = x ∨ z = f x",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Iso.injective": {
+    "path": "Eidos/Change.lean",
+    "line": 31,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} {Y : Type v} (e : Eidos.Iso X Y), Eidos.Inj e.go",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Iso.onto": {
+    "path": "Eidos/Change.lean",
+    "line": 35,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} {Y : Type v} (e : Eidos.Iso X Y), Eidos.Onto e.go",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Iso.same": {
+    "path": "Eidos/Change.lean",
+    "line": 39,
+    "module": "Eidos.Change",
+    "statement": "∀ {X : Type u} {Y : Type v} (e d : Eidos.Iso X Y), (∀ (x : X), e.go x = d.go x) → e = d",
+    "uses": [
+      "Eidos.Iso.injective"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.all_rule": {
+    "path": "Eidos/Judgment.lean",
+    "line": 103,
+    "module": "Eidos.Judgment",
+    "statement": "Eidos.Judgment.Stable Eidos.Judgment.everyYes ∧\n  Eidos.Judgment.Normal Eidos.Judgment.everyYes ∧ ¬Eidos.Judgment.everyYes Bool Eidos.Judgment.Tie",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Judgment.alternatives": {
+    "path": "Eidos/Judgment.lean",
+    "line": 85,
+    "module": "Eidos.Judgment",
+    "statement": "∀ {T : Eidos.Judgment.Judge},\n  Eidos.Judgment.Stable T → Eidos.Judgment.Normal T → Eidos.Judgment.AnyYes T ∨ Eidos.Judgment.AllYes T",
+    "uses": [
+      "Eidos.Judgment.classification"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.classification": {
+    "path": "Eidos/Judgment.lean",
+    "line": 68,
+    "module": "Eidos.Judgment",
+    "statement": "∀ {T : Eidos.Judgment.Judge},\n  Eidos.Judgment.Stable T →\n    Eidos.Judgment.Normal T →\n      (T Bool Eidos.Judgment.Tie ↔ Eidos.Judgment.AnyYes T) ∧ (¬T Bool Eidos.Judgment.Tie ↔ Eidos.Judgment.AllYes T)",
+    "uses": [
+      "Eidos.Judgment.mixed",
+      "Eidos.Judgment.signs"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.mixed": {
+    "path": "Eidos/Judgment.lean",
+    "line": 40,
+    "module": "Eidos.Judgment",
+    "statement": "∀ {T : Eidos.Judgment.Judge},\n  Eidos.Judgment.Stable T → ∀ {X : Type} (p : X → Prop), (∃ x, p x) → (∃ x, ¬p x) → (T X p ↔ T Bool Eidos.Judgment.Tie)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.range_test": {
+    "path": "Eidos/Judgment.lean",
+    "line": 13,
+    "module": "Eidos.Judgment",
+    "statement": "∀ {B : Type} (T : Eidos.Judgment.Test B),\n  Eidos.Judgment.Stable T ↔ ∃ g, ∀ (X : Type) (a : X → B), T X a ↔ g (Eidos.Judgment.Seen a)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.reversal_impossible": {
+    "path": "Eidos/Judgment.lean",
+    "line": 114,
+    "module": "Eidos.Judgment",
+    "statement": "∀ (T : Eidos.Judgment.Judge),\n  Eidos.Judgment.Stable T → ¬∀ (X : Type), Nonempty X → ∀ (p : X → Prop), (T X fun x => ¬p x) ↔ ¬T X p",
+    "uses": [
+      "Eidos.Judgment.mixed"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.signs": {
+    "path": "Eidos/Judgment.lean",
+    "line": 54,
+    "module": "Eidos.Judgment",
+    "statement": "∀ {T : Eidos.Judgment.Judge},\n  Eidos.Judgment.Normal T → ∀ {X : Type}, Nonempty X → ∀ (p : X → Prop), ((∀ (x : X), p x) → T X p) ∧ (T X p → ∃ x, p x)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Judgment.some_rule": {
+    "path": "Eidos/Judgment.lean",
+    "line": 92,
+    "module": "Eidos.Judgment",
+    "statement": "Eidos.Judgment.Stable Eidos.Judgment.someYes ∧\n  Eidos.Judgment.Normal Eidos.Judgment.someYes ∧ Eidos.Judgment.someYes Bool Eidos.Judgment.Tie",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Lists.classification": {
+    "path": "Eidos/Lists.lean",
+    "line": 78,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} (R : Eidos.Lists.Rule I), Eidos.Lists.Exact R ↔ Eidos.Lists.Full R ∨ ∃ S, Eidos.Lists.Image R S",
+    "uses": [
+      "Eidos.Lists.formula"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Lists.extra_copies": {
+    "path": "Eidos/Lists.lean",
+    "line": 29,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I} {X : Type},\n  Eidos.Lists.Exact R → Eidos.Lists.Extra R → ∀ (y : X), R (I ⊕ X) Sum.inl (Sum.inr y)",
+    "uses": [
+      "Eidos.Lists.unnamed"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Lists.formula": {
+    "path": "Eidos/Lists.lean",
+    "line": 58,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I} {X : Type},\n  Eidos.Lists.Exact R → ∀ (a : I → X) (y : X), R X a y ↔ Eidos.Lists.Extra R ∨ ∃ i, Eidos.Lists.Named R i ∧ a i = y",
+    "uses": [
+      "Eidos.Lists.extra_copies",
+      "Eidos.Lists.generic"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Lists.generic": {
+    "path": "Eidos/Lists.lean",
+    "line": 40,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I} {X : Type},\n  Eidos.Lists.Exact R → X → ∀ (i : I), Eidos.Lists.Named R i ↔ R (I ⊕ X) Sum.inl (Sum.inl i)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Lists.no_accidental_extra": {
+    "path": "Eidos/Lists.lean",
+    "line": 96,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I},\n  Eidos.Lists.Exact R → (Eidos.Lists.Full R ↔ ∃ X a x, (∀ (i : I), a i ≠ x) ∧ R X a x)",
+    "uses": [
+      "Eidos.Lists.classification"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Lists.unique_positions": {
+    "path": "Eidos/Lists.lean",
+    "line": 107,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I} {S : I → Prop}, Eidos.Lists.Image R S → S = Eidos.Lists.Named R",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Lists.unnamed": {
+    "path": "Eidos/Lists.lean",
+    "line": 20,
+    "module": "Eidos.Lists",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I} {X : Type},\n  Eidos.Lists.Exact R → ∀ {a : I → X} {x y : X}, (∀ (i : I), a i ≠ x) → (∀ (i : I), a i ≠ y) → R X a x → R X a y",
+    "uses": [
+      "Eidos.Iso.onto",
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.actual": {
+    "path": "Eidos/Minimal.lean",
+    "line": 44,
+    "module": "Eidos.Minimal",
+    "statement": "∀ (a : Eidos.Trace.Log), Eidos.Observer.stream (Eidos.Minimal.canonical a) = a",
+    "uses": [
+      "Eidos.Minimal.path"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.compress": {
+    "path": "Eidos/Minimal.lean",
+    "line": 62,
+    "module": "Eidos.Minimal",
+    "statement": "∀ {X : Type u} {M : Eidos.Observer.Machine X},\n  Eidos.Observer.Reachable M →\n    Eidos.One fun p => Eidos.Observer.Carries M (Eidos.Minimal.canonical (Eidos.Observer.stream M)) p ∧ Eidos.Onto p",
+    "uses": [
+      "Eidos.Minimal.actual",
+      "Eidos.Minimal.reduced",
+      "Eidos.Observer.into_reduced"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.exact_memory": {
+    "path": "Eidos/Minimal.lean",
+    "line": 79,
+    "module": "Eidos.Minimal",
+    "statement": "∀ (a : Eidos.Trace.Log) (n : Nat),\n  Eidos.Minimal.Needs a n ↔ ∃ X M, Eidos.Observer.stream M = a ∧ Eidos.Size.Bound M.step M.first n",
+    "uses": [
+      "Eidos.Minimal.actual",
+      "Eidos.Minimal.lower"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.invisible": {
+    "path": "Eidos/Minimal.lean",
+    "line": 95,
+    "module": "Eidos.Minimal",
+    "statement": "∀ (k : Nat),\n  (∀ (t : Nat), Eidos.Trace.read Eidos.Shift.tick 0 (Eidos.Shift.alarm k) t ↔ Eidos.Restoration.Template k t) ∧\n    Eidos.Minimal.Needs (Eidos.Restoration.Template k) (k + 2) ∧ ∀ (n : Nat), ¬Eidos.Size.Bound Eidos.Shift.tick 0 n",
+    "uses": [
+      "Eidos.Minimal.exact_memory",
+      "Eidos.Shift.template",
+      "Eidos.Shift.unbounded",
+      "Eidos.Wheel.hold_size",
+      "Eidos.Wheel.lasts"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.lower": {
+    "path": "Eidos/Minimal.lean",
+    "line": 74,
+    "module": "Eidos.Minimal",
+    "statement": "∀ {X : Type u} (M : Eidos.Observer.Machine X) {n : Nat},\n  Eidos.Size.Bound M.step M.first n → Eidos.Minimal.Needs (Eidos.Observer.stream M) n",
+    "uses": [
+      "Eidos.Minimal.tails",
+      "Eidos.Observer.suffix",
+      "Eidos.Size.collision"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.path": {
+    "path": "Eidos/Minimal.lean",
+    "line": 34,
+    "module": "Eidos.Minimal",
+    "statement": "∀ (a : Eidos.Trace.Log) (n : Nat), Eidos.Observer.follow (Eidos.Minimal.canonical a) n = Eidos.Minimal.after a n",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.price": {
+    "path": "Eidos/Minimal.lean",
+    "line": 86,
+    "module": "Eidos.Minimal",
+    "statement": "∀ {k n : Nat}, 0 < k → (Eidos.Minimal.Needs (Eidos.Restoration.Template k) n ↔ k + 2 ≤ n)",
+    "uses": [
+      "Eidos.Minimal.exact_memory",
+      "Eidos.Size.grow",
+      "Eidos.Size.minimum",
+      "Eidos.Wheel.hold_size",
+      "Eidos.Wheel.lasts"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.reconstruction": {
+    "path": "Eidos/Minimal.lean",
+    "line": 10,
+    "module": "Eidos.Minimal",
+    "statement": "∀ {X : Type u} {Y : Type v} {M : Eidos.Observer.Machine X} {N : Eidos.Observer.Machine Y},\n  Eidos.Observer.Reduced M →\n    Eidos.Observer.Reduced N →\n      (Eidos.Observer.stream M = Eidos.Observer.stream N ↔ Eidos.One (Eidos.Observer.Equivalent M N))",
+    "uses": [
+      "Eidos.Iso.same",
+      "Eidos.Observer.agreement",
+      "Eidos.Observer.into_reduced",
+      "Eidos.Observer.one_route",
+      "Eidos.Observer.preserves"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.reduced": {
+    "path": "Eidos/Minimal.lean",
+    "line": 50,
+    "module": "Eidos.Minimal",
+    "statement": "∀ (a : Eidos.Trace.Log), Eidos.Observer.Reduced (Eidos.Minimal.canonical a)",
+    "uses": [
+      "Eidos.Minimal.actual",
+      "Eidos.Minimal.path",
+      "Eidos.Observer.suffix"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Minimal.tails": {
+    "path": "Eidos/Minimal.lean",
+    "line": 67,
+    "module": "Eidos.Minimal",
+    "statement": "∀ (a : Eidos.Trace.Log) (n : Nat),\n  Eidos.Minimal.Needs a n ↔ ∃ i j, i < j ∧ j ≤ n ∧ Eidos.Observer.tail a i = Eidos.Observer.tail a j",
+    "uses": [
+      "Eidos.Minimal.path",
+      "Eidos.Size.exact_cap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Names.labels": {
+    "path": "Eidos/Names.lean",
+    "line": 13,
+    "module": "Eidos.Names",
+    "statement": "∀ {X : Type u} {a b c : X}, Eidos.Pairing.Trio a b c → ∃ e, e.go none = a ∧ e.go (some false) = b ∧ e.go (some true) = c",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice"
+    ]
+  },
+  "Eidos.Names.match_three": {
+    "path": "Eidos/Names.lean",
+    "line": 35,
+    "module": "Eidos.Names",
+    "statement": "∀ {X : Type u} {Y : Type v} {a b c : X} {r s t : Y},\n  Eidos.Pairing.Trio a b c → Eidos.Pairing.Trio r s t → Eidos.One fun e => e.go a = r ∧ e.go b = s ∧ e.go c = t",
+    "uses": [
+      "Eidos.Iso.same",
+      "Eidos.Names.labels"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Names.one_anchor": {
+    "path": "Eidos/Names.lean",
+    "line": 59,
+    "module": "Eidos.Names",
+    "statement": "∀ {X : Type u} {Y : Type v},\n  Eidos.Pairing.Three X →\n    Eidos.Pairing.Three Y →\n      ∀ {x y : X} {a b : Y}, x ≠ y → a ≠ b → ∃ p q, p.go x = a ∧ q.go x = a ∧ p.go y = b ∧ q.go y ≠ b",
+    "uses": [
+      "Eidos.Cardinal.any_pair",
+      "Eidos.Names.two_anchors"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Names.operation_natural": {
+    "path": "Eidos/Names.lean",
+    "line": 67,
+    "module": "Eidos.Names",
+    "statement": "∀ {X : Type u} {Y : Type v} {b : Eidos.Pairing.Op X} {c : Eidos.Pairing.Op Y},\n  Eidos.Pairing.Law b → Eidos.Pairing.Law c → ∀ (i : Eidos.Iso X Y) (x y : X), i.go (b x y) = c (i.go x) (i.go y)",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Pairing.diagonal",
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.no_fourth"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Names.order_matters": {
+    "path": "Eidos/Names.lean",
+    "line": 75,
+    "module": "Eidos.Names",
+    "statement": "∀ {X : Type u} {Y : Type v} {b : Eidos.Pairing.Op X} {c : Eidos.Pairing.Op Y},\n  Eidos.Pairing.Law b →\n    Eidos.Pairing.Law c →\n      ∀ {x y : X} {a z : Y},\n        x ≠ y →\n          a ≠ z →\n            ∃ p q,\n              p.go x = a ∧\n                q.go x = a ∧\n                  p.go y = z ∧\n                    q.go y ≠ z ∧\n                      (∀ (u v : X), p.go (b u v) = c (p.go u) (p.go v)) ∧\n                        ∀ (u v : X), q.go (b u v) = c (q.go u) (q.go v)",
+    "uses": [
+      "Eidos.Names.one_anchor",
+      "Eidos.Names.operation_natural",
+      "Eidos.Pairing.size"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Names.two_anchors": {
+    "path": "Eidos/Names.lean",
+    "line": 45,
+    "module": "Eidos.Names",
+    "statement": "∀ {X : Type u} {Y : Type v},\n  Eidos.Pairing.Three X →\n    Eidos.Pairing.Three Y → ∀ {x y : X} {a b : Y}, x ≠ y → a ≠ b → Eidos.One fun p => p.go x = a ∧ p.go y = b",
+    "uses": [
+      "Eidos.Cardinal.any_pair",
+      "Eidos.Iso.injective",
+      "Eidos.Names.match_three"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Observer.agreement": {
+    "path": "Eidos/Observer.lean",
+    "line": 44,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} {Y : Type v} {M : Eidos.Observer.Machine X} {N : Eidos.Observer.Machine Y} {p : X → Y},\n  Eidos.Observer.Carries M N p → Eidos.Observer.stream M = Eidos.Observer.stream N",
+    "uses": [
+      "Eidos.Observer.preserves"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Observer.into_reduced": {
+    "path": "Eidos/Observer.lean",
+    "line": 58,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} {Y : Type v} {M : Eidos.Observer.Machine X} {N : Eidos.Observer.Machine Y},\n  Eidos.Observer.Reachable M →\n    Eidos.Observer.Reachable N →\n      Eidos.Observer.Clear N →\n        Eidos.Observer.stream M = Eidos.Observer.stream N →\n          Eidos.One fun p => Eidos.Observer.Carries M N p ∧ Eidos.Onto p",
+    "uses": [
+      "Eidos.Observer.one_route",
+      "Eidos.Observer.route",
+      "Eidos.Observer.shift",
+      "Eidos.Observer.suffix"
+    ],
+    "foundations": [
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Observer.one_route": {
+    "path": "Eidos/Observer.lean",
+    "line": 52,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} {Y : Type v} {M : Eidos.Observer.Machine X} {N : Eidos.Observer.Machine Y},\n  Eidos.Observer.Reachable M → ∀ {p q : X → Y}, Eidos.Observer.Carries M N p → Eidos.Observer.Carries M N q → p = q",
+    "uses": [
+      "Eidos.Observer.route"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Observer.preserves": {
+    "path": "Eidos/Observer.lean",
+    "line": 38,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} {Y : Type v} {M : Eidos.Observer.Machine X} {N : Eidos.Observer.Machine Y} {p : X → Y},\n  Eidos.Observer.Carries M N p → ∀ (x : X), Eidos.Observer.seq M x = Eidos.Observer.seq N (p x)",
+    "uses": [
+      "Eidos.Step.push"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Observer.route": {
+    "path": "Eidos/Observer.lean",
+    "line": 48,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} {Y : Type v} {M : Eidos.Observer.Machine X} {N : Eidos.Observer.Machine Y} {p : X → Y},\n  Eidos.Observer.Carries M N p → ∀ (n : Nat), p (Eidos.Observer.follow M n) = Eidos.Observer.follow N n",
+    "uses": [
+      "Eidos.Step.push"
+    ],
+    "foundations": []
+  },
+  "Eidos.Observer.shift": {
+    "path": "Eidos/Observer.lean",
+    "line": 32,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} (M : Eidos.Observer.Machine X) (x : X),\n  Eidos.Observer.seq M (M.step x) = Eidos.Observer.tail (Eidos.Observer.seq M x) 1",
+    "uses": [
+      "Eidos.Step.add"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Observer.suffix": {
+    "path": "Eidos/Observer.lean",
+    "line": 27,
+    "module": "Eidos.Observer",
+    "statement": "∀ {X : Type u} (M : Eidos.Observer.Machine X) (n : Nat),\n  Eidos.Observer.seq M (Eidos.Observer.follow M n) = Eidos.Observer.tail (Eidos.Observer.stream M) n",
+    "uses": [
+      "Eidos.Step.add"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Options.four": {
+    "path": "Eidos/Options.lean",
+    "line": 31,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u} {R : Eidos.Options.Relation X},\n  Eidos.Options.Fair R →\n    ∀ (x y : X),\n      (∀ (z : X), ¬R x y z) ∨\n        (∀ (z : X), R x y z ↔ Eidos.Options.Both x y z) ∨\n          (∀ (z : X), R x y z ↔ ¬Eidos.Options.Both x y z) ∨ ∀ (z : X), R x y z",
+    "uses": [
+      "Eidos.Options.inputs",
+      "Eidos.Options.outsiders"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Options.inclusive": {
+    "path": "Eidos/Options.lean",
+    "line": 14,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u}, Eidos.Options.Fair Eidos.Options.Both ∧ ∀ (x y : X), ∃ z, Eidos.Options.Both x y z",
+    "uses": [
+      "Eidos.Iso.injective"
+    ],
+    "foundations": []
+  },
+  "Eidos.Options.inputs": {
+    "path": "Eidos/Options.lean",
+    "line": 19,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u} {R : Eidos.Options.Relation X}, Eidos.Options.Fair R → ∀ (x y : X), R x y x ↔ R x y y",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Options.no_enlarging": {
+    "path": "Eidos/Options.lean",
+    "line": 71,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X}, Eidos.Pairing.Law b → Eidos.Pairing.Many X → ¬∃ c, Eidos.Pairing.Law c",
+    "uses": [
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.trio"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Options.no_input_only": {
+    "path": "Eidos/Options.lean",
+    "line": 66,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X},\n  Eidos.Pairing.Law b → Eidos.Pairing.Many X → ¬∀ (x y : X), Eidos.Options.Both x y (b x y)",
+    "uses": [
+      "Eidos.Pairing.neither"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Options.outsiders": {
+    "path": "Eidos/Options.lean",
+    "line": 25,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u} {R : Eidos.Options.Relation X},\n  Eidos.Options.Fair R → ∀ {x y z t : X}, z ≠ x → z ≠ y → t ≠ x → t ≠ y → (R x y z ↔ R x y t)",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Options.single": {
+    "path": "Eidos/Options.lean",
+    "line": 57,
+    "module": "Eidos.Options",
+    "statement": "∀ {X : Type u} {R : Eidos.Options.Relation X},\n  Eidos.Options.Fair R →\n    (∀ (x y : X), Eidos.One (R x y)) → ∃ b, Eidos.Pairing.Law b ∧ ∀ (x y z : X), R x y z ↔ z = b x y",
+    "uses": [],
+    "foundations": [
+      "Classical.choice"
+    ]
+  },
+  "Eidos.Pairing.determined": {
+    "path": "Eidos/Pairing.lean",
+    "line": 66,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X}, Eidos.Pairing.Law b → ∀ {c : Eidos.Pairing.Op X}, Eidos.Pairing.Law c → b = c",
+    "uses": [
+      "Eidos.Pairing.diagonal",
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.no_fourth"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.diagonal": {
+    "path": "Eidos/Pairing.lean",
+    "line": 54,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X}, Eidos.Pairing.Law b → ∀ (x : X), b x x = x",
+    "uses": [
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.no_fourth"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.neither": {
+    "path": "Eidos/Pairing.lean",
+    "line": 22,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X} {x y : X}, Eidos.Pairing.Law b → x ≠ y → b x y ≠ x ∧ b x y ≠ y",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.no_anchor": {
+    "path": "Eidos/Pairing.lean",
+    "line": 89,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X},\n  Eidos.Pairing.Law b →\n    Eidos.Pairing.Many X → ∀ (x : X), ∃ e, (∀ (a c : X), b (e.go a) (e.go c) = e.go (b a c)) ∧ e.go x ≠ x",
+    "uses": [
+      "Eidos.Symmetry.no_favorite"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.no_fourth": {
+    "path": "Eidos/Pairing.lean",
+    "line": 34,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X} {x y z : X},\n  Eidos.Pairing.Neutral b → z ≠ x → z ≠ y → b x y ≠ x → b x y ≠ y → z = b x y",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.nonassoc": {
+    "path": "Eidos/Pairing.lean",
+    "line": 81,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X},\n  Eidos.Pairing.Law b → Eidos.Pairing.Many X → ¬∀ (x y z : X), b (b x y) z = b x (b y z)",
+    "uses": [
+      "Eidos.Pairing.diagonal",
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.recovers"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.recovers": {
+    "path": "Eidos/Pairing.lean",
+    "line": 74,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X}, Eidos.Pairing.Law b → ∀ (x y : X), b x (b x y) = y",
+    "uses": [
+      "Eidos.Pairing.diagonal",
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.no_fourth"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.size": {
+    "path": "Eidos/Pairing.lean",
+    "line": 50,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X}, Eidos.Pairing.Law b → Eidos.Pairing.Many X → Eidos.Pairing.Three X",
+    "uses": [
+      "Eidos.Pairing.trio"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.trio": {
+    "path": "Eidos/Pairing.lean",
+    "line": 41,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X} {x y : X}, Eidos.Pairing.Law b → x ≠ y → Eidos.Pairing.Trio x y (b x y)",
+    "uses": [
+      "Eidos.Pairing.neither",
+      "Eidos.Pairing.no_fourth"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pairing.value": {
+    "path": "Eidos/Pairing.lean",
+    "line": 61,
+    "module": "Eidos.Pairing",
+    "statement": "∀ {X : Type u} {b : Eidos.Pairing.Op X}, Eidos.Pairing.Law b → ∀ (x y : X), Eidos.Pairing.Returns x y (b x y)",
+    "uses": [
+      "Eidos.Pairing.diagonal",
+      "Eidos.Pairing.neither"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pick.impartial": {
+    "path": "Eidos/Pick.lean",
+    "line": 13,
+    "module": "Eidos.Pick",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I},\n  Eidos.Lists.Exact R → Eidos.Pick.FairSlots R → Eidos.Pick.Nobody R ∨ Eidos.Pick.OnlyInputs R ∨ Eidos.Lists.Full R",
+    "uses": [
+      "Eidos.Lists.classification",
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pick.no_slot": {
+    "path": "Eidos/Pick.lean",
+    "line": 60,
+    "module": "Eidos.Pick",
+    "statement": "∀ {I : Type} {R : Eidos.Lists.Rule I},\n  Eidos.Lists.Exact R → Eidos.Pick.Single R → Eidos.Pick.FairSlots R → Eidos.One fun x => True",
+    "uses": [
+      "Eidos.Pick.projection",
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pick.projection": {
+    "path": "Eidos/Pick.lean",
+    "line": 34,
+    "module": "Eidos.Pick",
+    "statement": "∀ {I : Type} (R : Eidos.Lists.Rule I), Eidos.Lists.Exact R ∧ Eidos.Pick.Single R ↔ Eidos.One (Eidos.Pick.Copy R)",
+    "uses": [
+      "Eidos.Lists.classification"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Pick.unpointed": {
+    "path": "Eidos/Pick.lean",
+    "line": 67,
+    "module": "Eidos.Pick",
+    "statement": "∀ (R : Eidos.Lists.Rule Empty), ¬(Eidos.Lists.Exact R ∧ Eidos.Pick.Single R)",
+    "uses": [
+      "Eidos.Pick.projection"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Policy.all_numbers": {
+    "path": "Eidos/Policy.lean",
+    "line": 23,
+    "module": "Eidos.Policy",
+    "statement": "∀ (n : Nat), Eidos.Policy.Coherent (Eidos.Policy.wait n)",
+    "uses": [
+      "Eidos.Step.push"
+    ],
+    "foundations": []
+  },
+  "Eidos.Policy.clock": {
+    "path": "Eidos/Policy.lean",
+    "line": 13,
+    "module": "Eidos.Policy",
+    "statement": "∀ (T : Eidos.Policy.Rule), Eidos.Policy.Coherent T ↔ Eidos.One (Eidos.Policy.Ticks T)",
+    "uses": [
+      "Eidos.Step.count",
+      "Eidos.Step.push"
+    ],
+    "foundations": []
+  },
+  "Eidos.Policy.double": {
+    "path": "Eidos/Policy.lean",
+    "line": 36,
+    "module": "Eidos.Policy",
+    "statement": "∀ (n : Nat), Eidos.Step.it (Nat.succ ∘ Nat.succ) 0 n = 2 * n",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Policy.neutral_pace": {
+    "path": "Eidos/Policy.lean",
+    "line": 43,
+    "module": "Eidos.Policy",
+    "statement": "∀ {T : Eidos.Policy.Rule}, Eidos.Policy.Coherent T → (Eidos.Policy.PaceFree T ↔ Eidos.Policy.Ticks T 0)",
+    "uses": [
+      "Eidos.Policy.clock",
+      "Eidos.Policy.double",
+      "Eidos.Step.count"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Policy.not_forced": {
+    "path": "Eidos/Policy.lean",
+    "line": 27,
+    "module": "Eidos.Policy",
+    "statement": "∀ (n : Nat), ¬∀ (T : Eidos.Policy.Rule), Eidos.Policy.Coherent T → Eidos.Policy.Ticks T n",
+    "uses": [
+      "Eidos.Policy.all_numbers",
+      "Eidos.Step.count"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Readout.extend": {
+    "path": "Eidos/Readout.lean",
+    "line": 39,
+    "module": "Eidos.Readout",
+    "statement": "∀ {X Y : Type} (T : Eidos.Readout.Report X Y),\n  Eidos.Readout.Exact T ↔ Eidos.One fun r => Eidos.Readout.Recode r ∧ r Prop = T",
+    "uses": [
+      "Eidos.Readout.recode_iff",
+      "Eidos.Readout.reports"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Readout.recode_iff": {
+    "path": "Eidos/Readout.lean",
+    "line": 13,
+    "module": "Eidos.Readout",
+    "statement": "∀ {X Y : Type} (T : Eidos.Readout.Reader X Y), Eidos.Readout.Recode T ↔ Eidos.One (Eidos.Readout.Via T)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Readout.reports": {
+    "path": "Eidos/Readout.lean",
+    "line": 26,
+    "module": "Eidos.Readout",
+    "statement": "∀ {X Y : Type} (T : Eidos.Readout.Report X Y), Eidos.Readout.Exact T ↔ Eidos.One (Eidos.Readout.Read T)",
+    "uses": [
+      "Eidos.Answer.identifiable",
+      "Eidos.Answer.representation"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Readout.reverse_comp": {
+    "path": "Eidos/Readout.lean",
+    "line": 63,
+    "module": "Eidos.Readout",
+    "statement": "∀ {X Y Z : Type} {S : Eidos.Readout.Report Y Z} {T : Eidos.Readout.Report X Y} {f : Z → Y} {g : Y → X},\n  Eidos.Readout.Read S f → Eidos.Readout.Read T g → Eidos.Readout.Read (S ∘ T) (g ∘ f)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Recognition.demo_identifies": {
+    "path": "Eidos/Recognition.lean",
+    "line": 75,
+    "module": "Eidos.Recognition",
+    "statement": "∀ {Y : Type},\n  Eidos.Pairing.Three Y →\n    ∀ {a b : Y}, a ≠ b → Eidos.One (Eidos.Identify.Match none a b (Eidos.Identify.Target Eidos.Recognition.demo 2))",
+    "uses": [
+      "Eidos.Cardinal.few_names",
+      "Eidos.Identify.detect",
+      "Eidos.Recognition.demo_sample",
+      "Eidos.Recognition.demo_small"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recognition.demo_sample": {
+    "path": "Eidos/Recognition.lean",
+    "line": 68,
+    "module": "Eidos.Recognition",
+    "statement": "Eidos.One (Eidos.Identify.Candidate none (Eidos.Identify.Pass Eidos.Recognition.demo 2 3))",
+    "uses": [
+      "Eidos.Evidence.sample_of_pattern",
+      "Eidos.Wheel.lasts"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recognition.demo_small": {
+    "path": "Eidos/Recognition.lean",
+    "line": 58,
+    "module": "Eidos.Recognition",
+    "statement": "Eidos.Identify.Small Eidos.Recognition.demo 4",
+    "uses": [
+      "Eidos.Size.autonomous_cover",
+      "Eidos.Size.grow",
+      "Eidos.Wheel.hold_size"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recognition.distinguishes": {
+    "path": "Eidos/Recognition.lean",
+    "line": 25,
+    "module": "Eidos.Recognition",
+    "statement": "∀ {k m : Nat} {S : Type} {x y : S} {f : S → S} {L : S → Prop},\n  Eidos.Diverge.Fork f x y L k m →\n    Eidos.One (Eidos.Identify.Candidate none (Eidos.Identify.Target (Eidos.Recognition.team f x y L) k)) ∧\n      ¬Eidos.One (Eidos.Identify.Candidate none (Eidos.Identify.Pass (Eidos.Recognition.team f x y L) k m))",
+    "uses": [
+      "Eidos.Evidence.sample_of_pattern"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recognition.fits": {
+    "path": "Eidos/Recognition.lean",
+    "line": 16,
+    "module": "Eidos.Recognition",
+    "statement": "∀ {n : Nat} {S : Type} {x y : S} {f : S → S} {L : S → Prop},\n  Eidos.Diverge.Joint f x y n → Eidos.Identify.Together (Eidos.Recognition.team f x y L) none n",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Recognition.sharp": {
+    "path": "Eidos/Recognition.lean",
+    "line": 39,
+    "module": "Eidos.Recognition",
+    "statement": "∀ {k : Nat}, 0 < k → ∀ (m n : Nat), Eidos.Recognition.Sufficient k m n ↔ n < if m = 0 then k + 4 else 2 * k + m + 2",
+    "uses": [
+      "Eidos.Before.all_lengths",
+      "Eidos.Identify.known_source",
+      "Eidos.Identify.zero_known",
+      "Eidos.Recognition.distinguishes",
+      "Eidos.Recognition.fits"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recover.acts": {
+    "path": "Eidos/Recover.lean",
+    "line": 44,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)} (h : Eidos.Recover.Preserves F)\n  (x : X) (y : Y), Eidos.Recover.Implements F (Eidos.Recover.recover F h x y)",
+    "uses": [
+      "Eidos.Change.composition"
+    ],
+    "foundations": []
+  },
+  "Eidos.Recover.carries": {
+    "path": "Eidos/Recover.lean",
+    "line": 22,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)},\n  Eidos.Recover.Preserves F → ∀ {c : Eidos.Change.Endo X}, Eidos.Change.Erases c → Eidos.Change.Erases (F.go c)",
+    "uses": [
+      "Eidos.Iso.onto"
+    ],
+    "foundations": []
+  },
+  "Eidos.Recover.decoder_left": {
+    "path": "Eidos/Recover.lean",
+    "line": 34,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)},\n  Eidos.Recover.Preserves F → ∀ (x : X) (y : Y) (a : X), Eidos.Recover.decode F.rev x (Eidos.Recover.decode F y a) = a",
+    "uses": [
+      "Eidos.Recover.transports"
+    ],
+    "foundations": []
+  },
+  "Eidos.Recover.exact_correspondence": {
+    "path": "Eidos/Recover.lean",
+    "line": 86,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v},\n  Nonempty X →\n    Nonempty Y →\n      ∀ (F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)),\n        Eidos.Recover.Preserves F ↔ Eidos.One fun e => F = Eidos.Recover.liftIso e",
+    "uses": [
+      "Eidos.Recover.forced",
+      "Eidos.Recover.lifting",
+      "Eidos.Recover.reconstruction"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recover.forced": {
+    "path": "Eidos/Recover.lean",
+    "line": 78,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)} {e : Eidos.Iso X Y},\n  Eidos.Recover.Implements F e → F = Eidos.Recover.liftIso e",
+    "uses": [
+      "Eidos.Iso.onto",
+      "Eidos.Iso.same",
+      "Eidos.Recover.lifting"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recover.lifting": {
+    "path": "Eidos/Recover.lean",
+    "line": 70,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} (e : Eidos.Iso X Y),\n  Eidos.Recover.Preserves (Eidos.Recover.liftIso e) ∧ Eidos.Recover.Implements (Eidos.Recover.liftIso e) e",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recover.reconstruction": {
+    "path": "Eidos/Recover.lean",
+    "line": 59,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v},\n  Nonempty X →\n    Nonempty Y →\n      ∀ {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)},\n        Eidos.Recover.Preserves F → Eidos.One (Eidos.Recover.Implements F)",
+    "uses": [
+      "Eidos.Recover.acts",
+      "Eidos.Recover.unique"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Recover.reverse": {
+    "path": "Eidos/Recover.lean",
+    "line": 15,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)},\n  Eidos.Recover.Preserves F → Eidos.Recover.Preserves F.rev",
+    "uses": [
+      "Eidos.Iso.injective"
+    ],
+    "foundations": []
+  },
+  "Eidos.Recover.transports": {
+    "path": "Eidos/Recover.lean",
+    "line": 30,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)},\n  Eidos.Recover.Preserves F →\n    ∀ (y : Y) (x : X), F.go (Eidos.Change.reset x) = Eidos.Change.reset (Eidos.Recover.decode F y x)",
+    "uses": [
+      "Eidos.Change.erases",
+      "Eidos.Change.represented",
+      "Eidos.Recover.carries"
+    ],
+    "foundations": []
+  },
+  "Eidos.Recover.unique": {
+    "path": "Eidos/Recover.lean",
+    "line": 50,
+    "module": "Eidos.Recover",
+    "statement": "∀ {X : Type u} {Y : Type v} {F : Eidos.Iso (Eidos.Change.Endo X) (Eidos.Change.Endo Y)} {e d : Eidos.Iso X Y},\n  Eidos.Recover.Implements F e → Eidos.Recover.Implements F d → e = d",
+    "uses": [
+      "Eidos.Iso.onto",
+      "Eidos.Iso.same"
+    ],
+    "foundations": [
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Resolution.bare": {
+    "path": "Eidos/Resolution.lean",
+    "line": 64,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} (p : X → Prop), Eidos.Bearer.Unavoidable (Eidos.Resolution.anyWorld X) p ↔ ∀ (x : X), p x",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Resolution.blurred": {
+    "path": "Eidos/Resolution.lean",
+    "line": 49,
+    "module": "Eidos.Resolution",
+    "statement": "(∀ (x : Bool), Eidos.Resolution.Looks (fun x x => True) (fun x => ()) x) ∧\n  ∀ (x : Bool), ¬Eidos.Bearer.Bears (fun x x => True) x",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Resolution.class_only": {
+    "path": "Eidos/Resolution.lean",
+    "line": 24,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} {W : Type v} {A : Type w} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → ∀ (o : X → A) (x : X), Eidos.Resolution.Looks V o x ↔ ∃ s, ∀ (y : X), V s y → o y = o x",
+    "uses": [
+      "Eidos.Bearer.characterization",
+      "Eidos.Resolution.image"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Resolution.everybody": {
+    "path": "Eidos/Resolution.lean",
+    "line": 74,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} (x : X), Eidos.Bearer.Bears (Eidos.Resolution.anyWorld X) x",
+    "uses": [
+      "Eidos.Resolution.bare"
+    ],
+    "foundations": []
+  },
+  "Eidos.Resolution.image": {
+    "path": "Eidos/Resolution.lean",
+    "line": 14,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} {W : Type v} {A : Type w} {V : W → X → Prop} (o : X → A) (p : A → Prop),\n  Eidos.Bearer.Unavoidable (Eidos.Resolution.visible V o) p ↔ Eidos.Bearer.Unavoidable V fun y => p (o y)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Resolution.no_name": {
+    "path": "Eidos/Resolution.lean",
+    "line": 85,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  W →\n    ∀ (p : X → Prop), (∀ (e : Eidos.Iso X X) (y : X), p y ↔ p (e.go y)) → Eidos.Bearer.Unavoidable V p → ∀ (x : X), p x",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Resolution.recovers": {
+    "path": "Eidos/Resolution.lean",
+    "line": 39,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} {W : Type v} {A : Type w} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → ∀ {o : X → A}, Eidos.Inj o → ∀ (x : X), Eidos.Resolution.Looks V o x ↔ Eidos.Bearer.Bears V x",
+    "uses": [
+      "Eidos.Resolution.class_only"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Resolution.unavoidable_person": {
+    "path": "Eidos/Resolution.lean",
+    "line": 76,
+    "module": "Eidos.Resolution",
+    "statement": "∀ {X : Type u} (x : X), Eidos.Bearer.Always (Eidos.Resolution.anyWorld X) x ↔ ∀ (y : X), y = x",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Restoration.all_lengths": {
+    "path": "Eidos/Restoration.lean",
+    "line": 81,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Inj f → 0 < k → (Eidos.Restoration.Allows f x k ↔ ∀ (a : Eidos.Trace.Log), Eidos.Trace.Fits f x a)",
+    "uses": [
+      "Eidos.Restoration.criterion",
+      "Eidos.Step.rare",
+      "Eidos.Trace.unrestricted"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.alternatives": {
+    "path": "Eidos/Restoration.lean",
+    "line": 67,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  0 < k →\n    Eidos.Restoration.Allows f x k →\n      ∃ P Q,\n        Eidos.Restoration.Pattern k (Eidos.Trace.read f x P) ∧\n          (∀ (t : Nat), Eidos.Trace.read f x Q t ↔ t = 0) ∧\n            ∀ (t : Nat), t ≤ k → (Eidos.Trace.read f x P t ↔ Eidos.Trace.read f x Q t)",
+    "uses": [
+      "Eidos.Restoration.criterion",
+      "Eidos.Restoration.optimistic",
+      "Eidos.Restoration.pessimistic"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.boundary": {
+    "path": "Eidos/Restoration.lean",
+    "line": 89,
+    "module": "Eidos.Restoration",
+    "statement": "Eidos.Restoration.Allows id () 0 ∧ ¬Eidos.Step.Fresh id () 0",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.criterion": {
+    "path": "Eidos/Restoration.lean",
+    "line": 54,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat}, 0 < k → (Eidos.Restoration.Allows f x k ↔ Eidos.Step.Fresh f x k)",
+    "uses": [
+      "Eidos.Restoration.forbid",
+      "Eidos.Restoration.optimistic",
+      "Eidos.Restoration.unpack"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.eventual": {
+    "path": "Eidos/Restoration.lean",
+    "line": 60,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  0 < k →\n    ((∃ L, Eidos.Again.Gap (Eidos.Trace.read f x L) k ∧ Eidos.Again.Lasting (Eidos.Trace.read f x L)) ↔\n      Eidos.Restoration.Allows f x k)",
+    "uses": [
+      "Eidos.Restoration.criterion",
+      "Eidos.Restoration.forbid",
+      "Eidos.Restoration.optimistic",
+      "Eidos.Restoration.unpack"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.forbid": {
+    "path": "Eidos/Restoration.lean",
+    "line": 21,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat} {L : X → Prop},\n  0 < k →\n    Eidos.Again.Gap (Eidos.Trace.read f x L) k → Eidos.Again.Lasting (Eidos.Trace.read f x L) → Eidos.Step.Fresh f x k",
+    "uses": [
+      "Eidos.Step.add",
+      "Eidos.Step.far"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.never_compelled": {
+    "path": "Eidos/Restoration.lean",
+    "line": 76,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  0 < k → Eidos.Again.PossibleGap f x k → ¬Eidos.Again.Forces f x k (Eidos.Restoration.Pattern k)",
+    "uses": [
+      "Eidos.Again.admissible",
+      "Eidos.Again.no_law",
+      "Eidos.Restoration.unpack"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.optimistic": {
+    "path": "Eidos/Restoration.lean",
+    "line": 32,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Step.Fresh f x k → Eidos.Restoration.Pattern k (Eidos.Trace.read f x (Eidos.Restoration.exceptGap f x k))",
+    "uses": [
+      "Eidos.Step.no_early_repeat"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.pessimistic": {
+    "path": "Eidos/Restoration.lean",
+    "line": 44,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k : Nat},\n  Eidos.Step.Fresh f x k → ∀ (t : Nat), Eidos.Trace.read f x (Eidos.Again.start x) t ↔ t = 0",
+    "uses": [
+      "Eidos.Step.no_early_repeat"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.shorter": {
+    "path": "Eidos/Restoration.lean",
+    "line": 85,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k j : Nat},\n  0 < k → j ≤ k → Eidos.Restoration.Allows f x k → Eidos.Restoration.Allows f x j",
+    "uses": [
+      "Eidos.Restoration.criterion",
+      "Eidos.Restoration.optimistic",
+      "Eidos.Step.forward"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Restoration.unpack": {
+    "path": "Eidos/Restoration.lean",
+    "line": 14,
+    "module": "Eidos.Restoration",
+    "statement": "∀ {k : Nat} {a : Eidos.Trace.Log}, Eidos.Restoration.Pattern k a → Eidos.Again.Gap a k ∧ Eidos.Again.Lasting a",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scenes.common": {
+    "path": "Eidos/Scenes.lean",
+    "line": 63,
+    "module": "Eidos.Scenes",
+    "statement": "∀ {X : Type u},\n  Nonempty X →\n    Eidos.Bearer.Filled (Eidos.Scenes.copies X) ∧\n      Eidos.Support.Shared (Eidos.Scenes.copies X) ∧\n        (¬∃ a, Eidos.Support.Climb (Eidos.Scenes.copies X) a) ∧ ¬Eidos.Bearer.Always (Eidos.Scenes.copies X) none",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Scenes.exact_copies": {
+    "path": "Eidos/Scenes.lean",
+    "line": 83,
+    "module": "Eidos.Scenes",
+    "statement": "∀ (X : Type u), Nonempty (Eidos.Iso X (Eidos.Support.Core (Eidos.Scenes.copies X)))",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice"
+    ]
+  },
+  "Eidos.Scenes.generated": {
+    "path": "Eidos/Scenes.lean",
+    "line": 13,
+    "module": "Eidos.Scenes",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} (p : X → Prop), Eidos.Scenes.Compatible V p ↔ Eidos.Scenes.Built V p",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Scenes.robust": {
+    "path": "Eidos/Scenes.lean",
+    "line": 25,
+    "module": "Eidos.Scenes",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V →\n    ∀ (x : X), Eidos.Bearer.Always V x ↔ ∀ (p : X → Prop), (∃ y, p y) → Eidos.Scenes.Compatible V p → p x",
+    "uses": [
+      "Eidos.Support.ground"
+    ],
+    "foundations": []
+  },
+  "Eidos.Scenes.separated": {
+    "path": "Eidos/Scenes.lean",
+    "line": 49,
+    "module": "Eidos.Scenes",
+    "statement": "(Eidos.Bearer.Filled fun a b => a = b) ∧\n  (¬Eidos.Support.Shared fun a b => a = b) ∧ ¬∃ f, Eidos.Support.Climb (fun a b => a = b) f",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Scenes.unbounded": {
+    "path": "Eidos/Scenes.lean",
+    "line": 34,
+    "module": "Eidos.Scenes",
+    "statement": "Eidos.Bearer.Filled Eidos.Scenes.stair ∧\n  Eidos.Support.Shared Eidos.Scenes.stair ∧\n    (¬∃ x, Eidos.Bearer.Always Eidos.Scenes.stair x) ∧ Eidos.Support.Climb Eidos.Scenes.stair id",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.classification": {
+    "path": "Eidos/Scope.lean",
+    "line": 78,
+    "module": "Eidos.Scope",
+    "statement": "∀ (R : Eidos.Scope.Family),\n  Eidos.Scope.Merges R ↔ Eidos.Scope.NoneIn R ∨ Eidos.Scope.SelfOnly R ∨ Eidos.Scope.Everyone R",
+    "uses": [
+      "Eidos.Scope.self",
+      "Eidos.Scope.universal"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.other": {
+    "path": "Eidos/Scope.lean",
+    "line": 38,
+    "module": "Eidos.Scope",
+    "statement": "∀ {R : Eidos.Scope.Family} {X : Type}, Eidos.Scope.Merges R → ∀ {x y : X}, x ≠ y → (R X x y ↔ R Bool false true)",
+    "uses": [
+      "Eidos.Scope.test"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.others_fail": {
+    "path": "Eidos/Scope.lean",
+    "line": 104,
+    "module": "Eidos.Scope",
+    "statement": "(∀ (X : Type), Eidos.Symmetry.Neutral fun x y => x ≠ y) ∧ ¬Eidos.Scope.Merges fun x x_1 y => x_1 ≠ y",
+    "uses": [
+      "Eidos.Scope.two_to_one",
+      "Eidos.Symmetry.classification"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.renames": {
+    "path": "Eidos/Scope.lean",
+    "line": 20,
+    "module": "Eidos.Scope",
+    "statement": "∀ {R : Eidos.Scope.Family} {X : Type}, Eidos.Scope.Merges R → Eidos.Symmetry.Neutral (R X)",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Iso.onto"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Scope.self": {
+    "path": "Eidos/Scope.lean",
+    "line": 54,
+    "module": "Eidos.Scope",
+    "statement": "∀ {R : Eidos.Scope.Family} {X : Type}, Eidos.Scope.Merges R → ∀ (x : X), R X x x ↔ R Bool true true",
+    "uses": [
+      "Eidos.Scope.other",
+      "Eidos.Scope.test",
+      "Eidos.Scope.two_to_one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.selfish": {
+    "path": "Eidos/Scope.lean",
+    "line": 100,
+    "module": "Eidos.Scope",
+    "statement": "(Eidos.Scope.Merges fun x x_1 y => x_1 = y) ∧ ¬Eidos.Scope.Everyone fun x x_1 y => x_1 = y",
+    "uses": [
+      "Eidos.Scope.classification"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.test": {
+    "path": "Eidos/Scope.lean",
+    "line": 25,
+    "module": "Eidos.Scope",
+    "statement": "∀ {R : Eidos.Scope.Family} {X : Type},\n  Eidos.Scope.Merges R →\n    ∀ (x y z : X), z ≠ y → ∀ [inst : DecidableEq X], R X x y ↔ R Bool (if x = y then true else false) true",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.two_to_one": {
+    "path": "Eidos/Scope.lean",
+    "line": 43,
+    "module": "Eidos.Scope",
+    "statement": "∀ {R : Eidos.Scope.Family}, Eidos.Scope.Merges R → R Bool false true → R Bool true true",
+    "uses": [
+      "Eidos.Scope.other"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Scope.universal": {
+    "path": "Eidos/Scope.lean",
+    "line": 70,
+    "module": "Eidos.Scope",
+    "statement": "∀ {R : Eidos.Scope.Family}, Eidos.Scope.Merges R → Eidos.Scope.ReachesOther R → Eidos.Scope.Everyone R",
+    "uses": [
+      "Eidos.Scope.other",
+      "Eidos.Scope.self",
+      "Eidos.Scope.two_to_one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.alternative": {
+    "path": "Eidos/Shift.lean",
+    "line": 77,
+    "module": "Eidos.Shift",
+    "statement": "∀ (k : Nat),\n  Eidos.Restoration.Pattern k (Eidos.Trace.read Eidos.Shift.tick 0 (Eidos.Shift.alarm k)) ∧\n    (∀ (z : Int), z ≤ ↑k → (Eidos.Shift.alarm k z ↔ Eidos.Shift.early z)) ∧\n      ∀ (t : Nat), Eidos.Trace.read Eidos.Shift.tick 0 Eidos.Shift.early t ↔ t = 0",
+    "uses": [
+      "Eidos.Shift.forwards",
+      "Eidos.Shift.template"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.any_horizon": {
+    "path": "Eidos/Shift.lean",
+    "line": 91,
+    "module": "Eidos.Shift",
+    "statement": "∀ (k last : Nat),\n  k ≤ last →\n    Eidos.Restoration.Pattern k (Eidos.Trace.read Eidos.Shift.tick 0 (Eidos.Shift.alarm k)) ∧\n      (∀ (z : Int), z ≤ ↑last → (Eidos.Shift.alarm k z ↔ Eidos.Shift.cancel k last z)) ∧\n        Eidos.Trace.read Eidos.Shift.tick 0 (Eidos.Shift.alarm k) (last + 1) ∧\n          ¬Eidos.Trace.read Eidos.Shift.tick 0 (Eidos.Shift.cancel k last) (last + 1)",
+    "uses": [
+      "Eidos.Shift.forwards",
+      "Eidos.Shift.template"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.commutant": {
+    "path": "Eidos/Shift.lean",
+    "line": 32,
+    "module": "Eidos.Shift",
+    "statement": "∀ {p : Int → Int}, Eidos.Step.Map Eidos.Shift.tick Eidos.Shift.tick p → ∀ (z : Int), p z = z + p 0",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.forwards": {
+    "path": "Eidos/Shift.lean",
+    "line": 19,
+    "module": "Eidos.Shift",
+    "statement": "∀ (n : Nat), Eidos.Step.it Eidos.Shift.tick 0 n = ↑n",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.reversible": {
+    "path": "Eidos/Shift.lean",
+    "line": 16,
+    "module": "Eidos.Shift",
+    "statement": "Eidos.Inj Eidos.Shift.tick ∧ Eidos.Onto Eidos.Shift.tick",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Iso.onto"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.rigid": {
+    "path": "Eidos/Shift.lean",
+    "line": 55,
+    "module": "Eidos.Shift",
+    "statement": "∀ {p : Int → Int}, Eidos.Step.Map Eidos.Shift.tick Eidos.Shift.tick p → p 0 = 0 → p = id",
+    "uses": [
+      "Eidos.Shift.commutant"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.template": {
+    "path": "Eidos/Shift.lean",
+    "line": 70,
+    "module": "Eidos.Shift",
+    "statement": "∀ (k : Nat), Eidos.Restoration.Pattern k (Eidos.Trace.read Eidos.Shift.tick 0 (Eidos.Shift.alarm k))",
+    "uses": [
+      "Eidos.Shift.forwards"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.unbounded": {
+    "path": "Eidos/Shift.lean",
+    "line": 26,
+    "module": "Eidos.Shift",
+    "statement": "∀ (n : Nat), ¬Eidos.Size.Bound Eidos.Shift.tick 0 n",
+    "uses": [
+      "Eidos.Shift.forwards",
+      "Eidos.Size.collision"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.unforced": {
+    "path": "Eidos/Shift.lean",
+    "line": 103,
+    "module": "Eidos.Shift",
+    "statement": "∀ (a : Eidos.Trace.Log), Eidos.Trace.Fits Eidos.Shift.tick 0 a",
+    "uses": [
+      "Eidos.Shift.forwards",
+      "Eidos.Trace.unrestricted"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Shift.without_origin": {
+    "path": "Eidos/Shift.lean",
+    "line": 60,
+    "module": "Eidos.Shift",
+    "statement": "∀ (P : Int → Prop),\n  (∀ (e : Eidos.Iso Int Int), Eidos.Step.Map Eidos.Shift.tick Eidos.Shift.tick e.go → ∀ (z : Int), P z ↔ P (e.go z)) →\n    ∀ (x y : Int), P x ↔ P y",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.autonomous_cover": {
+    "path": "Eidos/Size.lean",
+    "line": 68,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {i j : Nat},\n  i < j → Eidos.Step.it f x i = Eidos.Step.it f x j → Eidos.Size.Bound f x j",
+    "uses": [
+      "Eidos.Step.move"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.collision": {
+    "path": "Eidos/Size.lean",
+    "line": 39,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {n : Nat},\n  Eidos.Size.Bound f x n → ∃ i j, i < j ∧ j ≤ n ∧ Eidos.Step.it f x i = Eidos.Step.it f x j",
+    "uses": [
+      "Eidos.Size.segment"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.count_bound": {
+    "path": "Eidos/Size.lean",
+    "line": 14,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {n : Nat} {a : Nat → X} {l : List X},\n  (∀ (i : Nat), i < n → a i ∈ l) → Eidos.Size.Separate a n → n ≤ l.length",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.exact_cap": {
+    "path": "Eidos/Size.lean",
+    "line": 81,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {n : Nat},\n  Eidos.Size.Bound f x n ↔ ∃ i j, i < j ∧ j ≤ n ∧ Eidos.Step.it f x i = Eidos.Step.it f x j",
+    "uses": [
+      "Eidos.Size.autonomous_cover",
+      "Eidos.Size.collision",
+      "Eidos.Size.grow"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.forced_cycle": {
+    "path": "Eidos/Size.lean",
+    "line": 47,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {n : Nat}, Eidos.Size.Bound f x n → Eidos.Inj f → Eidos.Step.Returns f x",
+    "uses": [
+      "Eidos.Size.collision",
+      "Eidos.Step.cycle"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.grow": {
+    "path": "Eidos/Size.lean",
+    "line": 35,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {n : Nat}, Eidos.Size.Bound f x n → ∀ {m : Nat}, n ≤ m → Eidos.Size.Bound f x m",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.merging": {
+    "path": "Eidos/Size.lean",
+    "line": 61,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k n : Nat},\n  Eidos.Size.Bound f x n → 0 < k → Eidos.Restoration.Allows f x k → ¬Eidos.Inj f",
+    "uses": [
+      "Eidos.Restoration.criterion",
+      "Eidos.Size.collision",
+      "Eidos.Step.rare"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.minimum": {
+    "path": "Eidos/Size.lean",
+    "line": 57,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k n : Nat},\n  Eidos.Size.Bound f x n → 0 < k → Eidos.Restoration.Allows f x k → k + 2 ≤ n",
+    "uses": [
+      "Eidos.Restoration.criterion",
+      "Eidos.Size.segment",
+      "Eidos.Step.no_early_repeat"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.segment": {
+    "path": "Eidos/Size.lean",
+    "line": 28,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {n : Nat},\n  Eidos.Size.Bound f x n →\n    ∀ {a m : Nat}, (∀ (i j : Nat), a ≤ i → i < j → j < a + m → Eidos.Step.it f x i ≠ Eidos.Step.it f x j) → m ≤ n",
+    "uses": [
+      "Eidos.Size.count_bound"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Size.two_signs": {
+    "path": "Eidos/Size.lean",
+    "line": 51,
+    "module": "Eidos.Size",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k n : Nat},\n  Eidos.Size.Bound f x n →\n    Eidos.Inj f →\n      ∀ {L : X → Prop},\n        0 < k →\n          Eidos.Again.Gap (Eidos.Trace.read f x L) k →\n            Eidos.Again.Often (Eidos.Trace.read f x L) ∧ Eidos.Again.Often fun t => ¬Eidos.Trace.read f x L t",
+    "uses": [
+      "Eidos.Again.infinitely",
+      "Eidos.Again.relapse",
+      "Eidos.Size.forced_cycle"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Step.add": {
+    "path": "Eidos/Step.lean",
+    "line": 17,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} (f : X → X) (x : X) (a b : Nat), Eidos.Step.it f x (a + b) = Eidos.Step.it f (Eidos.Step.it f x a) b",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Step.count": {
+    "path": "Eidos/Step.lean",
+    "line": 32,
+    "module": "Eidos.Step",
+    "statement": "∀ (n : Nat), Eidos.Step.it Nat.succ 0 n = n",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Step.cycle": {
+    "path": "Eidos/Step.lean",
+    "line": 58,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X}, Eidos.Inj f → (Eidos.Step.Repeat f x ↔ Eidos.Step.Returns f x)",
+    "uses": [
+      "Eidos.Step.add",
+      "Eidos.Step.injective"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Step.far": {
+    "path": "Eidos/Step.lean",
+    "line": 68,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X}, Eidos.Step.Returns f x → ∀ (after : Nat), ∃ n, after < n ∧ Eidos.Step.it f x n = x",
+    "uses": [
+      "Eidos.Step.add"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Step.forward": {
+    "path": "Eidos/Step.lean",
+    "line": 42,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {a b : Nat},\n  Eidos.Step.Returns f (Eidos.Step.it f x a) → a ≤ b → Eidos.Step.Returns f (Eidos.Step.it f x b)",
+    "uses": [
+      "Eidos.Step.add",
+      "Eidos.Step.move"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Step.injective": {
+    "path": "Eidos/Step.lean",
+    "line": 37,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X}, Eidos.Inj f → ∀ (n : Nat), Eidos.Inj fun x => Eidos.Step.it f x n",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Step.move": {
+    "path": "Eidos/Step.lean",
+    "line": 22,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {i j : Nat},\n  Eidos.Step.it f x i = Eidos.Step.it f x j → ∀ (n : Nat), Eidos.Step.it f x (i + n) = Eidos.Step.it f x (j + n)",
+    "uses": [
+      "Eidos.Step.add"
+    ],
+    "foundations": []
+  },
+  "Eidos.Step.no_early_repeat": {
+    "path": "Eidos/Step.lean",
+    "line": 50,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {k i j : Nat},\n  Eidos.Step.Fresh f x k → i ≤ k → i < j → Eidos.Step.it f x i ≠ Eidos.Step.it f x j",
+    "uses": [
+      "Eidos.Step.add",
+      "Eidos.Step.forward"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Step.push": {
+    "path": "Eidos/Step.lean",
+    "line": 26,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {Y : Type v} {f : X → X} {g : Y → Y} {p : X → Y},\n  Eidos.Step.Map f g p → ∀ (x : X) (n : Nat), p (Eidos.Step.it f x n) = Eidos.Step.it g (p x) n",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Step.rare": {
+    "path": "Eidos/Step.lean",
+    "line": 77,
+    "module": "Eidos.Step",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X}, Eidos.Inj f → ∀ (k : Nat), Eidos.Step.Fresh f x k ↔ Eidos.Inj (Eidos.Step.it f x)",
+    "uses": [
+      "Eidos.Step.add",
+      "Eidos.Step.cycle",
+      "Eidos.Step.forward"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Support.chain": {
+    "path": "Eidos/Support.lean",
+    "line": 19,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} {x y z : X},\n  Eidos.Support.Needs V x y → Eidos.Support.Needs V y z → Eidos.Support.Needs V x z",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Support.climb_from": {
+    "path": "Eidos/Support.lean",
+    "line": 44,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  (∀ (x : X), ∃ y, Eidos.Support.Wider V x y) → ∀ (x : X), ∃ a, a 0 = x ∧ Eidos.Support.Climb V a",
+    "uses": [],
+    "foundations": [
+      "Classical.choice"
+    ]
+  },
+  "Eidos.Support.collapse": {
+    "path": "Eidos/Support.lean",
+    "line": 89,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} {x : X},\n  Eidos.Bearer.Always V x → ((∀ (y : X), Eidos.Support.Needs V x y) ↔ ∀ (y : X), Eidos.Bearer.Always V y)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Support.criterion": {
+    "path": "Eidos/Support.lean",
+    "line": 62,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V →\n    Nonempty X → (¬∃ a, Eidos.Support.Climb V a) → (Nonempty (Eidos.Support.Core V) ↔ Eidos.Support.Shared V)",
+    "uses": [
+      "Eidos.Support.either",
+      "Eidos.Support.ground"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Support.either": {
+    "path": "Eidos/Support.lean",
+    "line": 50,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V →\n    Eidos.Support.Shared V → ∀ (x : X), (∃ y, Eidos.Bearer.Always V y) ∨ ∃ a, a 0 = x ∧ Eidos.Support.Climb V a",
+    "uses": [
+      "Eidos.Support.climb_from",
+      "Eidos.Support.ground",
+      "Eidos.Support.prevailing"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Support.ground": {
+    "path": "Eidos/Support.lean",
+    "line": 29,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Bearer.Filled V → ∀ (x : X), Eidos.Support.Ground V x ↔ Eidos.Bearer.Always V x",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Support.individuals": {
+    "path": "Eidos/Support.lean",
+    "line": 80,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Nonempty (Eidos.Support.Core V) → (Eidos.One (Eidos.Bearer.Always V) ↔ ∀ (a b : Eidos.Support.Core V), a = b)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Support.one_profile": {
+    "path": "Eidos/Support.lean",
+    "line": 73,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Nonempty (Eidos.Support.Core V) → Eidos.One fun p => ∃ r, p = Eidos.Support.Profile V r.val",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Support.prevailing": {
+    "path": "Eidos/Support.lean",
+    "line": 36,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop},\n  Eidos.Support.Shared V → ∀ (x : X), Eidos.Support.Summit V x ↔ Eidos.Support.Ground V x",
+    "uses": [
+      "Eidos.Support.chain"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Support.profiles": {
+    "path": "Eidos/Support.lean",
+    "line": 22,
+    "module": "Eidos.Support",
+    "statement": "∀ {X : Type u} {W : Type v} {V : W → X → Prop} (x y : X),\n  Eidos.Support.Same V x y ↔ Eidos.Support.Profile V x = Eidos.Support.Profile V y",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.classification": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 50,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} (R : X → X → Prop), Eidos.Symmetry.Neutral R ↔ Eidos.Symmetry.Kind R",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Symmetry.distinct_cases",
+      "Eidos.Symmetry.equal_cases"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.distinct_cases": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 45,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} {R : X → X → Prop}, Eidos.Symmetry.Neutral R → ∀ {x y a b : X}, x ≠ y → a ≠ b → (R x y ↔ R a b)",
+    "uses": [
+      "Eidos.Symmetry.pair"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.equal_cases": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 40,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} {R : X → X → Prop}, Eidos.Symmetry.Neutral R → ∀ (x a : X), R x x ↔ R a a",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.mirror": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 80,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} {R : X → X → Prop}, Eidos.Symmetry.Neutral R → ∀ (x y : X), R x y ↔ R y x",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.no_favorite": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 88,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} (x : X), (∀ (e : Eidos.Iso X X), e.go x = x) ↔ ∀ (y : X), y = x",
+    "uses": [
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.no_strict": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 84,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} {R : X → X → Prop}, Eidos.Symmetry.Neutral R → (∀ (x y : X), R x y → ¬R y x) → ∀ (x y : X), ¬R x y",
+    "uses": [
+      "Eidos.Symmetry.mirror"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.pair": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 23,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} {x y a b : X}, x ≠ y → a ≠ b → ∃ e, e.go x = a ∧ e.go y = b",
+    "uses": [
+      "Eidos.Iso.injective",
+      "Eidos.Symmetry.swap"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Symmetry.swap": {
+    "path": "Eidos/Symmetry.lean",
+    "line": 8,
+    "module": "Eidos.Symmetry",
+    "statement": "∀ {X : Type u} (x y : X), ∃ e, e.go x = y ∧ e.go y = x ∧ ∀ (z : X), z ≠ x → z ≠ y → e.go z = z",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Trace.future": {
+    "path": "Eidos/Trace.lean",
+    "line": 63,
+    "module": "Eidos.Trace",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop} {k : Nat},\n  (∀ (t : Nat), Eidos.Trace.Known f x L (fun i => i ≤ k) t) ↔\n    ∃ i, i ≤ k ∧ Eidos.Step.it f x i = Eidos.Step.it f x (k + 1)",
+    "uses": [
+      "Eidos.Trace.single"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Trace.reachable_known": {
+    "path": "Eidos/Trace.lean",
+    "line": 79,
+    "module": "Eidos.Trace",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L K : X → Prop},\n  (∀ (t : Nat), Eidos.Trace.read f x L t ↔ Eidos.Trace.read f x K t) ↔\n    ∀ (y : X), (∃ n, Eidos.Step.it f x n = y) → (L y ↔ K y)",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Trace.single": {
+    "path": "Eidos/Trace.lean",
+    "line": 43,
+    "module": "Eidos.Trace",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop} {S : Eidos.Trace.Log} {t : Nat},\n  Eidos.Trace.Known f x L S t ↔ Eidos.Trace.Covered f x S t",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Trace.test": {
+    "path": "Eidos/Trace.lean",
+    "line": 20,
+    "module": "Eidos.Trace",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} (a : Eidos.Trace.Log), Eidos.Trace.Fits f x a ↔ Eidos.Trace.Consistent f x a",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Trace.unrestricted": {
+    "path": "Eidos/Trace.lean",
+    "line": 30,
+    "module": "Eidos.Trace",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X}, (∀ (a : Eidos.Trace.Log), Eidos.Trace.Fits f x a) ↔ Eidos.Inj (Eidos.Step.it f x)",
+    "uses": [
+      "Eidos.Trace.test"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Wheel.attainable": {
+    "path": "Eidos/Wheel.lean",
+    "line": 81,
+    "module": "Eidos.Wheel",
+    "statement": "∀ {k n : Nat}, 0 < k → ((∃ X f x, Eidos.Size.Bound f x n ∧ Eidos.Restoration.Allows f x k) ↔ k + 2 ≤ n)",
+    "uses": [
+      "Eidos.Size.grow",
+      "Eidos.Size.minimum",
+      "Eidos.Wheel.hold_size",
+      "Eidos.Wheel.lasts"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.fails_next": {
+    "path": "Eidos/Wheel.lean",
+    "line": 48,
+    "module": "Eidos.Wheel",
+    "statement": "∀ {k m : Nat}, 0 < k → 0 < m → ¬Eidos.Wheel.cycleLog k m (k + m + 1)",
+    "uses": [
+      "Eidos.Wheel.position"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.hold_size": {
+    "path": "Eidos/Wheel.lean",
+    "line": 78,
+    "module": "Eidos.Wheel",
+    "statement": "∀ (k : Nat), Eidos.Size.Bound (Eidos.Wheel.hold k) 0 (k + 2)",
+    "uses": [
+      "Eidos.Size.autonomous_cover",
+      "Eidos.Wheel.stops"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.lasts": {
+    "path": "Eidos/Wheel.lean",
+    "line": 71,
+    "module": "Eidos.Wheel",
+    "statement": "∀ (k : Nat), Eidos.Restoration.Pattern k (Eidos.Wheel.stillLog k)",
+    "uses": [
+      "Eidos.Wheel.stops"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.position": {
+    "path": "Eidos/Wheel.lean",
+    "line": 14,
+    "module": "Eidos.Wheel",
+    "statement": "∀ (p t : Nat), Eidos.Step.it (Eidos.Wheel.spin p) 0 t = t % p",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Eidos.Wheel.sample": {
+    "path": "Eidos/Wheel.lean",
+    "line": 32,
+    "module": "Eidos.Wheel",
+    "statement": "∀ {k m : Nat}, 0 < m → Eidos.Window.Sample (Eidos.Wheel.cycleLog k m) k m",
+    "uses": [
+      "Eidos.Wheel.position"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.sharp": {
+    "path": "Eidos/Wheel.lean",
+    "line": 54,
+    "module": "Eidos.Wheel",
+    "statement": "∀ {k m n : Nat}, 0 < k → 0 < m → (Eidos.Window.Enough k m n ↔ n < k + m)",
+    "uses": [
+      "Eidos.Wheel.fails_next",
+      "Eidos.Wheel.sample",
+      "Eidos.Wheel.wheel_size",
+      "Eidos.Window.universal"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.stops": {
+    "path": "Eidos/Wheel.lean",
+    "line": 64,
+    "module": "Eidos.Wheel",
+    "statement": "∀ (k t : Nat), Eidos.Step.it (Eidos.Wheel.hold k) 0 t = min t (k + 1)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.threshold": {
+    "path": "Eidos/Wheel.lean",
+    "line": 104,
+    "module": "Eidos.Wheel",
+    "statement": "¬Eidos.Window.Enough 2 2 4 ∧ Eidos.Window.Enough 2 3 4",
+    "uses": [
+      "Eidos.Wheel.sharp",
+      "Eidos.Window.universal"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.twin": {
+    "path": "Eidos/Wheel.lean",
+    "line": 88,
+    "module": "Eidos.Wheel",
+    "statement": "∀ {k m : Nat},\n  0 < k →\n    0 < m →\n      (∀ (t : Nat), t ≤ k + m → (Eidos.Wheel.cycleLog k m t ↔ Eidos.Wheel.stillLog k t)) ∧\n        ¬Eidos.Wheel.cycleLog k m (k + m + 1) ∧ Eidos.Wheel.stillLog k (k + m + 1)",
+    "uses": [
+      "Eidos.Wheel.fails_next",
+      "Eidos.Wheel.lasts",
+      "Eidos.Wheel.sample"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Wheel.wheel_size": {
+    "path": "Eidos/Wheel.lean",
+    "line": 21,
+    "module": "Eidos.Wheel",
+    "statement": "∀ {n p : Nat}, 0 < p → (Eidos.Size.Bound (Eidos.Wheel.spin p) 0 n ↔ p ≤ n)",
+    "uses": [
+      "Eidos.Size.autonomous_cover",
+      "Eidos.Size.grow",
+      "Eidos.Size.segment",
+      "Eidos.Wheel.position"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.across": {
+    "path": "Eidos/Window.lean",
+    "line": 27,
+    "module": "Eidos.Window",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop} {k m i j : Nat},\n  Eidos.Window.Sample (Eidos.Trace.read f x L) k m →\n    0 < i → i ≤ k → i < j → j ≤ k + m → 0 < m → Eidos.Step.it f x i ≠ Eidos.Step.it f x j",
+    "uses": [
+      "Eidos.Step.move"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.cost": {
+    "path": "Eidos/Window.lean",
+    "line": 58,
+    "module": "Eidos.Window",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop} {k m n : Nat},\n  Eidos.Window.Sample (Eidos.Trace.read f x L) k m →\n    0 < m → ¬Eidos.Restoration.Pattern k (Eidos.Trace.read f x L) → Eidos.Size.Bound f x n → k + m ≤ n",
+    "uses": [
+      "Eidos.Size.segment",
+      "Eidos.Window.across",
+      "Eidos.Window.loop"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.from_forever": {
+    "path": "Eidos/Window.lean",
+    "line": 15,
+    "module": "Eidos.Window",
+    "statement": "∀ {k : Nat} {a : Eidos.Trace.Log}, Eidos.Again.Gap a k → (∀ (t : Nat), k < t → a t) → Eidos.Restoration.Pattern k a",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.guarantee": {
+    "path": "Eidos/Window.lean",
+    "line": 66,
+    "module": "Eidos.Window",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop} {k m n : Nat},\n  Eidos.Window.Sample (Eidos.Trace.read f x L) k m →\n    0 < m → Eidos.Size.Bound f x n → n < k + m → Eidos.Restoration.Pattern k (Eidos.Trace.read f x L)",
+    "uses": [
+      "Eidos.Window.cost"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.loop": {
+    "path": "Eidos/Window.lean",
+    "line": 42,
+    "module": "Eidos.Window",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop} {k m i j : Nat},\n  Eidos.Window.Sample (Eidos.Trace.read f x L) k m →\n    k < i →\n      i < j →\n        j ≤ k + m → Eidos.Step.it f x i = Eidos.Step.it f x j → Eidos.Restoration.Pattern k (Eidos.Trace.read f x L)",
+    "uses": [
+      "Eidos.Step.move",
+      "Eidos.Window.from_forever"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.three_observations": {
+    "path": "Eidos/Window.lean",
+    "line": 73,
+    "module": "Eidos.Window",
+    "statement": "∀ {X : Type u} {f : X → X} {x : X} {L : X → Prop},\n  Eidos.Size.Bound f x 4 →\n    Eidos.Window.Sample (Eidos.Trace.read f x L) 2 3 → Eidos.Restoration.Pattern 2 (Eidos.Trace.read f x L)",
+    "uses": [
+      "Eidos.Window.guarantee"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Window.universal": {
+    "path": "Eidos/Window.lean",
+    "line": 70,
+    "module": "Eidos.Window",
+    "statement": "∀ {k m n : Nat}, 0 < m → n < k + m → Eidos.Window.Enough k m n",
+    "uses": [
+      "Eidos.Window.guarantee"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Word.action": {
+    "path": "Eidos/Word.lean",
+    "line": 47,
+    "module": "Eidos.Word",
+    "statement": "∀ {A : Type} (T : Eidos.Word.Rule A), Eidos.Word.Natural T ↔ Eidos.One (Eidos.Word.Does T)",
+    "uses": [
+      "Eidos.Word.commutes",
+      "Eidos.Word.read"
+    ],
+    "foundations": []
+  },
+  "Eidos.Word.commutes": {
+    "path": "Eidos/Word.lean",
+    "line": 25,
+    "module": "Eidos.Word",
+    "statement": "∀ {A X Y : Type} {d : Eidos.Word.Act A X} {b : Eidos.Word.Act A Y} {f : X → Y},\n  Eidos.Word.Map d b f → ∀ (x : X) (w : List A), f (Eidos.Word.run d x w) = Eidos.Word.run b (f x) w",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Word.every_word": {
+    "path": "Eidos/Word.lean",
+    "line": 58,
+    "module": "Eidos.Word",
+    "statement": "∀ {A : Type} (w : List A), Eidos.Word.Natural (Eidos.Word.execute w)",
+    "uses": [
+      "Eidos.Word.commutes"
+    ],
+    "foundations": []
+  },
+  "Eidos.Word.no_labels": {
+    "path": "Eidos/Word.lean",
+    "line": 82,
+    "module": "Eidos.Word",
+    "statement": "∀ (T : Eidos.Word.Rule Empty), Eidos.Word.Natural T → Eidos.Word.Does T []",
+    "uses": [
+      "Eidos.Word.action"
+    ],
+    "foundations": []
+  },
+  "Eidos.Word.only_silence": {
+    "path": "Eidos/Word.lean",
+    "line": 69,
+    "module": "Eidos.Word",
+    "statement": "∀ {A : Type} {a b : A},\n  a ≠ b → ∀ {T : Eidos.Word.Rule A}, Eidos.Word.Natural T → Eidos.Word.LabelBlind T → Eidos.Word.Does T []",
+    "uses": [
+      "Eidos.Symmetry.no_favorite",
+      "Eidos.Word.action",
+      "Eidos.Word.remembers",
+      "Eidos.Word.rename"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Eidos.Word.read": {
+    "path": "Eidos/Word.lean",
+    "line": 44,
+    "module": "Eidos.Word",
+    "statement": "∀ {A : Type} {T : Eidos.Word.Rule A} {w : List A}, Eidos.Word.Does T w → Eidos.Word.source T = w",
+    "uses": [
+      "Eidos.Word.remembers"
+    ],
+    "foundations": []
+  },
+  "Eidos.Word.remembers": {
+    "path": "Eidos/Word.lean",
+    "line": 39,
+    "module": "Eidos.Word",
+    "statement": "∀ {A : Type} (w : List A), Eidos.Word.run List.cons [] w = w",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Word.rename": {
+    "path": "Eidos/Word.lean",
+    "line": 64,
+    "module": "Eidos.Word",
+    "statement": "∀ {A : Type} (w : List A) (e : Eidos.Iso A A), Eidos.Word.run (List.cons ∘ e.go) [] w = List.map e.go w",
+    "uses": [],
+    "foundations": []
+  },
+  "Eidos.Word.universal": {
+    "path": "Eidos/Word.lean",
+    "line": 31,
+    "module": "Eidos.Word",
+    "statement": "∀ {A X : Type} (d : Eidos.Word.Act A X) (x : X), Eidos.One fun f => Eidos.Word.Map List.cons d f ∧ f [] = x",
+    "uses": [],
+    "foundations": [
+      "Quot.sound"
+    ]
+  }
+}

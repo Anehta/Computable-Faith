@@ -1,0 +1,35 @@
+import Logos
+open Logos Logos.Joint Logos.Logic Logos.Readings
+example : Experiment.legal false false true = false := by decide
+example : Experiment.legal true true false = true := by decide
+example : Experiment.settings.length = 128 := by decide
+example : Contingent.payoff Finite.pair Finite.pair (Water.matrix 2 0) Water.follow id ≤ Contingent.payoff Finite.pair Finite.pair (Water.matrix 2 0) Water.equal id := by decide
+example : Creed.topics.length = 32 := by decide
+example : 2^7 * Combinations.ends.length = 512 := by decide
+example : [false,false] ∈ Combinations.ends := by decide
+example : Articles.dates.visit = Articles.sample.died + 3 := by decide
+example : (Selections.remaining Selections.all).length = 0 := by decide
+example : Selections.fixedAt Selections.logicOnly "T01" = true := by decide
+example : Refinement.options.length = 7 := by decide
+example : Repair.removed.length = 5 := by decide
+example : Counterfactual.install Counterfactual.basic 2 = none := by decide
+example : Counterfactual.install ⟨false,false,false,true⟩ 709 = none := by decide
+example : Numbers.n084.value + 8200 + Numbers.n086.value = Numbers.n087.value := by decide
+example : Numbers.returnEzraCount + Numbers.returnNehCount ≤ Numbers.n137.value + 18546 := by decide
+example : Reconciliation.radius Numbers.n129.value Numbers.n130.value ≤ 499 := by decide
+example : (22300 : Nat) = 22000 := by decide
+example : valid (assumptions (R10.premises.eraseIdx 1) R10.goal) = true := by decide
+example : valid (assumptions R09.premises R09.goal) = true := by decide
+example : Codex.follows [⟨1,2,true⟩,⟨2,2,true⟩] 1 3 = true := by decide
+example : valid (assumptions [(.arrow (.atom 0) (.atom 1))] (.atom 1)) = true := by decide
+example : Numeral.valid { Numbers.n001 with value := 131 } = true := by decide
+example : ("独生" : String) = "受造" := by decide
+example : Equivalence.precision Finite.pair 1 * 1 < 6 := by decide
+example : Triangle.equalTest .point (.reflect .point) = true := by decide
+example : Reflection.back Finite.pair Flow.alternating false = 0 := by decide
+example : Morning.admitReading { Morning.exampleA with lastMessage := true } = 1 := by decide
+example : Prudence.score Finite.pair Veil.hint Veil.focus (Prudence.cap 1) ≥ 10 := by decide
+example : (2:Nat)^33 ≥ 12884901888 := by decide
+example : (Support.rows Antecedents.trial.yes).length = 4 := by decide
+example : Subject.twoLevels (X := Bool) 1 0 false false = Subject.twoLevels 1 0 false true := by decide
+example : Passages.morning.all (fun x => Passages.verify { x with phrase := "日出" }) = true := by decide

@@ -1,0 +1,17 @@
+{
+  "input_ids": 144,
+  "questions": 49,
+  "scripture_rows": 56,
+  "identity_trials": 4108,
+  "selections": 406,
+  "widths": [
+    1440,
+    910,
+    768,
+    640,
+    390,
+    360
+  ],
+  "offline": true,
+  "errors": []
+}

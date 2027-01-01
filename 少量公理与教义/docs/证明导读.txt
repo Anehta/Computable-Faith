@@ -1,0 +1,879 @@
+Address.choices|即使全给 53 项，基督与主两个称号仍能分别取真或假
+Address.compatible|若已有称号，可让十五条认人和称呼条件同时成立
+Address.sameWorld|同一情形中能有唯一的中保之主而不只一位称主者
+Address.scope|主的称号不只一位，但兼任普遍中保的主唯一与否取决于耶稣是否称主
+Address.unchanged|改变耶稣是否称主而仍可以保有全部 53 项
+Bank.catalog|三个选项组组合成二十种选法，筛选后余两种
+Bank.clean|核对需另行处理的位置集合与原库的关系
+Bank.combined|每份固定部分加三项都长 596 且保住全部模型
+Bank.correct|核对所有 596 组反例的快照及所违反的位置
+Bank.cut|若要保住全部模型，得排除每个具体删除反例
+Bank.disjointOptions|不同的三项组合不能相互包含
+Bank.distinct|必需位置和特殊位置合在一起没有重复
+Bank.included|固定的恢复条件已包含在必需位置内
+Bank.lower|任何保模型方案至少 596 处，等长必是所列方案
+Bank.model_law|保留所有模型当且仅当满足给定的核心选择规则
+Bank.need|保留所有模型必须满足核心要求
+Bank.passedPairs|把通过核对的反例汇成必须逐组满足的要求
+Bank.preserves|保留所有模型一定保留逐题判定
+Bank.recorded|核对十二个特殊位置确实在原表内
+Bank.restore|用核心要求恢复余下有争议的条件
+Bank.restricted|筛选后保模型必须含两份指定组合之一
+Bank.shape|反例的非单选部分恰有三组
+Bank.solutions|保持模型恰需含 593 个固定位置及一组三项
+Bank.split|将单个必选位置和可选位置组分开
+Bank.total|全部 605 个位置恰分为必需部分和特殊部分
+Bank.triple|在三组中各有选择等价于至少保有一个完整三元组
+Bank.trustNeeded|要保住全部细节，信不徒然与见证可靠两项判断都要保留
+Bank.two|两份筛选后方案的 596 个位置均可行
+Combine.admissible|创造四题成立足以满足答卷的两项相容条件
+Combine.both|七题都真时能用一个例子同时满足创造和生命条件
+Combine.exactly|合并后没有第八项旧题被强制
+Combine.inhabited|给出同一例子满足两批规则和完整题单
+Combine.joint|二十条条件下可实现的答卷，恰为四道创造与三道生命题都真的答卷
+Combine.list_iff|两批目标可以逐项合并成七题
+Combine.same|补入创造条件的这个构造不改变答卷
+Combine.word_projection|创造条件恰好固定 04、05、09、10
+Combine.work|让创造四题为真可构造九条创造条件都真的例子
+Court.afterOf|普遍足够的个人推理在已有旧题的场景中仍足够
+Court.applyToMe|把使命和成就应用到给定个案，得到耶稣是基督且权柄及于这个人
+Court.beforeThese|同一合法经文答卷和所有旧承诺可以另配不同的权柄与回应
+Court.compatible|旧条件、新条件及个人关系能够实现，回应可以另行指定
+Court.eachIsNotOne|每案各有一位与同一位管全部不同，两案即可反驳混用
+Court.exactFive|再要明确称为主，恰需指定五项
+Court.exactFour|在原条件和个案已给时，个人关系在这一支恰需指定四项
+Court.fourFailures|四个关键前提各有一个其余条件都成立的反例
+Court.howMuch|耶稣已任职且职分唯一时，有基督任职与耶稣是基督等强
+Court.identify|耶稣与一位基督担任唯一的同一职分，所以耶稣是基督
+Court.lastFailure|不把权柄连到称号，仍可以有权柄却没有主的称号
+Court.missed|有一项单缺反例时，足够的清单都不能绕开它
+Court.missingCalled|若不给耶稣职分信息，其他条件可以让别人任职
+Court.missingScope|若某个人不在范围内，所有一般承诺仍能成立却不及于他
+Court.oneCase|只看一个个案，若该案有唯一职分承担者，也可以认人
+Court.panel_keeps|调整审判者名单时依然能维持原 53 项
+Court.partOf|复用 20 后再给五项，可以同时取得称号和个人关系
+Court.priceFromA0|在该独立七项路线中另列 A0，合计八项达到最低
+Court.sevenNeeded|同一路线要求再称为主，七项缺一不可
+Court.sixNeeded|在这一路线中只问基督身份及权柄，六项必要且充分
+Court.stillFree|同一主权可以配上不同个人回应，没有强制主观信从
+Court.sufficient|六个条件保证基督身份和对某人的权柄
+Court.sufficientSeven|加上权柄与称号的联系，七项也能保证主的称号
+Court.transfer|复用第 20 项的审判范围，再加四项可判明基督身份与对指定人的权柄
+Court.universal|同一推理能用于范围内的每个人
+CrossRead.compare|用九项分别对照万物藉子、事件和第三日
+CrossRead.dateless|删日期条件的例子保留其他所需条目
+CrossRead.exact_projection|这十项恰好固定 05、09、10、17
+CrossRead.four|再加不能自造，保证指定的四道旧题
+CrossRead.nameless|删身份条件的例子保留其他所需条目
+CrossRead.needed|只在十项中比较，三处对照恰需其中九项
+CrossRead.needs_more|若再要求那四道旧题都成立，十项全都需要
+CrossRead.no_extra|十项没有额外强制其他旧题
+CrossRead.raised|三项哥林多相关读法给出复活事件
+CrossRead.through|四项约翰相关读法保证万物藉耶稣而有
+Crown.accepts|给原来的十三项一个可同时实现的场景
+Crown.inText|见证类选择与从新增候选里提取的条目一致
+Crown.inventory|核对十五个候选及两条六项与七项路线
+Crown.minimum|在十五个候选范围内，A0 加六项可达且长度最小
+Crown.project|把原见证场景嵌入扩大后的称号场景
+Crown.require|若目标要求主的称号，此处两步称呼缺一不可
+Crown.routes|在十五项中，耶稣的两个称号恰需六项或七项路线之一
+Crown.wordRoute|若要把两个称号落实到道，还需四条名字同指条件
+Detail.corrected|补强要求由这六项恰好刻画，其他既有条件不能替任何一项
+Detail.correctionCost|在给定七候选中，那六项使第一栏最低数恰好加六
+Detail.count|七问允许八十张不同答卷，表中每项都能读回
+Detail.exactJoint|给定任何可行经文答卷，旧承诺和个人目标下七问只有两条次序约束
+Detail.except|让任一个细节单独为假，仍符合时序约束
+Detail.factor|给原有分步检验增加细节要求，恰好多出包含六项的条件
+Detail.fifteen|新的受难日序仍然满足旧第 15 项
+Detail.fitsChange|对允许的每张细节答卷，构造能逐项照实读出
+Detail.holds|调整七处细节可以保持所有 53 条旧条件
+Detail.inventory|核对七个问题与其中六个补强项的数量和唯一性
+Detail.masks_spec|进入细节表的条件恰为两条时序约束
+Detail.noShorter|只从七项中挑前提去推出指定正面细节，每个所求细节都要给
+Detail.record_one|七个真假答案的编码可以无损还原
+Detail.recover|旧 31 题已给时，补强后的名字、顺序与被接纳者恰要六个细节
+Detail.restrict|旧受难时序已排除三处连续先后的某些真假组合
+Detail.tables|八十张答卷恰好由联合模型全部实现
+Detail.together|补强后每份原答卷仍能实现，对全部文字的推广可以成立也可以不成立
+Detail.withPersonal|个案主权加六处补强、直收限 24 时有三组最低组合
+Evidence.allowed|不会同时出现禁组这一条件向下保留
+Evidence.criterion|在可向下保留的容许条件下，推出全部目标恰需相容及缺口有起点
+Evidence.escape|目标全部可达，恰好要求每个涉及目标的封闭缺口都有起点
+Evidence.finite|一张有限前提表若逐项可达，就有同一有限轮能备齐它们
+Evidence.fits|从起点反复推出的集合本身满足起点与规则
+Evidence.later|某轮已得的判断，在以后各轮仍能得到
+Evidence.least|任何满足这些起点和规则的解释都得包含逐轮所得
+Evidence.redundancy|把一句话补为起点不改变模型，恰好在原规则已经能推出它时
+Examples.also|另有一位也称主，可以由另一栏指定
+Examples.assigns|各项及日序匹配时，构造能实现整张细项表
+Examples.at_three|日历例中第三日活着等价于相对编号不大于一
+Examples.choose_date|为每组允许的生命答案挑出相应日序
+Examples.exact_range|给出的相容条件足以且必须，所有这样的细项表都能实现
+Examples.gives|机会保留的状况由所填能力一栏决定
+Examples.judgment|满足约束后，第 20 项读出审判一栏
+Examples.named|灵是否有主的称号可以按一栏指定
+Examples.promise|满足约束后，第 23 项读出更新一栏
+Examples.reflects|映像能否区分世界，恰跟映像一栏相同
+Examples.reports|每张合法细项表还可另行指定观测与保真
+Examples.royal|旧题 21 在构造中按执掌权柄一栏变化
+Examples.sees|构造中根源所见能否区分世界，恰跟知识一栏相同
+Examples.son|构造中子所受敬拜按给定答案变化
+Examples.spirit|构造中灵所受敬拜按给定答案变化
+Exchange.add_subset|若某项判断确由经文提供，必能找到被选中的一条对应路线
+Exchange.aligned|在完整旧题下，联接的两项判断都必须为真
+Exchange.anchors|识别哪些经文位置已经能给出两件事中的某一件
+Exchange.attainable|任意选择都至少有一个与旧题相容的模型
+Exchange.attains|为每张被允许的经文答卷同时构造一份满足所选条件的完整模型
+Exchange.base|若两件事都由外部提供，则筛选后充足的条件恰为包含共同的 525 处
+Exchange.checkChoice|对有限个上限档逐个检查可用方案
+Exchange.checkCosts|穷举核对每份候选方案扣除共用条件后的下界
+Exchange.checks|逐组检查两项共享判断所用的反面赋值
+Exchange.chooseR|当经文未给出复活时，可找到不碰保留位置的反例
+Exchange.chooseU|当经文未给出非受造时，也能找到相应反例
+Exchange.decreasing|放宽旧题上限不会增加同一分工下的最低总数
+Exchange.factor|联合要求可以拆成经文共同部分和另一边还需提供的条件
+Exchange.fewestDirect|整题上限 24 时，三种有效折衷为 38 配 525、35 配 527、34 配 529
+Exchange.first|核对共同 525 处与用于补入两项判断的位置不重合
+Exchange.frontier|去掉不会更省的分工，给出完整两栏判据
+Exchange.labels|每类补入方式的清单足够长且无重复
+Exchange.leastText|经文一栏的代价对全部清单都是下界
+Exchange.lowerBound|给定经文提供的两项判断，另一栏也有不可突破的下界
+Exchange.meaning|联合要求等价于完成 31 题且恰保留原答卷空间
+Exchange.missing|若甲清单没有全在乙中，必能指出一个差异位置
+Exchange.protectBoth|只禁止直收两道复活题时，至少是 35 配 525 或 32 配 527
+Exchange.reduction|两种计数能否同时达到上限，化为按四种分工检验
+Exchange.reset_ok|已给事件时重设听众，保留原来接受的各项
+Exchange.restrict|两项共享判断能联合作哪些取值，恰由已选经文条件决定
+Exchange.rule|把联合充分性完全转成固定位置和旧候选判据
+Exchange.sharedCheck|检查共同部分加两个外给判断可覆盖经文替代组
+Exchange.supply|某边外给的结论等同于在菜单里补入对应的支持条件
+Exchange.twoValues|两处额外共指把复活及非受造判断一并给出
+Exchange.upperBound|为每档找到真的能达到下界的旧题清单
+Exchange.valid|为两项判断各自给或不给的组合构造精确数量的经文位置
+Existence.below|从足够的清单中去掉非空声明，长度至少少一
+Existence.minimum|原问题有最低数时，改成显式保留 A0 恰好多一项
+Existence.normal|先列 A0 再列其余条件，不改变非空情形中的推论
+Existence.price|要求实际结论成立，恰好需要 A0 和有对象时足够的条件
+Existence.vacuous|空域可以让所有附带非空条件的要求通过，却没有实际结论
+Free.Construct.child|受生角色是否由耶稣承担按所设条件变化
+Free.Construct.distinguished|受生者是否唯一按所设条件变化
+Free.Construct.eight|三位同体的限定公式实现第八栏
+Free.Construct.eighteen|构造的场景使第 18 项“复活后的生命”的真假与选定答案相同
+Free.Construct.eleven|构造的场景使第 11 项“救恩使命”的真假与选定答案相同
+Free.Construct.fifteen|构造的场景使第 15 项“受难”的真假与选定答案相同
+Free.Construct.first|共同根据问题按第一栏变化
+Free.Construct.five|在相容答案下，身份与受生唯一性实现第五栏
+Free.Construct.fourteen|构造的场景使第 14 项“中保”的真假与选定答案相同
+Free.Construct.fourth|在相容答案下，可见及不可见者的要求按第四栏变化
+Free.Construct.identity|耶稣与道同一恰好由指定标记控制
+Free.Construct.nine|受生而非受造的限定公式实现第九栏
+Free.Construct.nineteen|构造的场景使第 19 项“升天与显现”的真假与选定答案相同
+Free.Construct.right|把逐题相同合在一起，构造的整张答卷就是所选的相容答卷
+Free.Construct.second|祷告的受词唯一性按第二栏变化
+Free.Construct.seven|构造使映像问题实现第七栏
+Free.Construct.seventeen|构造的场景使第 17 项“第三日”的真假与选定答案相同
+Free.Construct.six|先在和受生的联合要求实现第六栏
+Free.Construct.sixteen|构造的场景使第 16 项“为罪与医治”的真假与选定答案相同
+Free.Construct.ten|万物藉子而有实现第十栏
+Free.Construct.third|知识与能力的合取按第三栏变化
+Free.Construct.thirteen|构造的场景使第 13 项“一位与二性”的真假与选定答案相同
+Free.Construct.thirty|构造的场景使第 30 项“死人复起”的真假与选定答案相同
+Free.Construct.thirtyOne|构造的场景使第 31 项“来世生命”的真假与选定答案相同
+Free.Construct.twelve|构造的场景使第 12 项“降生叙事”的真假与选定答案相同
+Free.Construct.twenty|构造的场景使第 20 项“审判”的真假与选定答案相同
+Free.Construct.twentyEight|构造的场景使第 28 项“圣洁与差遣”的真假与选定答案相同
+Free.Construct.twentyFive|构造的场景使第 25 项“敬拜与荣耀”的真假与选定答案相同
+Free.Construct.twentyFour|构造的场景使第 24 项“发出与差遣”的真假与选定答案相同
+Free.Construct.twentyNine|构造的场景使第 29 项“一洗与赦免”的真假与选定答案相同
+Free.Construct.twentyOne|构造的场景使第 21 项“国度”的真假与选定答案相同
+Free.Construct.twentySeven|构造的场景使第 27 项“一个身体”的真假与选定答案相同
+Free.Construct.twentySix|构造的场景使第 26 项“先知说话”的真假与选定答案相同
+Free.Construct.twentyThree|构造的场景使第 23 项“赐生命”的真假与选定答案相同
+Free.Construct.twentyTwo|构造的场景使第 22 项“灵与主”的真假与选定答案相同
+Free.Construct.wind_ne|例子中的灵与耶稣不同
+Free.Construct.zero|构造中父本体的编号是零
+Free.Count.faithful|编码相同当且仅当所有题答案相同
+Free.Count.len|相互牵连的七题有 97 张合格答卷
+Free.Count.range|每张表内答卷都有模型，所有模型的答卷也在表内
+Free.Count.spec|将全答卷编码后，入表等价于满足两条限制
+Free.Count.suffix|七个相连题的真假恰受两条规则限制
+Free.Count.totals|全部答卷无重复，合计 1,627,389,952 张
+Free.complete|算出的结果恰好囊括所有能推出的原题
+Free.exact_range|一份 31 题答卷能实现，当且仅当满足那两条限制
+Free.extends_p|自由场景的推论保留全部给定题
+Free.fifth|06 与 13 推出 05
+Free.inventory|31 道分题的列表各出现一次
+Free.isolate|每个核心题都有只错这一题的反例
+Free.legal|补齐必须的推论后得到相容答卷
+Free.minimum_model|能造出只有这些答案为真的最小例子
+Free.ninth|由受造范围、共同本体与身份条件推出 09
+Free.outside|29 题核心恰为 05 和 09 以外的题
+Free.required|所有自由数据表都遵守两条限制
+Free.sound|补出的答案都由给定题保证
+Free.sufficient|29 道核心题可以给出整个旧题单
+Free.test|检验任意只看答卷的性质，只需检验相容答卷
+Free.twenty_nine|若只许挑整道旧题，核心 29 题无一能省
+Free.unique_minimum|最短的整题方案只有一份，忽略顺序
+Free.yes_and_no|既有 31 项都满足的例子，也有全部落空的例子
+History.absent|事件未发生时，观测吻合与不保真等价
+History.event_of_life|原背景下第三日活着保证复活事件
+History.exact_range|细项连同事件和证词的所有可能组合恰由所列限制给出
+History.in_time|在原背景中，探访上界等价于有事件就有第三日生命
+History.necessary|从旧解释读取的细项、事件、吻合与保真共同满足限制
+History.never|给出死后没有一天重获生命的具体例子
+History.realize|任意符合限制的事件和证词状态都能放回旧解释
+History.reported|吻合并保真的见证能给出事件
+HistoryCheck.copies|无论转述多少次，仍能逐次得到副本存在
+HistoryCheck.exactD13|对一份固定历史主张清单，给出不靠空真取得全体保证的充要条件
+HistoryCheck.needsSupport|循环中要证实所记全部内容，恰需另给事件或可靠性的依据
+HistoryCheck.noLinks|若没有连接规则，除已给核心事实外每个历史主张都要额外依据
+HistoryCheck.realHistory|将形式证成应用于实际历史，还需起点与推理适用且不冲突
+HistoryCheck.stuck|构造事件和可靠性互相作保的循环
+Life.Loss.human_iff|从各删减例读取的人性生命状态与设定一致
+Life.Loss.keep|保留持续规则的日历例能从今天推到明天
+Life.Loss.misses|若被撤的项原本是必需的，相应目标在例中失败
+Life.Loss.others|撤掉一项时仍满足其余所有生命条件
+Life.all_and_only|生命条件只强制 17、18、23 这三道原题
+Life.continuing|死后某日起活着且逐日持续，可推到以后任一日
+Life.criterion|在十一项中，足够的清单恰为包含所列必需项的清单
+Life.dated|五个生命前提把首次复生锁定在第三日
+Life.enough|验证每份生命清单都能给出指定目标
+Life.future|八个条件给出受死日的两性状态及此后长存
+Life.hope|事件条件加内住见证与应许得到第 23 项
+Life.minimum|生命各目标的最低长度及等长时的唯一性
+Life.projection|十一项全给时，可实现的旧答卷恰是相容且 17、18、23 真的答卷
+Life.recover|从共同听众、处境改变和警告取回复活事件
+Life.return_window|若事件成立且有上界，死后至迟第三日已有生命时刻
+Life.simultaneous|生命条件和全部 31 题可以同时成立
+Life.with_existence|另列 A0 后，生命各目标的最短数恰好多一
+Life.works|适当的日历构造允许各项生命条件同时成立
+Link.agrees|逐题验证撤去证明字段后，旧模型在新语言中的读数相同
+Link.agrees_all|全部旧题的合取也保持原意
+Link.names|新旧分题编号来回转换不会变号
+Links.atCap|直收限 24 时，两种目标的三组最低配对
+Links.enough|在第 20 项和适用范围内，混合判据足以交付相应称号或个人关系
+Links.exact|只复用第 20 项，所有成功的混合选法已经找齐
+Links.exactAll|即便把所有 53 项加上，所需的混合判据也不变
+Links.factor|分步完成联合任务的条件恰为原覆盖与新的称号或个人要求
+Links.frontier|给出两种扩充目标在所有上限下的最低组合
+Links.gaps|若自述与使命都未给主称号，必须采用大卫称呼的两条
+Links.inside|合并两张去重复用的清单，相当于分别包含两份条件
+Links.lessDirect|只禁收两道复活题时的两个最低配对
+Links.meet|三部分条件统一合并后仍保持逐部分的包含关系
+Links.more|扫描一张清单时可先查首项再查其余
+Links.needed|从全部旧条件下的普遍推论倒推所需的三组要求
+Links.needsEffect|若要保证权柄及于个人，使命及成就都不可少
+Links.needsName|即使全给旧 53 项，基督身份仍必须有四种来源中的一种
+Links.onlyTitles|新口径只求双称号，最低比二十候选阶段少一项
+Links.optimum|给定 20 和适用对象，双称号最少加四项，含个人主权最少加五项
+Links.preserves|反例改动审判者与称号时能保住已选的原见证
+Links.rowCriterion|任意组合能成功，当且仅当包含相应十二组之一
+Links.someName|基督身份的四条来源与候选要求完全相符
+Links.someTitle|主的称号三条来源与候选要求完全相符
+Links.unguarded|不限整题直收时，覆盖原题外再添四项或五项
+Links.valid|两问各有十二份不重复且不可再删的方案，各自最短只有一份
+Links.withPerson|每张可行答卷都允许同时有全部条件和主权，仍可选择不同的回应
+Links.withRight|新口径连同个人权柄，代价与原二十候选的双称号相同
+Meanings.independent|另外三十道题仍可同时任意作答
+Meanings.precise|新接入 T01、R07 时只增加相应的肯定要求
+Meanings.realize|加入新相认后仍可选择其余答卷、另一发出关系及来日
+Meanings.recognized|原题全真能给出三位同一体和死者全体复起的限定条件
+Meanings.thirty|余下三十道包括饶恕上限和历史担保问题
+Menu.Dates.alternative|每个例子保留未撤去的其他生命步骤
+Menu.Dates.counter|时间和应许方面的每组指定缺口都可实现
+Menu.Dates.day|不在缺口中的第三日目标仍成立
+Menu.Dates.dead|时间反例在零日不按人性活着
+Menu.Dates.death|日历反例仍可有第 15 项受难记录
+Menu.Dates.event|核对生命状态与复活事件的连接条件
+Menu.Dates.fails|排除已由旧题保证的受死条件后，各时间反例都能破坏全题
+Menu.Dates.future|不在缺口中的复生后生命目标仍成立
+Menu.Dates.gift|不在缺口中的赐生命目标仍成立
+Menu.Dates.incarnate|日历反例仍可有道成肉身的第 13 项
+Menu.Dates.keeps|检验反例需要保留的逐日持续条件
+Menu.Dates.live|时间反例的按日生命状态同预定日历一致
+Menu.Dates.survives|除列明的缺口外，其他旧题都保留
+Menu.Making.counter|核实四类创造缺口各自确实有反例
+Menu.Making.failed|每个创造反例都不能完成全部原题
+Menu.Making.outside_questions|创造反例保留缺口以外的旧题
+Menu.Making.outside_works|创造反例满足缺口以外的创造规则
+Menu.Paths.anti|任意两份不同替代清单都不能包含对方
+Menu.Paths.check|逐项核对目录中每份方案的成本下界
+Menu.Paths.complete|任意足够的候选清单都含有目录中至少一份方案，反之亦然
+Menu.Paths.core|外部 24 题的包含关系就是规定的共同要求
+Menu.Paths.count|恰有 84 份不同方案
+Menu.Paths.creation|创造部分清单恰好覆盖相应判据
+Menu.Paths.dates|日历部分清单同时处理日期及长存
+Menu.Paths.decreasing|放宽整题上限不会抬高最低总数
+Menu.Paths.distinct|完整目录中没有严格更小的另一份方案
+Menu.Paths.dominates|任意足够方案中可抽取一份更小或等大的目录方案
+Menu.Paths.equal_of_subset|互不包含的表内若一份包含于另一份，两份就相同
+Menu.Paths.every_subset|任意足够的清单中都能抽出不可再删的一份
+Menu.Paths.exact_budget|给出直收上限及总上限下能否成功的充要条件
+Menu.Paths.lower|直接接受题数给定时，够用的方案都受相应总数限制
+Menu.Paths.minimal_iff|所有不可再删的方案都列在这 84 份中，忽略顺序
+Menu.Paths.no_shortcut|总数至少 29，若禁直收 17 与 18 则至少 35
+Menu.Paths.nodup|每份完整方案内部无重复
+Menu.Paths.product|合并两类方案的选择条件等价于分别选到一份
+Menu.Paths.row|指定编号确实在表内
+Menu.Paths.small|各替代清单内部不重复，并与固定 24 项分开
+Menu.Paths.spirit|赐生命的若干选法恰好覆盖应许判据
+Menu.Paths.upper|为各档上限给出达到下界的具体方案
+Menu.alive_of|足够的清单必须满足持续生命方面的替代要求
+Menu.all_ok|构造同时接受 53 条的自由模型
+Menu.at_work|利用已有旧题和候选替换规则完成创造四题
+Menu.common|所有足够方案的共同部分恰为固定 24 题
+Menu.criterion|验证 53 个候选的精确判据，正反两个方向都成立
+Menu.dated|用允许的时间条件给出第 17 项
+Menu.day_of|足够的清单必须满足日期方面的替代要求
+Menu.hit|足够的清单须从每组反例缺口中至少选一项
+Menu.inventory|53 个候选各出现一次
+Menu.isolate|外围 24 项各有只使自己失败的例子
+Menu.life|在其他结论已备时，补足第 18 项的生命要求
+Menu.main|所有足够清单都必须直接接受这 24 道原题
+Menu.other_spec|外部 24 题即那七道目标以外的分题
+Menu.promise_of|足够的清单必须满足内住与应许的替代要求
+Menu.spirit|按直接选择或内住路线补足第 23 项
+Menu.sufficient|满足列出的选择办法一定能完成 31 题
+Menu.works_of|足够的清单必须满足创造方面的替代要求
+OneStory.all|再有主的称号，可把整批称号条件放回同一人物域
+OneStory.anyArchive|即使可用经文库，十五候选中的两条身份路径仍不能全省
+OneStory.cheapest|这一阶段不再限整题时，最低为 35 配 525
+OneStory.copy|满足相应映射条件时，原见证能转到共同人物域
+OneStory.exactBudget|给出十五候选阶段的完整两栏预算判据
+OneStory.lowestAdmission|这一阶段直收限 24 时有三种最低折衷
+OneStory.newPrice|这一阶段若不采用安得烈的可靠性担保，左栏恰多一项
+OneStory.noDirectEaster|这一阶段禁止直收 17 和 18 时有两种最低折衷
+OneStory.noHelp|单补 05 不会降低完成原联合任务的要求
+OneStory.precise|十五个称号候选与经文题合并时，正好是原联合要求再加两条路线之一
+OneStory.pull|从扩大后的联合目标取回带第 05 项的原目标
+OneStory.realizes|每张允许的经文答卷都能与称号、原题及一条完整日历同在
+OneStory.report|有了身份同一就能为见证叙事构造一个可行记录
+OneStory.routes|共用原来的耶稣和道，不改变六项与七项的路线条件
+OneStory.safe|调整称呼的办法不改变灵与主这一题的真假
+OneStory.same|所有 53 个旧候选在这次调整前后保持原值
+OneStory.titleMinimum|禁用安得烈的可靠性时，最短长度从六变七
+OneStory.titles|即使旧题已经全满足，大卫称呼的两步仍须补齐
+Panel.bounded|每条最多排除指定数目反例时，总容量不可小于十
+Panel.disguise|把够用的一切塞入一条规则，它依然承担十个反例
+Panel.expense|按排除的反例计，至少涉及十个位置
+Panel.fails|反例表里的每一处确实破坏全体结论
+Panel.lower|任意足够的规则组合都得排除全部十个反例
+Paul.address|一位已称义者加听众范围的传递可给出交集
+Paul.contradiction|若未复活，同一听众的处境互相矛盾，得到双重否定
+Paul.exact_overlap|在所有处境和事件上都能回推，恰好要求有这样一位共同听众
+Paul.exists_of_overlap|有一位共同听众就有人存在
+Paul.inhabited|有读者存在且三条可以同时成立
+Paul.least|在这三条中，保证事件只有全部选上
+Paul.missing|三条各有一例，少掉它就可让事件落空
+Paul.referent|推理只给出所说的事件，不能随意挪给另一个事件
+Paul.risen|用经典反证法从三项条件得到复活事件
+Paul.strength|在前两项下，“若未复活就仍在罪里”和复活等强
+Paul.weak_contact|有共同听众又有人称义仍不够，可能是两个人
+Profiles.all_sheets|只要保留逐题判定，所有可能答卷恰好不变
+Profiles.any|32 道未决题可按任意组合同时指定答案
+Profiles.cheapest|验证 529 项方案能保留全表判定
+Profiles.checkAll|从原输入逐题检查预期的联合结果
+Profiles.concrete|核对两份方案的长度及筛选状态
+Profiles.constraints|旧的答卷限制可改写成固定部分加自由部分
+Profiles.exactSpace|对这份题单，保留判定与保留全部可行答卷等价
+Profiles.forced|核对指定答案与未决题不重合
+Profiles.loss|一个例子只违背 K08.1，仍保留全部答卷所需条件
+Profiles.named|对任意基础判断，都能给 265 题写出相应答卷
+Profiles.namedList|题号没有重复时，可为列表里的每道题记录其语义读数
+Profiles.noExtraLabels|529 处全都是第一册确有的位置
+Profiles.open_cases|原来有正反例的题，在只删条件时不会突然变为必然
+Profiles.raw|每个原题的肯否后果都与预期相同
+Profiles.results|联合题肯定 232、否定 1、开放 32，门徒生活组开放 K08
+Profiles.sharpSpace|在筛选后，保留答卷恰好要求包含 529 或 530 的指定方案
+ReadTogether.equalAt|若整个记录相等，所有未决处的读数也相同
+ReadTogether.minKeys|想分清这八种答卷，恰须知道 W04、G12、D13
+ReadTogether.normal|三道题的答案足以复原原未决部分的整个编码
+ReadTogether.sample|三题的任意选择都有相应精读模型
+ReadTogether.stillEight|精读的八种答法都能保留下来，没有第九种
+ReadTogether.unchanged|再加第一册强解释后，可行答卷与第一册精读答卷相同
+ReadTogether.values|从精读布局读回几个关键题的实际设置
+Reference.announced|三项足以保证安得烈说出有关耶稣的称号
+Reference.calls|按遇见、带去见、所见为耶稣三步确定安得烈称呼的是谁
+Reference.confess|再信任该次识别，便能把真称号落实到两个名字
+Reference.different|漏掉三项认人线索中的任一个，被称呼的可不是耶稣
+Reference.except|每个回指或称号条件都可以单独撤去
+Reference.firstPrice|在这组候选内，明列 A0 加四条才足以从两次回指认人
+Reference.identified|四项足以保证名字同指
+Reference.identify|两处回指同一次发言且对象唯一，便可确认道与耶稣同指
+Reference.indistinguishable|说法相同仍容许这次判断可靠或不可靠
+Reference.least|逐项目标核清四、三、七、八项的必要与充分性
+Reference.mistaken|漏掉四项同指条件中的任一个，道与耶稣可不同
+Reference.recognize|七项合起来保证名字同指且安得烈这样称呼耶稣
+Reference.wording|两次话措辞相同仍不能保证同一次发言或同一人
+Rephrase.complete|改写为原则之后仍能准确判断哪组够用
+Rephrase.derive|由足够的间接规则清单恢复所对应的原路线
+Rephrase.duration|在旧解释中由持续执掌得到国度没有穷尽
+Rephrase.exact_cost|这组间接规则恰好要求原题全真、吻合且保真
+Rephrase.indirect_least|不准直接接受复活事件时，间接路线最低仍要九项
+Rephrase.lower|原则写法同样受原最低长度限制
+Rephrase.recovers|在其他要求配齐后能从替代规则恢复对应的原条件
+Rephrase.simultaneous|为所有改写规则同时给出一个实例
+Rephrase.still_open|全选规则后仍可改动另一发出关系、是否全体蒙接纳及来日
+Rephrase.subsumes|原题可以推出相应的替代规则
+Return.compatibility|原解释放回新系统时，要额外满足哪些条件才能兼容
+Return.creation|在原题全真并补足其他皆受造时恢复九条创造条件
+Return.held|给出同时满足 53 条的带日历例子
+Return.life|加入相应的人性承担条件后恢复生命各项
+Return.timeline|在同一日历中能同时有生前生命、死亡、第三日起持续活着，并可调整来日和接纳范围
+Routes.Gap.allowed|逐种失败方案符合允许的生命和证词关系
+Routes.Gap.counter|每组缺口都有一个真实的形式模型作为反例
+Routes.Gap.script|反例的预期读数恰好漏掉指定条件
+Routes.Policy.four_minima|复活问题的四个禁选层次各有一个确切最小值
+Routes.Policy.lower|证明每种限制下的最短长度及等长时的唯一性
+Routes.Policy.usable|四种禁选办法各有足够且长度符合报价的路线
+Routes.compatible|各条路线的条件甚至可以同时成立
+Routes.criterion|给出带观测与时间条目的完整判据
+Routes.finish|共同条件加上第三日目标足以补足原题
+Routes.hit|任何足够方案都必须阻止每一种缺口
+Routes.necessary|由缺口倒推出四类候选路径必居其一
+Routes.report_exact|九项证据法恰等于旧目标全满足再加观测吻合及保真
+Routes.sufficient|四种路线只需走通其中一种
+Routes.timing|事件和两个日期界限给出第三日目标
+Scripture.allClean|每个合规且保留原判定的列表都包含两者之一
+Scripture.all_together|全题判定等价于满足 518 个固定位置再完成相应选择
+Scripture.available_base|两种题目范围的固定位置都符合筛选要求
+Scripture.cleanOptions|全表筛选后只剩两条补选路线
+Scripture.criterion|保留每题正反判定，等价于逐一满足其支持要求
+Scripture.diary|对门徒生活题目单独核对替换方案
+Scripture.expand|由紧凑列出的方案恢复所有需多选一的要求
+Scripture.infer|从原来的多选要求也一定能找到相应的紧凑方案
+Scripture.narrow|若一种列法比另一种要求更强，满足前者即可满足后者
+Scripture.narrowest|若已达长度下限，所选必须就是固定部分与一份有效补选
+Scripture.no_forbidden|筛选通过等价于所选位置没有一个落入禁用表
+Scripture.noneExcluded|空禁用表允许全部选择
+Scripture.pair|两组支持方案做组合，等价于两边都得到支持
+Scripture.practical|门徒生活题的判定同样能分解为固定位置和补选
+Scripture.prices|全表在筛选前后最低 526 与 529，门徒生活组最低 49 与 50
+Scripture.read|满足整套支持要求，当且仅当包含固定部分及一份备选
+Scripture.repaired|剔除禁用项以后，再从剩余替代清单里找
+Scripture.scope|导读末五组所引的题目全部纳入指定子集
+Scripture.separate|把唯一所需的条件和有替代选法的要求分开
+Scripture.sharpPrice|把能达到的长度下界提升为任意清单都适用的最小值
+Scripture.sizes|计算全题和子集在筛选前后的备选长度
+Scripture.source_lengths|核对整套与门徒生活子集的题数、必需位置及可替换组
+Scripture.stock|固定位置与备选位置组成的清单无重复
+Scripture.tested|核实两种范围中各备选方案内的位置不重复
+Scripture.tests|检查全部题目各类替换组合与原支持要求相符
+Scripture.uniqueCheapest|在筛选下选 529 个位置，最短方案只有一份，忽略顺序
+Scripture.unique_sound|逐位检查没有重复位置，也不与事先标记的位置冲突
+Scripture.whole|固定部分拼上相应补选，完整清单仍不重复
+SelfReport.addText|加入大卫的两条称呼规则不改变原来的见证选项
+SelfReport.applyAim|两种称号各有依据时即可在同一个人身上同时推出
+SelfReport.attained|五项自述路线确能取得双称号
+SelfReport.best|至少要选五项，选五项只能用两处自述和共用的三步
+SelfReport.choose|满足指定的称号条件，当且仅当含有六组之一
+SelfReport.complete|原二十个候选的所有足够组合都由两部分判据囊括
+SelfReport.compressed|只要求存在中间记录时，三步担保可合为一条总担保
+SelfReport.exactWhole|二十候选与原题合并，充足条件仍分为原题判据和称号判据
+SelfReport.fewest|整题限 24 时，这一阶段的三个最低配对
+SelfReport.frontier|二十候选阶段，覆盖双称号须在原联合判据上加五项
+SelfReport.fullChoice|无整题限制时，这一阶段最低为 34 配 525
+SelfReport.honest|不接受自知无误时，必须走通原来的六项或七项路线
+SelfReport.independent|五项任一拿掉都能造出双称号不成立的例子
+SelfReport.listed|六组清单无重复且互不包含，长度为五、六、六、七、八、九
+SelfReport.lowest|只走自述路径且明列 A0，最短共六项
+SelfReport.namedPrice|显式承认 A0 后，自述五项足够
+SelfReport.noDiscount|当记载已包含两种称号，总担保和两者都真完全等强
+SelfReport.nonempty|完整旧题、称号与允许的经文答卷可以同时成立
+SelfReport.precise|给出可构造传述和信念记录的精确条件
+SelfReport.refuseEaster|这一阶段禁直接选择两道复活题时可用 40 配 525 或 37 配 527
+SelfReport.routes|保证基督称号须有安得烈、施洗约翰或自述中的一路
+SelfReport.title|保证主的称号要靠大卫两步或自述中的主
+SelfReport.travel|把文本、自述、信念、事实的链条走通便有相应称号
+SelfReport.uniqueFive|在二十个候选里，五项的成功方案只有自述一路
+Sign.allNames|若问道的弥赛亚身份，还得补上四条同指条件
+Sign.almost|只改一处回指时，可以保留其余识别与记号条件
+Sign.baptizes|从记号的传述、准确性与含义得出耶稣担任施洗职分
+Sign.broken|两路各断一处的例子保留其余候选条件
+Sign.exactPrice|前四个记号条件成立时，补入有弥赛亚担此职就等同于承认耶稣是基督
+Sign.fromAndrew|接受安得烈认人的四项条件，得到耶稣是基督
+Sign.fromJohn|施洗约翰的五项条件足以确认身份
+Sign.inventory|十三个叙事及记号条件不重不漏
+Sign.neither|两路均断时道和耶稣都可以没有弥赛亚身份
+Sign.routes|在十三条中，须走通安得烈或施洗约翰至少一路
+Source.at_most|原条件逐项蕴含放宽后的条件
+Source.back|若已有唯一源头结论，非空、两两共有和排他性都随之成立
+Source.empty_case|撤去非空，空域反驳唯一源头
+Source.enough|四个来源条件可以共同保证结论
+Source.first_work|若有作品，良基追溯保证至少一件没有受造的直接来源
+Source.from_pairs|借一件起首作品，把两两共享的来源合到同一个
+Source.genuinely_weaker|一件起首作品可与别处无穷追溯并存
+Source.identify|有共同来源、不能自造且非受造者至多一个，可认定唯一源头
+Source.infinite_case|撤去良基，无穷序列中可以没有非受造者
+Source.least|凡足够的原来源清单都必须含四项
+Source.least_weak|放宽后四项仍然都不能删
+Source.many_case|撤去排他性，能有两个非受造者
+Source.minimum|最短原来源清单长四且只差排列
+Source.no_self|良基追溯排除受造者作为自己的来源
+Source.no_work_possible|即便各项条件全有，仍可能一件作品都没有
+Source.price|在良基条件下，后三项与唯一源头结论等强
+Source.separate_case|撤去两两共有，作品可没有来源
+Source.separately|逐件存在直接来源不能保证全部共用一个直接来源
+Source.stripped|只要求一起首作品，另有非空、共享和排他性就够，无须再禁所有自造
+Source.unique|A0 加良基、两两共有与排他性，给出唯一非受造的共同来源
+Source.unmade|在不能自造时，一切作品的共同来源不能受造
+Source.weakened|用起首作品与不能自造代替全局良基也能确认源头
+Starter.direct_price|给定 05 后，藉道而有与第 10 项等价
+Starter.exact_minimum|若在九项里挑出同时保证这三题的条件，必须包含这五项
+Starter.exactly|在原 31 题里，五项能保证的恰好只有三题
+Starter.exception|若允许把道排除在全称范围外，道受造就不再矛盾
+Starter.existence_first|A0 加五项足以完成这三题，按所列候选不能更短
+Starter.identity_price|三项身份条件合在一起与 05 等价
+Starter.range|恰好可以任意改动其余 28 题
+Starter.result|从五项创造及身份条件得到 05、09、10
+Starter.specific_price|给定全称范围后，仅针对道的自造禁令与其非受造等强
+Starter.sufficient_for|三题已真的相容答卷都能配上五项条件
+Table.decode|把关键位读回，复原整个旧题答卷
+Table.exhaustive|对所有旧答卷检验任意性质，只需检验那张有限表
+Table.first|旧题编码进入候选表等价于相应次序约束
+Table.first_spec|旧题最后五个关键位恰受三条蕴含限制
+Table.lengths|补入若干位后的编码长度等于原长加补入数
+Table.ordered|每个旧模型的九个关键答案满足次序约束
+Table.prescribe_all|对不重复的位置列表可逐位指定真假
+Table.range12|十二项细表的编码恰好穷尽另一张表
+Table.range31|旧题答卷的编码恰好穷尽给定表
+Table.same_answers|两个旧模型关键位相同，恰好表示 31 题全同
+Table.second|细项编码进入候选表等价于相容
+Table.second_spec|细项最后五个关键位恰受三条相容条件限制
+Table.totals|两表无重复，长度分别是 192 和 1,536
+Table.unchanged|对满足次序约束的记录，补齐后果不改关键位
+Width.behaves|每个核心位置都能只在该处出错
+Width.capacity|规则数乘每条宽度给出能排除的数量上限
+Width.compelled|一条规则只能拒绝它确实读取的位置造成的单错例
+Width.covers|所有能保证全题的规则必须排除每个单错例
+Width.lower|只读原题的规则总容量至少要有 29
+Width.one_sentence|只写一句时，必须准许它查看至少 29 题
+Width.sharp|只读原题时，规则数乘每条可读题数至少 29 是充要条件
+Width.split|把目标分组即可实现容量允许的拆法
+Width.three_sentences|只写三句时，每条上限十题可行，九题不够
+Width.total|按排除的单错例计，至少要覆盖 29 个位置
+Width.uses_block|把若干答案打包的规则只需读相应位置
+Word.Loss.laws|构造一个只缺指定创造条件的例子
+Word.Loss.prevents|缺掉所需的那一条，相应创造目标可以不成立
+Word.all|九个创造条件足以保证这一组全部目标
+Word.all_made|已知身份时，把一切藉道而有落实为藉耶稣而有
+Word.bearer|道与耶稣各受生且至多一位受生，给出第 05 项
+Word.cost_of_other|其他本体皆受造，等价于非受造者只能是父本体
+Word.criterion|在九条中选择，列出的每组刚好刻画充足条件
+Word.minimum|逐个创造目标求出最短长度且等长只差顺序
+Word.not_made|把不能自造与身份、产生范围相合，得到第 09 项
+Word.one_source|引入其他本体皆受造，便得到道与父同体且非受造本体唯一
+Word.sufficient|逐项确认列出的创造条件足够
+Word.uncreated|凡受造者藉道而有且不能自造，故道的本体不受造
+Word.worlds|加入存在见证和次序条件，得到可见及不可见范围
+admissible|每份旧题选择都能生成合法的基础细项表
+body_exact|原背景中第 18 项只剩第三日生命状态待定
+built|列明无需额外旧题就已经成立的 22 项
+compare|一份清单若包含全部不重复的必需项，就不能更短。等长时只差排列
+complete|把旧题目的任何子集当作前提时，算法给出全部可推的题
+computes|细项表读出的各题恰是计算所得的后果
+court_of_reign|原背景下不间断作王保证第 20 项审判
+event_exact|在原背景中，第 17 项等价于次日安息和第三日活着
+exists_in|第一册解释已经有一个本体
+fixed_point|一份旧答卷能实现，恰好当补齐推论后不再变化
+forced_list|若清单足够且每次漏一项都有反例，就能识别全部足够的清单
+include_goals|给定的题目都保留在推论中
+isolate|每一项都有其他细项全真的反例，观测与保真可另选
+jointly_realizable|同一份旧解释可以实现全部最小后果
+least_split|十项是唯一的最短细项组合，忽略顺序
+not_identified|即使接受给定的旧题和观测，报告也可能无法辨认事件
+onTime|把日期的组合要求化成第 17 项的选择
+panel_for|可使全部删减反例具有指定的观测与保真
+possible|完整的旧 31 题可以同时成立
+promise_of_life|原背景一旦第三日活着就能保证第 23 项
+readout|从十二个细项读回每一道旧题
+realize_min|给后果最少的那张答卷配上任选的观测和保真状态
+rule17|原背景中第 17 项蕴含第 18 项
+rule18|原背景中第 18 项蕴含第 23 项
+six|按整道旧题直接接受时，六个指定问题必须全部入选
+skip_legal|十个必需细项中只改一个仍能得到合法答卷
+sound|计算出来的旧题后果都能在满足条件的解释里成立
+stable|再作一次闭合，不会增加后果
+ten|改按细项计数，须包含所列十项
+ten_iff|旧题全成立等价于通过指定十个细项
+unique_minimum|原背景下最省六题且只差排列
+valid|从旧解释读取的细项都满足相容条件
+worship_exact|旧解释中第 25 项只须再检验子和灵的敬拜标记
+
+Sovereignty.strength|先接受第 08 题时，固有主权恰好相当于共享规则加上耶稣对每位活人和死者的主权
+Sovereignty.together|已得到耶稣的普遍主权时，两种规则中有一种就能把权柄推到同一本体的各位格
+Sovereignty.titleForEach|有实际适用对象、有固有主权且权柄足以称主，则所论每一位格都可以称主
+Sovereignty.spirit|由第 08 题和各位皆可称主，得到第 22 题的全部条件
+Sovereignty.move|五个通用的职分候选不依赖选哪一个人作为例子
+Sovereignty.unchanged|补进使命两项不会删除任何原候选，也不改变见证与自述
+Sovereignty.aimRealized|满足认人和称主条件后，可以逐人推出主权关系
+Sovereignty.other|调整生者范围、审判者与称号，只有第 20、22 题可能受影响
+Sovereignty.namedReport|在所列场景中，按实际选项为使命和称号提供证明，可以使报告与职分同时成立
+Sovereignty.broad|把实际权柄与使命都取为普遍关系，可使全部新增条件同时成立
+Sovereignty.keep20|保留生者范围并让耶稣担当审判后仍满足第 20 题
+Sovereignty.keep22|把所论位格都称主，保留第 08 题即保证第 22 题
+Sovereignty.keep|在完整的旧场景上改写三个字段，保留全部旧候选
+Sovereignty.compatible|给定允许的答卷，可同时满足全部候选、新目标，并任选一致信从或不信从
+Sovereignty.sameText|事件和非受造两项相合时，旧解释与经文题解释在规定的两处一致
+Sovereignty.prior|若新目标都得到保证，替旧题补上第 22 题后也一定能保证原目标
+Sovereignty.needOld|除第 22 题外，原来无法间接取得的各题在补题后仍需直接接受
+Sovereignty.direct22|没有新增主权规则可借用时，原方案必须直接接受第 22 题
+Sovereignty.changeTitle|把主的称号只给耶稣，仍可保住除第 22 题外的原条件
+Sovereignty.needGate|第 22 题若未直接给出，就必须采用一种主权规则及从权柄到称号的判断
+Sovereignty.needEffect|没有固有主权可用时，使命目的与目的实现两项都必须选
+Sovereignty.onAll|固定其余答案，符合全部选项的身份记录必定能给出两个称号
+Sovereignty.wideRules|人人对适用对象都有主权的情形同时满足两种规则
+Sovereignty.keepName|即使把主权给足，方案仍然需要能判明耶稣是基督
+Sovereignty.supplemented|计入固有主权能够代替的两项后，使命要求一定齐备
+Sovereignty.needAim|若全题可得，补记抵用项后必须满足称号与主权的判据
+Sovereignty.jointRule|把旧题、经文答卷、称号与普遍主权一起求解的充要条件
+Sovereignty.compute|把联合要求改写为可查表的旧题、经文、第 22 题与称号四项检查
+Sovereignty.allAnswers|对足够的方案，答卷恰好保留原来允许的范围，并且信从与否仍可两选
+Sovereignty.toEarlier|原方案已有第 22 题时再写一次不会影响条件
+Sovereignty.baseline|两种新增规则都不用时，同时求解与早先的分步判据一致
+Sovereignty.noExtraSaving|采用固有主权后再买共享规则不会提高覆盖能力
+Sovereignty.bound|普遍主权和两种称号在各规则下需要的额外候选数有下限
+Sovereignty.make|通过终审职分与称号找到达到该下限的选法
+Sovereignty.savedOne|有一种额外主权规则时，可以让旧题少直收一道
+Sovereignty.savedZero|两种规则都不用时，无法省下第 22 题
+Sovereignty.transfer|把新的两类预算精确换算为旧题与经文位置的预算
+Sovereignty.frontier|给定直收上限、保护条件与两栏预算，判定是否有联合方案
+Sovereignty.oldRate|无新规则时，联合预算等于原来的个人主权预算
+Sovereignty.sharedRate|增加共享规则，代价由省去第 22 题抵消
+Sovereignty.essentialRate|在同样的直收限制下，固有主权比共享规则可少选两项
+Sovereignty.bothRate|两条规则都要写下，比只用固有主权多计一项
+Sovereignty.at23|直收至多 23 道时，分别给出两种规则下的三对最优预算
+Sovereignty.unrestricted|放宽直收上限后，共享和固有规则的最低额外条件各为 34 和 32 项
+Sovereignty.absoluteFloor|在所有联合方案里，直收、非经文条件与经文位置分别至少要 23、32 和 525
+Sovereignty.neutral|构造一份经文解释，可配合旧题对事件和非受造的任意选择
+Sovereignty.noText|为辅助证明临时接入中性的经文条件，再移去它们，不改变教义目标
+Sovereignty.neutralBefore|中性的经文条件不会替旧题补出任何缺少的前提
+Sovereignty.criterion|不预设经文答卷时，旧题覆盖、第 22 题和称号判据三者合起来恰好足够
+Sovereignty.noTextCost|只求教义目标的预算与经文一边刚好取共同的 525 处时一致
+Sovereignty.formula|只求全题时，按直收上限和保护选择得出精确预算
+Sovereignty.options|分别求出普通、共享、固有三种取法的低直收预算，并排除只直收 22 道的可能
+Sovereignty.cheapest|不限直收时，四种规则选择依次至少另需 34、34、32、33 条
+Sovereignty.nonempty|任意合规选择都有满足所有目标的例子，个人回应仍能取相反值
+Sovereignty.breakdown|称号、主权和第 22 题共有 12 加 4 加 12 种互不重复的基本搭配
+Sovereignty.checked|逐一核对 28 种搭配所用的候选和三项判据
+Sovereignty.incomparable|在 28 种中，没有两份不同的搭配能把一份包含在另一份中
+Sovereignty.transitive|若第一份所用条目都在第二份里，第二份又都在第三份里，则第一份也在第三份里
+Sovereignty.monotone|允许更多主权规则或再加条件，不会失去原来已经能用的条目
+Sovereignty.takeEffect|若借固有主权补过使命要求，删去抵用的两项后其余必在原清单里
+Sovereignty.hasTitle|有权柄称主的条目时，可以选出一组也含它的最小称号方案
+Sovereignty.cellRule|第 22 题及新增各项均可得，恰好等于包含 28 种搭配中的一种
+Sovereignty.product|组合表中出现一对条目，当且仅当两侧清单都含有相应的那一项
+Sovereignty.lengthProduct|每个基础方案都配每个称号方案，所以组合数相乘
+Sovereignty.once|两侧清单没有重复时，组成的配对也没有重复
+Sovereignty.sizeTable|核准配对表无重复且有 2,352 项
+Sovereignty.kept|暂时移走第 22 题，只留下原有的其他条目
+Sovereignty.restored|检验余项是否都在选单里，等价于补回第 22 题后检验原单
+Sovereignty.asPair|总清单包含一组配对，当且仅当它分别具备旧题部分与称号部分
+Sovereignty.complete|一份合规选择能推出全题，恰好因为其中包含完整配对表的一行
+Sovereignty.old22|每份原来的 84 组方案都含第 22 题
+Sovereignty.oldPart|依配对还原的旧题部分没有引入该原方案以外的旧条目
+Sovereignty.taken|在配对结果中是否直收第 22 题完全由搭配栏指明
+Sovereignty.unique|表中一行包含另一行所需的一切，只有二者是同一行才可能
+Sovereignty.itself|一份选择包含它自己所用的一切
+Sovereignty.chain|一份方案逐层包含另一份时，可以直接比较首尾两份
+Sovereignty.irreducible|配对表每一行都够用，且不能再删任何一个条目
+Sovereignty.enumeration|所有逐项不可删且无重复的方案都与表中某行含有相同条目，反向也成立
+Sovereignty.witnesses|在固定场景里改动基督的身份，只可能影响见证栏的两处认人担保
+Sovereignty.speech|在固定场景里，关于真实身份的自述要求只在选择自知无误时起作用
+Sovereignty.commission|固定职分关系后，审判条件中只有受膏者承担职分一项会限制真实身份
+Sovereignty.toggle|把所称、所信和其他职分固定后，四处担保是否选中决定该例子中耶稣是否必须是基督
+Sovereignty.fixedCase|在完整旧题记录上，构造允许改变认人结果的固定场景
+Sovereignty.freeIdentity|允许的经文答卷、七项细节和全部旧条件可同时保留，拿掉四项担保后基督的身份可任填
+Sovereignty.unavoidable|任何能推出全部目标的合规方案，都含至少一种真实身份担保
+Sovereignty.sharedOnly|共享规则能与耶稣没有普遍主权同时成立
+Sovereignty.noReverse|耶稣对所有适用者有权柄，也未必能把这权柄传给同一本体的其他位格
+Sovereignty.available|指定唯一允许的认人担保后，构造达到相应费用且能称主的路线
+Sovereignty.inspection|逐一查十二个称号方案，核对只留一种认人担保的下限
+Sovereignty.less|把单一路径的费用下界推广到任意合规条目组合
+Sovereignty.switch|在旧题不动时，可换入另一组够用且有权柄称号规则的条件
+Sovereignty.onePrice|每次只准使用一种认人担保时，给出四种选择各自的最低要求
+Sovereignty.oneWeak|用共享规则且直收上限为 23 时，单一路线的额外费用从 43 项起
+Sovereignty.oneStrong|用固有主权且直收上限为 23 时，单一路线的额外费用从 41 项起
+Sovereignty.priceOfRefusal|拒绝固有主权且直收上限为 23 时，四种单一路线分别最少需 43、45、45、46 项
+Sovereignty.finer|改写时间、孩子或接纳字段，可以同时满足额外的各项细节
+Sovereignty.invariant|把细节补齐的改写不改变任何一道旧题的真假
+Sovereignty.sameOld|补齐时序等字段时，全部旧候选的意义保持不变
+Sovereignty.unchangedNew|补齐这些细节也保留既有的称号、主权和职分判断
+Sovereignty.noAssist|全题与细节同时得到时，拿掉细节前提仍能得到全题
+Sovereignty.noShortcut|即使其他读法都允许使用，仍须逐一保留六项明说的补充细节
+Sovereignty.jointDetails|一次性求全题和补充细节，恰好要求全题成立并备齐六项
+Sovereignty.realizeDetails|每份允许的答卷都能与补强目标同时实现，且人是否回应仍可以选择
+Sovereignty.priceDetails|求补强后的全题时，精确代价比原先再多六项
+Sovereignty.finalPairs|同时直收至多 23 道且须补全六项时，两种规则各有三对最低预算
+Sovereignty.eighty|逐项核对统一的候选表无重复，八十个另加存在一项
+Sovereignty.terms|把组合方案写成一张清单后，长度等于旧题、称号和主权规则三栏之和
+Sovereignty.inMenu|一份方案所列条目都在统一候选表中，恰好要求职分栏只采用五项通用条件
+Sovereignty.clauseByClause|逐条接受清单的意思，恰好等于接受旧题条件以及记录、职分和主权条件
+Sovereignty.flat|直接按统一清单判断逻辑后果，与分栏定义一致
+Sovereignty.existence|按非空时才索取描述的约定，把 A0 加回清单就能要求实际目标
+Sovereignty.emptyStill|含有所有其他条目也不能排除空论域，仍须单列 A0
+Sovereignty.includeOne|精确给出把 A0 算在内的预算条件
+Sovereignty.examplesA0|不限制直收的 33 项、限制直收的 42 项与 44 项分别可达且不能更低
+Sovereignty.picked|按条目查找该方案所选的条件，和查统一清单一致
+Sovereignty.reflects|统一清单的包含关系恰好反映各部分选择的包含关系
+Sovereignty.parseAll|从一张任意次序的清单分栏再汇总，保留所有入选条目
+Sovereignty.chargeOnce|同一条主权规则重复写多次，只保留一次即可，重排不会增加总长度
+Sovereignty.arbitrary|任意取舍八十个候选，充足性恰好由包含哪一份基本清单决定
+Sovereignty.different|两份基本清单所用条件有包含关系时，二者必是同一份
+Sovereignty.cannotDrop|任何一份基本清单的子清单只要还够用，就没有少掉原有成分
+Sovereignty.allWithA0|允许存在项的清单能推出实际全题，恰好要求存在项与某一份基本清单全部入选
+Sovereignty.lowerA0|在八十个候选和 A0 中任意取舍、重复或重排，足够的清单至少要三十三项
+Sovereignty.exactMinimum|有一份包含 A0 的三十三项清单足以推出本次全部指定目标
+Sovereignty.interpretation|允许不同情形暂不采用不同的认人担保，与逐组检验每种撤回相同
+Sovereignty.sameWhenNone|不撤回任何担保就保留原清单
+Sovereignty.legalAgain|撤回指定的担保后所余选择仍在合规范围
+Sovereignty.readyList|一条认人路径备齐的意思就是它的支持条件都已选中
+Sovereignty.oneRemains|撤去一组身份担保后仍可识别基督，恰当条件是还有一条完整认人路径未受影响
+Sovereignty.canLose|允许任意撤下若干担保，所需完整路径数必须严格大于可撤项数，这也足够识别基督
+Sovereignty.stillPresent|撤回认人担保不会删掉大卫称主或使命掌权的条件
+Sovereignty.robustCriterion|撤回后全题仍可保留，恰好要求原来足够、有足够多的认人路径，且必要时另有一条称主理由
+Sovereignty.impossible|若四项认人担保都允许同时撤下，现有候选中不存在足够的方案
+Sovereignty.filterVariant|依任意条件筛选认人途径，其结果必定在子清单表中
+Sovereignty.collect|每条入选路线所需前提都已具备时，它们合在一起也都具备
+Sovereignty.atLeastOne|要既能称主又有主权，除使命两项或抵用外，还须有一个和认人不同的称号条件
+Sovereignty.inspection16|核对十六种路径选择与三个称号条件，找出各自的费用下界
+Sovereignty.lossLimit|要求每次至少剩一条认人途径，最多只允许失去三条
+Sovereignty.lossBound|给出允许撤回若干认人担保时任意方案都必须达到的额外费用
+Sovereignty.usable|依次备齐终审、安得烈、自述和施洗四条途径，逐档达到相应下限
+Sovereignty.resilientPrice|允许任意撤回若干认人担保后的最低总数，随直收上限、保护要求及主权规则而定
+Sovereignty.holdWeak|共享规则下，直收上限 23 且禁直收 17、18，最低额外条件为 43 项加撤回代价
+Sovereignty.holdStrong|固有主权下，直收上限 23 且禁直收 17、18，最低额外条件为 41 项加撤回代价
+Persons.inventory|新增五个判断各出现一次，所有可选标记均已列入
+Persons.oneEssence|直接取第 01 题，就已保证所论位格共用一个必要且符合指定正性质的本体
+Persons.separate|耶稣受生且有第 24 题所说的关系时，父不受生、父不从自身发出、耶稣不自遣足以区分三者
+Persons.atLeast|第 01、13、24 题加三处区别，得到三者同体且彼此不同，没有限定最多几位
+Persons.exhaust|第 05、24 题成立时，两条分类限制合起来恰好等于所论位格不超出这三位
+Persons.eight|从四道旧题及四条关系条件，再用不自遣或第 22 题之一，推出第 08 题
+Persons.titleWithoutUpper|复用同体、差遣、对一人的权柄、共享和称号规则，不限制位格数量也能推出第 22 题
+Persons.twentyFour|构造的场景里，只有所指定的灵同时具备规定的两种关系
+Persons.twentyTwo|在称主范围已给足的场景里，只需灵与耶稣有别即可检验第 22 题
+Persons.allBut|在同一族测试场景里，证明除两道待查题和指定缺项外的旧题全部成立
+Persons.rest|每个测试场景还满足创造、生命及两个衔接条件
+Persons.extra|所有认人、职分、自述与主权条件可以在这些场景里一起满足
+Persons.earlier|给出测试场景能满足哪几项旧候选的统一判据
+Persons.simple|在三位例子中核实第 24 题所说的共同职分唯一
+Persons.fundamental|一份三位解释可在其他指定旧题缺失时继续满足第 08 题
+Persons.marks|所构造的三位解释同时满足新增五项
+Persons.accepted|在三位解释上只令指定旧题失效，其余候选不受影响
+Persons.possible|同一份记录可同时满足新旧候选和全部目标，排除靠矛盾推出结论
+Persons.missing|让第 06、13、24 题各自单独失败，明确找出失效的那句话
+Persons.fullOffice|在三位之外增加其他人选，仍可以保持来源与差遣合起来只指灵
+Persons.noLoss|增加其他位格时，除第 08 题外的原候选都可同时保留
+Persons.allExcept|有额外位格时，五项中可以只让任一条分类限制失效
+Persons.anyExtra|真实身份、主权、其余旧题和三者有别都可成立，同时让额外位格与任意指定集合一一对应
+Persons.extraFails|多出一位即可反驳遗漏任一分类条件后仍必然恰有三位
+Persons.intactPair|让两个名字同指一位，仍可维持两种关系合起来的唯一性
+Persons.twoOnly|构造只用两位的反例，使第 08 题的区别要求失败
+Persons.still|两位反例还可满足除某一个区别条件外的所有新增要求
+Persons.absent|逐一找出缺失五项中一项时的反例，并明确第 22 题何时可以代替不自遣
+Persons.needAnchors|即使纳入五项关系条件，第 06、13、24 题仍须直接接受
+Persons.required|要保证原题全成立，若没有直收 08，就必须补齐指定关系并解决灵与耶稣的区别
+Persons.preserves|当第 24 题已给出时，限制来源和差遣关系的范围可以保留原候选逐条真假
+Persons.canTighten|在所列旧题成立时，限制两种关系就能让新增五项成立
+Persons.reduce|若八十五项的某种选择能覆盖全题，在旧表内把关系条件换成第 08 题也足够
+Persons.article|原八十项的合规选择若已足够，除第 22 题外的指定旧题必被直收
+Persons.criterion|八十五项能否覆盖全题，恰由补入第 08 题后的旧判据和第 08 题的获取条件决定
+Persons.coreMem|去掉 08 与 22 两个位置，保留原方案所有其他选择
+Persons.write|原方案可拆成旧题列表中除 22 外的部分，以及称号搭配本身所带的条件
+Persons.never8|任何称号搭配本身都不包含整题 08
+Persons.splitPart|将第 08 题暂作已有，检查原清单等同于检查剩余基础和原称号搭配
+Persons.sixty|新旧搭配一共六十组无重复，其中额外四组利用了第 22 题
+Persons.notNested|不同的六十组搭配彼此不互相包含
+Persons.allHere|将原称号搭配与三种补足 08 的方法任意组合，至少包含六十组中的一组
+Persons.enough|六十组的每一组都含有一种原称号搭配和一种补足 08 的方法
+Persons.small|把第 08 题的取得条件写成三种可逐项查验的方式
+Persons.join|包含两份的合并清单，等价于分别包含两份清单
+Persons.follow|两栏条件的包含关系可以逐层传递
+Persons.matchVariants|原称号搭配与 08 的要求都满足，恰好等于已备有六十组中的一组
+Persons.count|核实完整表格有五千零四十项配对，配对没有重复
+Persons.inside|每种搭配的候选均合规、无重复，与剩余旧基础分开
+Persons.uniqueCore|每份剩余旧基础的条目都在旧候选中且不重复
+Persons.legal|组合得到的每份全题清单都合规，两栏内部均没有重复项
+Persons.decode|八十五项的任意选择足够用，恰好因为它包含全部配对中某一份的实际内容
+Persons.sameRow|表中两份的实际内容有包含关系时，两份必是同一行
+Persons.sufficient|每一行都可保证本研究的全部指定目标
+Persons.indispensable|表中任一份清单删去实质条目后就不再足够
+Persons.coreSize|拿走 08 和 22 后，旧基础恰少两个直接接受的题位，17 和 18 的取舍不变
+Persons.bands|按是否还需直收 08 或 22 分两档，分别证明最少数及可达例子
+Persons.clear|称号与位格搭配不会把两道复活题偷偷加入前提
+Persons.smaller|合规子方案不会增加直接接受的旧题数，也不会增加合计长度
+Persons.pull|对直收题目、固有主权和复活题的限制能保持到子清单
+Persons.arithmetic|计算每组选择的总长度及直收数量
+Persons.protectCore|暂时移走 08、22 不会影响禁止直收复活两题的要求
+Persons.chooseCore|按给定上限，原基础中总有一份达到已证最低要求
+Persons.lower|八十五项的任何足够方案，都至少要达到两档费用中的一种
+Persons.upper|若两档中有一档负担得起，就能实际构造足够的全题方案
+Persons.frontier|精确计算不同直收上限、是否保留三一及复活题待推、能否用固有主权下的最低数
+Persons.lowDirect|直收 22 道时含存在至少 46 项，拒用固有主权为 48 项，直收 21 道不够
+Persons.numbers|允许八十五项任意选时，四种取舍的最短清单依次为 33、37、38、44 项
+Persons.inventory85|新表有八十五个不同的候选，另算 A0 共八十六个位置
+Persons.usable|合并清单是否超出范围，只需检查其中属于原八十项的部分
+Persons.priceOfSorting|不删重复项时，按新旧两栏分开不改变总长度
+Persons.undo|分栏清单合在一起后再分开，恢复原来的逐项选择
+Persons.picks|同一清单合并写或分成两栏写，语义上的逻辑后果一致
+Persons.everyList|在 A0 与八十五项中任意重排、重复、删选，充分的清单恰好含有 A0 和一份五千零四十行表内方案
+Persons.paid|实际清单计入 A0 与分栏后另计一项的预算一致
+Persons.allBudgets|对含存在项的任意实际清单，给出三种限制、直收上限和长度的精确可行条件
+Persons.keepOpen|不直接接受三一和两道复活题时，核对含存在的 44、46、48 项及直收 21 道不可能
+Persons.contains|旧题是否直接接受不受称号和主权选项影响
+Persons.transfer|将八十五项的判据转换为可反复使用的旧题、认人和位格条件
+Persons.together|允许撤回若干认人担保时，位格条件仍单独起作用
+Persons.move8|第 08 题由明确关系条件取得后，可以移除原来直接写下的整题
+Persons.needFive|若直收上限已经降到 22 道，五条关系条件都不可再删
+Persons.cut|去掉旧题 08 后，清单长度和直收数都至少减少一
+Persons.exchange|把直收上限从 23 降至 22 并保留撤回能力，原预算之外再计四个位置和 A0
+Persons.reserve|直收 22 道且保留两道复活题待推时，允许任意撤回认人担保的精确下限
+Cuts.single|只给一项可选时，这一项本身必须已经选中
+Cuts.every|把一张清单拆成各含一项的要求，恰好表示要选齐整张清单
+Cuts.both|把两组要求接在一起，意味着两组都要满足
+Cuts.split|两份名单合并后选中至少一项，等价于至少在一边选中了一项
+Cuts.disjoin|两条路线任选其一时，怎样逐项列出能同时堵住两条路线的选择
+Cuts.counts|原题与生命部分有 39 组，其他部分 177 组，共 216 组。其中认出基督占 160 组
+Cuts.clause|整理后的旧题和称号选择，逐项对应原来的选项
+Cuts.other|整理后五条位格条件的选择状态保持不变
+Cuts.first39|前 39 组检验与原题判据相符，暂时把第 08 和 22 题交给其余组检查
+Cuts.persons|第 08 题的五组选择恰好表达保证位格有别和没有额外位格的条件
+Cuts.shared|圣灵称主需要的两组选择，正好核对权柄和称号如何衔接
+Cuts.personal|只要不用固有主权，两项使命条件就都要给出
+Cuts.words|将自述的原话和三项可靠性判断作为一个完整的可选途径来检验
+Cuts.witnessRule|逐项核对见证记载中的选项在原表和新表里是否对应
+Cuts.christ|四条认人路线中至少给齐一条，与全部 160 个四项检验互相等价
+Cuts.lord|在主权已经有保证时，八组三项选择检验主的称号是否也能取得
+Cuts.workOfNames|认出基督、称主与主权三方面的逐组检查合起来与原判据一致
+Cuts.fromColumns|把已按栏目整理的选择从头带回语义，全部要求与通过 216 组检查等价
+Cuts.carried|只要所选条件相同，每个检查结果就相同，顺序和重复无关
+Cuts.selected|把混在一张清单里的条件重新分栏，既没有补选也没有漏选
+Cuts.table|任意选取 85 个候选，一张清单能推出全题恰好当每组都至少保留一项
+Cuts.allLists|对包括存在项的任意合规清单，检查 A0 和 216 组就能判定是否足够
+Cuts.canKeep|要知道某些弃选能否堵住一切方案，只需把未弃的候选全选一次
+Cuts.usesMenu|216 组检验只用得到允许的 85 个候选
+Cuts.stops|排除一些条件后再无方案，当且仅当其中包含一整组不能同时舍弃的项
+Cuts.sizes|22 个单项、15 对、19 组三项、160 组四项。组内没有重复
+Cuts.incomparable|没有两组互相包含，因此不能因为其他组的存在而省去其中一组
+Cuts.different|如果一组所列都落在另一组内，两组必为同一行
+Cuts.once|不能同弃的组没有重复列出
+Cuts.precisely|每一组都是最小的失败原因，反过来所有最小失败原因也都列在这里，忽略顺序和重复
+Cuts.restore|仅拒绝一整组会失败，允许恢复其中任意一项就有成功方案
+Cuts.eleven|85 项中有 11 项没有出现在任何一组必要选择里
+Cuts.discard|从任意清单同时去掉上述 11 项，不改变能否达成指定的联合目标
+Cuts.matters|其余每一项都能在某个例子里单独改变答案
+Cuts.room|每组至少选一项，若各组互不重叠，清单长度至少等于组数
+Cuts.thirtyTwo|从 216 组中明确挑出 32 组，它们用到的候选互不重合
+Cuts.byHand|由 32 组互不重合的选择加上存在项，直接得到总数至少 33
+Cuts.fortySeven|只保留 22 道必选原题且不用固有主权时，另有 47 组不重叠的要求可核对
+Cuts.restricted|排除指定整题和固有主权后，原来全部检查仍会保证这 47 组通过
+Cuts.forced|所有足够的清单里都必须直接接受指定的 22 道原题
+Cuts.remaining|若直收上限就是 22 又不用 B，余下九道原题和 B 都不能直接用
+Cuts.audit|直收至多 22 道且不用 B 时，44 项必须共同出现，含存在的总长度至少 48
+Cuts.oneRoute|160 个四项检验可还原为一个要求，四条认人路线中至少给齐一条
+Cuts.accounted|暂时拿开认出基督的 160 组，其余检查可单独处理
+Cuts.finishes|44 项共同条件与两种生命读法中的任一种能覆盖认人以外的全部检验
+Cuts.grid|在九道原题和 B 都不用时，全题恰好要求 44 项、两种读法之一、完整认人路线之一
+Cuts.eightCosts|两种读法与四条路线组成八份互不包含的清单，含存在的费用为 48、50、50、51，各两份
+Cuts.choice|不选九道原题和固有主权时，足够的选择恰好包含八份清单之一
+Cuts.narrow|直收上限取 22 且不用 B 时，八份清单能判定任意选择够不够

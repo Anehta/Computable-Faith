@@ -1,0 +1,606 @@
+<stdin>:5:30: error: tactic 'decide' proved that the proposition
+  0 ≠ 0
+is false
+<stdin>:6:32: error: tactic 'decide' proved that the proposition
+  old.length = 21
+is false
+<stdin>:7:33: error: tactic 'decide' proved that the proposition
+  rest.length = 10
+is false
+<stdin>:8:34: error: tactic 'decide' proved that the proposition
+  keys.length = 117
+is false
+<stdin>:9:45: error: tactic 'decide' proved that the proposition
+  Saving.selected.length = 115
+is false
+<stdin>:10:41: error: tactic 'decide' proved that the proposition
+  Weaker.plan.length = 107
+is false
+<stdin>:11:38: error: tactic 'decide' proved that the proposition
+  Key.son ∈ Weaker.plan
+is false
+<stdin>:12:44: error: tactic 'decide' proved that the proposition
+  Key.exclusive ∈ Weaker.plan
+is false
+<stdin>:13:45: error: tactic 'decide' proved that the proposition
+  SmallPrice.core.length = 112
+is false
+<stdin>:14:48: error: tactic 'decide' proved that the proposition
+  SmallPrice.offered.length = 125
+is false
+<stdin>:15:37: error: tactic 'decide' proved that the proposition
+  2 ^ 22 = 4194303
+is false
+<stdin>:16:52: error: tactic 'decide' proved that the proposition
+  Letters.has Letters.a7 "受膏者" = true
+is false
+<stdin>:17:40: error: tactic 'decide' proved that the proposition
+  Reading.left.length = 3
+is false
+<stdin>:18:42: error: tactic 'decide' proved that the proposition
+  Reading.shared.length = 3
+is false
+<stdin>:19:39: error: tactic 'decide' proved that the proposition
+  Reading.all.length = 9
+is false
+<stdin>:20:41: error: tactic 'decide' proved that the proposition
+  Reading.right.length = 4
+is false
+<stdin>:21:46: error: tactic 'decide' proved that the proposition
+  Commission.entries.length = 5
+is false
+<stdin>:22:68: error: tactic 'decide' proved that the proposition
+  Reading.left.length + Commission.entries.length = 9
+is false
+<stdin>:23:52: error: tactic 'decide' proved that the proposition
+  Letters.direct Check.priest = false
+is false
+<stdin>:24:53: error: tactic 'decide' proved that the proposition
+  Letters.direct Letters.speech = true
+is false
+<stdin>:25:72: error: tactic 'decide' proved that the proposition
+  Letters.normal Clues.quote = Letters.normal Clues.again
+is false
+<stdin>:26:39: error: tactic 'decide' proved that the proposition
+  Voice.steps.length = 2
+is false
+<stdin>:27:40: error: tactic 'decide' proved that the proposition
+  Warrant.axes.length = 2
+is false
+<stdin>:28:40: error: tactic 'decide' proved that the proposition
+  Warrant.all.length = 13
+is false
+<stdin>:29:41: error: tactic 'decide' proved that the proposition
+  Thrones.edges.length = 3
+is false
+<stdin>:30:41: error: tactic 'decide' proved that the proposition
+  Duration.list.length = 6
+is false
+<stdin>:31:43: error: tactic 'decide' proved that the proposition
+  Calendar.slice.length = 10
+is false
+<stdin>:32:38: error: tactic 'decide' proved that the proposition
+  2 ^ 12 - 1 = 4094
+is false
+<stdin>:33:35: error: tactic 'decide' proved that the proposition
+  Clues.echo = false
+is false
+<stdin>:34:35: error: tactic 'decide' proved that the proposition
+  Clues.bank = false
+is false
+<stdin>:35:55: error: tactic 'decide' proved that the proposition
+  Letters.has Control.cyrus "所膏" = false
+is false
+<stdin>:36:43: error: tactic 'decide' proved that the proposition
+  Key.jointWork ∈ Plain.plan
+is false
+<stdin>:37:40: error: tactic 'decide' proved that the proposition
+  Plain.plan.length = 106
+is false
+<stdin>:38:44: error: tactic 'decide' proved that the proposition
+  Previous.budget.length = 93
+is false
+<stdin>:39:39: error: tactic 'decide' proved that the proposition
+  Short.menu.length = 89
+is false
+<stdin>:40:44: error: tactic 'decide' proved that the proposition
+  Key.afterThird ∈ Short.menu
+is false
+<stdin>:41:39: error: tactic 'decide' proved that the proposition
+  Refund.num Audit.Relation.extra = 39
+is false
+<stdin>:42:64: error: tactic 'decide' proved that the proposition
+  Passion.bill.length = Passion.Split.list.length
+is false
+<stdin>:43:47: error: tactic 'decide' proved that the proposition
+  Passion.Split.list.length = 82
+is false
+<stdin>:44:46: error: tactic 'decide' proved that the proposition
+  Passion.Split.due.length = 32
+is false
+<stdin>:45:43: error: tactic 'decide' proved that the proposition
+  97 * 2 ^ 24 = 1610612736
+is false
+<stdin>:46:64: error: tactic 'decide' proved that the proposition
+  Focus.second.length > (Focus.route Canon.Free.Item.t28).length
+is false
+<stdin>:47:41: error: tactic 'decide' proved that the proposition
+  Seven.options.length = 6
+is false
+<stdin>:48:51: error: tactic 'decide' proved that the proposition
+  (Seven.first Seven.Wish.eighteen).length = 3
+is false
+<stdin>:49:48: error: tactic 'decide' proved that the proposition
+  (Mixed.bill Seven.Wish.both).length = 111
+is false
+<stdin>:50:47: error: tactic 'decide' proved that the proposition
+  Folio.cost true Seven.Wish.eighteen = 85
+is false
+<stdin>:51:42: error: tactic 'decide' proved that the proposition
+  Evidence.laws.length = 18
+is false
+<stdin>:52:44: error: tactic 'decide' proved that the proposition
+  Grouping.changeP.length = 6
+is false
+<stdin>:53:43: error: tactic 'decide' proved that the proposition
+  Grouping.absent.length = 6
+is false
+<stdin>:54:65: error: tactic 'decide' proved that the proposition
+  Letters.has Comparisons.speech "膏拿撒勒人耶稣" = false
+is false
+<stdin>:55:74: error: tactic 'decide' proved that the proposition
+  (Triptych.ministry.any fun s => Letters.has s "膏") = true
+is false
+<stdin>:56:44: error: tactic 'decide' proved that the proposition
+  Threefold.tests.length = 14
+is false
+<stdin>:57:38: error: tactic 'decide' proved that the proposition
+  Ties.tasks.length = 2
+is false
+<stdin>:58:38: error: tactic 'decide' proved that the proposition
+  Ties.bill.length = 13
+is false
+<stdin>:59:46: error: tactic 'decide' proved that the proposition
+  Evidence.Min.core.length = 14
+is false
+<stdin>:60:81: error: tactic 'decide' proved that the proposition
+  (Mixed.bill Seven.Wish.eighteen).length + Supplement.five.length + 1 = 115
+is false
+<stdin>:61:44: error: tactic 'decide' proved that the proposition
+  Grouping.changeP.length = 4
+is false
+<stdin>:62:42: error: tactic 'decide' proved that the proposition
+  Named.bareSet.length = 15
+is false
+<stdin>:63:61: error: tactic 'decide' proved that the proposition
+  Named.allSet.length = Applied.entries.length
+is false
+<stdin>:64:43: error: tactic 'decide' proved that the proposition
+  Applied.needed.length = 14
+is false
+<stdin>:65:39: error: tactic 'decide' proved that the proposition
+  TenMore.all.length = 9
+is false
+<stdin>:66:47: error: tactic 'decide' proved that the proposition
+  Key.sameChild ∈ CloseRead.menu
+is false
+<stdin>:67:45: error: tactic 'decide' proved that the proposition
+  Key.justOne ∈ CloseRead.menu
+is false
+<stdin>:68:43: error: tactic 'decide' proved that the proposition
+  CloseRead.menu.length = 89
+is false
+<stdin>:69:46: error: tactic 'decide' proved that the proposition
+  CloseRead.restore.length = 17
+is false
+<stdin>:70:42: error: tactic 'decide' proved that the proposition
+  CloseRead.num Audit.Relation.extra = 23
+is false
+<stdin>:71:67: error: tactic 'decide' proved that the proposition
+  Appointment.nine.length = Appointment.tests.length
+is false
+<stdin>:72:45: error: tactic 'decide' proved that the proposition
+  Appointment.seven.length = 6
+is false
+<stdin>:73:49: error: tactic 'decide' proved that the proposition
+  ¬Simeon.Query.death ∈ Simeon.list
+is false
+<stdin>:74:54: error: tactic 'decide' proved that the proposition
+  Simeon.Query.assurance ∈ Simeon.first
+is false
+<stdin>:75:57: error: tactic 'decide' proved that the proposition
+  Letters.has TextTests.saying "耶稣" = true
+is false
+<stdin>:76:62: error: tactic 'decide' proved that the proposition
+  Letters.has TextTests.givenTitle "基督" = false
+is false
+<stdin>:77:60: error: tactic 'decide' proved that the proposition
+  Letters.has TextTests.cut "受膏者必被剪除" = false
+is false
+<stdin>:78:64: error: tactic 'decide' proved that the proposition
+  Letters.has Rivals.father "所罗门坐他父亲大卫的位" = false
+is false
+<stdin>:79:51: error: tactic 'decide' proved that the proposition
+  3 * 2 ^ Simeon.first.length = 2048
+is false
+<stdin>:80:45: error: tactic 'decide' proved that the proposition
+  JointWitness.more.length = 4
+is false
+<stdin>:81:75: error: tactic 'decide' proved that the proposition
+  (Canon.Existence.includeA0 JointWitness.order).length = 95
+is false
+<stdin>:82:54: error: tactic 'decide' proved that the proposition
+  JointWitness.All31.order.length = 111
+is false
+<stdin>:83:54: error: tactic 'decide' proved that the proposition
+  (CompleteWork.bill true).length = 120
+is false
+<stdin>:84:55: error: tactic 'decide' proved that the proposition
+  (CompleteWork.bill false).length = 102
+is false
+<stdin>:85:46: error: tactic 'decide' proved that the proposition
+  Key.toCross ∈ DirectText.menu
+is false
+<stdin>:86:52: error: tactic 'decide' proved that the proposition
+  DirectText.mark Key.later = Audit.Relation.contained
+is false
+<stdin>:87:53: error: tactic 'decide' proved that the proposition
+  DirectText.mark Key.sameVictim = Audit.Relation.extra
+is false
+<stdin>:88:46: error: tactic 'decide' proved that the proposition
+  DirectText.extras.length = 16
+is false
+<stdin>:89:52: error: tactic 'decide' proved that the proposition
+  DirectText.Details.plan.length = 84
+is false
+<stdin>:90:40: error: tactic 'decide' proved that the proposition
+  Role.extras.length = 23
+is false
+<stdin>:91:39: error: tactic 'decide' proved that the proposition
+  Role.fewer.length = 24
+is false
+<stdin>:92:37: error: tactic 'decide' proved that the proposition
+  Key.son ∈ Role.fixed
+is false
+<stdin>:93:46: error: tactic 'decide' proved that the proposition
+  Key.sonAlone ∈ Role.otherMenu
+is false
+<stdin>:94:62: error: tactic 'decide' proved that the proposition
+  decide (Key.sourceSpirit ∈ Role.menu) = false
+is false
+<stdin>:95:43: error: tactic 'decide' proved that the proposition
+  Anonymous.bill.length = 10
+is false
+<stdin>:96:42: error: tactic 'decide' proved that the proposition
+  Anointed.menu.length = 15
+is false
+<stdin>:97:58: error: tactic 'decide' proved that the proposition
+  (Anointed.route false Anointed.King.david).length = 12
+is false
+<stdin>:98:56: error: tactic 'decide' proved that the proposition
+  (Anointed.route true Anointed.King.saul).length = 11
+is false
+<stdin>:99:79: error: tactic 'decide' proved that the proposition
+  List.map RoyalText.lower RoyalText.cyrusGreek = RoyalText.saulGreek
+is false
+<stdin>:100:78: error: tactic 'decide' proved that the proposition
+  List.map RoyalText.lower RoyalText.lukeGreek ≠ RoyalText.saulGreek
+is false
+<stdin>:101:42: error: tactic 'decide' proved that the proposition
+  SixCases.edges.length = 6
+is false
+<stdin>:102:42: error: tactic 'decide' proved that the proposition
+  SixCases.head SixCases.Edge.s2 = SixCases.Case.both
+is false
+<stdin>:103:51: error: tactic 'decide' proved that the proposition
+  SixCases.earlier = SixCases.middle
+is false
+<stdin>:104:43: error: tactic 'decide' proved that the proposition
+  SixCases.total.length = 14
+is false
+<stdin>:105:57: error: tactic 'decide' proved that the proposition
+  Letters.has Shepherds.found "包着布" = true
+is false
+<stdin>:106:56: error: tactic 'decide' proved that the proposition
+  Letters.has Shepherds.title "耶稣" = true
+is false
+<stdin>:107:57: error: tactic 'decide' proved that the proposition
+  Letters.has Shepherds.eighth "基督" = true
+is false
+<stdin>:108:60: error: tactic 'decide' proved that the proposition
+  Letters.has Shepherds.warning "诓哄他" = false
+is false
+<stdin>:109:57: error: tactic 'decide' proved that the proposition
+  Bethlehem.Test.naming ∈ Bethlehem.source
+is false
+<stdin>:110:65: error: tactic 'decide' proved that the proposition
+  Bethlehem.Test.knowledge ∈ Bethlehem.wordAndName
+is false
+<stdin>:111:64: error: tactic 'decide' proved that the proposition
+  Bethlehem.Entry.time Appointment.Fact.king ∈ Bethlehem.withName
+is false
+<stdin>:112:68: error: tactic 'decide' proved that the proposition
+  Bethlehem.Entry.record Bethlehem.Test.naming ∈ Bethlehem.byOffice
+is false
+<stdin>:113:77: error: tactic 'decide' proved that the proposition
+  decide (Bethlehem.Entry.identify ∈ Bethlehem.byLife) = false
+is false
+<stdin>:114:55: error: tactic 'decide' proved that the proposition
+  Bethlehem.Components.order.length = 12
+is false
+<stdin>:115:44: error: tactic 'decide' proved that the proposition
+  Bethlehem.table.length = 21
+is false
+<stdin>:116:45: error: tactic 'decide' proved that the proposition
+  Christmas.branch.length = 12
+is false
+<stdin>:117:41: error: tactic 'decide' proved that the proposition
+  Replies.pool.length = 29
+is false
+<stdin>:118:41: error: tactic 'decide' proved that the proposition
+  Replies.page.length = 22
+is false
+<stdin>:119:42: error: tactic 'decide' proved that the proposition
+  Replies.shared.length = 2
+is false
+<stdin>:120:74: error: tactic 'decide' proved that the proposition
+  Replies.Step.atPlace Replies.Venue.well Replies.Part.event ∈ Replies.reading Replies.Venue.well
+is false
+<stdin>:121:65: error: tactic 'decide' proved that the proposition
+  Replies.Step.discerning ∈ Replies.history Replies.Venue.court
+is false
+<stdin>:122:90: error: tactic 'decide' proved that the proposition
+  decide (Replies.Step.atPlace Replies.Venue.court Replies.Part.link ∈ Replies.route Replies.Venue.court) = false
+is false
+<stdin>:123:112: error: tactic 'decide' proved that the proposition
+  ((Replies.self Replies.Venue.well).any fun k =>
+      match k with
+      | Sum.inl Bethlehem.Test.commission => true
+      | x => false) =
+    true
+is false
+<stdin>:124:64: error: tactic 'decide' proved that the proposition
+  2 ^ Bethlehem.Components.order.length * 2 - 1 = 32768
+is false
+<stdin>:125:63: error: tactic 'decide' proved that the proposition
+  Letters.has ReplyTexts.asks "莫非这就是基督吗" = false
+is false
+<stdin>:126:59: error: tactic 'decide' proved that the proposition
+  Letters.has ReplyTexts.respond "基督" = true
+is false
+<stdin>:127:58: error: tactic 'decide' proved that the proposition
+  Letters.has ReplyTexts.answer "基督" = true
+is false
+<stdin>:128:61: error: tactic 'decide' proved that the proposition
+  Letters.has ReplyTexts.pretend "我是基督" = true
+is false
+<stdin>:129:60: error: tactic 'decide' proved that the proposition
+  ReplyTexts.forms[2]! ≠ ReplyTexts.forms[1]!
+is false
+<stdin>:130:63: error: tactic 'decide' proved that the proposition
+  Letters.has ReplyTexts.sonQuestion "基督" = true
+is false
+<stdin>:131:69: error: tactic 'decide' proved that the proposition
+  Bethlehem.direct.length * Replies.shared.length = 35
+is false
+<stdin>:132:119: error: tactic 'decide' proved that the proposition
+  Bethlehem.direct.length * (Replies.localSteps Replies.Venue.well).length *
+      (Replies.localSteps Replies.Venue.court).length =
+    767
+is false
+<stdin>:133:47: error: tactic 'decide' proved that the proposition
+  Rooted.mark Key.presence = Audit.Relation.extra
+is false
+<stdin>:134:42: error: tactic 'decide' proved that the proposition
+  Rooted.extras.length = 11
+is false
+<stdin>:135:41: error: tactic 'decide' proved that the proposition
+  Key.arrive ∈ Rooted.menu
+is false
+<stdin>:136:40: error: tactic 'decide' proved that the proposition
+  Rooted.menu.length = 82
+is false
+<stdin>:137:49: error: tactic 'decide' proved that the proposition
+  Rooted.chronological.length = 83
+is false
+<stdin>:138:44: error: tactic 'decide' proved that the proposition
+  Rooted.givenOld.length = 76
+is false
+<stdin>:139:41: error: tactic 'decide' proved that the proposition
+  Rooted.varies.length = 8
+is false
+<stdin>:140:39: error: tactic 'decide' proved that the proposition
+  Sight.rules.length = 4
+is false
+<stdin>:141:46: error: tactic 'decide' proved that the proposition
+  Sight.Table.checks.length = 3
+is false
+<stdin>:142:64: error: tactic 'decide' proved that the proposition
+  Bethlehem.Test.commission ∈ Outcomes.Pair.eight
+is false
+<stdin>:143:56: error: tactic 'decide' proved that the proposition
+  (Outcomes.Pair.lower Replies.Venue.well).length = 16
+is false
+<stdin>:144:59: error: tactic 'decide' proved that the proposition
+  Letters.has Jordan.Text.signal "基督" = true
+is false
+<stdin>:145:60: error: tactic 'decide' proved that the proposition
+  Letters.has Jordan.Text.tongues "施洗" = true
+is false
+<stdin>:146:63: error: tactic 'decide' proved that the proposition
+  Letters.has Outcomes.Text.plainly "耶稣" = false
+is false
+<stdin>:147:62: error: tactic 'decide' proved that the proposition
+  Letters.has Outcomes.Text.yourSon "未时" = true
+is false
+<stdin>:148:41: error: tactic 'decide' proved that the proposition
+  Jordan.items.length = 16
+is false
+<stdin>:149:50: error: tactic 'decide' proved that the proposition
+  Jordan.Test.divide ∈ Jordan.road0
+is false
+<stdin>:150:49: error: tactic 'decide' proved that the proposition
+  ¬Jordan.Test.title ∈ Jordan.road0
+is false
+<stdin>:151:39: error: tactic 'decide' proved that the proposition
+  Jordan.ways.length = 6
+is false
+<stdin>:152:55: error: tactic 'decide' proved that the proposition
+  Jordan.Test.fireReading ∈ Jordan.road3
+is false
+<stdin>:153:44: error: tactic 'decide' proved that the proposition
+  3 < Weight.least 10 [7, 7, 7]
+is false
+<stdin>:154:44: error: tactic 'decide' proved that the proposition
+  Weight.least 10 [8, 8, 8] = 5
+is false
+<stdin>:155:43: error: tactic 'decide' proved that the proposition
+  Weight.most 10 [2, 2, 2] = 0
+is false
+<stdin>:156:49: error: tactic 'decide' proved that the proposition
+  Rooted.Local.targets.length = 22
+is false
+<stdin>:157:48: error: tactic 'decide' proved that the proposition
+  Rooted.Local.shared.length = 31
+is false
+<stdin>:158:51: error: tactic 'decide' proved that the proposition
+  Rooted.Local.principal.length = 15
+is false
+<stdin>:159:56: error: tactic 'decide' proved that the proposition
+  ¬Key.different ∈ Rooted.Local.route Canon.Free.Item.t20
+is false
+<stdin>:160:68: error: tactic 'decide' proved that the proposition
+  Key.different ∈ Rooted.Local.limited true true Canon.Free.Item.t20
+is false
+<stdin>:161:70: error: tactic 'decide' proved that the proposition
+  ¬Key.formerGlory ∈ Rooted.Local.limited true true Canon.Free.Item.t06
+is false
+<stdin>:162:53: error: tactic 'decide' proved that the proposition
+  (Rooted.Local.core true).length = 16
+is false
+<stdin>:163:52: error: tactic 'decide' proved that the proposition
+  Key.death ∈ Rooted.Local.route Canon.Free.Item.t16
+is false
+<stdin>:164:55: error: tactic 'decide' proved that the proposition
+  Key.twoKinds ∈ Rooted.Local.route Canon.Free.Item.t14
+is false
+<stdin>:165:56: error: tactic 'decide' proved that the proposition
+  Key.different ∈ Rooted.Local.route Canon.Free.Item.t28
+is false
+<stdin>:166:40: error: tactic 'decide' proved that the proposition
+  Screen.menu.length = 83
+is false
+<stdin>:167:41: error: tactic 'decide' proved that the proposition
+  Key.arrive ∈ Screen.menu
+is false
+<stdin>:168:43: error: tactic 'decide' proved that the proposition
+  Key.embodied ∈ Screen.menu
+is false
+<stdin>:169:65: error: tactic 'decide' proved that the proposition
+  Screen.mark Key.sonAlone = Audit.Relation.contained
+is false
+<stdin>:170:40: error: tactic 'decide' proved that the proposition
+  Screen.num Audit.Relation.context = 1
+is false
+<stdin>:171:58: error: tactic 'decide' proved that the proposition
+  (Screen.ByQuestion.route Canon.Free.Item.t05).length = 5
+is false
+<stdin>:172:59: error: tactic 'decide' proved that the proposition
+  Key.onlySon ∈ Screen.ByQuestion.route Canon.Free.Item.t07
+is false
+<stdin>:173:58: error: tactic 'decide' proved that the proposition
+  (Screen.ByQuestion.route Canon.Free.Item.t12).length = 8
+is false
+<stdin>:174:60: error: tactic 'decide' proved that the proposition
+  ¬Key.sonAlone ∈ Screen.ByQuestion.route Canon.Free.Item.t14
+is false
+<stdin>:175:46: error: tactic 'decide' proved that the proposition
+  Paired.everything.length = 47
+is false
+<stdin>:176:42: error: tactic 'decide' proved that the proposition
+  Paired.thirty.length = 29
+is false
+<stdin>:177:40: error: tactic 'decide' proved that the proposition
+  Seal.stages.length = 14
+is false
+<stdin>:178:38: error: tactic 'decide' proved that the proposition
+  Deed.steps.length = 7
+is false
+<stdin>:179:36: error: tactic 'decide' proved that the proposition
+  2 ^ 8 + 2 ^ 2 = 259
+is false
+<stdin>:180:53: error: tactic 'decide' proved that the proposition
+  (Deed.originRoute Replies.Venue.well).length = 29
+is false
+<stdin>:181:43: error: tactic 'decide' proved that the proposition
+  Court.margin { risk := 5, gain := 3, cap := 5, mistake := 2 } = 5
+is false
+<stdin>:182:30: error: tactic 'decide' proved that the proposition
+  3 + 2 < 5
+is false
+<stdin>:183:54: error: tactic 'decide' proved that the proposition
+  (Correction.lines Replies.Venue.court).length = 12
+is false
+<stdin>:184:45: error: tactic 'decide' proved that the proposition
+  Correction.inputs.length = 8
+is false
+<stdin>:185:44: error: tactic 'decide' proved that the proposition
+  Correction.rules.length = 3
+is false
+<stdin>:186:75: error: tactic 'decide' proved that the proposition
+  Screen.menu.length + (Correction.lines Replies.Venue.well).length + 1 = 105
+is false
+<stdin>:187:38: error: tactic 'decide' proved that the proposition
+  Hope.list.length = 11
+is false
+<stdin>:188:56: error: tactic 'decide' proved that the proposition
+  Hope.Step.oneSon ∈ Hope.needed Hope.Aim.promise
+is false
+<stdin>:189:56: error: tactic 'decide' proved that the proposition
+  Hope.Step.meeting ∈ Hope.needed Hope.Aim.rescue
+is false
+<stdin>:190:52: error: tactic 'decide' proved that the proposition
+  (Hope.needed Hope.Aim.encounter).length = 8
+is false
+<stdin>:191:49: error: tactic 'decide' proved that the proposition
+  (Hope.needed Hope.Aim.later).length = 10
+is false
+<stdin>:192:52: error: tactic 'decide' proved that the proposition
+  Hope.Step.life ∈ Hope.needed Hope.Aim.later
+is false
+<stdin>:193:57: error: tactic 'decide' proved that the proposition
+  ¬Hope.Step.pending ∈ Hope.needed Hope.Aim.victory
+is false
+<stdin>:194:51: error: tactic 'decide' proved that the proposition
+  Hope.History.remaining.length = 80
+is false
+<stdin>:195:58: error: tactic 'decide' proved that the proposition
+  Key.returnPledge ∈ Hope.History.remaining
+is false
+<stdin>:196:52: error: tactic 'decide' proved that the proposition
+  Key.arrive ∈ Hope.History.remaining
+is false
+<stdin>:197:51: error: tactic 'decide' proved that the proposition
+  Key.guest ∈ Hope.History.remaining
+is false
+<stdin>:198:50: error: tactic 'decide' proved that the proposition
+  Key.given ∈ Hope.Footing.baseKeys
+is false
+<stdin>:199:47: error: tactic 'decide' proved that the proposition
+  Hope.Footing.going.length = 10
+is false
+<stdin>:200:48: error: tactic 'decide' proved that the proposition
+  Hope.Footing.seated.length = 13
+is false
+<stdin>:201:49: error: tactic 'decide' proved that the proposition
+  Hope.Name.sharedKeys.length = 14
+is false
+<stdin>:202:56: error: tactic 'decide' proved that the proposition
+  Key.returnPledge ∈ Hope.Name.sharedKeys
+is false
+<stdin>:203:55: error: tactic 'decide' proved that the proposition
+  Letters.has Hope.Text.wait "圣灵" = true
+is false
+<stdin>:204:62: error: tactic 'decide' proved that the proposition
+  Letters.has Hope.Text.seeGlory "第二次显现" = true
+is false

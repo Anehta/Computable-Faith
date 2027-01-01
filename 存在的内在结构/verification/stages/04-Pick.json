@@ -1,0 +1,16 @@
+{
+  "recorded": "2026-12-27T22:06:45+08:00",
+  "lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+  "command": "lake build Eidos.Pick",
+  "exit": 0,
+  "transcript": "Build completed successfully.\n",
+  "sha256": {
+    "Eidos/Change.lean": "e1505abe9a99d663e7e64dcdbcc9bce8f075c8944e74cf3417e96a74eea17306",
+    "Eidos/Lists.lean": "1d72d25c648b396a594ab3eaa936bd712c8adae8bc05c2dd0d22c63be746fc62",
+    "Eidos/Pick.lean": "20a80111bb60e8e344b0c6293d85ae28984781bcaeff12fb55a977860c9136fd",
+    "Eidos/Symmetry.lean": "d8a03c8f06255358cdc263eda51285ca1d0336365cb944d59e462208f82e953b",
+    "lean-toolchain": "6faf6530819a0bc6d6092a2d9b974ea8e8adfec955d0e51e02e1f82734264d14",
+    "lakefile.toml": "6e3f11d2eda11c5ea0af5ce6e0012e49c79f753514ced84790548696bee44265"
+  },
+  "theorems": 34
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:">
+<title>Credo · EPUB</title>
+<style>
+/* FONTS */
+*{box-sizing:border-box}
+:root{--ink:#183f39;--accent:#865324;--line:#d6cbb9;--white:#fffefa;--quiet:#51645e;--paper:#f6f3eb;--highlight:#e9f3ed}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,"Credo Text",sans-serif}
+main{max-width:82rem;padding:clamp(1rem,4vw,3rem);margin:auto}
+header{display:flex;align-items:center;gap:3rem}
+header svg{width:clamp(7rem,16vw,15rem);flex:none}
+h1{margin:0;font:normal clamp(3.2rem,8vw,6rem)/1 Georgia,serif;letter-spacing:-.04em}
+h1 small{color:var(--accent);font:normal .35em Georgia,serif;letter-spacing:.09em}
+p{margin:.75rem 0;max-width:82ch}
+summary,a{color:inherit}
+.search{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin:1.2rem 0 1.5rem}
+input{min-width:10rem;width:min(90%,33rem);padding:.72rem 1rem;font:inherit;border:1px solid var(--line);border-radius:.4rem;color:inherit;background:var(--white);font-size:1.12rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.9rem;padding:0;list-style:none}
+li{display:flex;min-width:0;overflow-wrap:anywhere}
+li a{width:100%;padding:1.15rem 1.25rem;border:1px solid var(--line);border-radius:.45rem;background:var(--white);display:flex;flex-direction:column;text-decoration:none}
+li a:hover{background:var(--highlight);border-color:var(--ink)}
+[hidden]{display:none}
+small,small bdi{color:var(--quiet);font-size:.85rem}
+strong{font:normal 1.46rem/1.5 Georgia,"Credo Text",serif}
+[lang="zh-Hant"]{font-family:"Credo TC","Credo Text",sans-serif}
+[lang="zh-Hans"]{font-family:"Credo SC","Credo Text",sans-serif}
+[lang="ja"]{font-family:"Credo JP","Credo Text",sans-serif}
+[lang="ko"]{font-family:"Credo KR","Credo Text",sans-serif}
+strong+span{margin:.48rem 0 .88rem;overflow-wrap:anywhere}
+.cardfoot{margin-top:auto;border-top:1px solid var(--line);padding-top:.7rem}
+.data{font-size:.89rem;color:var(--quiet);display:block}
+.download{display:flex;justify-content:space-between;flex-wrap:wrap;color:var(--accent);margin-top:.3rem;font-weight:600;font-size:.95rem}
+.pinned{order:-1}
+.english{order:-2}
+.pinned a{border-color:var(--accent)}
+summary{cursor:pointer}
+details{max-width:82ch}
+footer{border-top:1px solid var(--line);padding:1rem 0;color:var(--quiet);font-size:.85rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:640px){header{align-items:flex-start;gap:1rem}header svg{width:4rem}h1{font-size:2.85rem}}
+@media(max-width:460px){header{position:relative}header svg{position:absolute;right:0;top:0;width:3.25rem}h1{font-size:2.55rem;padding-right:3.2rem}input{width:100%}header p{font-size:.95rem}header details{font-size:.875rem}.search{margin-bottom:0;gap:.5rem}}
+@media(prefers-color-scheme:dark){:root{--paper:#172822;--ink:#f0eee3;--line:#456158;--white:#1c302a;--quiet:#bac9c2;--accent:#e5bb79;--highlight:#304b41}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<!-- ART -->
+<div>
+<h1>Credo <small>EPUB</small></h1>
+<p>Choose a language to read offline. Drafts include machine translation. EN marks an English fallback.</p>
+<p lang="zh-Hans">信仰演算 · 选一种语言，离线阅读。译稿含机器翻译，缺译处标 EN。</p>
+<details><summary>Contents and counts · <span lang="zh-Hans">收录内容与译文统计</span></summary>
+<p>Each edition includes a guide, 144 premises, 49 conclusions and 265 exercises. The first count covers distinct study entries in that EPUB. The count for the five books covers translated passages. Check the source before teaching.</p>
+<p lang="zh-Hans">每册含导读、144 条前提、49 项结论和 265 道练习。第一个数字只算这本电子书用到的研读条目。另列五册正文有译文的片段数。用于讲授前，请核对原文。</p>
+</details>
+</div>
+</header>
+<div class="search">
+<input type="search" id="find" aria-label="Find a language" placeholder="Language · 语言 · Español · العربية" dir="auto">
+<output for="find" id="count" aria-live="polite"></output>
+</div>
+<ul id="editions">
+<!-- EDITIONS -->
+</ul>
+<footer>
+<a href="manifest.json">SHA-256 · manifest.json</a>
+<details><summary>Fonts · SIL Open Font License</summary><pre><!-- LICENSE --></pre></details>
+</footer>
+</main>
+<script>
+const field=document.querySelector("input"),count=document.querySelector("output"),rows=[...document.querySelectorAll("li")];
+const norm=q=>q.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"").replace(/_/g,"-");
+const labels=rows.map(row=>norm(row.dataset.name));
+const tags=new Map(rows.map(row=>[row.querySelector("a").getAttribute("download").slice(6,-5).toLowerCase(),row]));
+tags.get('en')?.classList.add('english');
+for(const lang of navigator.languages||[]){
+ const tag=lang.toLowerCase();
+ const base=tag.split("-")[0];
+ const row=tags.get(tag)||tags.get(base==='zh'?(/-tw|-hk|-mo|hant/.test(tag)?'zh-hant':'zh-hans'):base);
+ if(row){row.classList.add('pinned');break}
+}
+function choose(){
+ const words=norm(field.value).trim().split(/\s+/);
+ let n=0;
+ rows.forEach((row,i)=>{ row.hidden=!words.every(w=>labels[i].includes(w)); if(!row.hidden)n++; });
+ count.textContent=n+' / '+rows.length;
+}
+field.addEventListener("input",choose);
+choose();
+</script>
+</body>
+</html>

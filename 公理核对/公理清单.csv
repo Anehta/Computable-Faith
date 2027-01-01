@@ -1,0 +1,124 @@
+﻿编号,类别,中文前提,按114项目标反推,经文线索,形式表达或定义,Lean 定位,备注
+A0,存在,至少有一样东西存在。形式上，指定的对象范围里有成员,,,Nonempty w.X,Canon.Existence.A0,采用单列存在的约定。在已给出人名和对象的记录中，非空性往往已经隐含。
+01,解释判断,凡受造的都藉道而有,直接,约 1:3,"∀ e, a.made e → a.through a.word e",Role.check .via,
+03,一般原则,施作者不能参与创造自己的本体,直接,,"∀ p, a.made (a.essence p) → ¬a.through p (a.essence p)",Role.check .selfBan,
+04,信仰前提,从两者向下找共同根据，可保有后者已通过的一项检验，涵盖实在、善性、分辨和供给四类,直接,,Source.four v,Role.check .meet,
+05,信仰前提,每个所论位格的本体，都没有与它不同的更低根据,额外,,Source.basic v,Role.check .bare,
+06,一般原则,每个所考虑的情境至少有一样实在之物,直接,,"∀ w, ∃ x, a.real w x",Role.check .inhabitedWorld,
+08,一般原则,每种选为正的性质都至少有一个实例,直接,,"∀ g, a.positive g → ∃ x, g x",Role.check .goodExample,
+10,解释判断,通往每个人至少有一条传授路径，沿途接收者若是成员，传者也是成员,额外,,Transport.parent v,Role.check .earlier,
+11,经文记录,祷文的起始传授者称呼父,直接,太 6:9,a.address a.first = a.father,Role.check .ourFather,
+12,解释判断,沿每次传授保持所称呼的对象,直接,太 6:9,"∀ i j, a.sends i j → a.address i = a.address j",Role.check .sameAddress,
+13,一般原则,每两个不同情境至少有一个观察者能分清,直接,,"∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y",Role.check .separate,
+16,经文记录,有一件可见的受造物,直接,西 1:16,"∃ e, a.visible e ∧ a.made e",Role.check .seen,
+17,经文记录,有一件不可见的受造物,直接,西 1:16,"∃ e, ¬a.visible e ∧ a.made e",Role.check .unseen,
+18,解释判断,在说受孕的这一条里，孩子名叫耶稣,直接,路 1:31,a.named a.conceived = some a.jesus,Role.check .namesake,
+20,解释判断,道是受生者,直接,约 1:14,a.begotten a.word,Role.check .son,
+21,信仰前提,同一本体内，是否为父、是否受生都一样，就认作同一位,直接,,Role.separates v,Role.check .onlySon,
+22,经文记录,有一处创世前的情境，父与道共享荣耀,直接,约 17:5,"∃ w, a.prior w ∧ a.gloryBefore w a.father a.word",Role.check .formerGlory,
+23,信仰前提,若所承载的本体实在，位格就在场,额外,,"∀ w p, a.real w (a.essence p) → a.present w p",Role.check .presence,
+24,解释判断,受生者的像不丢失其本体的可辨区别,直接,来 1:3,"∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y",Role.check .icon,
+25,信仰前提,父不处在受生的位置,直接,,¬a.begotten a.father,Role.check .notBorn,
+26,解释判断,父不从父自己发出,额外,,¬a.origin a.father a.father,Role.check .notOwnSource,
+27,解释判断,耶稣在这次差遣中不差遣自己,额外,约 15:26,¬a.mission a.jesus a.jesus,Role.check .notOwnSender,
+28,解释判断,耶稣与圣灵有别,直接,约 14:16、约 14:26,a.jesus ≠ a.spirit,Role.check .relations,
+29,解释判断,至少有一位受托给子的人,直接,约 17:6,"∃ i, a.people i",Role.check .given,
+30,解释判断,对受托的人，道以给予生命为目的,直接,约 6:40,"∀ i, a.people i → a.goalLife a.word i",Role.check .lifeGoal,
+31,解释判断,对受生者和受托的人，给生命的使命含使其复起,直接,约 6:40,"∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i",Role.check .raiseGoal,
+32,解释判断,所生孩子的母亲是马利亚,直接,太 1:18-25,a.mother a.delivered = a.mary,Role.check .mother,
+33,解释判断,在所生孩子的记录中，马利亚是童女,直接,太 1:18-25,a.virgin a.mary a.delivered,Role.check .virgin,
+34,解释判断,所生孩子的记录把受孕放在同房以前,直接,太 1:18-25,a.beforeUnion a.delivered,Role.check .early,
+35,解释判断,所生孩子的记录把来源归给保惠师,直接,太 1:18-25,a.source a.delivered = a.helper,Role.check .agency,
+36,信仰前提,把这次受孕所指的孩子认作道,直接,约 1:14,a.named a.conceived = some a.word,Role.check .childWord,
+37,信仰前提,神性无始,直接,,a.eternal a.deity,Role.check .ever,
+38,信仰前提,所取的人性有起点,直接,,¬a.eternal a.humanity,Role.check .begins,
+39,信仰前提,受生者从取人性的起点起承载神性,直接,约 1:1,"∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t",Role.check .divineBearer,
+40,解释判断,道自设定的时刻起承载人性,直接,约 1:14,"∀ t, a.start ≤ t → a.bears a.word a.humanity t",Role.check .assumes,
+41,信仰前提,从这个起点算，受生者所承载的本性限于神性和人性,直接,,"∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity",Role.check .twoKinds,
+42,信仰前提,任取四项需要，都有同一位能获准并承担这四项,直接,,Role.four a.Repairs,Role.check .supply,
+44,解释判断,所论位格若在第零级获准且能承担，就算作人,额外,提前 2:5,"∀ p, a.Repairs (some p) 0 → a.human (some p)",Role.check .license,
+45,信仰前提,算作人却不受生的位格，至少有一级未获授权,额外,,"∀ p, a.human (some p) → ¬a.begotten p → ∃ n, ¬a.authorized (some p) n",Role.check .embodied,
+47,信仰前提,其他人合在一起，至少有一级没法同时获准并承担,直接,,Finite.outside v,Role.check .finiteAgent,
+48,解释判断,受生者承载神性就满足代表的神性判据,直接,,"∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p)",Role.check .divinity,
+49,经文记录,有彼拉多交付的记录,直接,可 15:15,a.pilate a.order,Role.check .governor,
+50,经文记录,有钉十字架的记录,直接,可 15:24,a.crucified a.cross,Role.check .crucifixion,
+51,经文记录,有断气的记录,直接,可 15:37,a.deadAt a.expiry,Role.check .death,
+52,经文记录,有安葬的记录,直接,可 15:46,a.buried a.grave,Role.check .grave,
+53,经文记录,交付的对象是耶稣,直接,可 15:15,a.who a.order = some a.jesus,Role.check .prisoner,
+57,解释判断,交付、钉十字架、断气、安葬，相邻两幕所指相同,直接,可 15:15、可 15:24、可 15:37、可 15:46,"∀ x y, DirectText.adjacent v x y → a.who x = a.who y",Role.check .sameVictim,
+58,解释判断,这四幕的相邻记录依次向后,额外,可 15:15、可 15:24、可 15:37、可 15:46,"∀ x y, DirectText.adjacent v x y → a.tick x < a.tick y",Role.check .later,
+60,解释判断,这次断气若属实，所指者在死亡日按人性不活,直接,可 15:37,"∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died",Role.check .trulyDead,
+61,信仰前提,采用为罪而死的解释,直接,林前 15:3,a.forSins a.expiry,Role.check .atoning,
+62,信仰前提,受托者在所论医治范围内,额外,彼前 2:24,"∀ i, a.people i → a.included i",Role.check .covered,
+63,信仰前提,为罪而死且能代偿的这位，使范围内的人得医治,直接,彼前 2:24,"∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i",Role.check .benefit,
+64,经文记录,在死后至第三日的窗口内至少有一次显现见证,额外,路 24:13-36,"∃ t, a.died < t ∧ t ≤ a.third ∧ v.testimony a.jesus t",Role.check .report,
+65,信仰前提,所采纳的显现见证足以担保所指之人当时按人性活着,额外,路 24:39,"∀ p t, v.testimony p t → a.lives p t",Role.check .bodily,
+66,解释判断,死后次日仍未按人性复生,直接,,¬a.lives a.jesus (a.died + 1),Role.check .restDay,
+67,解释判断,这位死后再有生命，就算复活宣告所指的事件,直接,林前 15:4,"∀ t, a.died < t → a.lives a.jesus t → a.event",Role.check .resurrection,
+68,解释判断,降生起点不晚于死亡日,额外,,a.start ≤ a.died,Role.check .alreadyBorn,
+69,信仰前提,神性所承担的生命不受人性死亡中断,额外,,"∀ p t, a.bears p a.deity t → a.livesAs p a.deity t",Role.check .divineLife,
+70,信仰前提,耶稣在死后若再活着，次日仍活着,直接,罗 6:9,"∀ t, a.died < t → a.lives a.jesus t → a.lives a.jesus (t+1)",Role.check .permanent,
+71,经文记录,按叙事，升天的是道所指的那一位,直接,徒 1:9,a.ascends a.word a.ascent,Role.check .ascentRecord,
+72,解释判断,若耶稣这天升天，他就在这天得尊荣,直接,徒 2:33,a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent,Role.check .honor,
+73,解释判断,若耶稣这天得尊荣，他就在这天登位,直接,诗 110:1,a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus,Role.check .installation,
+75,经文记录,所论者中有活人,直接,徒 10:42,"∃ i, a.live i",Role.check .living,
+77,解释判断,这次审判所论之人全属活人或死者,额外,徒 10:42,"∀ i, a.live i ∨ a.dead i",Role.check .everyone,
+79,信仰前提,再临时的君王审判活人及被唤起者,借助,太 25:31-32,"∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i",Role.check .jurisdiction,
+80,解释判断,升天不早于所说第三日,额外,徒 1:3,a.third ≤ a.ascent,Role.check .afterThird,
+81,信仰前提,只从升天日算起，在位者次日仍活着就不换人,直接,路 1:32-33,"∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p",Role.check .succession,
+82,解释判断,在这个用语中，配受敬拜者也得称为主,额外,,"∀ p, a.worship p → a.lord p",Role.check .lordName,
+83,信仰前提,受托的人有圣灵内住,额外,罗 8:9-11,"∀ i, a.people i → a.dwells a.spirit i",Role.check .guest,
+84,信仰前提,复活事件成立时，父藉内住者使其居所之人复生,直接,罗 8:11,"a.event → ∀ i, a.dwells a.spirit i → a.revives a.father a.spirit i",Role.check .renew,
+85,经文记录,保惠师从父出来,直接,约 15:26,a.origin a.father a.helper,Role.check .sourceHelp,
+86,解释判断,父与圣灵有别,直接,约 15:26,a.father ≠ a.spirit,Role.check .sourceSpirit,
+88,经文记录,耶稣差遣保惠师,直接,约 15:26,a.mission a.jesus a.helper,Role.check .sendHelp,
+89,信仰前提,本体非受造，且有一位同本体者参与一切创造，这位就配受敬拜,直接,启 4:11,Source.esteem v,Role.check .revere,
+90,解释判断,只问这三位，配得敬拜就配得荣耀,直接,启 4:11,"∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p",Role.check .praise,
+91,经文记录,所选先知有一次起始言说,直接,彼后 1:21,a.speaks a.prophet a.firstWord,Role.check .utter,
+92,信仰前提,所选先知受保惠师推动,直接,彼后 1:21,a.moved a.helper a.prophet,Role.check .inspire,
+93,解释判断,先知若受圣灵感动说出这里的话，这句话归于圣灵,直接,彼后 1:21,a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord,Role.check .sourceText,
+94,解释判断,原话到末端至少有一条保留来源的实际传述链,额外,,Transport.record v,Role.check .chainText,
+97,解释判断,成员之间相传时，双方同属一个身体,直接,林前 12:13,Source.internal v,Role.check .keepBody,
+98,经文记录,有一位成员的恩赐不同于第一人,直接,林前 12:4-11,"∃ i, a.member i ∧ a.gift i ≠ a.gift a.first",Role.check .different,
+99,解释判断,这批传授起于使徒,额外,弗 2:20,a.apostolic a.first,Role.check .apostle,
+100,信仰前提,起始者被分别出来,借助,,a.setApart a.first,Role.check .dedicated,
+101,信仰前提,进入这条成员传授链时保留奉献身份,直接,,"∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j",Role.check .carry,
+102,解释判断,起始者受派到一个起始族群,额外,太 28:19,a.membersSent a.first v.field,Role.check .firstField,
+103,信仰前提,通往每族至少有一条能延续差遣的路径,额外,,Transport.mission v,Role.check .connected,
+105,解释判断,成员若属同一身体，洗礼就同类型,直接,弗 4:4-6,"∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j",Role.check .oneRite,
+106,经文记录,成员中至少有一位悔改,直接,徒 2:37-41,"∃ i, a.member i ∧ a.turns i",Role.check .penitent,
+107,信仰前提,所论成员悔改时得到赦免,直接,徒 2:38,"∀ i, a.member i → a.turns i → a.forgiven i",Role.check .forgive,
+108,经文记录,所论者中有死者,直接,约 11:14,"∃ i, a.dead i",Role.check .deadWitness,
+109,信仰前提,每位死者听见召唤,直接,约 5:28,"∀ i, a.dead i → a.hears i",Role.check .hearAll,
+110,信仰前提,所说听见召唤的死者应声出来,直接,约 5:28-29,"∀ i, a.dead i → a.hears i → a.emerges i",Role.check .answer,
+111,解释判断,这里死者出来表示复起,直接,约 5:29,"∀ i, a.dead i → a.emerges i → a.raised i",Role.check .emergence,
+112,解释判断,新创造的起点不早于再临,直接,,a.coming ≤ a.beginning,Role.check .afterComing,
+113,信仰前提,至少有一人蒙接纳,额外,启 7:9,"∃ i, a.welcomed i",Role.check .received,
+114,信仰前提,蒙接纳者在起点得以同住,直接,启 21:3,"∀ i, a.welcomed i → a.home i a.beginning",Role.check .entry,
+115,信仰前提,只问蒙接纳者，新创造中的同住延续到次日,直接,启 22:5,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1)",Role.check .noExile,
+116,解释判断,只问蒙接纳者，新创造中的同住带来生命,直接,,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t",Role.check .inhabit,
+117,信仰前提,只问蒙接纳者，新创造中的同住排除眼泪,直接,启 21:4,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t",Role.check .noTears,
+118,信仰前提,只问蒙接纳者，新创造中的同住排除死亡,直接,启 21:4,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.perishes i t",Role.check .noDeath,
+B01,王位,把大卫的王位与第 21 题中耶稣升天后所坐的王位认作同一个,额外,,w.david = w.b.m .exalted,JointWitness.extra .david,同一人能有两个职分。仅仅由同一个人在位，推不出两个王位相同。
+B02,身份判据,凡是基督的，都曾在大卫的王位上至少在位一次,借助,,LastDay.royal,JointWitness.extra .king,这是必要条件，单凭一次在位还认不出基督。
+B03,身份判据,凡是基督的，每次在位以后还会有更晚一次在位,借助,,LastDay.continuing,JointWitness.extra .later,它排除最后一次在位，允许中间有间断。
+B04,应许,如果西面去世，他在去世之前一定亲眼见过某一位基督,直接,路 2:26,Simeon.assurance,JointWitness.extra .assurance,此处接受保证的内容为真。若依据仅来自已经认定耶稣是基督，论证会循环。
+B05,事实判断,西面确实会去世,直接,,Simeon.dies,JointWitness.extra .death,没有这一步，上一个条件句可能永远用不上。
+C01,王职,把诗篇第 18 篇所指的受膏王位与大卫的王位认作同一个,额外,,w.song = w.david,CompleteWork.newPay .song,这里假定两个名称指同一个王位。
+C02,权柄,凡配受敬拜者，均对每一位所论活人或死者有权柄,额外,,Service.sacred,CompleteWork.newPay .right,这比只说耶稣有权柄强。权柄也不能代替个人的信从。
+C03,传讲,耶稣在指定的传讲使命中得到能力,额外,,w.empowered (jesus w) w.mission,Supplement.asksFor .strength,C03 至 C05 须是同一项使命。
+C04,传讲,耶稣领受了这项使命的委派,额外,,w.mandated (jesus w) w.mission,Supplement.asksFor .commission,能说一件事与受命说这件事是两个判断。
+C05,传讲,耶稣实际传达了这项使命所托付的信息,额外,,w.delivered (jesus w) w.mission,Supplement.asksFor .teaching,受命不自动保证已经完成。
+C06,祭司,在升天的那一天，耶稣担任祭司,额外,,w.priest (jesus w) (day w),Supplement.asksFor .initial,这里指定从哪一天起算。
+C07,祭司,从升天日起，若耶稣当天是祭司且次日仍活着，次日仍任祭司,额外,,Threefold.stays,Supplement.asksFor .tenure,配合 18 题和第 80 项，逐日推出祭司职分持续。
+F01,父的旨意,若耶稣的使命包括使某人复起，父就定意赐生命给这个人,,,,Inventory.Waiting.asks .purpose,把子的使命接到父的旨意上。
+F02,圣灵的凭据,圣灵内住于谁，谁就从圣灵所共有的神性得到凭据,,,,Inventory.Waiting.asks .gift,受托者和领受凭据的人必须是同一个人。
+F03,应许兑现,若同一来源对同一人既有旨意又给了凭据，必有一天兑现,,,,Inventory.Waiting.asks .faithful,这是关于神信实的实质前提，单凭同一本体得不到。
+F04,死亡止息,从兑现日起，所论人群中不再有人死亡,,,,Inventory.Waiting.asks .death,范围是整个模型所论的人，强于只说领受者不死。
+F05,生命延续,从兑现日起，领受者持续活着,,,,Inventory.Waiting.asks .life,死亡不再发生，单独看仍不能保证有人活着。
+F06,相见地点,从兑现日起，领受者一直住在更新的人间,,,,Inventory.Waiting.asks .home,这一步指定地点。只有相见还可能是在别处。
+F07,亲身相见,若中保所共有的神性向某人兑现应许，此人将在当天或以后亲见这位中保,,,,Inventory.Waiting.asks .meeting,这是重要信仰前提。只有应许兑现，还推不出面对面相见。
+F08,当下观察,提问的今天仍有人死亡,,,,Inventory.Waiting.asks .pending,结合 F04，可排除应许在今天或更早已兑现。
+F09,时间定位,耶稣升天的日子不晚于提问的今天,,,,Inventory.Waiting.asks .past,把相见放在升天之后。
+F10,显现的含义,若一位在更新的人间与人亲身相见，就把这位记为当天显现,,,,Inventory.Waiting.asks .observation,规则对任意位格和日子适用。
+F11,日历约定,若有首次满足亲见子、此后相见者长存且死亡止息的日子，表中再来日就指那一天,,,,Inventory.Waiting.asks .date,它给旧表的日期栏定含义。日子是否存在另由前面的条件推出。

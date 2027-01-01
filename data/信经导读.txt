@@ -1,0 +1,36 @@
+父与创造|独一的神|条件推导|F01 C07 C02|Origin.exact_price Ground.one_necessary_ground|共同根据与一处有限下锥可推出唯一根。把这个根识别为经文中的神，还要有理由把存在、必然性和位格结合。
+父与创造|称神为父|经文见证|F02 P14 E02|Third.no_unmarked_choice|父的名字来自祷告与启示。无标记的对称结构本身选不出父。
+父与创造|全能与知识|条件推导|N02 C08 A16|Attributes.power_at_source Attributes.all_answers_iff Attributes.impossible_target|能力用能实现哪些目标建模，知识用能区分哪些可能世界建模。两者都有限定，未复原神的全部属性。
+父与创造|天地万有与可见、不可见|经文见证|N01 F01 C04 W07|Origin.roots_coincide|万有的范围来自经文。三种依赖秩序即便各有唯一根，也要有关联条件，才能归给同一位。
+子与父|独一的主耶稣基督|条件推导|F01 T03 N06 D01|Derivation.identification|采用受差和代表人的两项身份限制，再加上修复能力的条件，得到道与耶稣同一。拿掉命名条件，纯数量并不给出名字。
+子与父|独生与万世以前|解释待定|N03 N04 T05|Joint.word_not_created Articles.article06|先在、从父受生、非受造是三个问题。道非受造有一条条件证明，永恒受生的含义没有由这一点穷尽。
+子与父|光与光辉的比喻|解释待定|F03 J08 T02|Articles.article07 Articles.image_test Information.identifiable_iff|光与光辉可以帮助解释关系。若同一比喻容许不同解释，就不能声称比喻唯一决定了本体论。
+子与父|完全的神性与同一本体|信经解释|T02 T01 N13|Expression.from_generator Generation.one_or_three Alternatives.independent|位格和本体分属两类。映照与配对可以生成三种关系位置。把给予同存在根据相连，并要求每个存在有这样的根据，才得到共同本体。
+子与父|受生有别于被造|条件推导|C01 N03 T05|Christology.uncreated_word Christology.scope_counterexample|若道也在一切开始存在者的量词范围内，受造就意味着自造。排除自造才得到反证。
+子与父|万物藉子而有|经文见证|N01 F01 C01|Christology.uncreated_word|量词范围和“藉着”的解释需要核实。没有从自然数运算推出创造历史。
+降生与救赎|为人和救恩而来|经文见证|F04 R03 G01 G04|Grace.costly_mercy Grace.alternative_release|代偿模型中不足部分要有来源。允许直接免除时，逻辑不强制同一个代偿模型。
+降生与救赎|圣灵、童女马利亚与降生|经文见证|F05 T04 N06|Christology.unique_reference|所生者的身份可按叙述追踪。怀孕与出生的真实性并非指称等式所能验证。
+降生与救赎|一位基督真实成为人|条件推导|T03 T08 T09 N05|Derivation.naming_and_natures Christology.two_natures|永恒性与受造性区分两性，持存和穷尽性保证特定时段内的二性述谓。没有证明完整的心意和意志理论。
+降生与救赎|一位中保|条件推导|D01 G06 G11|Mediator.both_natures_required Compact.compact_mediator|有限代表类或闭条件有紧致表示，配合各级需要都可满足，才可从逐项有人承担过渡到同一位承担一切。
+逾越与盼望|彼拉多任内受难|经文见证|F06 R01 A22 A23|Christology.two_respects|彼拉多、十字架和死亡的指认来自记载。按不同本性限定谓词，能检验同一主语的表述相容性。
+逾越与盼望|为罪、安葬与应验|信经解释|F07 R02 N07 P01|Grace.gift_size|保罗把事件和救恩意义连在一起。形式化并未独立鉴定每一项预言的所指，也没有指定唯一的救赎解释。
+逾越与盼望|第三日复活|条件推导|R04 R05 R06 R09 R10 N07|Joint.exactly_when Articles.article17 Articles.calendar_independence Account.reliability_price|在原 605 条中撤去四处关键前提，或在修订后 599 条中暂缓两条，就可检验相同报告下的相反事件。要再定为第三日，另需两个关于生死的日期界限。
+逾越与盼望|复活的身体与胜过死亡|经文见证|R11 R12 J13|Synthesis.event_iff|身体、死亡与继续活着要加上本性及时间索引。持续不再死也是历史模型的明列条件。
+逾越与盼望|升天与坐在父右边|经文见证|N08 F08 R13|Testimony.text_alone|使徒的解释把升高、右边与尊荣连结。不能从词语求出天上的空间坐标。
+逾越与盼望|荣耀再来与审判活人死人|经文见证|N09 F09 E08 E09 A16|Testimony.exact_identification|受审范围与再来的应许有相应经文。确切日期没有从描述唯一确定。
+逾越与盼望|国度没有穷尽|经文见证|H04 N09 A15 A22|Theory.finite_core|王权应许与其不同时间的表达应分开讨论。逻辑只复制给定的蕴涵，不为预言自动指定唯一实现方式。
+圣灵|灵与主的称谓|解释待定|F10 T06 T07 T01|Articles.article22 Requirements.title_iff Communion.naive_identity_fails|若把每处“是神”一律解释为与同一个位格严格相等，就会抹去位格区别。经文使用的“是”需要逐处辨明。
+圣灵|赐生命|经文见证|N10 J07 J02 T10|Grace.observing_is_not_intervening|经文涉及内住、生命、果子与应许。看到结果和确定它的原因是不同推理。
+圣灵|从父出来与受差遣|解释待定|N11 T06|Articles.article24 Articles.procession_open Creed.freedom|使用从父出来的表述。三位的计数并不能裁决“和子”争论，模型中的角色名也不提供永恒发出的机制。
+圣灵|与父子同受敬拜和荣耀|信经解释|N13 C02 T01|Articles.article25 Articles.divine_only_insufficient|采用敬拜根据在完整神性上的一致性。只敬拜神这个必要条件本身没有给出同一充分条件。
+圣灵|借先知说话|经文见证|N12 B10 D13 D14|Grace.faithful_report_of_opposites|保留人类传述者、叙事者、被引述者与神圣来源的区别。被引述的话不一定是叙述者赞同的命题。
+教会与将来|独一的教会|信经解释|B01 B02 B04 J17|Continuity.criterion|一个身体与不同肢体可以并存。合一、可辨认的同一性和组织形式不是同一个数学条件。
+教会与将来|圣洁、普世与使徒根基|信经解释|N14 N15 B03 B09|Sharing.all_persons_all_goals|圣洁的方向、向万民开放和使徒根基各有经文。不能用其中一个单独代替全部含义。
+教会与将来|一洗与罪得赦免|信经解释|F11 B03 B04 G08|Theory.some_actual_constraint|保留彼得答复中的悔改、受洗和赦免关系。没有预先指定全部施洗方式与施恩次序。
+教会与将来|死人复活|条件推导|R07 R08 E10 J13 N10|Articles.article30 Bridges.summons Bridges.not_one_scope|单有一个复活实例不能推出所有人复活。“属基督者”和“一切死人”还须分别给出普遍化前提。
+教会与将来|来世生命与新创造|经文见证|N16 F12 E11 E14|Articles.article31 Articles.guests_open Creed.two_interpretations|作为应许来读未来的生命。形式结果说明应许的内容和前提，没有独立观察未来。
+门徒生活|爱神、爱近人与爱仇敌|规范前提|K12 D03 M08 M09 M10 K02|Discipleship.reach_of_command Reflection.dichotomy Fold.from_one_self Discipleship.bridge|神先爱人的见证与回应的要求在经文中相连。扩展到仇敌时，需要经文的明确命令或另加受益者范围的理由。
+门徒生活|赦免与悔改|规范前提|K08 K09 A14 G08|Grace.without_quota Grace.forgive_with_boundary|每一轮悔改重新得到相关资格，才给出无最后一例的归纳。饶恕和恢复信任可以区分。
+门徒生活|恩典、信心和行为|信经解释|G01 G02 G03 G07|Grace.same_observations Grace.causal_difference|在观测上完全相同的两种机制，可以对改变行为有不同结果。模型展示区别，没有消除各传统的全部分歧。
+门徒生活|服事与舍己|规范前提|K10 K11 J14 J15 L17|Obligation.consistent_duty Practice.equality_not_unlimited_sacrifice|无冲突的帮助有可推导的保障。稀缺以及舍己的代价说明等权不足以决定一切行动。
+门徒生活|祷告、主餐与差遣|经文见证|E01 E02 E03 B05 B06 B03|Obligation.as_yourself|记念、宣告、共同需要与托付均有相应推论。如何理解圣餐临在以及如何具体实践没有在此统一裁决。

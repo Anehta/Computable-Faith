@@ -1,0 +1,4080 @@
+{
+  "Arche.Archive.active": {
+    "path": "Arche/Archive.lean",
+    "line": 105,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V} {s : Nat} (L : Arche.History.Life Bool),\n  (∀ (i : Bool), L i s) → Arche.History.InPerson (Arche.Archive.setup r s) (Arche.Cases.names Arche.Cases.J) L",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Archive.all_logs": {
+    "path": "Arche/Archive.lean",
+    "line": 217,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} (r : Arche.Archive.Logs W V),\n  ∃ I f s d,\n    Arche.Onto f ∧\n      Arche.Inj s ∧\n        (∀ (w : W), s (f w) = r w) ∧\n          Arche.Archive.Reconstruction s d (Arche.Cases.life true) ∧\n            Arche.Archive.Reconstruction s d (Arche.Cases.life false) ∧\n              Arche.History.Returns (Arche.Cases.life true) Arche.Cases.J ∧\n                ¬∃ p, Arche.History.Returns (Arche.Cases.life false) p",
+    "uses": [
+      "Arche.Archive.nobody",
+      "Arche.Archive.recordable",
+      "Arche.Archive.remove_duplicates",
+      "Arche.Cases.recovered"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.both_signs": {
+    "path": "Arche/Archive.lean",
+    "line": 209,
+    "module": "Arche.Archive",
+    "statement": "(¬∀ (X : Type) (L : Arche.History.Life X), Arche.Bare.IsThere X → ∃ i, Arche.History.Returns L i) ∧\n  ¬∀ (X : Type) (L : Arche.History.Life X), Arche.Bare.IsThere X → ¬∃ i, Arche.History.Returns L i",
+    "uses": [
+      "Arche.Archive.existence_only",
+      "Arche.Cases.recovered"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.causal_iff": {
+    "path": "Arche/Archive.lean",
+    "line": 67,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V} {s : Nat},\n  Arche.History.PastCausal (Arche.Archive.setup r s) ↔ Arche.Archive.Before r s",
+    "uses": [
+      "Arche.Archive.coding",
+      "Arche.Archive.key_iff",
+      "Arche.History.view_iff",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.coding": {
+    "path": "Arche/Archive.lean",
+    "line": 38,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} (x y : Option V), Option.map Sum.inr x = Option.map Sum.inr y ↔ x = y",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Archive.compatible_live": {
+    "path": "Arche/Archive.lean",
+    "line": 163,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V} {t : Nat},\n  Arche.Inj r →\n    Arche.Archive.Before r 2 →\n      Arche.Archive.Changed r t →\n        Arche.Archive.Reconstruction r (Arche.Archive.setup r 2) (Arche.Cases.life true) ∧\n          Arche.History.Fresh (Arche.Archive.setup r 2) 1 t",
+    "uses": [
+      "Arche.Archive.active",
+      "Arche.Archive.causal_iff",
+      "Arche.Archive.fresh_iff",
+      "Arche.Archive.laws",
+      "Arche.Archive.role",
+      "Arche.Cases.died"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.existence_only": {
+    "path": "Arche/Archive.lean",
+    "line": 202,
+    "module": "Arche.Archive",
+    "statement": "∀ (target : (I : Type) → Arche.History.Life I → Prop),\n  (∀ (I : Type) (L : Arche.History.Life I), target I L → ∃ p, Arche.History.Returns L p) →\n    ¬∀ (I : Type) (L : Arche.History.Life I), Arche.Bare.IsThere I → target I L",
+    "uses": [
+      "Arche.Archive.nobody"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.fresh_iff": {
+    "path": "Arche/Archive.lean",
+    "line": 112,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V} {s t : Nat},\n  Arche.Archive.Before r s →\n    ∀ (day : Nat), Arche.History.Fresh (Arche.Archive.setup r s) day t ↔ day < s ∧ Arche.Archive.Changed r t",
+    "uses": [
+      "Arche.Archive.coding",
+      "Arche.Archive.key_iff",
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.key_iff": {
+    "path": "Arche/Archive.lean",
+    "line": 51,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V} {s t : Nat} {a b : W} (x : Arche.Cases.Node),\n  x = Arche.Relay.Station.origin ∨ x = Arche.Relay.Station.actor Arche.Cases.J →\n    (Arche.History.View (Arche.Archive.setup r s).state t x a =\n        Arche.History.View (Arche.Archive.setup r s).state t x b ↔\n      t < s ∨ a = b)",
+    "uses": [
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.key_read": {
+    "path": "Arche/Archive.lean",
+    "line": 42,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} (s : Nat), Arche.Inj (Arche.Archive.key s)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Archive.laws": {
+    "path": "Arche/Archive.lean",
+    "line": 89,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V} {s : Nat},\n  Arche.Inj r → Arche.Archive.Before r s → Arche.Transmission.Laws (Arche.Archive.setup r s)",
+    "uses": [
+      "Arche.Archive.causal_iff",
+      "Arche.Archive.read",
+      "Arche.Bottleneck.from_gate",
+      "Arche.Ground.unique_primitive",
+      "Arche.History.causal",
+      "Arche.Relay.gate",
+      "Arche.Relay.graph",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.no_public_test": {
+    "path": "Arche/Archive.lean",
+    "line": 155,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V},\n  Arche.Inj r →\n    ∃ d L L',\n      Arche.Archive.Reconstruction r d L ∧\n        Arche.Archive.Reconstruction r d L' ∧\n          Arche.History.Returns L Arche.Cases.J ∧\n            ¬Arche.History.Returns L' Arche.Cases.J ∧ ∀ (t : Nat), ¬Arche.History.Fresh d 1 t",
+    "uses": [
+      "Arche.Archive.fresh_iff",
+      "Arche.Archive.recordable",
+      "Arche.Cases.recovered"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.nobody": {
+    "path": "Arche/Archive.lean",
+    "line": 184,
+    "module": "Arche.Archive",
+    "statement": "¬∃ p, Arche.History.Returns (Arche.Cases.life false) p",
+    "uses": [
+      "Arche.Cases.recovered"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.read": {
+    "path": "Arche/Archive.lean",
+    "line": 47,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V}, Arche.Inj r → Arche.Inj (Arche.Archive.publish r)",
+    "uses": [
+      "Arche.Archive.coding"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.recordable": {
+    "path": "Arche/Archive.lean",
+    "line": 147,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} {r : Arche.Archive.Logs W V},\n  Arche.Inj r → ∀ (b : Bool), Arche.Archive.Reconstruction r (Arche.Archive.setup r 0) (Arche.Cases.life b)",
+    "uses": [
+      "Arche.Archive.active",
+      "Arche.Archive.causal_iff",
+      "Arche.Archive.laws",
+      "Arche.Archive.role",
+      "Arche.Cases.died"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Archive.remove_duplicates": {
+    "path": "Arche/Archive.lean",
+    "line": 171,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} (r : Arche.Archive.Logs W V), ∃ I f v, Arche.Onto f ∧ Arche.Inj v ∧ ∀ (w : W), v (f w) = r w",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Archive.role": {
+    "path": "Arche/Archive.lean",
+    "line": 99,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} (r : Arche.Archive.Logs W V) (s : Nat),\n  Arche.Transmission.Original (Arche.Archive.setup r s) Arche.Relay.Station.origin ∧\n    Arche.Transmission.Channel (Arche.Archive.setup r s) Arche.Relay.Station.origin\n      (Arche.Relay.Station.actor Arche.Cases.J)",
+    "uses": [
+      "Arche.Archive.key_read",
+      "Arche.Info.complete_iff",
+      "Arche.Relay.first",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Archive.stronger_target": {
+    "path": "Arche/Archive.lean",
+    "line": 194,
+    "module": "Arche.Archive",
+    "statement": "∀ {W : Type u} {V : Type v} (r : Arche.Archive.Logs W V),\n  Arche.Inj r →\n    ∀ (target : Arche.Archive.Device W V → Arche.History.Life Bool → Prop),\n      (∀ (d : Arche.Archive.Device W V) (L : Arche.History.Life Bool), target d L → ∃ p, Arche.History.Returns L p) →\n        ¬∀ (d : Arche.Archive.Device W V) (L : Arche.History.Life Bool), Arche.Archive.Reconstruction r d L → target d L",
+    "uses": [
+      "Arche.Archive.nobody",
+      "Arche.Archive.recordable"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bare.any_sound_calculus": {
+    "path": "Arche/Bare.lean",
+    "line": 106,
+    "module": "Arche.Bare",
+    "statement": "∀ {M : Type u} (allowed : M → Prop) (derives : (M → Prop) → Prop),\n  (∀ (p : M → Prop), derives p → ∀ (m : M), allowed m → p m) →\n    ∀ (p : M → Prop) {a b : M}, allowed a → allowed b → p a → ¬p b → ¬derives p ∧ ¬derives fun m => ¬p m",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bare.exchange": {
+    "path": "Arche/Bare.lean",
+    "line": 44,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Type u} (x y : X), ∃ f, Arche.Bij f ∧ f x = y",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bare.genuine_input": {
+    "path": "Arche/Bare.lean",
+    "line": 39,
+    "module": "Arche.Bare",
+    "statement": "¬Arche.Bare.IsThere Empty",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bare.indistinguishable": {
+    "path": "Arche/Bare.lean",
+    "line": 96,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Type u} {Model : Type w} (reduct : Model → X) (assumptions : X → Prop) (target : Model → Prop) {a b : Model},\n  assumptions (reduct a) →\n    reduct a = reduct b →\n      target a →\n        ¬target b →\n          (¬∀ (m : Model), assumptions (reduct m) → target m) ∧ ¬∀ (m : Model), assumptions (reduct m) → ¬target m",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bare.no_distinction": {
+    "path": "Arche/Bare.lean",
+    "line": 66,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Type u} (p : X → Prop), Arche.Bare.Fixed p → (∀ (x : X), p x) ∨ ∀ (x : X), ¬p x",
+    "uses": [
+      "Arche.Bare.orbit"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bare.no_natural_choice": {
+    "path": "Arche/Bare.lean",
+    "line": 83,
+    "module": "Arche.Bare",
+    "statement": "¬∃ pick, ∀ (A : Type) (p : Nonempty A) (f : A → A), Arche.Bij f → f (pick A p) = pick A p",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bare.orbit": {
+    "path": "Arche/Bare.lean",
+    "line": 59,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Type u} (p : X → Prop), Arche.Bare.Fixed p ↔ Arche.Bare.Same p",
+    "uses": [
+      "Arche.Bare.exchange"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bare.price_of_naming": {
+    "path": "Arche/Bare.lean",
+    "line": 73,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Type u}, Nonempty X → ((∃ p, Arche.Bare.Fixed p ∧ Arche.Unique p) ↔ ∀ (x y : X), x = y)",
+    "uses": [
+      "Arche.Bare.orbit"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bare.start": {
+    "path": "Arche/Bare.lean",
+    "line": 34,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Type u}, Arche.Bare.IsThere X ↔ Nonempty X",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bottleneck.advance": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 48,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y : X} {mark : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      x ≠ r → ¬Arche.Bottleneck.Meet e r mark x y → ∃ z, e x z ∧ ¬Arche.Bottleneck.Meet e r mark z y",
+    "uses": [
+      "Arche.Bottleneck.consolidate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bottleneck.backwards": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 29,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y : X} {mark : X → Prop},\n  Arche.Bottleneck.Apart e r mark x y → Arche.Bottleneck.Apart e r mark y x",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bottleneck.base": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 63,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r y : X} {mark : X → Prop},\n  Arche.Ground.Source e r → ¬Arche.Bottleneck.Meet e r mark r y → Arche.Bottleneck.Apart e r mark r y",
+    "uses": [
+      "Arche.Route.paths",
+      "Arche.RouteOrder.endpt",
+      "Arche.RouteOrder.self"
+    ],
+    "foundations": []
+  },
+  "Arche.Bottleneck.common": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 113,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {mark observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      (∃ x, observe x) →\n        Arche.Bottleneck.Crossing e r mark observe → Arche.Unique (Arche.Bottleneck.First e r mark observe)",
+    "uses": [
+      "Arche.Bottleneck.pair_iff",
+      "Arche.RouteOrder.antisym",
+      "Arche.RouteOrder.below",
+      "Arche.RouteOrder.comesAfter",
+      "Arche.RouteOrder.nearest"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bottleneck.consolidate": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 35,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y : X} {mark : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      x ≠ r → (∀ (z : X), e x z → Arche.Bottleneck.Meet e r mark z y) → Arche.Bottleneck.Meet e r mark x y",
+    "uses": [
+      "Arche.RouteOrder.comesAfter",
+      "Arche.RouteOrder.if_children",
+      "Arche.RouteOrder.lower_of_ne",
+      "Arche.RouteOrder.nearest"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bottleneck.criterion": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 133,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {mark observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      (∃ x, observe x) →\n        (Arche.Bottleneck.Crossing e r mark observe ↔ Arche.Unique (Arche.Bottleneck.First e r mark observe))",
+    "uses": [
+      "Arche.Bottleneck.common",
+      "Arche.Bottleneck.from_gate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bottleneck.disjoint_routes": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 70,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y : X} {mark : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r → ¬Arche.Bottleneck.Meet e r mark x y → Arche.Bottleneck.Apart e r mark x y",
+    "uses": [
+      "Arche.Bottleneck.advance",
+      "Arche.Bottleneck.backwards",
+      "Arche.Bottleneck.base",
+      "Arche.Bottleneck.flip",
+      "Arche.Bottleneck.lift",
+      "Arche.RouteOrder.antisym",
+      "Arche.RouteOrder.self"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bottleneck.failure": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 139,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {mark observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      (∃ x, observe x) →\n        (¬∃ p, Arche.Bottleneck.Gate e r mark observe p) →\n          ∃ x y, observe x ∧ observe y ∧ Arche.Bottleneck.Apart e r mark x y",
+    "uses": [
+      "Arche.Bottleneck.common",
+      "Arche.Bottleneck.disjoint_routes",
+      "Arche.Bottleneck.pair_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Bottleneck.flip": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 25,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y : X} {mark : X → Prop},\n  Arche.Bottleneck.Meet e r mark x y → Arche.Bottleneck.Meet e r mark y x",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bottleneck.from_gate": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 130,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {mark observe : X → Prop} {p : X},\n  Arche.Bottleneck.Gate e r mark observe p → Arche.Bottleneck.Crossing e r mark observe",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Bottleneck.lift": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 55,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y a : X} {mark : X → Prop},\n  e x a → (mark x → ¬Arche.Path e y x) → Arche.Bottleneck.Apart e r mark a y → Arche.Bottleneck.Apart e r mark x y",
+    "uses": [
+      "Arche.Route.prepend",
+      "Arche.Route.trim"
+    ],
+    "foundations": []
+  },
+  "Arche.Bottleneck.pair_iff": {
+    "path": "Arche/Bottleneck.lean",
+    "line": 92,
+    "module": "Arche.Bottleneck",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r x y : X} {mark : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r → (Arche.Bottleneck.Intersect e r mark x y ↔ Arche.Bottleneck.Meet e r mark x y)",
+    "uses": [
+      "Arche.Bottleneck.disjoint_routes"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.actual_third": {
+    "path": "Arche/Calendar.lean",
+    "line": 106,
+    "module": "Arche.Calendar",
+    "statement": "∃ a o L,\n  Arche.Cases.Test a o L ∧ Arche.History.Fresh a 1 3 ∧ ¬L Arche.Cases.J 2 ∧ Arche.Calendar.Third L Arche.Cases.J 1",
+    "uses": [
+      "Arche.Calendar.any_time",
+      "Arche.Calendar.third_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.any_time": {
+    "path": "Arche/Calendar.lean",
+    "line": 91,
+    "module": "Arche.Calendar",
+    "statement": "∀ (k t : Nat),\n  1 < k →\n    k ≤ t →\n      Arche.Cases.Test (Arche.Relay.desk Arche.Cases.J t t) (Arche.Cases.names Arche.Cases.J)\n          (Arche.Calendar.schedule k) ∧\n        Arche.History.Fresh (Arche.Relay.desk Arche.Cases.J t t) 1 t ∧\n          Arche.Calendar.FirstAfter (Arche.Calendar.schedule k) Arche.Cases.J 1 k",
+    "uses": [
+      "Arche.Calendar.test_at",
+      "Arche.Calendar.when",
+      "Arche.Relay.timing"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.date": {
+    "path": "Arche/Calendar.lean",
+    "line": 48,
+    "module": "Arche.Calendar",
+    "statement": "∀ {P : Type u} {X : Type v} {W : Type w} {V : Type z} {L : Arche.History.Life P} {d k : Nat}\n  {a : Arche.History.System X W V} {owner : X → P} {r g : X},\n  Arche.Ground.Ends a.req →\n    Arche.Ground.Source a.req r →\n      Arche.History.PastCausal a →\n        Arche.Bottleneck.Gate a.req r a.human a.observer g →\n          Arche.History.InPerson a owner L →\n            Arche.History.Fresh a d k →\n              (∀ (i : Nat), d < i → i < k → ¬L (owner g) i) → Arche.Calendar.FirstAfter L (owner g) d k",
+    "uses": [
+      "Arche.Calendar.interval",
+      "Arche.History.living_window"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.dies": {
+    "path": "Arche/Calendar.lean",
+    "line": 73,
+    "module": "Arche.Calendar",
+    "statement": "∀ {k : Nat}, 1 < k → Arche.History.Death (Arche.Calendar.schedule k) Arche.Cases.J 1",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.fixed_data": {
+    "path": "Arche/Calendar.lean",
+    "line": 98,
+    "module": "Arche.Calendar",
+    "statement": "∃ a o L L',\n  Arche.Cases.Test a o L ∧\n    Arche.Cases.Test a o L' ∧\n      Arche.History.Fresh a 1 3 ∧\n        Arche.History.Returns L Arche.Cases.J ∧\n          Arche.History.Returns L' Arche.Cases.J ∧\n            Arche.Calendar.Third L Arche.Cases.J 1 ∧ ¬Arche.Calendar.Third L' Arche.Cases.J 1",
+    "uses": [
+      "Arche.Calendar.any_time",
+      "Arche.Calendar.unique_time"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.inclusive": {
+    "path": "Arche/Calendar.lean",
+    "line": 56,
+    "module": "Arche.Calendar",
+    "statement": "∀ {P : Type u} {X : Type v} {W : Type w} {V : Type z} {L : Arche.History.Life P} {d : Nat}\n  {a : Arche.History.System X W V} {owner : X → P} {r g : X},\n  Arche.Transmission.Laws a →\n    Arche.Transmission.Original a r →\n      Arche.Transmission.Channel a r g →\n        Arche.History.PastCausal a →\n          Arche.History.InPerson a owner L →\n            Arche.History.Death L (owner g) d →\n              ¬L (owner g) (d + 1) →\n                Arche.History.Fresh a d (d + 2) → Arche.Calendar.Third L (owner g) d ∧ Arche.History.Returns L (owner g)",
+    "uses": [
+      "Arche.Calendar.date"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.interval": {
+    "path": "Arche/Calendar.lean",
+    "line": 22,
+    "module": "Arche.Calendar",
+    "statement": "∀ {P : Type u} {L : Arche.History.Life P} {p : P} {d k : Nat},\n  Arche.Calendar.FirstAfter L p d k ↔ (∀ (i : Nat), d < i → i < k → ¬L p i) ∧ Arche.History.Within L p d k",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Calendar.test_at": {
+    "path": "Arche/Calendar.lean",
+    "line": 84,
+    "module": "Arche.Calendar",
+    "statement": "∀ {k s t : Nat},\n  1 < k →\n    k ≤ s →\n      s ≤ t →\n        Arche.Cases.Test (Arche.Relay.desk Arche.Cases.J s t) (Arche.Cases.names Arche.Cases.J)\n          (Arche.Calendar.schedule k)",
+    "uses": [
+      "Arche.Calendar.dies",
+      "Arche.Relay.causalPast",
+      "Arche.Relay.channel",
+      "Arche.Relay.involved",
+      "Arche.Relay.laws",
+      "Arche.Relay.original"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.third_iff": {
+    "path": "Arche/Calendar.lean",
+    "line": 34,
+    "module": "Arche.Calendar",
+    "statement": "∀ {P : Type u} {L : Arche.History.Life P} {p : P} {d : Nat}, Arche.Calendar.Third L p d ↔ ¬L p (d + 1) ∧ L p (d + 2)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Calendar.unique_time": {
+    "path": "Arche/Calendar.lean",
+    "line": 19,
+    "module": "Arche.Calendar",
+    "statement": "∀ {P : Type u} {L : Arche.History.Life P} {p : P} {d k j : Nat},\n  Arche.Calendar.FirstAfter L p d k → Arche.Calendar.FirstAfter L p d j → k = j",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Calendar.when": {
+    "path": "Arche/Calendar.lean",
+    "line": 76,
+    "module": "Arche.Calendar",
+    "statement": "∀ {k : Nat}, 1 < k → Arche.Calendar.FirstAfter (Arche.Calendar.schedule k) Arche.Cases.J 1 k",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.both": {
+    "path": "Arche/Cases.lean",
+    "line": 86,
+    "module": "Arche.Cases",
+    "statement": "∀ (i : Bool),\n  (∃ L, Arche.Cases.Test Arche.Cases.delayed (Arche.Cases.names i) L ∧ Arche.History.Returns L Arche.Cases.J) ∧\n    ∃ L, Arche.Cases.Test Arche.Cases.delayed (Arche.Cases.names i) L ∧ ¬Arche.History.Returns L Arche.Cases.J",
+    "uses": [
+      "Arche.Cases.old",
+      "Arche.Cases.recovered"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.died": {
+    "path": "Arche/Cases.lean",
+    "line": 26,
+    "module": "Arche.Cases",
+    "statement": "∀ (b : Bool), Arche.History.Death (Arche.Cases.life b) Arche.Cases.J 1",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Cases.even_identified": {
+    "path": "Arche/Cases.lean",
+    "line": 94,
+    "module": "Arche.Cases",
+    "statement": "Arche.Cases.names Arche.Cases.J Arche.Relay.Station.origin =\n    Arche.Cases.names Arche.Cases.J (Arche.Relay.Station.actor Arche.Cases.J) ∧\n  (∃ L,\n      Arche.Cases.Test Arche.Cases.delayed (Arche.Cases.names Arche.Cases.J) L ∧\n        Arche.History.Returns L Arche.Cases.J) ∧\n    ∃ L,\n      Arche.Cases.Test Arche.Cases.delayed (Arche.Cases.names Arche.Cases.J) L ∧ ¬Arche.History.Returns L Arche.Cases.J",
+    "uses": [
+      "Arche.Cases.both"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.fresh": {
+    "path": "Arche/Cases.lean",
+    "line": 70,
+    "module": "Arche.Cases",
+    "statement": "Arche.History.Fresh Arche.Cases.live 1 2",
+    "uses": [
+      "Arche.Relay.timing"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.from_existence": {
+    "path": "Arche/Cases.lean",
+    "line": 113,
+    "module": "Arche.Cases",
+    "statement": "∀ (claim : Arche.Cases.Board → (Arche.Cases.Node → Bool) → Arche.History.Life Bool → Prop),\n  (∀ (d : Arche.Cases.Board) (o : Arche.Cases.Node → Bool) (L : Arche.History.Life Bool),\n      claim d o L → Arche.History.Returns L Arche.Cases.J) →\n    ¬∀ (d : Arche.Cases.Board) (o : Arche.Cases.Node → Bool) (L : Arche.History.Life Bool),\n        Arche.Bare.IsThere Arche.Cases.Node → claim d o L",
+    "uses": [
+      "Arche.Cases.stronger"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.late_but_old": {
+    "path": "Arche/Cases.lean",
+    "line": 67,
+    "module": "Arche.Cases",
+    "statement": "∀ (limit : Nat), ¬Arche.History.Fresh Arche.Cases.delayed 1 limit",
+    "uses": [
+      "Arche.Relay.timing"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.machine": {
+    "path": "Arche/Cases.lean",
+    "line": 131,
+    "module": "Arche.Cases",
+    "statement": "Arche.Transmission.Laws Arche.Cases.live ∧\n  Arche.History.PastCausal Arche.Cases.live ∧\n    Arche.Transmission.Original Arche.Cases.live Arche.Relay.Station.origin ∧\n      Arche.Transmission.Channel Arche.Cases.live Arche.Relay.Station.origin (Arche.Relay.Station.actor Arche.Cases.J) ∧\n        Arche.History.Death (Arche.Cases.life false) Arche.Cases.J 1 ∧\n          Arche.History.Fresh Arche.Cases.live 1 2 ∧\n            ¬Arche.History.Returns (Arche.Cases.life false) Arche.Cases.J ∧\n              ¬Arche.History.InPerson Arche.Cases.live (Arche.Cases.names Arche.Cases.J) (Arche.Cases.life false)",
+    "uses": [
+      "Arche.Cases.died",
+      "Arche.Cases.fresh",
+      "Arche.Cases.newTrial",
+      "Arche.Cases.recovered",
+      "Arche.Cases.still",
+      "Arche.Relay.involved"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.newTrial": {
+    "path": "Arche/Cases.lean",
+    "line": 62,
+    "module": "Arche.Cases",
+    "statement": "∀ (i : Bool), Arche.Cases.Test Arche.Cases.live (Arche.Cases.names i) (Arche.Cases.life true)",
+    "uses": [
+      "Arche.Cases.died",
+      "Arche.Relay.causalPast",
+      "Arche.Relay.channel",
+      "Arche.Relay.involved",
+      "Arche.Relay.laws",
+      "Arche.Relay.original"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.next_life": {
+    "path": "Arche/Cases.lean",
+    "line": 120,
+    "module": "Arche.Cases",
+    "statement": "∀ {d : Arche.Cases.Board} {o : Arche.Cases.Node → Bool} {L : Arche.History.Life Bool},\n  Arche.Cases.Test d o L → Arche.History.Fresh d 1 2 → L Arche.Cases.J 2 ∧ Arche.History.Returns L Arche.Cases.J",
+    "uses": [
+      "Arche.History.next_slot",
+      "Arche.History.same_bearer"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.no_identification": {
+    "path": "Arche/Cases.lean",
+    "line": 139,
+    "module": "Arche.Cases",
+    "statement": "∃ d L o o',\n  Arche.Cases.Test d o L ∧\n    Arche.Cases.Test d o' L ∧\n      Arche.History.Fresh d 1 2 ∧\n        (∀ (i : Bool), o (Arche.Relay.Station.actor i) = o' (Arche.Relay.Station.actor i)) ∧\n          o Arche.Relay.Station.origin = o (Arche.Relay.Station.actor Arche.Cases.J) ∧\n            o' Arche.Relay.Station.origin ≠ o' (Arche.Relay.Station.actor Arche.Cases.J)",
+    "uses": [
+      "Arche.Cases.fresh",
+      "Arche.Cases.newTrial"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.old": {
+    "path": "Arche/Cases.lean",
+    "line": 57,
+    "module": "Arche.Cases",
+    "statement": "∀ (i b : Bool), Arche.Cases.Test Arche.Cases.delayed (Arche.Cases.names i) (Arche.Cases.life b)",
+    "uses": [
+      "Arche.Cases.died",
+      "Arche.Relay.causalPast",
+      "Arche.Relay.channel",
+      "Arche.Relay.involved",
+      "Arche.Relay.laws",
+      "Arche.Relay.original"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.output_is_sensitive": {
+    "path": "Arche/Cases.lean",
+    "line": 79,
+    "module": "Arche.Cases",
+    "statement": "∀ (i : Bool),\n  Arche.Cases.delayed.state (Arche.Relay.Station.terminal i) true 2 = some true ∧\n    Arche.Cases.delayed.state (Arche.Relay.Station.terminal i) false 2 = some false",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Cases.realized": {
+    "path": "Arche/Cases.lean",
+    "line": 128,
+    "module": "Arche.Cases",
+    "statement": "∃ d o L, Arche.Cases.Test d o L ∧ Arche.History.Fresh d 1 2 ∧ L Arche.Cases.J 2 ∧ Arche.History.Returns L Arche.Cases.J",
+    "uses": [
+      "Arche.Cases.fresh",
+      "Arche.Cases.newTrial",
+      "Arche.Cases.next_life"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.recovered": {
+    "path": "Arche/Cases.lean",
+    "line": 30,
+    "module": "Arche.Cases",
+    "statement": "∀ (b : Bool), Arche.History.Returns (Arche.Cases.life b) Arche.Cases.J ↔ b = true",
+    "uses": [
+      "Arche.Cases.died"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.same_records_different_gate": {
+    "path": "Arche/Cases.lean",
+    "line": 148,
+    "module": "Arche.Cases",
+    "statement": "∃ d d',\n  Arche.Transmission.Laws d ∧\n    Arche.Transmission.Laws d' ∧\n      d.state = d'.state ∧\n        d.present = d'.present ∧\n          d.observer = d'.observer ∧\n            d.human = d'.human ∧\n              Arche.Transmission.Channel d Arche.Relay.Station.origin (Arche.Relay.Station.actor Arche.Cases.J) ∧\n                ¬Arche.Transmission.Channel d' Arche.Relay.Station.origin (Arche.Relay.Station.actor Arche.Cases.J) ∧\n                  Arche.Transmission.Channel d' Arche.Relay.Station.origin (Arche.Relay.Station.actor Arche.Cases.K)",
+    "uses": [
+      "Arche.Cases.newTrial",
+      "Arche.Relay.channel",
+      "Arche.Relay.chosen_iff",
+      "Arche.Relay.laws"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.same_visible_history": {
+    "path": "Arche/Cases.lean",
+    "line": 73,
+    "module": "Arche.Cases",
+    "statement": "Arche.Cases.delayed.req = Arche.Cases.live.req ∧\n  Arche.Cases.delayed.present = Arche.Cases.live.present ∧\n    Arche.Cases.delayed.observer = Arche.Cases.live.observer ∧\n      Arche.Cases.delayed.human = Arche.Cases.live.human ∧\n        ∀ (x : Arche.Relay.Station Bool),\n          Arche.Cases.delayed.observer x → Arche.Cases.delayed.state x = Arche.Cases.live.state x",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Cases.still": {
+    "path": "Arche/Cases.lean",
+    "line": 39,
+    "module": "Arche.Cases",
+    "statement": "∀ (i : Nat), 1 ≤ i → ¬Arche.Cases.life false Arche.Cases.J i",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.strong_independence": {
+    "path": "Arche/Cases.lean",
+    "line": 100,
+    "module": "Arche.Cases",
+    "statement": "(¬∀ (d : Arche.Cases.Board) (o : Arche.Cases.Node → Bool) (L : Arche.History.Life Bool),\n      Arche.Cases.Test d o L → Arche.History.Returns L Arche.Cases.J) ∧\n  ¬∀ (d : Arche.Cases.Board) (o : Arche.Cases.Node → Bool) (L : Arche.History.Life Bool),\n      Arche.Cases.Test d o L → ¬Arche.History.Returns L Arche.Cases.J",
+    "uses": [
+      "Arche.Cases.both"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cases.stronger": {
+    "path": "Arche/Cases.lean",
+    "line": 108,
+    "module": "Arche.Cases",
+    "statement": "∀ (claim : Arche.Cases.Board → (Arche.Cases.Node → Bool) → Arche.History.Life Bool → Prop),\n  (∀ (d : Arche.Cases.Board) (o : Arche.Cases.Node → Bool) (L : Arche.History.Life Bool),\n      claim d o L → Arche.History.Returns L Arche.Cases.J) →\n    ¬∀ (d : Arche.Cases.Board) (o : Arche.Cases.Node → Bool) (L : Arche.History.Life Bool),\n        Arche.Cases.Test d o L → claim d o L",
+    "uses": [
+      "Arche.Cases.strong_independence"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.antisym": {
+    "path": "Arche/Chain.lean",
+    "line": 28,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} {a b : Arche.Chain.Group X}, Arche.Chain.Sub a b → Arche.Chain.Sub b a → a = b",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.compareWith": {
+    "path": "Arche/Chain.lean",
+    "line": 52,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (choose : Arche.Chain.Group X → X) {a : Arche.Chain.Group X},\n  Arche.Chain.Tight choose a →\n    ∀ {b : Arche.Chain.Group X},\n      Arche.Chain.Stage choose b → Arche.Chain.Sub b a ∨ Arche.Chain.Sub (Arche.Chain.Next choose a) b",
+    "uses": [
+      "Arche.Chain.extend",
+      "Arche.Chain.le_self",
+      "Arche.Chain.member",
+      "Arche.Chain.trans"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.extend": {
+    "path": "Arche/Chain.lean",
+    "line": 50,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (choose : Arche.Chain.Group X → X) (a : Arche.Chain.Group X),\n  Arche.Chain.Sub a (Arche.Chain.Next choose a)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Chain.induction": {
+    "path": "Arche/Chain.lean",
+    "line": 120,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (P : Arche.Chain.Group X → Prop),\n  P Arche.Chain.EmptyG →\n    (∀ (s : Arche.Chain.Group X) (x : X), P s → P (Arche.Chain.Add s x)) →\n      (∀ (F : Arche.Chain.Group X → Prop),\n          Arche.Chain.Linear F → (∀ (s : Arche.Chain.Group X), F s → P s) → P (Arche.Chain.Union F)) →\n        P Arche.Chain.FullG",
+    "uses": [
+      "Arche.Chain.top",
+      "Arche.Chain.tower"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.le_self": {
+    "path": "Arche/Chain.lean",
+    "line": 26,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (a : Arche.Chain.Group X), Arche.Chain.Sub a a",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Chain.member": {
+    "path": "Arche/Chain.lean",
+    "line": 34,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} {A : Arche.Chain.Group X} {F : Arche.Chain.Group X → Prop}, F A → Arche.Chain.Sub A (Arche.Chain.Union F)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Chain.tight": {
+    "path": "Arche/Chain.lean",
+    "line": 72,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (choose : Arche.Chain.Group X → X) {a : Arche.Chain.Group X},\n  Arche.Chain.Stage choose a → Arche.Chain.Tight choose a",
+    "uses": [
+      "Arche.Chain.antisym",
+      "Arche.Chain.compareWith",
+      "Arche.Chain.extend",
+      "Arche.Chain.le_self",
+      "Arche.Chain.member",
+      "Arche.Chain.trans"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.top": {
+    "path": "Arche/Chain.lean",
+    "line": 108,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (choose : Arche.Chain.Group X → X),\n  (∀ (s : Arche.Chain.Group X), (∃ x, ¬s x) → ¬s (choose s)) → Arche.Chain.Stage choose Arche.Chain.FullG",
+    "uses": [
+      "Arche.Chain.antisym"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.tower": {
+    "path": "Arche/Chain.lean",
+    "line": 102,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} (choose : Arche.Chain.Group X → X), Arche.Chain.Linear (Arche.Chain.Stage choose)",
+    "uses": [
+      "Arche.Chain.compareWith",
+      "Arche.Chain.extend",
+      "Arche.Chain.tight",
+      "Arche.Chain.trans"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Chain.trans": {
+    "path": "Arche/Chain.lean",
+    "line": 31,
+    "module": "Arche.Chain",
+    "statement": "∀ {X : Type u} {a b c : Arche.Chain.Group X}, Arche.Chain.Sub a b → Arche.Chain.Sub b c → Arche.Chain.Sub a c",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Choices.common": {
+    "path": "Arche/Choices.lean",
+    "line": 82,
+    "module": "Arche.Choices",
+    "statement": "∀ {I : Type u} {B : Type v} {R : B → Arche.Selection.Rule I},\n  Arche.Selection.Laws (Arche.Choices.Joint R) → Arche.Choices.NoBackup R → Arche.Unique (Arche.Choices.Personal R)",
+    "uses": [
+      "Arche.Selection.exactly_one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Choices.joint_can_hide_backups": {
+    "path": "Arche/Choices.lean",
+    "line": 99,
+    "module": "Arche.Choices",
+    "statement": "Arche.Selection.Laws (Arche.Choices.Joint Arche.Choices.mixed) ∧\n  ¬Arche.Choices.NoBackup Arche.Choices.mixed ∧ ¬∃ i, Arche.Choices.Personal Arche.Choices.mixed i",
+    "uses": [
+      "Arche.Choices.without_dual",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Choices.more_dual": {
+    "path": "Arche/Choices.lean",
+    "line": 25,
+    "module": "Arche.Choices",
+    "statement": "Arche.Selection.Dual Arche.Choices.More",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Choices.more_mono": {
+    "path": "Arche/Choices.lean",
+    "line": 19,
+    "module": "Arche.Choices",
+    "statement": "Arche.Selection.Mono Arche.Choices.More",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Choices.table_result": {
+    "path": "Arche/Choices.lean",
+    "line": 33,
+    "module": "Arche.Choices",
+    "statement": "(Arche.Choices.More fun i => Arche.Choices.More (Arche.Choices.table i)) ∧\n  ¬Arche.Choices.More fun j => Arche.Choices.More fun i => Arche.Choices.table i j",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Choices.without_dual": {
+    "path": "Arche/Choices.lean",
+    "line": 46,
+    "module": "Arche.Choices",
+    "statement": "Arche.Selection.Mono Arche.Choices.either ∧\n  Arche.Selection.Interchange Arche.Choices.either ∧\n    ¬Arche.Selection.Dual Arche.Choices.either ∧ ¬∃ i, Arche.Selection.Carries Arche.Choices.either i",
+    "uses": [
+      "Arche.Selection.as_point",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Choices.without_exchange": {
+    "path": "Arche/Choices.lean",
+    "line": 36,
+    "module": "Arche.Choices",
+    "statement": "Arche.Selection.Mono Arche.Choices.More ∧\n  Arche.Selection.Dual Arche.Choices.More ∧\n    ¬Arche.Selection.Interchange Arche.Choices.More ∧ ¬∃ i, Arche.Selection.Carries Arche.Choices.More i",
+    "uses": [
+      "Arche.Choices.more_dual",
+      "Arche.Choices.more_mono",
+      "Arche.Choices.table_result"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Choices.without_mono": {
+    "path": "Arche/Choices.lean",
+    "line": 62,
+    "module": "Arche.Choices",
+    "statement": "Arche.Selection.Dual Arche.Choices.contrary ∧\n  Arche.Selection.Interchange Arche.Choices.contrary ∧\n    ¬Arche.Selection.Mono Arche.Choices.contrary ∧ ¬∃ i, Arche.Selection.Carries Arche.Choices.contrary i",
+    "uses": [
+      "Arche.Selection.as_point",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Counting.dichotomy": {
+    "path": "Arche/Counting.lean",
+    "line": 77,
+    "module": "Arche.Counting",
+    "statement": "∀ (X : Type u) (d : Nat), Arche.Counting.Room X d ∨ ∃ k, k < d ∧ ∃ g, Arche.Bij g",
+    "uses": [
+      "Arche.Counting.finite"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Counting.finite": {
+    "path": "Arche/Counting.lean",
+    "line": 59,
+    "module": "Arche.Counting",
+    "statement": "∀ {X : Type u} {n : Nat} (f : Fin n → X), Arche.Onto f → ∃ k, k ≤ n ∧ ∃ g, Arche.Bij g",
+    "uses": [
+      "Arche.Counting.shorten"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Counting.holes": {
+    "path": "Arche/Counting.lean",
+    "line": 15,
+    "module": "Arche.Counting",
+    "statement": "∀ (m : Nat), Arche.Counting.Room (Fin m) m",
+    "uses": [
+      "Arche.Bare.exchange"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Counting.shorten": {
+    "path": "Arche/Counting.lean",
+    "line": 44,
+    "module": "Arche.Counting",
+    "statement": "∀ {X : Type u} {n : Nat} (f : Fin (n + 1) → X),\n  Arche.Onto f → ∀ {i j : Fin (n + 1)}, i ≠ j → f i = f j → ∃ g, Arche.Onto g",
+    "uses": [
+      "Arche.Bare.exchange"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Counting.shrink": {
+    "path": "Arche/Counting.lean",
+    "line": 12,
+    "module": "Arche.Counting",
+    "statement": "∀ {X : Type u} {a b : Nat}, Arche.Counting.Room X b → a ≤ b → Arche.Counting.Room X a",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Coverage.after_iff": {
+    "path": "Arche/Coverage.lean",
+    "line": 65,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B : Arche.History.Life P},\n  (∃ L, Arche.Coverage.Allowed d o A B L) →\n    ∀ (p : P) (n : Nat),\n      (∀ (L : Arche.History.Life P), Arche.Coverage.Allowed d o A B L → Arche.History.After L p n) ↔\n        ∃ k, n < k ∧ (A p k ∨ Arche.Coverage.Speaks d o p k)",
+    "uses": [
+      "Arche.Coverage.extremes",
+      "Arche.Coverage.range"
+    ],
+    "foundations": []
+  },
+  "Arche.Coverage.complete": {
+    "path": "Arche/Coverage.lean",
+    "line": 47,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B : Arche.History.Life P},\n  (∃ L, Arche.Coverage.Allowed d o A B L) →\n    ∀ (pos neg : Arche.History.Life P),\n      (∀ (L : Arche.History.Life P),\n          Arche.Coverage.Allowed d o A B L → Arche.Coverage.Extends pos L ∧ Arche.Coverage.Extends L neg) ↔\n        Arche.Coverage.Extends pos (Arche.Coverage.least d o A) ∧ Arche.Coverage.Extends B neg",
+    "uses": [
+      "Arche.Coverage.extremes",
+      "Arche.Coverage.range"
+    ],
+    "foundations": []
+  },
+  "Arche.Coverage.excluded": {
+    "path": "Arche/Coverage.lean",
+    "line": 61,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B : Arche.History.Life P},\n  (∃ L, Arche.Coverage.Allowed d o A B L) →\n    ∀ (p : P) (n : Nat), (∀ (L : Arche.History.Life P), Arche.Coverage.Allowed d o A B L → ¬L p n) ↔ ¬B p n",
+    "uses": [
+      "Arche.Coverage.extremes"
+    ],
+    "foundations": []
+  },
+  "Arche.Coverage.extremes": {
+    "path": "Arche/Coverage.lean",
+    "line": 38,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B : Arche.History.Life P},\n  (∃ L, Arche.Coverage.Allowed d o A B L) →\n    Arche.Coverage.Allowed d o A B (Arche.Coverage.least d o A) ∧ Arche.Coverage.Allowed d o A B B",
+    "uses": [
+      "Arche.Coverage.range"
+    ],
+    "foundations": []
+  },
+  "Arche.Coverage.finite_limit": {
+    "path": "Arche/Coverage.lean",
+    "line": 74,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B : Arche.History.Life P},\n  (∃ L, Arche.Coverage.Allowed d o A B L) →\n    ∀ (p : P) (last : Nat),\n      (∀ (i : Nat), last < i → ¬A p i ∧ ¬Arche.Coverage.Speaks d o p i) →\n        ∀ (start : Nat), ∃ L, Arche.Coverage.Allowed d o A B L ∧ ∃ i, start ≤ i ∧ ¬L p i",
+    "uses": [
+      "Arche.Coverage.extremes"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Coverage.forced": {
+    "path": "Arche/Coverage.lean",
+    "line": 57,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B : Arche.History.Life P},\n  (∃ L, Arche.Coverage.Allowed d o A B L) →\n    ∀ (p : P) (n : Nat),\n      (∀ (L : Arche.History.Life P), Arche.Coverage.Allowed d o A B L → L p n) ↔ A p n ∨ Arche.Coverage.Speaks d o p n",
+    "uses": [
+      "Arche.Coverage.extremes",
+      "Arche.Coverage.range"
+    ],
+    "foundations": []
+  },
+  "Arche.Coverage.range": {
+    "path": "Arche/Coverage.lean",
+    "line": 31,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {A B L : Arche.History.Life P},\n  Arche.Coverage.Allowed d o A B L ↔ Arche.Coverage.Extends (Arche.Coverage.least d o A) L ∧ Arche.Coverage.Extends L B",
+    "uses": [
+      "Arche.Coverage.sound"
+    ],
+    "foundations": []
+  },
+  "Arche.Coverage.sound": {
+    "path": "Arche/Coverage.lean",
+    "line": 26,
+    "module": "Arche.Coverage",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {d : Arche.History.System X W V} {o : X → P}\n  {L : Arche.History.Life P}, Arche.History.InPerson d o L ↔ Arche.Coverage.Extends (Arche.Coverage.Speaks d o) L",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Cuts.all_or_none": {
+    "path": "Arche/Cuts.lean",
+    "line": 40,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {m o : X → Prop},\n  (∀ (a : Arche.Chain.Group X), ¬Arche.Cuts.Hit e r m o a → Arche.Cuts.Hit e r m o fun i => ¬a i) ↔\n    Arche.Bottleneck.Crossing e r m o",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cuts.coincide": {
+    "path": "Arche/Cuts.lean",
+    "line": 103,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {m o : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      (∃ i, o i) → (Arche.Selection.Dual (Arche.Cuts.Hit e r m o) ↔ Arche.Selection.Laws (Arche.Cuts.Hit e r m o))",
+    "uses": [
+      "Arche.Cuts.dual_point",
+      "Arche.Cuts.exact_person",
+      "Arche.Selection.as_point",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cuts.dual_point": {
+    "path": "Arche/Cuts.lean",
+    "line": 89,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {m o : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      (∃ i, o i) →\n        (Arche.Selection.Dual (Arche.Cuts.Hit e r m o) ↔\n          ∃ p, Arche.Bottleneck.Gate e r m o p ∧ Arche.Cuts.Alone e r m o p)",
+    "uses": [
+      "Arche.Bottleneck.common",
+      "Arche.Cuts.all_or_none",
+      "Arche.Cuts.exact_person",
+      "Arche.Cuts.presence",
+      "Arche.Cuts.sole",
+      "Arche.Selection.as_point",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cuts.exact_person": {
+    "path": "Arche/Cuts.lean",
+    "line": 76,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r p : X} {m o : X → Prop},\n  Arche.Ground.Source e r →\n    (∃ i, o i) →\n      (Arche.Selection.Carries (Arche.Cuts.Hit e r m o) p ↔\n        Arche.Bottleneck.Gate e r m o p ∧ Arche.Cuts.Alone e r m o p)",
+    "uses": [
+      "Arche.Cuts.presence",
+      "Arche.Cuts.sole"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cuts.increasing": {
+    "path": "Arche/Cuts.lean",
+    "line": 23,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {m o : X → Prop}, Arche.Selection.Mono (Arche.Cuts.Hit e r m o)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Cuts.no_second": {
+    "path": "Arche/Cuts.lean",
+    "line": 111,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} {m o : X → Prop},\n  Arche.Ground.Source e r →\n    (∃ i, o i) →\n      Arche.Selection.Dual (Arche.Cuts.Hit e r m o) →\n        ∀ {p q : X}, Arche.Bottleneck.Gate e r m o p → Arche.Bottleneck.Gate e r m o q → p = q",
+    "uses": [
+      "Arche.Cuts.increasing",
+      "Arche.Cuts.presence",
+      "Arche.Selection.exclusive"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Cuts.presence": {
+    "path": "Arche/Cuts.lean",
+    "line": 28,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r p : X} {m o : X → Prop},\n  Arche.Ground.Source e r →\n    (∃ i, o i) → (Arche.Cuts.Hit e r m o (Arche.Selection.Only p) ↔ Arche.Bottleneck.Gate e r m o p)",
+    "uses": [
+      "Arche.Route.paths"
+    ],
+    "foundations": []
+  },
+  "Arche.Cuts.sole": {
+    "path": "Arche/Cuts.lean",
+    "line": 61,
+    "module": "Arche.Cuts",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r p : X} {m o : X → Prop},\n  (¬Arche.Cuts.Hit e r m o fun i => ¬Arche.Selection.Only p i) ↔ Arche.Cuts.Alone e r m o p",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.atLeast_correct": {
+    "path": "Arche/Spectrum.lean",
+    "line": 85,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (X : Type u) (k : Nat), Arche.Equality.Holds X (Arche.Equality.atLeast k) ↔ Arche.Counting.Room X k",
+    "uses": [
+      "Arche.Equality.fill_correct"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.capacity": {
+    "path": "Arche/Spectrum.lean",
+    "line": 88,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (m n : Nat), Arche.Counting.Room (Fin m) n ↔ n ≤ m",
+    "uses": [
+      "Arche.Counting.holes",
+      "Arche.Counting.shrink"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.conjunction": {
+    "path": "Arche/Spectrum.lean",
+    "line": 17,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} {m n : Nat} (a : Fin n → X) (p : Fin m → Arche.Equality.Form n),\n  Arche.Equality.eval a (Arche.Equality.conj m p) ↔ ∀ (i : Fin m), Arche.Equality.eval a (p i)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.consequence": {
+    "path": "Arche/Verdict.lean",
+    "line": 81,
+    "module": "Arche.Verdict",
+    "statement": "∀ (p q : Arche.Equality.Sentence),\n  Arche.Equality.follows p q = true ↔ ∀ (X : Type), Nonempty X → Arche.Equality.Holds X p → Arche.Equality.Holds X q",
+    "uses": [
+      "Arche.Equality.decision"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.decision": {
+    "path": "Arche/Verdict.lean",
+    "line": 71,
+    "module": "Arche.Verdict",
+    "statement": "∀ (p : Arche.Equality.Sentence), Arche.Equality.valid p = true ↔ ∀ (X : Type), Nonempty X → Arche.Equality.Holds X p",
+    "uses": [
+      "Arche.Equality.sound",
+      "Arche.Equality.valid_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.distinct": {
+    "path": "Arche/Spectrum.lean",
+    "line": 32,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} {n : Nat} (a : Fin n → X) (x : X),\n  Arche.Equality.eval (Arche.Equality.put x a) (Arche.Equality.different n) ↔ ∀ (i : Fin n), a i ≠ x",
+    "uses": [
+      "Arche.Equality.conjunction"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.enough": {
+    "path": "Arche/Equality.lean",
+    "line": 64,
+    "module": "Arche.Equality",
+    "statement": "∀ {n : Nat} {X : Type u} {Y : Type v} {a : Fin n → X} {b : Fin n → Y} (p : Arche.Equality.Form n),\n  Arche.Equality.Shape a b →\n    Arche.Counting.Room X (n + Arche.Equality.depth p) →\n      Arche.Counting.Room Y (n + Arche.Equality.depth p) → (Arche.Equality.eval a p ↔ Arche.Equality.eval b p)",
+    "uses": [
+      "Arche.Counting.shrink",
+      "Arche.Equality.extension",
+      "Arche.Equality.reverse"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.examples": {
+    "path": "Arche/Verdict.lean",
+    "line": 96,
+    "module": "Arche.Verdict",
+    "statement": "Arche.Equality.valid Arche.Equality.existsSomething = true ∧\n  Arche.Equality.follows Arche.Equality.existsSomething Arche.Equality.atLeastTwo = false ∧\n    Arche.Equality.follows Arche.Equality.existsSomething (Arche.Equality.Form.deny Arche.Equality.atLeastTwo) = false ∧\n      Arche.Equality.follows Arche.Equality.atLeastThree Arche.Equality.atLeastTwo = true ∧\n        Arche.Equality.follows Arche.Equality.atLeastTwo Arche.Equality.atLeastThree = false ∧\n          Arche.Equality.onSize Arche.Equality.atLeastThree 2 = false ∧\n            Arche.Equality.onSize Arche.Equality.atLeastThree 3 = true",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.extension": {
+    "path": "Arche/Equality.lean",
+    "line": 46,
+    "module": "Arche.Equality",
+    "statement": "∀ {n : Nat} {X : Type u} {Y : Type v} {a : Fin n → X} {b : Fin n → Y},\n  Arche.Equality.Shape a b →\n    Arche.Counting.Room Y (n + 1) →\n      ∀ (x : X), ∃ y, Arche.Equality.Shape (Arche.Equality.put x a) (Arche.Equality.put y b)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.fill_correct": {
+    "path": "Arche/Spectrum.lean",
+    "line": 64,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} {n : Nat} (a : Fin n → X),\n  Arche.Inj a → ∀ (k : Nat), Arche.Equality.eval a (Arche.Equality.fill k n) ↔ Arche.Counting.Room X (n + k)",
+    "uses": [
+      "Arche.Counting.shrink",
+      "Arche.Equality.distinct",
+      "Arche.Equality.makes_space"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.fill_depth": {
+    "path": "Arche/Spectrum.lean",
+    "line": 43,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (k n : Nat), Arche.Equality.depth (Arche.Equality.fill k n) = k",
+    "uses": [
+      "Arche.Equality.no_quantifiers"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.formula_fixed": {
+    "path": "Arche/Spectrum.lean",
+    "line": 189,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (p : Arche.Equality.Form 1) (X : Type u), Arche.Bare.Fixed (Arche.Equality.named p)",
+    "uses": [
+      "Arche.Equality.relabel"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.formulas_cannot_name": {
+    "path": "Arche/Spectrum.lean",
+    "line": 193,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} (p : Arche.Equality.Form 1), Arche.Unique (Arche.Equality.named p) → ∀ (x y : X), x = y",
+    "uses": [
+      "Arche.Bare.price_of_naming",
+      "Arche.Equality.formula_fixed"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.makes_space": {
+    "path": "Arche/Spectrum.lean",
+    "line": 50,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} {n : Nat} {g : Fin n → X}, Arche.Inj g → Arche.Counting.Room X n",
+    "uses": [
+      "Arche.Counting.holes"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.nat_room": {
+    "path": "Arche/Spectrum.lean",
+    "line": 205,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (d : Nat), Arche.Counting.Room Nat d",
+    "uses": [
+      "Arche.Equality.makes_space"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.no_branch": {
+    "path": "Arche/Spectrum.lean",
+    "line": 117,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} {p : Arche.Equality.Sentence} (q r : Arche.Equality.Sentence),\n  ¬Arche.Equality.Holds X p → (Arche.Equality.Holds X (Arche.Equality.branch p q r) ↔ Arche.Equality.Holds X r)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.no_finiteness": {
+    "path": "Arche/Spectrum.lean",
+    "line": 209,
+    "module": "Arche.Spectrum",
+    "statement": "¬∃ p, (∀ (k : Nat), 1 ≤ k → Arche.Equality.Holds (Fin k) p) ∧ ¬Arche.Equality.Holds Nat p",
+    "uses": [
+      "Arche.Counting.holes",
+      "Arche.Counting.shrink",
+      "Arche.Equality.nat_room",
+      "Arche.Equality.stabilization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.no_parity": {
+    "path": "Arche/Spectrum.lean",
+    "line": 197,
+    "module": "Arche.Spectrum",
+    "statement": "¬∃ p, ∀ (k : Nat), 1 ≤ k → (Arche.Equality.Holds (Fin k) p ↔ k % 2 = 0)",
+    "uses": [
+      "Arche.Counting.holes",
+      "Arche.Counting.shrink",
+      "Arche.Equality.stabilization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.no_quantifiers": {
+    "path": "Arche/Spectrum.lean",
+    "line": 23,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {m n : Nat} (p : Fin m → Arche.Equality.Form n),\n  (∀ (i : Fin m), Arche.Equality.depth (p i) = 0) → Arche.Equality.depth (Arche.Equality.conj m p) = 0",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.onSize_true": {
+    "path": "Arche/Verdict.lean",
+    "line": 43,
+    "module": "Arche.Verdict",
+    "statement": "∀ (p : Arche.Equality.Sentence) (k : Nat), Arche.Equality.onSize p k = true ↔ Arche.Equality.Holds (Fin k) p",
+    "uses": [
+      "Arche.Equality.test_true"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.profile_correct": {
+    "path": "Arche/Spectrum.lean",
+    "line": 126,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (v : Nat → Bool) (d k : Nat), Arche.Equality.Holds (Fin k) (Arche.Equality.profile v d) ↔ v (min d k) = true",
+    "uses": [
+      "Arche.Equality.atLeast_correct",
+      "Arche.Equality.capacity",
+      "Arche.Equality.no_branch",
+      "Arche.Equality.word_ok",
+      "Arche.Equality.yes_branch"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.profile_depth": {
+    "path": "Arche/Spectrum.lean",
+    "line": 140,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (v : Nat → Bool) (d : Nat), Arche.Equality.depth (Arche.Equality.profile v d) ≤ d",
+    "uses": [
+      "Arche.Equality.fill_depth"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.relabel": {
+    "path": "Arche/Equality.lean",
+    "line": 87,
+    "module": "Arche.Equality",
+    "statement": "∀ {n : Nat} {X : Type u} {Y : Type v} {a : Fin n → X} {b : Fin n → Y} (p : Arche.Equality.Form n) (f : X → Y),\n  Arche.Bij f → (∀ (i : Fin n), f (a i) = b i) → (Arche.Equality.eval a p ↔ Arche.Equality.eval b p)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.representative": {
+    "path": "Arche/Equality.lean",
+    "line": 112,
+    "module": "Arche.Equality",
+    "statement": "∀ (X : Type u),\n  Nonempty X →\n    ∀ (d : Nat),\n      ∃ k,\n        1 ≤ k ∧\n          k ≤ max 1 d ∧\n            ∀ (p : Arche.Equality.Sentence),\n              Arche.Equality.depth p ≤ d → (Arche.Equality.Holds X p ↔ Arche.Equality.Holds (Fin k) p)",
+    "uses": [
+      "Arche.Counting.dichotomy",
+      "Arche.Counting.holes",
+      "Arche.Counting.shrink",
+      "Arche.Equality.relabel",
+      "Arche.Equality.stabilization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.reverse": {
+    "path": "Arche/Equality.lean",
+    "line": 44,
+    "module": "Arche.Equality",
+    "statement": "∀ {n : Nat} {X : Type u} {Y : Type v} {a : Fin n → X} {b : Fin n → Y},\n  Arche.Equality.Shape a b → Arche.Equality.Shape b a",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Equality.sharp": {
+    "path": "Arche/Spectrum.lean",
+    "line": 98,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (k : Nat),\n  Arche.Equality.depth (Arche.Equality.atLeast (k + 1)) = k + 1 ∧\n    Arche.Equality.Holds (Fin (k + 1)) (Arche.Equality.atLeast (k + 1)) ∧\n      ¬Arche.Equality.Holds (Fin k) (Arche.Equality.atLeast (k + 1))",
+    "uses": [
+      "Arche.Equality.atLeast_correct",
+      "Arche.Equality.capacity",
+      "Arche.Equality.fill_depth"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.sizes_only": {
+    "path": "Arche/Spectrum.lean",
+    "line": 153,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (p : Arche.Equality.Sentence) (X : Type u),\n  Nonempty X →\n    (Arche.Equality.Holds X p ↔\n      Arche.Equality.Holds X (Arche.Equality.profile (Arche.Equality.onSize p) (Arche.Equality.depth p)))",
+    "uses": [
+      "Arche.Counting.holes",
+      "Arche.Equality.capacity",
+      "Arche.Equality.onSize_true",
+      "Arche.Equality.profile_correct",
+      "Arche.Equality.profile_depth",
+      "Arche.Equality.representative",
+      "Arche.Equality.stabilization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.small_failure": {
+    "path": "Arche/Equality.lean",
+    "line": 125,
+    "module": "Arche.Equality",
+    "statement": "∀ {X : Type u} {p : Arche.Equality.Sentence},\n  Nonempty X → ¬Arche.Equality.Holds X p → ∃ k, 1 ≤ k ∧ k ≤ Arche.Equality.bound p ∧ ¬Arche.Equality.Holds (Fin k) p",
+    "uses": [
+      "Arche.Equality.representative"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.someIndex_true": {
+    "path": "Arche/Verdict.lean",
+    "line": 14,
+    "module": "Arche.Verdict",
+    "statement": "∀ {m : Nat} (p : Fin m → Bool), Arche.Equality.someIndex m p = true ↔ ∃ i, p i = true",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.sound": {
+    "path": "Arche/Verdict.lean",
+    "line": 64,
+    "module": "Arche.Verdict",
+    "statement": "∀ {p : Arche.Equality.Sentence}, Arche.Equality.valid p = true → ∀ (X : Type u), Nonempty X → Arche.Equality.Holds X p",
+    "uses": [
+      "Arche.Equality.small_failure",
+      "Arche.Equality.valid_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.spectra": {
+    "path": "Arche/Spectrum.lean",
+    "line": 165,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (v : Nat → Bool),\n  (∃ p, ∀ (k : Nat), Arche.Equality.Holds (Fin k) p ↔ v k = true) ↔ ∃ d, ∀ (k : Nat), d ≤ k → v k = v d",
+    "uses": [
+      "Arche.Counting.holes",
+      "Arche.Counting.shrink",
+      "Arche.Equality.profile_correct",
+      "Arche.Equality.stabilization"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.stabilization": {
+    "path": "Arche/Equality.lean",
+    "line": 107,
+    "module": "Arche.Equality",
+    "statement": "∀ {X : Type u} {Y : Type v} (p : Arche.Equality.Sentence),\n  Arche.Counting.Room X (Arche.Equality.depth p) →\n    Arche.Counting.Room Y (Arche.Equality.depth p) → (Arche.Equality.Holds X p ↔ Arche.Equality.Holds Y p)",
+    "uses": [
+      "Arche.Equality.enough"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.test_true": {
+    "path": "Arche/Verdict.lean",
+    "line": 31,
+    "module": "Arche.Verdict",
+    "statement": "∀ {n m : Nat} (p : Arche.Equality.Form n) (a : Fin n → Fin m), Arche.Equality.test a p = true ↔ Arche.Equality.eval a p",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.valid_iff": {
+    "path": "Arche/Verdict.lean",
+    "line": 49,
+    "module": "Arche.Verdict",
+    "statement": "∀ (p : Arche.Equality.Sentence),\n  Arche.Equality.valid p = true ↔ ∀ (k : Nat), 1 ≤ k → k ≤ Arche.Equality.bound p → Arche.Equality.Holds (Fin k) p",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Equality.word_ok": {
+    "path": "Arche/Spectrum.lean",
+    "line": 109,
+    "module": "Arche.Spectrum",
+    "statement": "∀ (X : Type u) (b : Bool), Arche.Equality.Holds X (Arche.Equality.word b) ↔ b = true",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Equality.yes_branch": {
+    "path": "Arche/Spectrum.lean",
+    "line": 112,
+    "module": "Arche.Spectrum",
+    "statement": "∀ {X : Type u} {p : Arche.Equality.Sentence} (q r : Arche.Equality.Sentence),\n  Arche.Equality.Holds X p → (Arche.Equality.Holds X (Arche.Equality.branch p q r) ↔ Arche.Equality.Holds X q)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Forks.termination_not_required": {
+    "path": "Arche/Forks.lean",
+    "line": 76,
+    "module": "Arche.Forks",
+    "statement": "Arche.Unique (Arche.Ground.Source Arche.Forks.exitEdge) ∧ ¬Arche.Ground.Ends Arche.Forks.exitEdge",
+    "uses": [
+      "Arche.Ground.pinned",
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Forks.without_contact": {
+    "path": "Arche/Forks.lean",
+    "line": 11,
+    "module": "Arche.Forks",
+    "statement": "Nonempty Bool ∧\n  Arche.Ground.Ends Arche.Forks.apart ∧\n    Arche.Ground.Local Arche.Forks.apart ∧\n      ¬Arche.Ground.Connected Arche.Forks.apart ∧ ¬∃ r, Arche.Ground.Source Arche.Forks.apart r",
+    "uses": [
+      "Arche.Ground.conditions",
+      "Arche.Ground.rank"
+    ],
+    "foundations": []
+  },
+  "Arche.Forks.without_join": {
+    "path": "Arche/Forks.lean",
+    "line": 28,
+    "module": "Arche.Forks",
+    "statement": "Nonempty Arche.Forks.V ∧\n  Arche.Ground.Ends Arche.Forks.split ∧\n    Arche.Ground.Connected Arche.Forks.split ∧\n      ¬Arche.Ground.Local Arche.Forks.split ∧ ¬∃ r, Arche.Ground.Source Arche.Forks.split r",
+    "uses": [
+      "Arche.Ground.conditions",
+      "Arche.Ground.near_backward",
+      "Arche.Ground.near_forward",
+      "Arche.Ground.pinned",
+      "Arche.Ground.rank",
+      "Arche.Path.append",
+      "Arche.Path.one"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Forks.without_stop": {
+    "path": "Arche/Forks.lean",
+    "line": 51,
+    "module": "Arche.Forks",
+    "statement": "Nonempty Nat ∧\n  Arche.Ground.Connected Arche.Forks.regress ∧\n    Arche.Ground.Local Arche.Forks.regress ∧\n      ¬Arche.Ground.Ends Arche.Forks.regress ∧\n        (∀ (n : Nat), ¬Arche.Path Arche.Forks.regress (n + 1) n) ∧ ¬∃ r, Arche.Ground.Source Arche.Forks.regress r",
+    "uses": [
+      "Arche.Ground.bound",
+      "Arche.Ground.near_backward",
+      "Arche.Ground.near_forward",
+      "Arche.Path.along",
+      "Arche.Path.one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.capacity": {
+    "path": "Arche/Gift.lean",
+    "line": 57,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {B : Type v} {R : B → Arche.Selection.Rule I},\n  Arche.Selection.Laws (Arche.Choices.Joint R) →\n    Arche.Choices.NoBackup R →\n      Arche.Unique fun p =>\n        Arche.Choices.Personal R p ∧\n          Arche.Choices.Joint R (Arche.Selection.Only p) ∧ ∀ (s : Arche.Chain.Group I), Arche.Choices.Joint R s → s p",
+    "uses": [
+      "Arche.Choices.common",
+      "Arche.Selection.exactly_one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.offered": {
+    "path": "Arche/Gift.lean",
+    "line": 78,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {r : I → Arche.Selection.Rule I},\n  Arche.Selection.Laws (Arche.Choices.Joint r) →\n    Arche.Choices.NoBackup r →\n      ∀ (v : Arche.Gift.Score I),\n        Arche.Gift.MoreHelps v →\n          Arche.Gift.EqualSingles v →\n            Arche.Unique fun p =>\n              Arche.Choices.Personal r p ∧\n                ¬Arche.Gift.benefit r p p ∧\n                  (v (Arche.Selection.Only p) < v (Arche.Gift.benefit r p) ↔ Arche.Gift.Two fun i => i ≠ p)",
+    "uses": [
+      "Arche.Choices.common",
+      "Arche.Gift.capacity",
+      "Arche.Gift.outcome",
+      "Arche.Gift.strict_iff",
+      "Arche.Unique.eq"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.outcome": {
+    "path": "Arche/Gift.lean",
+    "line": 74,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {r : I → Arche.Selection.Rule I} {p : I},\n  Arche.Choices.Joint r (Arche.Selection.Only p) → Arche.Gift.benefit r p = fun i => i ≠ p",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.reversal": {
+    "path": "Arche/Gift.lean",
+    "line": 101,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {v : Arche.Gift.Score I},\n  Arche.Gift.MoreHelps v →\n    Arche.Gift.EqualSingles v →\n      ∀ {p : I} {s : Arche.Chain.Group I},\n        ¬s p →\n          Arche.Gift.Two s →\n            v (Arche.Selection.Only p) < v s ∧ ∃ w, Arche.Gift.MoreHelps w ∧ w s < w (Arche.Selection.Only p)",
+    "uses": [
+      "Arche.Gift.still_more",
+      "Arche.Gift.strict_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.singles": {
+    "path": "Arche/Gift.lean",
+    "line": 23,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {v : Arche.Gift.Score I}, Arche.Gift.Impartial v → Arche.Gift.EqualSingles v",
+    "uses": [
+      "Arche.Bare.exchange"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.still_more": {
+    "path": "Arche/Gift.lean",
+    "line": 90,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {v : Arche.Gift.Score I},\n  Arche.Gift.MoreHelps v → ∀ (p : I) (bonus : Nat), Arche.Gift.MoreHelps (Arche.Gift.favor p v bonus)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Gift.strict_iff": {
+    "path": "Arche/Gift.lean",
+    "line": 31,
+    "module": "Arche.Gift",
+    "statement": "∀ {I : Type u} {v : Arche.Gift.Score I},\n  Arche.Gift.MoreHelps v →\n    Arche.Gift.EqualSingles v → ∀ (p : I) (s : Arche.Chain.Group I), v (Arche.Selection.Only p) < v s ↔ Arche.Gift.Two s",
+    "uses": [
+      "Arche.Chain.antisym"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Ground.bound": {
+    "path": "Arche/Dependence.lean",
+    "line": 61,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop}, Arche.Ground.Ends e → ∀ (x : X), ∃ r, Arche.Ground.Answer e x r",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Ground.conditions": {
+    "path": "Arche/Dependence.lean",
+    "line": 116,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X}, Arche.Ground.Source e r → Arche.Ground.Connected e ∧ Arche.Ground.Local e",
+    "uses": [
+      "Arche.Ground.near_backward",
+      "Arche.Ground.near_forward",
+      "Arche.Path.append"
+    ],
+    "foundations": []
+  },
+  "Arche.Ground.exact": {
+    "path": "Arche/Dependence.lean",
+    "line": 122,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop},\n  Nonempty X →\n    Arche.Ground.Ends e → (Arche.Unique (Arche.Ground.Source e) ↔ Arche.Ground.Connected e ∧ Arche.Ground.Local e)",
+    "uses": [
+      "Arche.Ground.conditions",
+      "Arche.Ground.one_source"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Ground.near_backward": {
+    "path": "Arche/Dependence.lean",
+    "line": 111,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, Arche.Path e x y → Arche.Path (Arche.Ground.Near e) y x",
+    "uses": [
+      "Arche.Path.append",
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Ground.near_forward": {
+    "path": "Arche/Dependence.lean",
+    "line": 106,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, Arche.Path e x y → Arche.Path (Arche.Ground.Near e) x y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Ground.normal": {
+    "path": "Arche/Dependence.lean",
+    "line": 72,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop},\n  Arche.Ground.Ends e → Arche.Ground.Local e → ∀ (x : X), Arche.Unique (Arche.Ground.Answer e x)",
+    "uses": [
+      "Arche.Ground.bound",
+      "Arche.Ground.pinned",
+      "Arche.Path.append",
+      "Arche.Unique.eq"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Ground.one_source": {
+    "path": "Arche/Dependence.lean",
+    "line": 100,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop}, Nonempty X → Arche.Ground.Laws e → Arche.Unique (Arche.Ground.Source e)",
+    "uses": [
+      "Arche.Ground.bound",
+      "Arche.Ground.pinned",
+      "Arche.Ground.transport"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Ground.pinned": {
+    "path": "Arche/Dependence.lean",
+    "line": 56,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, Arche.Ground.Free e x → Arche.Path e x y → x = y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Ground.rank": {
+    "path": "Arche/Dependence.lean",
+    "line": 129,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {ρ : X → Nat}, (∀ (x y : X), e x y → ρ y < ρ x) → Arche.Ground.Ends e",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Ground.transport": {
+    "path": "Arche/Dependence.lean",
+    "line": 90,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Local e →\n      ∀ {a b r : X}, Arche.Path (Arche.Ground.Near e) a b → Arche.Ground.Answer e a r → Arche.Ground.Answer e b r",
+    "uses": [
+      "Arche.Ground.bound",
+      "Arche.Ground.normal",
+      "Arche.Path.along",
+      "Arche.Unique.eq"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Ground.unique_primitive": {
+    "path": "Arche/Dependence.lean",
+    "line": 126,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X}, Arche.Ground.Source e r → ∀ (x : X), Arche.Ground.Free e x ↔ x = r",
+    "uses": [
+      "Arche.Ground.pinned"
+    ],
+    "foundations": []
+  },
+  "Arche.History.actual_again": {
+    "path": "Arche/History.lean",
+    "line": 94,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {P : Type t} {owner : X → P} {L : Arche.History.Life P} {p : X} {day t : Nat},\n  Arche.History.Death L (owner p) day → Arche.History.Within L (owner p) day t → Arche.History.Returns L (owner p)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.History.causal": {
+    "path": "Arche/History.lean",
+    "line": 62,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {d : Arche.History.System X W V},\n  Arche.History.PastCausal d → Arche.Info.Determined d.req d.state",
+    "uses": [
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.fresh_origin": {
+    "path": "Arche/History.lean",
+    "line": 117,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {d : Arche.History.System X W V} {r : X} {day t : Nat},\n  Arche.Ground.Ends d.req →\n    Arche.Ground.Source d.req r →\n      Arche.History.PastCausal d →\n        Arche.History.Fresh d day t →\n          ∃ a b n, Arche.History.Previous d day a b ∧ day < n ∧ n ≤ t ∧ d.state r a n ≠ d.state r b n",
+    "uses": [
+      "Arche.History.view_iff",
+      "Arche.Info.propagate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.living_window": {
+    "path": "Arche/History.lean",
+    "line": 85,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type t} {d : Arche.History.System X W V} {owner : X → P}\n  {L : Arche.History.Life P} {r p : X} {day t : Nat},\n  Arche.Ground.Ends d.req →\n    Arche.Ground.Source d.req r →\n      Arche.History.PastCausal d →\n        Arche.Bottleneck.Gate d.req r d.human d.observer p →\n          Arche.History.InPerson d owner L → Arche.History.Fresh d day t → Arche.History.Within L (owner p) day t",
+    "uses": [
+      "Arche.History.silent",
+      "Arche.Transmission.carries_difference"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.lost_signal": {
+    "path": "Arche/History.lean",
+    "line": 68,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type t} {d : Arche.History.System X W V} {owner : X → P}\n  {L : Arche.History.Life P} {p : X} {t : Nat},\n  Arche.History.InPerson d owner L → d.human p → ¬L (owner p) t → ∀ (w : W), d.state p w t = none",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.next_slot": {
+    "path": "Arche/History.lean",
+    "line": 110,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {P : Type t} {owner : X → P} {L : Arche.History.Life P} {p : X} {day : Nat},\n  Arche.History.Within L (owner p) day (day + 1) → L (owner p) (day + 1)",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.same_bearer": {
+    "path": "Arche/History.lean",
+    "line": 101,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type t} {d : Arche.History.System X W V} {owner : X → P}\n  {L : Arche.History.Life P} {r p : X} {day t : Nat},\n  Arche.Transmission.Laws d →\n    Arche.History.PastCausal d →\n      Arche.Transmission.Original d r →\n        Arche.Transmission.Channel d r p →\n          Arche.History.InPerson d owner L →\n            Arche.History.Death L (owner p) day →\n              Arche.History.Fresh d day t → Arche.History.Returns L (owner p) ∧ Arche.History.Within L (owner p) day t",
+    "uses": [
+      "Arche.History.actual_again",
+      "Arche.History.living_window"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.silent": {
+    "path": "Arche/History.lean",
+    "line": 74,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type t} {d : Arche.History.System X W V} {owner : X → P}\n  {L : Arche.History.Life P} {p : X} {day t : Nat} {a b : W},\n  Arche.History.InPerson d owner L →\n    d.human p →\n      Arche.History.View d.state day p a = Arche.History.View d.state day p b →\n        ¬Arche.History.Within L (owner p) day t → Arche.History.View d.state t p a = Arche.History.View d.state t p b",
+    "uses": [
+      "Arche.History.lost_signal",
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.History.view_iff": {
+    "path": "Arche/History.lean",
+    "line": 54,
+    "module": "Arche.History",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {t : Nat} {a b : W} (s : X → W → Arche.History.Stream V) (x : X),\n  Arche.History.View s t x a = Arche.History.View s t x b ↔ ∀ (n : Nat), n ≤ t → s x a n = s x b n",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Identification.earlier_source": {
+    "path": "Arche/Identification.lean",
+    "line": 38,
+    "module": "Arche.Identification",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {a : Arche.History.System X W V} {r : X} {d : Nat} {i j : W},\n  Arche.Ground.Ends a.req →\n    Arche.Ground.Source a.req r →\n      Arche.History.PastCausal a →\n        (Arche.History.Previous a d i j ↔ Arche.History.View a.state d r i = Arche.History.View a.state d r j)",
+    "uses": [
+      "Arche.Info.propagate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Identification.identify": {
+    "path": "Arche/Identification.lean",
+    "line": 54,
+    "module": "Arche.Identification",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {a : Arche.History.System X W V} {r g : X} {d k : Nat} {o : X → P}\n  {j : P} {roster : Arche.Identification.Roster P},\n  Arche.Transmission.Laws a →\n    Arche.History.PastCausal a →\n      Arche.Transmission.Original a r →\n        Arche.Transmission.Channel a r g →\n          Arche.Identification.Restricted a o roster →\n            Arche.History.Fresh a d (d + 1) →\n              Arche.History.Fresh a k (k + 1) → (∀ (i : P), roster i (d + 1) → roster i (k + 1) → i = j) → o g = j",
+    "uses": [
+      "Arche.Identification.listed"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Identification.listed": {
+    "path": "Arche/Identification.lean",
+    "line": 46,
+    "module": "Arche.Identification",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {a : Arche.History.System X W V} {r g : X} {d : Nat} {o : X → P}\n  {roster : Arche.Identification.Roster P},\n  Arche.Transmission.Laws a →\n    Arche.History.PastCausal a →\n      Arche.Transmission.Original a r →\n        Arche.Transmission.Channel a r g →\n          Arche.Identification.Restricted a o roster → Arche.History.Fresh a d (d + 1) → roster (o g) (d + 1)",
+    "uses": [
+      "Arche.Identification.utterance"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Identification.named_date": {
+    "path": "Arche/Identification.lean",
+    "line": 63,
+    "module": "Arche.Identification",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {a : Arche.History.System X W V} {d k : Nat} {o : X → P} {j : P}\n  {L : Arche.History.Life P} {roster : Arche.Identification.Roster P},\n  Arche.Transmission.Laws a →\n    Arche.History.PastCausal a →\n      Arche.Identification.Restricted a o roster →\n        Arche.History.InPerson a o L →\n          Arche.History.Fresh a (d + 1) (d + 2) →\n            Arche.History.Fresh a k (k + 1) →\n              (∀ (i : P), roster i (d + 2) → roster i (k + 1) → i = j) →\n                Arche.History.Death L j d →\n                  ¬L j (d + 1) →\n                    (Arche.Unique fun r =>\n                        Arche.Transmission.Original a r ∧\n                          Arche.Unique fun g => Arche.Transmission.Channel a r g ∧ o g = j) ∧\n                      Arche.Calendar.Third L j d ∧ Arche.History.Returns L j ∧ L j (k + 1)",
+    "uses": [
+      "Arche.Calendar.inclusive",
+      "Arche.Identification.identify",
+      "Arche.Identification.listed",
+      "Arche.Sequence.earlier",
+      "Arche.Transmission.channel",
+      "Arche.Transmission.combined"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Identification.named_series": {
+    "path": "Arche/Identification.lean",
+    "line": 81,
+    "module": "Arche.Identification",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {a : Arche.History.System X W V} {d : Nat} {o : X → P} {j : P}\n  {L : Arche.History.Life P} {roster : Arche.Identification.Roster P},\n  Arche.Transmission.Laws a →\n    Arche.History.PastCausal a →\n      Arche.Identification.Restricted a o roster →\n        Arche.History.InPerson a o L →\n          Arche.Sequence.Repeated a d →\n            (∀ (i : P), roster i (d + 2) → roster i (d + 3) → i = j) →\n              Arche.History.Death L j d →\n                ¬L j (d + 1) → Arche.Sequence.Continues L j d ∧ Arche.Calendar.Third L j d ∧ Arche.History.Returns L j",
+    "uses": [
+      "Arche.Identification.identify",
+      "Arche.Sequence.forever",
+      "Arche.Transmission.combined"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Identification.utterance": {
+    "path": "Arche/Identification.lean",
+    "line": 20,
+    "module": "Arche.Identification",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {a : Arche.History.System X W V} {r g : X} {d : Nat},\n  Arche.Ground.Ends a.req →\n    Arche.Ground.Source a.req r →\n      Arche.History.PastCausal a →\n        Arche.Bottleneck.Gate a.req r a.human a.observer g →\n          Arche.History.Fresh a d (d + 1) → ∃ w, a.state g w (d + 1) ≠ none",
+    "uses": [
+      "Arche.History.view_iff",
+      "Arche.Transmission.carries_difference"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Info.complete_iff": {
+    "path": "Arche/Information.lean",
+    "line": 45,
+    "module": "Arche.Information",
+    "statement": "∀ {W : Type v} {V : Type w} (s : W → V), Arche.Info.Complete s ↔ Arche.Inj s",
+    "uses": [
+      "Arche.Info.readable_iff"
+    ],
+    "foundations": []
+  },
+  "Arche.Info.first_difference": {
+    "path": "Arche/Information.lean",
+    "line": 71,
+    "module": "Arche.Information",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {state : X → W → V} {r : X},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state →\n        (∃ x a b, state x a ≠ state x b) → ∀ (z : X), Arche.Info.Initiates e state z ↔ z = r",
+    "uses": [
+      "Arche.Ground.unique_primitive",
+      "Arche.Info.propagate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Info.frozen": {
+    "path": "Arche/Information.lean",
+    "line": 83,
+    "module": "Arche.Information",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {state : X → W → V} {r : X},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state → (∀ (a b : W), state r a = state r b) → ∀ (x : X) (a b : W), state x a = state x b",
+    "uses": [
+      "Arche.Info.propagate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Info.internal_limit": {
+    "path": "Arche/Information.lean",
+    "line": 106,
+    "module": "Arche.Information",
+    "statement": "∀ {V : Type w} (eval : V → V → Prop), ∃ p, ∀ (code : V), ¬∀ (v : V), eval code v ↔ p v",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Info.need_local_law": {
+    "path": "Arche/Information.lean",
+    "line": 129,
+    "module": "Arche.Information",
+    "statement": "Arche.Ground.Laws Arche.Info.pair ∧\n  Arche.Ground.Source Arche.Info.pair false ∧\n    Arche.Info.Distinguishes Arche.Info.loose ∧\n      ¬Arche.Info.Determined Arche.Info.pair Arche.Info.loose ∧ ¬Arche.Info.Complete (Arche.Info.loose false)",
+    "uses": [
+      "Arche.Info.complete_iff",
+      "Arche.Info.source_criterion",
+      "Arche.Info.two_laws",
+      "Arche.Path.one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Info.powers": {
+    "path": "Arche/Information.lean",
+    "line": 87,
+    "module": "Arche.Information",
+    "statement": "∀ {W : Type v} {V : Type w} {A : Type t} (s : W → V),\n  Arche.Info.Complete s → ∀ (run : A → W), Arche.Info.CanAchieve run ↔ Arche.Info.CanSet s run",
+    "uses": [
+      "Arche.Info.complete_iff"
+    ],
+    "foundations": []
+  },
+  "Arche.Info.propagate": {
+    "path": "Arche/Information.lean",
+    "line": 54,
+    "module": "Arche.Information",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {state : X → W → V} {r : X},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state → ∀ {a b : W}, state r a = state r b → ∀ (x : X), state x a = state x b",
+    "uses": [
+      "Arche.Ground.unique_primitive"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Info.readable_iff": {
+    "path": "Arche/Information.lean",
+    "line": 35,
+    "module": "Arche.Information",
+    "statement": "∀ {W : Type v} {V : Type w} (s : W → V) (p : W → Prop), Arche.Info.Readable s p ↔ ∀ (a b : W), s a = s b → (p a ↔ p b)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Info.signal_not_control": {
+    "path": "Arche/Information.lean",
+    "line": 96,
+    "module": "Arche.Information",
+    "statement": "∃ s a b, Arche.Info.Complete s ∧ Arche.Info.CanAchieve a ∧ ¬Arche.Info.CanAchieve b",
+    "uses": [
+      "Arche.Info.complete_iff"
+    ],
+    "foundations": []
+  },
+  "Arche.Info.source_criterion": {
+    "path": "Arche/Information.lean",
+    "line": 63,
+    "module": "Arche.Information",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {state : X → W → V} {r : X},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state → (Arche.Info.Complete (state r) ↔ Arche.Info.Distinguishes state)",
+    "uses": [
+      "Arche.Info.complete_iff",
+      "Arche.Info.propagate"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Info.two_laws": {
+    "path": "Arche/Information.lean",
+    "line": 118,
+    "module": "Arche.Information",
+    "statement": "Arche.Ground.Laws Arche.Info.pair",
+    "uses": [
+      "Arche.Ground.conditions",
+      "Arche.Ground.rank",
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Lists.access": {
+    "path": "Arche/Lists.lean",
+    "line": 79,
+    "module": "Arche.Lists",
+    "statement": "Arche.Identification.Restricted Arche.Lists.board Arche.Lists.who Arche.Lists.eligible",
+    "uses": [
+      "Arche.Lists.pin"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.before": {
+    "path": "Arche/Lists.lean",
+    "line": 89,
+    "module": "Arche.Lists",
+    "statement": "Arche.History.Death Arche.Lists.living Arche.Choices.Three.b 1 ∧ ¬Arche.Lists.living Arche.Choices.Three.b 2",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Lists.continued": {
+    "path": "Arche/Lists.lean",
+    "line": 116,
+    "module": "Arche.Lists",
+    "statement": "Arche.Sequence.Continues Arche.Lists.living Arche.Choices.Three.b 1 ∧\n  Arche.Calendar.Third Arche.Lists.living Arche.Choices.Three.b 1 ∧\n    Arche.History.Returns Arche.Lists.living Arche.Choices.Three.b",
+    "uses": [
+      "Arche.Identification.named_series",
+      "Arche.Lists.access",
+      "Arche.Lists.before",
+      "Arche.Lists.laws",
+      "Arche.Lists.overlap",
+      "Arche.Lists.past",
+      "Arche.Lists.personal",
+      "Arche.Lists.repeated"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.laws": {
+    "path": "Arche/Lists.lean",
+    "line": 56,
+    "module": "Arche.Lists",
+    "statement": "Arche.Transmission.Laws Arche.Lists.board",
+    "uses": [
+      "Arche.Bottleneck.from_gate",
+      "Arche.Ground.unique_primitive",
+      "Arche.History.causal",
+      "Arche.Lists.past",
+      "Arche.Relay.gate",
+      "Arche.Relay.graph",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.not_single": {
+    "path": "Arche/Lists.lean",
+    "line": 41,
+    "module": "Arche.Lists",
+    "statement": "(Arche.Lists.eligible Arche.Choices.Three.a 3 ∧\n    Arche.Lists.eligible Arche.Choices.Three.b 3 ∧ Arche.Choices.Three.a ≠ Arche.Choices.Three.b) ∧\n  Arche.Lists.eligible Arche.Choices.Three.b 4 ∧\n    Arche.Lists.eligible Arche.Choices.Three.c 4 ∧ Arche.Choices.Three.b ≠ Arche.Choices.Three.c",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Lists.overlap": {
+    "path": "Arche/Lists.lean",
+    "line": 38,
+    "module": "Arche.Lists",
+    "statement": "∀ (p : Arche.Choices.Three), Arche.Lists.eligible p 3 → Arche.Lists.eligible p 4 → p = Arche.Choices.Three.b",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Lists.past": {
+    "path": "Arche/Lists.lean",
+    "line": 46,
+    "module": "Arche.Lists",
+    "statement": "Arche.History.PastCausal Arche.Lists.board",
+    "uses": [
+      "Arche.Relay.src"
+    ],
+    "foundations": []
+  },
+  "Arche.Lists.personal": {
+    "path": "Arche/Lists.lean",
+    "line": 84,
+    "module": "Arche.Lists",
+    "statement": "Arche.History.InPerson Arche.Lists.board Arche.Lists.who Arche.Lists.living",
+    "uses": [
+      "Arche.Lists.pin"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.pin": {
+    "path": "Arche/Lists.lean",
+    "line": 69,
+    "module": "Arche.Lists",
+    "statement": "∀ {x : Arche.Lists.Site},\n  Arche.Lists.board.human x →\n    ∀ (i n : Nat),\n      Arche.Lists.board.state x i n ≠ none →\n        x = Arche.Relay.Station.actor Arche.Choices.Three.b ∧ n = Arche.Lists.time i",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.realized": {
+    "path": "Arche/Lists.lean",
+    "line": 110,
+    "module": "Arche.Lists",
+    "statement": "(Arche.Unique fun r =>\n    Arche.Transmission.Original Arche.Lists.board r ∧\n      Arche.Unique fun g =>\n        Arche.Transmission.Channel Arche.Lists.board r g ∧ Arche.Lists.who g = Arche.Choices.Three.b) ∧\n  Arche.Calendar.Third Arche.Lists.living Arche.Choices.Three.b 1 ∧\n    Arche.History.Returns Arche.Lists.living Arche.Choices.Three.b ∧ Arche.Lists.living Arche.Choices.Three.b 4",
+    "uses": [
+      "Arche.Identification.named_date",
+      "Arche.Lists.access",
+      "Arche.Lists.before",
+      "Arche.Lists.laws",
+      "Arche.Lists.overlap",
+      "Arche.Lists.past",
+      "Arche.Lists.personal",
+      "Arche.Lists.repeated"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.relay": {
+    "path": "Arche/Lists.lean",
+    "line": 124,
+    "module": "Arche.Lists",
+    "statement": "Arche.History.Death Arche.Lists.gone Arche.Choices.Three.b 1 ∧\n  ¬Arche.History.Returns Arche.Lists.gone Arche.Choices.Three.b ∧\n    (∀ (x : Arche.Lists.Site),\n        Arche.Lists.board.human x →\n          ∀ (i n : Nat),\n            Arche.Lists.board.state x i n ≠ none →\n              Arche.Lists.eligible (Arche.Lists.rotation x n) n ∧ Arche.Lists.gone (Arche.Lists.rotation x n) n) ∧\n      Arche.Lists.rotation (Arche.Relay.Station.actor Arche.Choices.Three.b) 3 ≠\n        Arche.Lists.rotation (Arche.Relay.Station.actor Arche.Choices.Three.b) 4",
+    "uses": [
+      "Arche.Lists.pin"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Lists.repeated": {
+    "path": "Arche/Lists.lean",
+    "line": 92,
+    "module": "Arche.Lists",
+    "statement": "Arche.Sequence.Repeated Arche.Lists.board 1",
+    "uses": [
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.can_merge": {
+    "path": "Arche/Names.lean",
+    "line": 82,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e n : X → X → Prop} {a b : X},\n  Arche.Names.Clean e n →\n    ¬Arche.Names.Barrier e n a b →\n      Arche.Names.Fits e n fun x =>\n        Arche.Names.merge (Arche.Names.Link e a) (Arche.Names.Link e b) (Arche.Names.Link e x)",
+    "uses": [
+      "Arche.Names.card",
+      "Arche.Names.changed",
+      "Arche.Names.faithful"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.card": {
+    "path": "Arche/Names.lean",
+    "line": 48,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} (i j : X), Arche.Names.Link e i = Arche.Names.Link e j ↔ Arche.Names.Link e i j",
+    "uses": [
+      "Arche.Names.rev",
+      "Arche.Names.trans"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.changed": {
+    "path": "Arche/Names.lean",
+    "line": 73,
+    "module": "Arche.Names",
+    "statement": "∀ {P : Type v} (a b i j : P), Arche.Names.merge a b i = Arche.Names.merge a b j → i = j ∨ a = i ∧ b = j ∨ a = j ∧ b = i",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.conflict": {
+    "path": "Arche/Names.lean",
+    "line": 40,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {P : Type v} {e n : X → X → Prop} {a b : X} {o : X → P},\n  Arche.Names.Fits e n o → Arche.Names.Barrier e n a b → o a ≠ o b",
+    "uses": [
+      "Arche.Names.same"
+    ],
+    "foundations": []
+  },
+  "Arche.Names.consistent": {
+    "path": "Arche/Names.lean",
+    "line": 59,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e n : X → X → Prop}, Arche.Names.Clean e n ↔ ∃ P o, Arche.Names.Fits e n o",
+    "uses": [
+      "Arche.Names.faithful",
+      "Arche.Names.same"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.elimination": {
+    "path": "Arche/Names.lean",
+    "line": 104,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {P : Type v} (o : X → P) (roster : X → Prop) (a b : X),\n  (∀ (p : P), ∃ i, roster i ∧ o i = p) → (∀ (i : X), roster i → i ≠ b → o a ≠ o i) → o a = o b",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.equality": {
+    "path": "Arche/Names.lean",
+    "line": 65,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e n : X → X → Prop} {a b : X},\n  Arche.Names.Clean e n → (Arche.Names.Required e n a b ↔ Arche.Names.Link e a b)",
+    "uses": [
+      "Arche.Names.card",
+      "Arche.Names.faithful",
+      "Arche.Names.same"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.faithful": {
+    "path": "Arche/Names.lean",
+    "line": 55,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e n : X → X → Prop}, Arche.Names.Clean e n → Arche.Names.Fits e n (Arche.Names.Link e)",
+    "uses": [
+      "Arche.Names.card",
+      "Arche.Path.one"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.fuse": {
+    "path": "Arche/Names.lean",
+    "line": 71,
+    "module": "Arche.Names",
+    "statement": "∀ {P : Type v} (a b : P), Arche.Names.merge a b a = Arche.Names.merge a b b",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.inequality": {
+    "path": "Arche/Names.lean",
+    "line": 92,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e n : X → X → Prop} {a b : X},\n  Arche.Names.Clean e n → (Arche.Names.Forbidden e n a b ↔ Arche.Names.Barrier e n a b)",
+    "uses": [
+      "Arche.Names.can_merge",
+      "Arche.Names.conflict",
+      "Arche.Names.fuse"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Names.rev": {
+    "path": "Arche/Names.lean",
+    "line": 25,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {a b : X}, Arche.Names.Link e a b → Arche.Names.Link e b a",
+    "uses": [
+      "Arche.Path.append",
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Names.same": {
+    "path": "Arche/Names.lean",
+    "line": 32,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {P : Type v} {e n : X → X → Prop} {a b : X} {o : X → P},\n  Arche.Names.Fits e n o → Arche.Names.Link e a b → o a = o b",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Names.trans": {
+    "path": "Arche/Names.lean",
+    "line": 30,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {a b c : X}, Arche.Names.Link e a b → Arche.Names.Link e b c → Arche.Names.Link e a c",
+    "uses": [
+      "Arche.Path.append"
+    ],
+    "foundations": []
+  },
+  "Arche.Names.undecided": {
+    "path": "Arche/Names.lean",
+    "line": 98,
+    "module": "Arche.Names",
+    "statement": "∀ {X : Type u} {e n : X → X → Prop} {a b : X},\n  Arche.Names.Clean e n →\n    ¬Arche.Names.Link e a b →\n      ¬Arche.Names.Barrier e n a b → ∃ f g, Arche.Names.Fits e n f ∧ Arche.Names.Fits e n g ∧ f a = f b ∧ g a ≠ g b",
+    "uses": [
+      "Arche.Names.can_merge",
+      "Arche.Names.card",
+      "Arche.Names.faithful",
+      "Arche.Names.fuse"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Network.aligns": {
+    "path": "Arche/Network.lean",
+    "line": 10,
+    "module": "Arche.Network",
+    "statement": "∀ {I : Type u} (g : I),\n  Arche.Selection.Carries\n    (Arche.Cuts.Hit (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Relay.human Arche.Relay.publicEnd)\n    (Arche.Relay.Station.actor g)",
+    "uses": [
+      "Arche.Cuts.exact_person",
+      "Arche.Relay.gate",
+      "Arche.Relay.short",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Network.both_teams": {
+    "path": "Arche/Network.lean",
+    "line": 36,
+    "module": "Arche.Network",
+    "statement": "∀ (g : Bool),\n  Arche.Cuts.Hit (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Network.more Arche.Relay.publicEnd\n      (Arche.Selection.Only (Arche.Relay.Station.actor g)) ∧\n    Arche.Cuts.Hit (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Network.more Arche.Relay.publicEnd fun i =>\n      ¬Arche.Selection.Only (Arche.Relay.Station.actor g) i",
+    "uses": [
+      "Arche.Cuts.presence",
+      "Arche.Relay.gate",
+      "Arche.Relay.src",
+      "Arche.Route.start"
+    ],
+    "foundations": []
+  },
+  "Arche.Network.one": {
+    "path": "Arche/Network.lean",
+    "line": 24,
+    "module": "Arche.Network",
+    "statement": "∀ (g : Bool),\n  Arche.Unique\n    (Arche.Bottleneck.Gate (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Network.more Arche.Relay.publicEnd)",
+    "uses": [
+      "Arche.Relay.gate",
+      "Arche.Relay.short",
+      "Arche.Relay.unique_gate"
+    ],
+    "foundations": []
+  },
+  "Arche.Network.weaker": {
+    "path": "Arche/Network.lean",
+    "line": 44,
+    "module": "Arche.Network",
+    "statement": "∀ (g : Bool),\n  Arche.Unique\n      (Arche.Bottleneck.Gate (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Network.more Arche.Relay.publicEnd) ∧\n    ¬Arche.Selection.Dual\n        (Arche.Cuts.Hit (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Network.more Arche.Relay.publicEnd)",
+    "uses": [
+      "Arche.Network.both_teams",
+      "Arche.Network.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Path.along": {
+    "path": "Arche/Dependence.lean",
+    "line": 27,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X} {p : X → Prop},\n  Arche.Path e x y → (∀ (a b : X), e a b → p a → p b) → p x → p y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Path.append": {
+    "path": "Arche/Dependence.lean",
+    "line": 22,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y z : X}, Arche.Path e x y → Arche.Path e y z → Arche.Path e x z",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Path.one": {
+    "path": "Arche/Dependence.lean",
+    "line": 20,
+    "module": "Arche.Dependence",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, e x y → Arche.Path e x y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Possibility.common_by_omission": {
+    "path": "Arche/Possibility.lean",
+    "line": 82,
+    "module": "Arche.Possibility",
+    "statement": "∀ {X : Type u} {W : Type v} {live : W → X → Prop},\n  Arche.Possibility.Full live →\n    Arche.Possibility.MergeOmissions live → Arche.Possibility.SmallWorld live → ∃ x, Arche.Possibility.Necessary live x",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Possibility.endless_loss": {
+    "path": "Arche/Possibility.lean",
+    "line": 106,
+    "module": "Arche.Possibility",
+    "statement": "(Arche.Possibility.Full fun w x => w ≤ x) ∧\n  (Arche.Possibility.MergeOmissions fun w x => w ≤ x) ∧ ¬∃ a, Arche.Possibility.Necessary (fun w x => w ≤ x) a",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Possibility.indistinguishable_doubles": {
+    "path": "Arche/Possibility.lean",
+    "line": 114,
+    "module": "Arche.Possibility",
+    "statement": "∃ l,\n  Arche.Possibility.Full l ∧\n    Arche.Possibility.MergeOmissions l ∧\n      Arche.Possibility.SmallWorld l ∧ Arche.Possibility.Necessary l true ∧ Arche.Possibility.Necessary l false",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Possibility.necessary_iff": {
+    "path": "Arche/Possibility.lean",
+    "line": 25,
+    "module": "Arche.Possibility",
+    "statement": "∀ {X : Type u} {W : Type v} {e : X → X → Prop} {live : W → X → Prop} {r : X},\n  Arche.Ground.Source e r →\n    Arche.Possibility.Requires e live → (Arche.Possibility.Necessary live r ↔ Arche.Possibility.Full live)",
+    "uses": [
+      "Arche.Possibility.unavoidable"
+    ],
+    "foundations": []
+  },
+  "Arche.Possibility.no_modal_shortcut": {
+    "path": "Arche/Possibility.lean",
+    "line": 59,
+    "module": "Arche.Possibility",
+    "statement": "∃ g l, Arche.Ground.Laws g ∧ Arche.Possibility.Requires g l ∧ (∃ a, l true a) ∧ ¬∃ a, Arche.Possibility.Necessary l a",
+    "uses": [
+      "Arche.Ground.rank"
+    ],
+    "foundations": []
+  },
+  "Arche.Possibility.one_necessary_source": {
+    "path": "Arche/Possibility.lean",
+    "line": 30,
+    "module": "Arche.Possibility",
+    "statement": "∀ {X : Type u} {W : Type v} {e : X → X → Prop} {live : W → X → Prop} {here : W},\n  (∃ x, live here x) →\n    Arche.Ground.Laws e →\n      Arche.Possibility.Requires e live →\n        Arche.Possibility.Full live → Arche.Unique fun x => Arche.Ground.Source e x ∧ Arche.Possibility.Necessary live x",
+    "uses": [
+      "Arche.Ground.one_source",
+      "Arche.Possibility.necessary_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Possibility.path_characterization": {
+    "path": "Arche/Possibility.lean",
+    "line": 42,
+    "module": "Arche.Possibility",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} (x y : X), Arche.Possibility.Needed e x y ↔ Arche.Path e x y",
+    "uses": [
+      "Arche.Path.along",
+      "Arche.Path.append",
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Possibility.robust_necessity": {
+    "path": "Arche/Possibility.lean",
+    "line": 46,
+    "module": "Arche.Possibility",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {a : X},\n  Arche.Ground.Source e a →\n    ∀ (x : X), (∀ (active : X → Prop), (∀ (i j : X), e i j → active i → active j) → (∃ i, active i) → active x) ↔ x = a",
+    "uses": [
+      "Arche.Ground.pinned",
+      "Arche.Path.along",
+      "Arche.Possibility.path_characterization"
+    ],
+    "foundations": []
+  },
+  "Arche.Possibility.shifting": {
+    "path": "Arche/Possibility.lean",
+    "line": 69,
+    "module": "Arche.Possibility",
+    "statement": "(Arche.Possibility.Full fun w x => x = w) ∧ ¬∃ a, Arche.Possibility.Necessary (fun w x => x = w) a",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Possibility.unavoidable": {
+    "path": "Arche/Possibility.lean",
+    "line": 21,
+    "module": "Arche.Possibility",
+    "statement": "∀ {X : Type u} {W : Type v} {e : X → X → Prop} {live : W → X → Prop} {r : X},\n  Arche.Ground.Source e r → Arche.Possibility.Requires e live → ∀ (w : W), live w r ↔ ∃ x, live w x",
+    "uses": [
+      "Arche.Path.along"
+    ],
+    "foundations": []
+  },
+  "Arche.Presence.any_size": {
+    "path": "Arche/Presence.lean",
+    "line": 103,
+    "module": "Arche.Presence",
+    "statement": "∀ (n : Nat),\n  0 < n →\n    ∃ l,\n      Arche.Possibility.Full l ∧\n        Arche.Possibility.MergeOmissions l ∧\n          Arche.Possibility.SmallWorld l ∧\n            Arche.Unique (Arche.Presence.Universal l) ∧ l false ≠ l true ∧ ∃ f, Arche.Bij f",
+    "uses": [
+      "Arche.Presence.joint_room",
+      "Arche.Presence.mem_enum",
+      "Arche.Presence.necessary_room",
+      "Arche.Presence.unique_pattern"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Presence.iff_minimum": {
+    "path": "Arche/Presence.lean",
+    "line": 49,
+    "module": "Arche.Presence",
+    "statement": "∀ {X : Type u} {W : Type v} {live : W → X → Prop},\n  Arche.Possibility.SmallWorld live → (Arche.Possibility.MergeOmissions live ↔ ∃ w, Arche.Presence.Least live w)",
+    "uses": [
+      "Arche.Presence.minimum"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Presence.joint_room": {
+    "path": "Arche/Presence.lean",
+    "line": 72,
+    "module": "Arche.Presence",
+    "statement": "∀ (I : Type u), Arche.Possibility.MergeOmissions (Arche.Presence.room I)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Presence.mem_enum": {
+    "path": "Arche/Presence.lean",
+    "line": 92,
+    "module": "Arche.Presence",
+    "statement": "∀ {n : Nat} (i : Fin n), i ∈ Arche.Presence.enum n",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Presence.minimum": {
+    "path": "Arche/Presence.lean",
+    "line": 23,
+    "module": "Arche.Presence",
+    "statement": "∀ {X : Type u} {W : Type v} {live : W → X → Prop},\n  Arche.Possibility.MergeOmissions live → Arche.Possibility.SmallWorld live → ∃ w, Arche.Presence.Least live w",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Presence.necessary_room": {
+    "path": "Arche/Presence.lean",
+    "line": 80,
+    "module": "Arche.Presence",
+    "statement": "∀ (I : Type u) (x : Option I), Arche.Possibility.Necessary (Arche.Presence.room I) x ↔ ∃ i, x = some i",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Presence.unique_bearer": {
+    "path": "Arche/Presence.lean",
+    "line": 61,
+    "module": "Arche.Presence",
+    "statement": "∀ {X : Type u} {W : Type v} {live : W → X → Prop},\n  Arche.Possibility.Full live →\n    Arche.Possibility.MergeOmissions live →\n      Arche.Possibility.SmallWorld live →\n        Arche.Presence.Separated live → Arche.Unique (Arche.Possibility.Necessary live)",
+    "uses": [
+      "Arche.Possibility.common_by_omission"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Presence.unique_pattern": {
+    "path": "Arche/Presence.lean",
+    "line": 55,
+    "module": "Arche.Presence",
+    "statement": "∀ {X : Type u} {W : Type v} {live : W → X → Prop},\n  Arche.Possibility.Full live →\n    Arche.Possibility.MergeOmissions live →\n      Arche.Possibility.SmallWorld live → Arche.Unique (Arche.Presence.Universal live)",
+    "uses": [
+      "Arche.Possibility.common_by_omission"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Relay.causalPast": {
+    "path": "Arche/Relay.lean",
+    "line": 106,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} {s t : Nat} (g : I), s ≤ t → Arche.History.PastCausal (Arche.Relay.desk g s t)",
+    "uses": [
+      "Arche.History.view_iff",
+      "Arche.Relay.echo",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Relay.channel": {
+    "path": "Arche/Relay.lean",
+    "line": 131,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I) (s t : Nat),\n  Arche.Transmission.Channel (Arche.Relay.desk g s t) Arche.Relay.Station.origin (Arche.Relay.Station.actor g)",
+    "uses": [
+      "Arche.Info.complete_iff",
+      "Arche.Relay.first",
+      "Arche.Relay.signal",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.chosen_iff": {
+    "path": "Arche/Relay.lean",
+    "line": 135,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g i : I) (s t : Nat),\n  Arche.Transmission.Channel (Arche.Relay.desk g s t) Arche.Relay.Station.origin (Arche.Relay.Station.actor i) ↔ i = g",
+    "uses": [
+      "Arche.Relay.channel",
+      "Arche.Relay.unique_gate"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.echo": {
+    "path": "Arche/Relay.lean",
+    "line": 96,
+    "module": "Arche.Relay",
+    "statement": "∀ {s t n : Nat} {a b : Bool},\n  s ≤ t →\n    (∀ (i : Nat), i ≤ n → Arche.Relay.pulse s a i = Arche.Relay.pulse s b i) →\n      ∀ (i : Nat), i ≤ n → Arche.Relay.pulse t a i = Arche.Relay.pulse t b i",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.first": {
+    "path": "Arche/Relay.lean",
+    "line": 77,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I),\n  Arche.Bottleneck.First (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Relay.human Arche.Relay.publicEnd\n    (Arche.Relay.Station.actor g)",
+    "uses": [
+      "Arche.Relay.gate",
+      "Arche.Relay.unique_gate",
+      "Arche.RouteOrder.self"
+    ],
+    "foundations": []
+  },
+  "Arche.Relay.gate": {
+    "path": "Arche/Relay.lean",
+    "line": 52,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I),\n  Arche.Bottleneck.Gate (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Relay.human Arche.Relay.publicEnd\n    (Arche.Relay.Station.actor g)",
+    "uses": [
+      "Arche.RouteOrder.if_children",
+      "Arche.RouteOrder.self"
+    ],
+    "foundations": []
+  },
+  "Arche.Relay.graph": {
+    "path": "Arche/Relay.lean",
+    "line": 43,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I), Arche.Ground.Laws (Arche.Relay.wire g)",
+    "uses": [
+      "Arche.Ground.conditions",
+      "Arche.Ground.rank",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.involved": {
+    "path": "Arche/Relay.lean",
+    "line": 170,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I) (s t : Nat) (owner : Arche.Relay.Station I → I) (L : Arche.History.Life I),\n  Arche.History.InPerson (Arche.Relay.desk g s t) owner L ↔ ∀ (i : I), L (owner (Arche.Relay.Station.actor i)) s",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.laws": {
+    "path": "Arche/Relay.lean",
+    "line": 117,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} {s t : Nat} (g : I), s ≤ t → Arche.Transmission.Laws (Arche.Relay.desk g s t)",
+    "uses": [
+      "Arche.Bottleneck.from_gate",
+      "Arche.Ground.unique_primitive",
+      "Arche.History.causal",
+      "Arche.Relay.causalPast",
+      "Arche.Relay.gate",
+      "Arche.Relay.graph",
+      "Arche.Relay.signal",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Relay.original": {
+    "path": "Arche/Relay.lean",
+    "line": 128,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I) (s t : Nat), Arche.Transmission.Original (Arche.Relay.desk g s t) Arche.Relay.Station.origin",
+    "uses": [
+      "Arche.Info.complete_iff",
+      "Arche.Relay.signal",
+      "Arche.Relay.src"
+    ],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.short": {
+    "path": "Arche/Relay.lean",
+    "line": 63,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g i : I),\n  Arche.Route (Arche.Relay.wire g) (Arche.Relay.strip g i) (Arche.Relay.Station.terminal i) Arche.Relay.Station.origin",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Relay.signal": {
+    "path": "Arche/Relay.lean",
+    "line": 91,
+    "module": "Arche.Relay",
+    "statement": "∀ (n : Nat), Arche.Inj (Arche.Relay.pulse n)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Relay.src": {
+    "path": "Arche/Relay.lean",
+    "line": 34,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I), Arche.Ground.Source (Arche.Relay.wire g) Arche.Relay.Station.origin",
+    "uses": [
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.Relay.timing": {
+    "path": "Arche/Relay.lean",
+    "line": 141,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} {s t : Nat} (g : I),\n  s ≤ t → ∀ (day limit : Nat), Arche.History.Fresh (Arche.Relay.desk g s t) day limit ↔ day < s ∧ t ≤ limit",
+    "uses": [
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Relay.unique_gate": {
+    "path": "Arche/Relay.lean",
+    "line": 69,
+    "module": "Arche.Relay",
+    "statement": "∀ {I : Type u} (g : I) {x : Arche.Relay.Station I},\n  Arche.Bottleneck.Gate (Arche.Relay.wire g) Arche.Relay.Station.origin Arche.Relay.human Arche.Relay.publicEnd x →\n    x = Arche.Relay.Station.actor g",
+    "uses": [
+      "Arche.Relay.short"
+    ],
+    "foundations": []
+  },
+  "Arche.Roster.capacity_of": {
+    "path": "Arche/Roster.lean",
+    "line": 29,
+    "module": "Arche.Roster",
+    "statement": "∀ {X : Type u} {n : Nat} {f : X → Fin n}, Arche.Inj f → ∃ k, Arche.Counting.Room X k ∧ ¬Arche.Counting.Room X (k + 1)",
+    "uses": [
+      "Arche.Counting.dichotomy",
+      "Arche.Equality.capacity",
+      "Arche.Equality.makes_space",
+      "Arche.Roster.expand"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Roster.expand": {
+    "path": "Arche/Roster.lean",
+    "line": 25,
+    "module": "Arche.Roster",
+    "statement": "∀ {X : Type u} {Y : Type v} {n : Nat} {f : X → Y}, Arche.Inj f → Arche.Counting.Room X n → Arche.Counting.Room Y n",
+    "uses": [
+      "Arche.Equality.makes_space",
+      "Arche.Roster.sample"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Roster.finite_score": {
+    "path": "Arche/Roster.lean",
+    "line": 41,
+    "module": "Arche.Roster",
+    "statement": "∀ (n : Nat), ∃ v, Arche.Gift.MoreHelps v ∧ Arche.Gift.Impartial v",
+    "uses": [
+      "Arche.Counting.shrink",
+      "Arche.Equality.makes_space",
+      "Arche.Roster.capacity_of",
+      "Arche.Roster.expand",
+      "Arche.Roster.sample"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Roster.sample": {
+    "path": "Arche/Roster.lean",
+    "line": 10,
+    "module": "Arche.Roster",
+    "statement": "∀ {X : Type u} {n : Nat}, Arche.Counting.Room X n → ∃ g, Arche.Inj g",
+    "uses": [
+      "Arche.Counting.shrink"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Roster.test_case": {
+    "path": "Arche/Roster.lean",
+    "line": 81,
+    "module": "Arche.Roster",
+    "statement": "∃ r p v w,\n  Arche.Selection.Laws (Arche.Choices.Joint r) ∧\n    Arche.Choices.NoBackup r ∧\n      Arche.Choices.Personal r p ∧\n        Arche.Gift.MoreHelps v ∧\n          Arche.Gift.MoreHelps w ∧\n            Arche.Gift.Impartial v ∧\n              ¬Arche.Gift.EqualSingles w ∧\n                v (Arche.Selection.Only p) < v (Arche.Gift.benefit r p) ∧\n                  w (Arche.Gift.benefit r p) < w (Arche.Selection.Only p)",
+    "uses": [
+      "Arche.Gift.reversal",
+      "Arche.Gift.singles",
+      "Arche.Gift.strict_iff",
+      "Arche.Roster.finite_score",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Route.append": {
+    "path": "Arche/Routes.lean",
+    "line": 38,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y z : X},\n  Arche.Route e s x y → Arche.Route e s y z → Arche.Route e s x z",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.last": {
+    "path": "Arche/Routes.lean",
+    "line": 24,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y : X}, Arche.Route e s x y → s y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.paths": {
+    "path": "Arche/Routes.lean",
+    "line": 48,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, Arche.Path e x y → Arche.Route e (fun x => True) x y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.plain": {
+    "path": "Arche/Routes.lean",
+    "line": 43,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y : X}, Arche.Route e s x y → Arche.Path e x y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.prepend": {
+    "path": "Arche/Routes.lean",
+    "line": 34,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y z : X},\n  Arche.Route e s y z → e x y → Arche.Route e (fun i => i = x ∨ s i) x z",
+    "uses": [
+      "Arche.Route.relax"
+    ],
+    "foundations": []
+  },
+  "Arche.Route.relax": {
+    "path": "Arche/Routes.lean",
+    "line": 29,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s t : X → Prop} {x y : X},\n  Arche.Route e s x y → (∀ (i : X), s i → t i) → Arche.Route e t x y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.start": {
+    "path": "Arche/Routes.lean",
+    "line": 19,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y : X}, Arche.Route e s x y → s x",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.tails": {
+    "path": "Arche/Routes.lean",
+    "line": 53,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y : X},\n  Arche.Route e s x y → Arche.Route e (fun a => Arche.Route e s a y) x y",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Route.trim": {
+    "path": "Arche/Routes.lean",
+    "line": 58,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {s : X → Prop} {x y z : X},\n  Arche.Route e s x y → Arche.Path e z x → Arche.Route e (fun i => s i ∧ Arche.Path e z i) x y",
+    "uses": [
+      "Arche.Path.append",
+      "Arche.Path.one"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.antisym": {
+    "path": "Arche/Routes.lean",
+    "line": 89,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, Arche.Ground.Ends e → Arche.Path e x y → Arche.Path e y x → x = y",
+    "uses": [
+      "Arche.Path.append",
+      "Arche.RouteOrder.lower_of_ne",
+      "Arche.RouteOrder.no_loop"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.RouteOrder.below": {
+    "path": "Arche/Routes.lean",
+    "line": 114,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x r p : X},\n  Arche.RouteOrder.Need e r x p → Arche.Ground.Source e r → Arche.Path e x p",
+    "uses": [
+      "Arche.Route.paths",
+      "Arche.Route.trim"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.closed": {
+    "path": "Arche/Routes.lean",
+    "line": 71,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop}, Arche.Ground.Ends e → WellFounded (Arche.RouteOrder.Lower e)",
+    "uses": [
+      "Arche.Path.along"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.comesAfter": {
+    "path": "Arche/Routes.lean",
+    "line": 117,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x r p q : X},\n  Arche.RouteOrder.Need e r x p → Arche.RouteOrder.Need e r p q → Arche.RouteOrder.Need e r x q",
+    "uses": [
+      "Arche.Route.tails"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.compare": {
+    "path": "Arche/Routes.lean",
+    "line": 127,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x r p q : X},\n  Arche.Path e x r →\n    Arche.RouteOrder.Need e r x p →\n      Arche.RouteOrder.Need e r x q → Arche.RouteOrder.Need e r p q ∨ Arche.RouteOrder.Need e r q p",
+    "uses": [
+      "Arche.RouteOrder.transfer"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.RouteOrder.endpt": {
+    "path": "Arche/Routes.lean",
+    "line": 109,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} (x : X), Arche.RouteOrder.Need e r x r",
+    "uses": [
+      "Arche.Route.last"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.if_children": {
+    "path": "Arche/Routes.lean",
+    "line": 120,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x r p : X},\n  x ≠ r → (∀ (y : X), e x y → Arche.RouteOrder.Need e r y p) → Arche.RouteOrder.Need e r x p",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.RouteOrder.lower_of_ne": {
+    "path": "Arche/Routes.lean",
+    "line": 80,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y : X}, Arche.Path e x y → x ≠ y → Arche.RouteOrder.Lower e y x",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.RouteOrder.minimal": {
+    "path": "Arche/Routes.lean",
+    "line": 95,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop},\n  Arche.Ground.Ends e → ∀ (P : X → Prop), (∃ a, P a) → ∃ x, P x ∧ ∀ (y : X), P y → ¬Arche.RouteOrder.Lower e y x",
+    "uses": [
+      "Arche.RouteOrder.closed"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.RouteOrder.nearest": {
+    "path": "Arche/Routes.lean",
+    "line": 142,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      ∀ (x : X) (P : X → Prop),\n        (∃ p, P p) →\n          (∀ (p : X), P p → Arche.RouteOrder.Need e r x p) → ∃ p, P p ∧ ∀ (q : X), P q → Arche.RouteOrder.Need e r q p",
+    "uses": [
+      "Arche.RouteOrder.below",
+      "Arche.RouteOrder.compare",
+      "Arche.RouteOrder.lower_of_ne",
+      "Arche.RouteOrder.minimal",
+      "Arche.RouteOrder.self"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.RouteOrder.no_loop": {
+    "path": "Arche/Routes.lean",
+    "line": 85,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop}, Arche.Ground.Ends e → ∀ (i : X), ¬Arche.RouteOrder.Lower e i i",
+    "uses": [
+      "Arche.RouteOrder.closed"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.self": {
+    "path": "Arche/Routes.lean",
+    "line": 108,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {r : X} (x : X), Arche.RouteOrder.Need e r x x",
+    "uses": [
+      "Arche.Route.start"
+    ],
+    "foundations": []
+  },
+  "Arche.RouteOrder.transfer": {
+    "path": "Arche/Routes.lean",
+    "line": 111,
+    "module": "Arche.Routes",
+    "statement": "∀ {X : Type u} {e : X → X → Prop} {x y r p : X},\n  Arche.RouteOrder.Need e r x p → e x y → p ≠ x → Arche.RouteOrder.Need e r y p",
+    "uses": [
+      "Arche.Route.prepend"
+    ],
+    "foundations": []
+  },
+  "Arche.Selection.as_point": {
+    "path": "Arche/Selection.lean",
+    "line": 117,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I} {i : I}, Arche.Selection.Carries F i → F = Arche.Selection.Point i",
+    "uses": [],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Selection.chain_limit": {
+    "path": "Arche/Selection.lean",
+    "line": 68,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I},\n  Arche.Selection.Laws F →\n    ∀ (G : Arche.Chain.Group I → Prop),\n      Arche.Chain.Linear G → (∀ (p : Arche.Chain.Group I), G p → ¬F p) → ¬F (Arche.Chain.Union G)",
+    "uses": [
+      "Arche.Selection.exclusive"
+    ],
+    "foundations": []
+  },
+  "Arche.Selection.characterization": {
+    "path": "Arche/Selection.lean",
+    "line": 122,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} (F : Arche.Selection.Rule I), Arche.Selection.Laws F ↔ Arche.Unique (Arche.Selection.Carries F)",
+    "uses": [
+      "Arche.Selection.as_point",
+      "Arche.Selection.exactly_one",
+      "Arche.Selection.point_laws"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Selection.endpoints": {
+    "path": "Arche/Selection.lean",
+    "line": 31,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I},\n  Arche.Selection.Mono F → Arche.Selection.Dual F → ¬F Arche.Chain.EmptyG ∧ F Arche.Chain.FullG",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Selection.exactly_one": {
+    "path": "Arche/Selection.lean",
+    "line": 109,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I}, Arche.Selection.Laws F → Arche.Unique (Arche.Selection.Carries F)",
+    "uses": [
+      "Arche.Selection.identity",
+      "Arche.Selection.individual",
+      "Arche.Selection.single"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Selection.exclusive": {
+    "path": "Arche/Selection.lean",
+    "line": 36,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I},\n  Arche.Selection.Mono F → Arche.Selection.Dual F → ∀ {A B : Arche.Chain.Group I}, (∀ (i : I), A i → ¬B i) → F A → ¬F B",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Selection.identity": {
+    "path": "Arche/Selection.lean",
+    "line": 106,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I} {i j : I}, Arche.Selection.Carries F i → Arche.Selection.Carries F j → i = j",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Selection.individual": {
+    "path": "Arche/Selection.lean",
+    "line": 95,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I} {i : I},\n  Arche.Selection.Mono F → Arche.Selection.Dual F → F (Arche.Selection.Only i) → Arche.Selection.Carries F i",
+    "uses": [
+      "Arche.Selection.exclusive"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Selection.no_anonymous": {
+    "path": "Arche/Selection.lean",
+    "line": 132,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I}, Arche.Selection.Laws F → Arche.Selection.Anonymous F → ∀ (x y : I), x = y",
+    "uses": [
+      "Arche.Bare.exchange",
+      "Arche.Selection.exactly_one"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Selection.no_split": {
+    "path": "Arche/Selection.lean",
+    "line": 40,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I},\n  Arche.Selection.Laws F → ∀ {A B : Arche.Chain.Group I}, ¬F A → ¬F B → ¬F fun i => A i ∨ B i",
+    "uses": [
+      "Arche.Selection.exclusive"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Selection.point_laws": {
+    "path": "Arche/Selection.lean",
+    "line": 114,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} (i : I), Arche.Selection.Laws (Arche.Selection.Point i)",
+    "uses": [],
+    "foundations": []
+  },
+  "Arche.Selection.single": {
+    "path": "Arche/Selection.lean",
+    "line": 86,
+    "module": "Arche.Selection",
+    "statement": "∀ {I : Type u} {F : Arche.Selection.Rule I}, Arche.Selection.Laws F → ∃ i, F (Arche.Selection.Only i)",
+    "uses": [
+      "Arche.Chain.induction",
+      "Arche.Selection.chain_limit",
+      "Arche.Selection.endpoints",
+      "Arche.Selection.no_split"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.achieved": {
+    "path": "Arche/Sequence.lean",
+    "line": 106,
+    "module": "Arche.Sequence",
+    "statement": "∀ (i : Bool),\n  Arche.Transmission.Laws (Arche.Sequence.experiment Arche.Sequence.dates) ∧\n    Arche.Transmission.Original (Arche.Sequence.experiment Arche.Sequence.dates) Arche.Relay.Station.origin ∧\n      Arche.Transmission.Channel (Arche.Sequence.experiment Arche.Sequence.dates) Arche.Relay.Station.origin\n          (Arche.Relay.Station.actor Arche.Cases.J) ∧\n        Arche.History.PastCausal (Arche.Sequence.experiment Arche.Sequence.dates) ∧\n          Arche.History.InPerson (Arche.Sequence.experiment Arche.Sequence.dates) (Arche.Cases.names i)\n              (Arche.Calendar.schedule 3) ∧\n            Arche.History.Death (Arche.Calendar.schedule 3) Arche.Cases.J 1 ∧\n              ¬Arche.Calendar.schedule 3 Arche.Cases.J 2 ∧\n                Arche.Sequence.Repeated (Arche.Sequence.experiment Arche.Sequence.dates) 1",
+    "uses": [
+      "Arche.Calendar.dies",
+      "Arche.Sequence.base",
+      "Arche.Sequence.laws",
+      "Arche.Sequence.past",
+      "Arche.Sequence.repeated",
+      "Arche.Sequence.voice"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.ask": {
+    "path": "Arche/Sequence.lean",
+    "line": 84,
+    "module": "Arche.Sequence",
+    "statement": "∀ {k : Nat → Nat} (i j : Nat), k i < k j → 0 < k i → Arche.History.Fresh (Arche.Sequence.experiment k) (k i - 1) (k i)",
+    "uses": [
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.base": {
+    "path": "Arche/Sequence.lean",
+    "line": 67,
+    "module": "Arche.Sequence",
+    "statement": "∀ (k : Nat → Nat),\n  Arche.Inj k →\n    Arche.Transmission.Original (Arche.Sequence.experiment k) Arche.Relay.Station.origin ∧\n      Arche.Transmission.Channel (Arche.Sequence.experiment k) Arche.Relay.Station.origin\n        (Arche.Relay.Station.actor Arche.Cases.J)",
+    "uses": [
+      "Arche.Relay.first",
+      "Arche.Relay.src",
+      "Arche.Sequence.laws",
+      "Arche.Transmission.source_clear"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.earlier": {
+    "path": "Arche/Sequence.lean",
+    "line": 15,
+    "module": "Arche.Sequence",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {a : Arche.History.System X W V} {i j k : Nat},\n  i ≤ j → Arche.History.Fresh a j k → Arche.History.Fresh a i k",
+    "uses": [
+      "Arche.History.view_iff"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.forever": {
+    "path": "Arche/Sequence.lean",
+    "line": 21,
+    "module": "Arche.Sequence",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {P : Type z} {a : Arche.History.System X W V} {L : Arche.History.Life P}\n  {o : X → P} {r g : X} {d : Nat},\n  Arche.Transmission.Laws a →\n    Arche.Transmission.Original a r →\n      Arche.Transmission.Channel a r g →\n        Arche.History.PastCausal a →\n          Arche.History.InPerson a o L →\n            Arche.History.Death L (o g) d →\n              ¬L (o g) (d + 1) →\n                Arche.Sequence.Repeated a d →\n                  Arche.Sequence.Continues L (o g) d ∧ Arche.Calendar.Third L (o g) d ∧ Arche.History.Returns L (o g)",
+    "uses": [
+      "Arche.Calendar.inclusive",
+      "Arche.History.living_window",
+      "Arche.Sequence.earlier"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.intermittence": {
+    "path": "Arche/Sequence.lean",
+    "line": 120,
+    "module": "Arche.Sequence",
+    "statement": "Arche.Transmission.Laws (Arche.Sequence.experiment Arche.Sequence.gaps) ∧\n  Arche.Transmission.Original (Arche.Sequence.experiment Arche.Sequence.gaps) Arche.Relay.Station.origin ∧\n    Arche.Transmission.Channel (Arche.Sequence.experiment Arche.Sequence.gaps) Arche.Relay.Station.origin\n        (Arche.Relay.Station.actor Arche.Cases.J) ∧\n      Arche.History.PastCausal (Arche.Sequence.experiment Arche.Sequence.gaps) ∧\n        Arche.History.InPerson (Arche.Sequence.experiment Arche.Sequence.gaps) (Arche.Cases.names Arche.Cases.J)\n            Arche.Sequence.sparse ∧\n          Arche.History.Death Arche.Sequence.sparse Arche.Cases.J 1 ∧\n            Arche.Calendar.Third Arche.Sequence.sparse Arche.Cases.J 1 ∧\n              (∀ (n : Nat),\n                  ∃ t, n < t ∧ Arche.History.Fresh (Arche.Sequence.experiment Arche.Sequence.gaps) (t - 1) t) ∧\n                ¬Arche.Sequence.Continues Arche.Sequence.sparse Arche.Cases.J 1",
+    "uses": [
+      "Arche.Calendar.third_iff",
+      "Arche.Sequence.ask",
+      "Arche.Sequence.base",
+      "Arche.Sequence.laws",
+      "Arche.Sequence.past",
+      "Arche.Sequence.voice"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.laws": {
+    "path": "Arche/Sequence.lean",
+    "line": 53,
+    "module": "Arche.Sequence",
+    "statement": "∀ (k : Nat → Nat), Arche.Inj k → Arche.Transmission.Laws (Arche.Sequence.experiment k)",
+    "uses": [
+      "Arche.Bottleneck.from_gate",
+      "Arche.Ground.unique_primitive",
+      "Arche.History.causal",
+      "Arche.Relay.gate",
+      "Arche.Relay.graph",
+      "Arche.Relay.src",
+      "Arche.Sequence.past"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.past": {
+    "path": "Arche/Sequence.lean",
+    "line": 46,
+    "module": "Arche.Sequence",
+    "statement": "∀ (k : Nat → Nat), Arche.History.PastCausal (Arche.Sequence.experiment k)",
+    "uses": [
+      "Arche.Relay.src"
+    ],
+    "foundations": []
+  },
+  "Arche.Sequence.repeated": {
+    "path": "Arche/Sequence.lean",
+    "line": 100,
+    "module": "Arche.Sequence",
+    "statement": "Arche.Sequence.Repeated (Arche.Sequence.experiment Arche.Sequence.dates) 1",
+    "uses": [
+      "Arche.Sequence.ask"
+    ],
+    "foundations": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Sequence.voice": {
+    "path": "Arche/Sequence.lean",
+    "line": 74,
+    "module": "Arche.Sequence",
+    "statement": "∀ (k : Nat → Nat) (L : Arche.History.Life Bool) (label : Bool),\n  Arche.History.InPerson (Arche.Sequence.experiment k) (Arche.Cases.names label) L ↔ ∀ (i : Bool) (w : Nat), L i (k w)",
+    "uses": [],
+    "foundations": [
+      "propext"
+    ]
+  },
+  "Arche.Transmission.carries_difference": {
+    "path": "Arche/Transmission.lean",
+    "line": 40,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {r : X} {state : X → W → V} {people observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state →\n        ∀ {p : X},\n          Arche.Bottleneck.Gate e r people observe p →\n            ∀ (a b : W) (x : X), observe x → state x a ≠ state x b → state p a ≠ state p b",
+    "uses": [
+      "Arche.Transmission.trace_change"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.channel": {
+    "path": "Arche/Transmission.lean",
+    "line": 97,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {r : X} {d : Arche.Transmission.Data X W V},\n  Arche.Transmission.Laws d → Arche.Ground.Source d.req r → Arche.Unique (Arche.Transmission.Channel d r)",
+    "uses": [
+      "Arche.Bottleneck.common",
+      "Arche.Transmission.clarity",
+      "Arche.Transmission.read_together"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.clarity": {
+    "path": "Arche/Transmission.lean",
+    "line": 46,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {r : X} {state : X → W → V} {people observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state →\n        Arche.Transmission.DistinctAt state observe →\n          ∀ {p : X}, Arche.Bottleneck.Gate e r people observe p → Arche.Info.Complete (state p)",
+    "uses": [
+      "Arche.Info.complete_iff",
+      "Arche.Transmission.carries_difference"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.combined": {
+    "path": "Arche/Transmission.lean",
+    "line": 104,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {d : Arche.Transmission.Data X W V},\n  Arche.Transmission.Laws d →\n    Arche.Unique fun z => Arche.Transmission.Original d z ∧ Arche.Unique (Arche.Transmission.Channel d z)",
+    "uses": [
+      "Arche.Transmission.channel",
+      "Arche.Transmission.source"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.no_visibility": {
+    "path": "Arche/Transmission.lean",
+    "line": 111,
+    "module": "Arche.Transmission",
+    "statement": "∃ d,\n  Arche.Ground.Laws d.req ∧\n    Arche.Ground.Source d.req false ∧\n      Arche.Info.Determined d.req d.state ∧\n        Arche.Bottleneck.First d.req false d.human d.observer true ∧\n          Arche.Info.Complete (d.state false) ∧ ¬Arche.Info.Complete (d.state true)",
+    "uses": [
+      "Arche.Info.complete_iff",
+      "Arche.Info.two_laws",
+      "Arche.Path.one",
+      "Arche.RouteOrder.self"
+    ],
+    "foundations": []
+  },
+  "Arche.Transmission.read_together": {
+    "path": "Arche/Transmission.lean",
+    "line": 58,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {r : X} {state : X → W → V} {people observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state →\n        Arche.Transmission.DistinctAt state observe →\n          ∀ {p : X}, Arche.Bottleneck.Gate e r people observe p → Arche.Transmission.SameInformation (state r) (state p)",
+    "uses": [
+      "Arche.Transmission.clarity",
+      "Arche.Transmission.source_clear"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.source": {
+    "path": "Arche/Transmission.lean",
+    "line": 91,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {d : Arche.Transmission.Data X W V},\n  Arche.Transmission.Laws d → Arche.Unique (Arche.Transmission.Original d)",
+    "uses": [
+      "Arche.Ground.one_source",
+      "Arche.Possibility.necessary_iff",
+      "Arche.Transmission.source_clear"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.source_clear": {
+    "path": "Arche/Transmission.lean",
+    "line": 54,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {r : X} {state : X → W → V} {observe : X → Prop},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state → Arche.Transmission.DistinctAt state observe → Arche.Info.Complete (state r)",
+    "uses": [
+      "Arche.Info.source_criterion"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Transmission.trace_change": {
+    "path": "Arche/Transmission.lean",
+    "line": 22,
+    "module": "Arche.Transmission",
+    "statement": "∀ {X : Type u} {W : Type v} {V : Type w} {e : X → X → Prop} {r : X} {state : X → W → V},\n  Arche.Ground.Ends e →\n    Arche.Ground.Source e r →\n      Arche.Info.Determined e state →\n        ∀ {a b : W} (x : X), state x a ≠ state x b → Arche.Route e (fun i => state i a ≠ state i b) x r",
+    "uses": [
+      "Arche.Ground.unique_primitive"
+    ],
+    "foundations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Arche.Unique.eq": {
+    "path": "Arche/Bare.lean",
+    "line": 23,
+    "module": "Arche.Bare",
+    "statement": "∀ {X : Sort u} {p : X → Prop}, Arche.Unique p → ∀ {x y : X}, p x → p y → x = y",
+    "uses": [],
+    "foundations": []
+  }
+}

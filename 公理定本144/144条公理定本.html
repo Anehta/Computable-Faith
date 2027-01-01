@@ -1,0 +1,580 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>144 条公理与 49 项结论</title><style>@page{size:A4;margin:0}
+:root{--ink:#163c3d;--text:#202f31;--muted:#475f62;--rust:#8e4225;--rule:#c8d6d1;--soft:#eff5f1;--paper:#fffefa;--sans:"Microsoft YaHei","Noto Sans CJK SC","DengXian",sans-serif;--serif:"STSong","SimSun","Noto Serif CJK SC",serif;--fig:Cambria,Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--text);font-family:var(--sans);background:#eef0eb}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+button,select{cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c68135;outline-offset:3px}
+.sheet{position:relative;display:flex;flex-direction:column;background:var(--paper);width:210mm;height:297mm;padding:12mm 16.5mm 10mm;margin:8mm auto;overflow:visible;break-after:page;box-shadow:0 3px 18px #21403e19;font-size:11pt}
+.sheet:last-child{break-after:auto}
+.running,.folio{display:flex;align-items:center;justify-content:space-between;font-size:9pt;color:var(--muted);letter-spacing:.65pt;line-height:1.5}
+.running{border-top:1.8pt solid var(--ink);padding-top:2.8mm}
+.running a{font-weight:700;color:var(--ink)}
+.folio{position:absolute;bottom:10mm;left:16.5mm;right:16.5mm;border-top:.8pt solid #a8bdb7;padding-top:2.1mm;font-size:8.7pt}
+.folio strong{font:600 11pt var(--fig);color:var(--ink)}
+.sheet .content{margin-top:7.2mm}
+.sheet h1,.sheet h2,.sheet h3,.sheet h4,.sheet p,.sheet figure{margin:0}
+.sheet h1,.sheet h2,.sheet h3{font-weight:700;color:var(--ink);line-height:1.36}
+.sheet h1{font-size:26pt;letter-spacing:.1pt;margin-bottom:4.8mm}
+.sheet h2{font-size:20pt;margin-bottom:2.5mm}
+.sheet h3{font-size:13pt;margin:5.5mm 0 1.75mm}
+.sheet p,.sheet li{line-height:1.78;letter-spacing:.03pt}
+.sheet p+p{margin-top:2.1mm}
+.sheet p.lead{font-size:11.35pt;line-height:1.74;color:#344c4e;margin:0 0 4.3mm}
+.sheet p.small,.tiny{font-size:9.4pt;line-height:1.68;color:var(--muted)}
+.sheet strong{color:var(--ink)}
+.sheet em{font-style:normal;color:var(--rust);font-weight:700}
+.sheet a.goto{color:#1e5654;border-bottom:.6pt solid #7a9d94}
+.sheet .source{font-size:8.95pt;line-height:1.65;color:var(--muted);margin-top:3.7mm}
+.sheet .note{background:var(--soft);padding:3.6mm 4.7mm;border-left:2pt solid var(--ink);margin-top:5mm;font-size:10.4pt;line-height:1.72}
+.sheet .warm{background:#faf1e6;border-color:#ba7047;color:#583927}
+.sheet .note b{color:var(--ink)}
+.sheet .warm b{color:#793b20}
+.sheet .note p+p{margin-top:1.8mm}
+.sheet table{border-spacing:0;border-collapse:collapse;width:100%;font-size:10.45pt;line-height:1.6;table-layout:fixed}
+.sheet th,.sheet td{vertical-align:middle;text-align:left;padding:2.15mm 1.65mm;border-bottom:.55pt solid var(--rule);overflow-wrap:anywhere}
+.sheet thead th{font-size:9.3pt;line-height:1.5;color:#fff;font-weight:600;background:var(--ink);padding-top:2.1mm;padding-bottom:2.1mm}
+.sheet tbody td:first-child{color:var(--ink);font-weight:700;font-family:var(--fig),var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.18pt;font-size:11.3pt}
+.sheet tr:nth-child(even) td{background:#f5f7f3}
+.sheet table.cols td,.sheet table.cols th{padding-left:2.1mm;padding-right:2.1mm}
+.sheet table.ledger td{height:9.55mm;padding-top:1.7mm;padding-bottom:1.7mm}
+.sheet .ledger td:nth-child(2),.sheet .ledger td:last-child{font-size:9.75pt;color:var(--muted)}
+.sheet .ledger th:first-child,.sheet .ledger td:first-child{text-align:center}
+.sheet .ledger td:nth-child(2),.sheet .ledger tr th:nth-child(2),.sheet .ledger td:last-child,.sheet .ledger tr th:last-child{text-align:center}
+.sheet .ledger tr.xtra td:last-child{color:var(--rust);font-weight:700}
+.sheet .ledger tr.borrow td:last-child{color:#2b6469;font-weight:700}
+.sheet .ledger.fut td:nth-child(3){font-size:10.6pt;text-align:left;color:var(--text)}
+.sheet .goals td{padding:2.0mm 2mm;line-height:1.64}
+.sheet .goals td:nth-child(2){font-weight:600;font-size:10pt;color:#2b5051}
+.sheet .goals td:first-child,.sheet .goals th:first-child{text-align:center}
+.sheet .label{font-size:9.7pt;line-height:1.55;color:var(--rust);font-weight:700;letter-spacing:.85pt;margin-bottom:1.8mm}
+.sheet .choice{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:5mm}
+.sheet .choice>div{padding:4mm 4mm;border-top:1.2pt solid var(--ink);background:#f2f6f3}
+.sheet .choice h3{font-size:12pt;margin:0 0 1.5mm}
+.sheet .choice p{font-size:10.3pt;line-height:1.72}
+.sheet .mathline{font:600 19pt/1.3 var(--fig),var(--sans);color:var(--ink);letter-spacing:.4pt;margin-bottom:1.8mm}
+.sheet .mathline small{font:500 10pt var(--sans);letter-spacing:0;color:#536564}
+.sheet .proof{border-top:1pt solid var(--rule);display:grid;grid-template-columns:10mm 1fr;gap:2mm;padding:3mm 0}
+.sheet .proof .digit{font:600 15pt/1.4 var(--fig);color:var(--rust)}
+.sheet .proof h3{font-size:11.9pt;margin:0 0 1mm}
+.sheet .proof p{font-size:10.75pt;line-height:1.7}
+.sheet .hero{border-block:1pt solid var(--ink);display:flex;align-items:center;gap:7mm;padding:5mm 0;margin:5mm 0 5mm}
+.sheet .hero .number{font:600 54pt/1.07 var(--fig);color:var(--rust);white-space:nowrap;letter-spacing:-1pt}
+.sheet .hero .number span{font:600 14pt var(--sans)}
+.sheet .hero p{font-size:11pt;line-height:1.8}
+.sheet .cover .label{margin:1mm 0 3mm;letter-spacing:1.5pt}
+.sheet .ruler{width:100%;display:flex;align-items:stretch;margin:2mm 0 3mm}
+.sheet .ruler div{height:3.7mm;background:#236360}
+.sheet .ruler div:nth-child(2){background:#afc9c1}
+.sheet .ruler div:nth-child(3){background:#a4522e}
+.sheet .meter{font:600 23pt/1.2 var(--fig);color:var(--ink);white-space:nowrap}
+.sheet .meter b{font:600 10pt var(--sans);margin-left:1.8mm}
+.sheet .meterrow{display:flex;justify-content:space-between;margin:5mm 0 0}
+.sheet .compact td{padding-top:1.7mm;padding-bottom:1.7mm}
+.sheet .tight{margin-top:3.4mm}
+.sheet .route{font-size:10.4pt;margin:2.2mm 0 0}
+.sheet .route div{display:grid;grid-template-columns:14mm auto;padding:1.65mm 1.5mm;border-bottom:.5pt solid var(--rule);line-height:1.6}
+.sheet .route div b{color:var(--ink);font:600 11.2pt/1.6 var(--fig)}
+.sheet .index{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm;row-gap:0}
+.sheet .index a{display:flex;align-items:center;justify-content:space-between;padding:2mm 0;border-bottom:.65pt solid var(--rule);font-size:10.1pt;line-height:1.65}
+.sheet .index span{color:var(--rust);font:600 11pt var(--fig)}
+.sheet .mono,code{font-family:Consolas,"Courier New",var(--sans);font-size:.94em;overflow-wrap:anywhere}
+.sheet .sm{font-size:10pt}
+.sheet .sm td:first-child{font-size:10pt}
+.sheet .sm td{padding:2.25mm 1.9mm}
+.sheet .spaced td{padding-top:3mm;padding-bottom:3mm}
+.sheet .compact2 td{padding-top:1.6mm;padding-bottom:1.6mm}
+.sheet .extraList td{padding:3.1mm 2mm}
+.sheet .extraList td:first-child{font:700 10.5pt var(--sans)}
+#document{display:none}
+body.reading #document{display:block}
+#document {display:block}
+.sheet .after,.sheet p.after {margin-top:3.4mm}
+.sheet .lead + table,.sheet .index {margin-top:2mm}
+.sheet p + table {margin-top:3.7mm}
+.sheet .example {margin-top:3.8mm}
+.sheet .verse {color:var(--muted);font-size:9.1pt;display:block;margin-top:1.1mm}
+.sheet .newrules td {padding:2.65mm 2.2mm;line-height:1.65}
+.sheet .newrules tr td:nth-child(3){font-weight:600;color:#813d24;font-size:10.1pt}
+.sheet .newrules td:first-child,.sheet .newrules th:first-child{text-align:center}
+.sheet .newrules b,.sheet .need b {color:var(--ink)}
+.sheet .need td,.sheet .need th {padding:2.2mm 1.6mm;font-size:9.95pt;line-height:1.55}
+.sheet .need tr td:nth-child(3) {font-weight:700;text-align:center;font-size:11pt}
+.sheet .need td:last-child {font-size:9.6pt;color:#643d2e}
+.sheet .counts td,.sheet .swaps td {padding:1.7mm 1.8mm;font-size:10pt}
+.sheet .original td {font-size:9.95pt;line-height:1.53;padding:1.85mm 1.6mm}
+.sheet .original td:first-child,.sheet .original th:first-child,.sheet .original td:last-child,.sheet .original th:last-child {text-align:center}
+.sheet .original td:nth-child(2){font-weight:600;color:#204c49}
+.sheet .original td:last-child {font-size:9.15pt;color:var(--muted)}
+.sheet .original + .note,.sheet .oldlist + .note {font-size:10pt;margin-top:4.3mm;padding:3.4mm 4mm}
+.sheet .oldlist td {padding:1.62mm 1.9mm;font-size:10.45pt;line-height:1.55}
+.sheet .oldlist td:first-child,.sheet .oldlist th:first-child {text-align:center;font-weight:700;font-size:10pt}
+.sheet .oldlist td:nth-child(2){font-size:9.7pt;color:var(--muted)}
+.sheet .oldlist.group6 td {font-size:9.95pt;padding:1.32mm 1.7mm}
+.sheet .look td,.sheet .look th {font-size:9.95pt;padding:1.9mm}
+.sheet .look td:last-child,.sheet .look td:nth-child(2) {font-family:Consolas,var(--sans);font-size:9.35pt}
+.sheet .timeline {background:#edf4f1;display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1.8pt solid #245652;margin:3.6mm 0 3.6mm}
+.sheet .timeline div {padding:3.4mm 3.4mm 3.9mm}
+.sheet .timeline div:nth-child(2){background:#faf0e5;color:#754128}
+.sheet .timeline b {display:block;font-size:11.5pt;line-height:1.5}
+.sheet .timeline span {font-size:9.8pt;line-height:1.5}
+.sheet .steps td:first-child {font-size:10.55pt}
+@media print{
+  html,body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{margin:0;box-shadow:none}
+  .screen{display:none!important}
+  #document{display:block!important}
+}
+
+@media print,screen and (min-width:837px){
+  .opener h1{font-size:27pt;margin:1mm 0 5mm}
+  .opener .hero{margin:6.5mm 0;padding:6mm 0}
+  .opener .index a{padding:2.8mm 0}
+  .opener .index{column-gap:8mm}
+  .opener p+p{margin-top:2.8mm}
+  .opener .note{margin-top:7mm}
+  .sheet span.range{white-space:nowrap}
+  #p3 .routes td{padding-top:2.9mm;padding-bottom:2.9mm}
+  #p4 .proof{padding-top:3.6mm;padding-bottom:3.6mm}
+  #p4 .proof p{font-size:11pt}
+  #p5 .steps td{padding-top:2.7mm;padding-bottom:2.7mm}
+  #p6 .swaps td{padding-top:2.3mm;padding-bottom:2.3mm}
+  #p7 .need td{padding-top:2.1mm;padding-bottom:2.1mm}
+  #p7 .need td:last-child{font-size:9.3pt}
+  #p7 table.need td:nth-child(3),#p7 table.need th:nth-child(3){text-align:center}
+  #p9 .newrules td{padding-top:3.5mm;padding-bottom:3.5mm}
+  #p10 .newrules td{padding-top:3.2mm;padding-bottom:3.2mm}
+  .sheet .oldlist.group5 td {padding:2.7mm 1.9mm;font-size:10.6pt}
+  .sheet .oldlist.group6 td {padding:1.6mm 1.7mm}
+}
+</style></head><body class="reading"><style>@media screen {
+  [hidden],#document[hidden]{display:none!important}
+  :root{--nav:64px}
+  .screen a{color:#185b57}
+  .screen nav{display:flex;margin:0 auto;align-items:center;gap:27px;max-width:1190px;padding:0 22px}
+  .bar{height:var(--nav);position:sticky;z-index:12;top:0;background:#fffefa;border-bottom:1px solid #bfcdc7}
+  .bar a{display:inline-flex;align-items:center;height:var(--nav);font-size:15px;font-weight:600;white-space:nowrap}
+  .bar a.brand{font-size:18px;margin-right:auto;gap:10px;color:var(--ink);letter-spacing:1.4px}
+  .brand small{font:600 17px var(--fig);border-left:1px solid #a9bab2;color:#874323;padding-left:11px}
+  .bar a[aria-current]{color:var(--rust);box-shadow:0 -3px 0 var(--rust) inset}
+  .bar a.pdf{font-size:14px;color:#734527}
+  .bar a:hover,.tool a:hover,.sheet a:hover{color:var(--rust);text-decoration:underline}
+  .sheet,#entry{scroll-margin-top:calc(var(--nav) + 22px)}
+  .tool{max-width:1190px;margin:0 auto;padding:34px 22px 70px;line-height:1.65}
+  .tool h1,.tool h2,.tool h3,.tool p{margin:0;color:var(--ink)}
+  .tool h1{font-size:30px;line-height:1.44;margin:6px 0 11px}
+  .kicker{color:var(--rust);font-size:13px;letter-spacing:2px;font-weight:700}
+  .tool p{font-size:15.6px}
+  .desk,.pagesplit{display:grid;grid-template-columns:42fr 58fr;align-items:start;gap:24px;margin-top:22px}
+  .pair,.item>div:first-child,.filters,.check,.score{display:flex;align-items:center;justify-content:space-between}
+  .tool button,.tool .tag,.filters input,.filters select{border:1px solid #b3c7bc;border-radius:4px;background:var(--paper);color:var(--ink);font:inherit;padding:6px 11px}
+  .tool button{font-size:13.5px}
+  .pair button+button{margin-left:6px}
+  .tool button:hover,.tool .tag:hover{background:#e3ede7;border-color:#386f65}
+  .control,.item,#menu,#entry{background:var(--paper);border:1px solid #c8d5cc;border-radius:6px}
+  .control,#entry{padding:24px}
+  .tool h2{font-size:21px}
+  #controls fieldset{min-width:0;border:0;border-top:1px solid #d4ded7;padding:0;margin:17px 0 0}
+  #controls legend{color:#83502d;font-size:14px;font-weight:600;padding:0 10px 0 0}
+  .checks{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;padding-top:7px}
+  .check{margin:0;font-size:14px;line-height:1.4;min-height:34px}
+  .check label{cursor:pointer;display:flex;align-items:center;gap:6px;flex:auto;align-self:stretch}
+  .check input{accent-color:#155954;width:17px;height:17px;margin:0;flex-shrink:0}
+  .check:has(input:not(:checked)) label span{color:#8a4427;text-decoration:line-through}
+  .check .tag{font:600 13px var(--fig);font-variant-numeric:tabular-nums;border:none;background:#edf3f0;padding:5px 7px}
+  .tool .micro{font-size:13px;line-height:1.72;color:#52645e;margin:18px 0 0}
+  .score{background:#153d3d;color:white;padding:18px 23px;border-radius:6px;position:sticky;top:calc(var(--nav) + 6px);z-index:1}
+  .score div{flex:auto;text-align:center}
+  .score div+div{border-left:1px solid #688380}
+  .score span{display:block;font:500 18px var(--fig);color:#b9d6cf}
+  .score b{font-size:34px;color:#fffdf7}
+  .score small{font-size:13px}
+  .tool .info{background:#f8f2e7;color:#664224;padding:12px 15px;border-left:3px solid #aa6841;font-size:14px;margin:13px 0 16px}
+  .info a,.tool .micro a,.footlinks a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  #chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+  .item{padding:16px;display:flex;flex-direction:column}
+  .item>div:first-child{justify-content:flex-start;gap:9px;font-size:16px;font-weight:700}
+  .item div>span{font:700 18px var(--fig);color:var(--rust)}
+  .item small{font-size:12px;font-weight:600;margin-left:auto;color:#275248;background:#e4eee8;padding:2px 6px;border-radius:4px}
+  .item p{font-size:14.5px;color:#344a4c;line-height:1.64;margin:9px 0;flex:1}
+  .item.off small{color:#7a341e;background:#f7e8d9}
+  .item .why{color:#577069;font-size:13px;overflow-wrap:anywhere}
+  .item.off .why{color:var(--rust)}
+  .item button{align-self:flex-start;text-align:left;color:#1a6157;font-size:13px;margin-top:10px;padding:4px 8px}
+  .filters{justify-content:flex-start;gap:10px;flex-wrap:wrap}
+  .filters input{width:390px;max-width:100%;padding:8px 12px}
+  .filters select{padding:8px}
+  .vh{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+  #numItems{font-size:14px;color:var(--muted);margin-left:8px}
+  #menu{overflow:auto;max-height:calc(100vh - 282px);min-height:280px}
+  #menu a{padding:13px 16px;border-bottom:1px solid #e1e7e1;display:grid;grid-template-columns:43px auto;gap:4px}
+  #menu a:hover,#menu a[aria-current]{background:#e3ede7;text-decoration:none}
+  #menu a[aria-current]{border-left:4px solid #1b5b52;padding-left:12px}
+  #menu span{font:700 17px/1.55 var(--fig);color:var(--rust)}
+  #menu small{display:block;font-size:14px;color:#49605e;line-height:1.64}
+  #entry h2{margin-top:6px;font-size:25px}
+  #entry .maintext{font-size:18px;margin-top:8px}
+  #entry h3{font-size:16px;margin:16px 0 7px}
+  #entry code{display:block;background:#eaf0eb;padding:12px 15px;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14.5px}
+  #entry .footlinks{margin-top:24px;font-size:14px}
+  #entry .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+  #entry .tag{font-size:14px;padding:5px 9px}
+  #entry details{margin-top:10px}
+  #entry summary{cursor:pointer;color:#215c56}
+  #entry details p{margin-top:10px;font-size:14px}
+  #entry button.goTest{margin:12px 0 0;background:var(--ink);color:#fff}
+  @media(max-width:1030px){
+    .checks,#chips{grid-template-columns:1fr}
+    .tool{padding:22px 15px 35px}
+    .pair{flex-wrap:wrap;gap:9px}
+    .bar nav{gap:20px}
+    .control,#entry{padding:17px}
+  }
+  @media(max-width:836px){
+    .sheet{display:block;width:100%;max-width:100vw;min-height:0;height:auto;margin:10px 0;padding:22px 5vw;box-shadow:none}
+    .sheet .content{margin-top:18px}
+    .sheet .folio{position:static;margin-top:24px;gap:10px}
+    .bar nav{padding:0 15px;gap:15px}
+    .bar a{font-size:14px}
+    .bar a.pdf{display:none}
+  }
+  @media(max-width:720px){
+    :root{--nav:50px}
+    .desk,.pagesplit{grid-template-columns:1fr;gap:15px}
+    .checks{grid-template-columns:1fr 1fr}
+    .tool h1{font-size:24px}
+    .bar a.brand{font-size:14px;letter-spacing:0}
+    .brand small{display:none}
+    .bar nav{gap:13px}
+    .bar a{font-size:13.5px}
+    .tool p{font-size:15px}
+    #menu{max-height:270px;min-height:0}
+    .score{padding:14px 5px}
+    .score b{font-size:27px}
+    .score small{font-size:11px}
+    .sheet .running,.sheet .folio,.sheet .folio strong{font-size:10px;letter-spacing:0}
+    .sheet h1{font-size:26px}
+    .sheet h2{font-size:23px}
+    .sheet h3{font-size:18px}
+    .sheet .hero{display:block}
+    .sheet .hero .number{font-size:48px;margin-bottom:10px}
+    .sheet p,.sheet .lead,.sheet p.lead,.sheet .proof p,.sheet .proof h3{font-size:16px}
+    .sheet .index{grid-template-columns:1fr}
+    .sheet table td,.sheet table th,.sheet table td:first-child,.sheet table td:last-child,.sheet table td:nth-child(2){font-size:13px!important;line-height:1.65!important;padding:6px 3px!important}
+    .sheet .timeline{grid-template-columns:1fr}
+    .sheet .timeline span{margin-left:14px}
+    .sheet .timeline b{display:inline}
+    .tool .pair h2{font-size:18px}
+    .check{font-size:13px}
+    .check .tag{font-size:12px;padding:4px 5px}
+    .sheet .source{overflow-wrap:anywhere}
+    #entry,.control,.responses,.pagesplit,.desk{min-width:0;overflow-wrap:anywhere}
+  }
+  @media(max-width:385px){.checks{grid-template-columns:1fr}.bar a.brand{display:none}.bar nav{justify-content:space-between}}
+}
+
+@media screen {
+  #presets{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 24px}
+  #presets button{padding:8px 15px;font-size:14.5px}
+  #presets [aria-pressed=true]{background:#174844;color:white}
+  .idgrid{display:grid;grid-template-columns:57fr 43fr;gap:22px;align-items:start}
+  .selections fieldset{min-width:0;background:#fffefa;border:1px solid #bacbc3;padding:0 21px 14px;margin:0 0 20px;border-radius:6px}
+  .selections legend{font-size:16.5px;font-weight:700;color:var(--ink);padding:0 7px;margin:0 0 0 -7px}
+  .selections legend small{color:var(--rust);font-size:13px}
+  .smallrule{display:grid;grid-template-columns:47px auto;align-items:center;gap:10px;border-bottom:1px solid #e1e8e4;padding:8px 0}
+  .smallrule:last-child{border:none}
+  .smallrule label{display:grid;grid-template-columns:19px auto;gap:10px;align-items:center;cursor:pointer;font-size:14.65px;line-height:1.6}
+  .smallrule input{accent-color:#18584f;margin:0;width:17px;height:17px}
+  .smallrule a.tag{background:#f0f5f2;padding:5px 7px;text-align:center;font:600 14px var(--fig)}
+  .smallrule input:not(:checked) + span{color:#874327}
+  .rightbox{position:sticky;top:calc(var(--nav) + 8px)}
+  #verdict{border:1px solid #bdcec7;border-radius:7px;overflow:hidden;background:var(--paper);padding:0 22px 12px}
+  .idhead{background:#183f3d;color:#f2f6ef;padding:10px 22px;margin:0 -22px 0;letter-spacing:.5px}
+  .idhead b{font:600 33px var(--fig);padding:0 6px}
+  .judge{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid #d6e0db}
+  .judge b{color:var(--ink);font-size:18px}
+  .judge span{font-size:15px;font-weight:700;color:#275c4b;background:#e1efe9;padding:3px 9px;border-radius:3px}
+  .judge.no span{color:#804227;background:#f7ead9}
+  #verdict h3{font-size:14.5px;color:#80492a;margin:16px 0 4px}
+  .depend{font-size:14px;padding:5px 0}
+  .depend p{font-size:14px;color:#475d5b}
+  .caution{background:#f8f2e8;padding:13px 17px;border-left:3px solid #b5714a;margin-top:14px;color:#613921;font-size:15px}
+  .caution p{color:#614b39;font-size:14.35px;line-height:1.65;margin-top:6px}
+  .compactStatus{display:none}
+  @media(max-width:800px){
+    .idgrid{display:flex;flex-direction:column-reverse;align-items:stretch;gap:18px}
+    .rightbox{position:static}
+    #presets{gap:6px;margin:12px 0}
+    #presets button{padding:7px;font-size:13px}
+    .selections fieldset{padding:0 13px 8px}
+    .selections .smallrule{grid-template-columns:39px auto}
+    .caution,.caution p{font-size:13.5px}
+    #verdict h3,.depend{display:none}
+    .idhead{padding:6px 20px}
+    .judge{padding:10px 0}
+    .judge b{font-size:16px}
+    .judge span{font-size:14px}
+    .smallrule label{font-size:14px}
+    .selections .tag{font-size:13px}
+    .compactStatus{display:flex;align-items:center;justify-content:space-between;position:sticky;z-index:3;top:var(--nav);margin:14px 0 -6px;background:#153d3d;color:#fff;padding:10px 12px;border-radius:4px;font-size:14px}
+    .compactStatus button{font-size:13px;padding:3px 7px}
+    #same{scroll-margin-top:calc(var(--nav) + 68px)}
+    .score{position:static}
+  }
+  @media(max-width:540px){
+    .bar a.brand{display:none}
+    .bar nav{justify-content:space-between;gap:7px;padding:0 13px}
+    .bar nav a{font-size:13.6px}
+  }
+}
+</style>
+    <header class="screen bar">
+      <nav aria-label="阅读和核对">
+        <a href="#p1" class="brand">道与证明 <small>144</small></a>
+        <a href="#p1" data-key="read">阅读</a>
+        <a href="#title" data-key="title">查称号</a>
+        <a href="#test" data-key="test">删项试验</a>
+        <a href="#inputs" data-key="inputs">查公理</a>
+        <a href="#answers" data-key="answers">查结论</a>
+        <a class="pdf" href="../output/pdf/144条公理与49项结论.pdf">打开 PDF ↗</a>
+      </nav>
+    </header>
+    <section class="screen tool" id="identity" hidden>
+      <div class="kicker">公理定本　/　身份与唯一性</div>
+      <h1>不用西面的见证，能认出基督吗？</h1>
+      <p>先看只用职分与记号的 20 条。再加 B02、B03，观察第二问如何改变。也可以撤掉 H03，看看还能凭什么作出认定。</p>
+      <div id="presets">
+        <button type="button" data-route="signs">职分与记号　20 条</button>
+        <button type="button" data-route="unique">另加王位限制　22 条</button>
+        <button type="button" data-route="simeon">西面见证　16 条</button>
+        <button type="button" data-route="both">合看两条路线</button>
+      </div>
+      <div class="idgrid">
+        <div class="selections" id="people"></div>
+        <div class="rightbox" id="answersPanel">
+          <div id="verdict" aria-live="polite"></div>
+          <div class="caution"><b>怎样读“不能推出”？</b>
+            <p>存在一种符合当前选择的解释，让这个结论落空。若没有勾选 H03，西面路线仍可独自成立。若放下西面见证，又删去 H03，就缺少从职分和记号到基督称号的依据。</p>
+            <p>H03 需要独立的解释理由。机器检验推导，不能替人确立判据的可信性。</p>
+            <p class="micro">只检查与称号相关的 24 条，A0 计入。其余条目补不齐缺失的环节。支持清单来自 Paths.positive 和 Paths.unique。<a href="#p3">读第 3 页</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="screen tool" id="trial" hidden>
+      <div class="toolintro">
+        <div><div class="kicker">公理定本　/　逐条核对</div>
+        <h1>少接受一条，哪些结论还在？</h1>
+        <p>固定原 122 条。在新增的 22 条中任选，检验第 45 至 52 题。试验只影响此页显示，公理定本仍为 144 条。</p></div>
+      </div>
+      <div class="compactStatus"><span id="progress"></span><button type="button" id="readResult">查看结果 ↓</button></div>
+      <div class="desk">
+        <div class="control">
+          <div class="pair"><h2>新增前提</h2><span><button type="button" id="clear">只留原表</button><button type="button" id="reset">全部恢复</button></span></div>
+          <div id="controls"></div>
+          <p class="micro">勾选表示这次推理采用该条。点击编号可查看原意、公式与经文。去掉一条只表示暂不采用它。</p>
+        </div>
+        <div class="responses">
+          <div class="score" aria-live="polite" aria-atomic="true">
+            <div><span><b id="num">144</b> / 144</span><small>试用的前提数</small></div>
+            <div><span><b id="score">49</b> / 49</span><small>仍有保证的结论</small></div>
+            <div><span><b id="extra">8</b> / 8</span><small>仍有保证的新增项</small></div>
+          </div>
+          <div class="info" id="same"></div>
+          <div id="chips"></div>
+          <p class="micro">原 41 项始终保留。“缺少”表示至少有一个符合当前选择的反例，并不表示结论一定为假。判定依据见 <a href="#p7">定本第 7 页</a> 与 Lean 定理 Detail.precise。页面读取已验证的依赖清单。</p>
+        </div>
+      </div>
+    </section>
+    <section class="screen tool" id="catalog" hidden>
+      <div class="kicker">公理定本　/　逐条查阅</div>
+      <h1 id="catTitle"></h1>
+      <div class="filters"><label for="query" class="vh">查找编号或文字</label><input id="query" type="search" placeholder="输入编号、经文或关键词" autocomplete="off"><select id="range" aria-label="范围"></select><span id="numItems" aria-live="polite"></span></div>
+      <div class="pagesplit"><div id="menu" aria-label="查询结果"></div><div id="entry"></div></div>
+    </section>
+    <script type="application/json" id="values">{"routes":{"simeon":["A0","18","36","64","65","70","71","72","73","80","81","B01","B02","B03","B04","B05"],"signs":["A0","18","36","64","65","70","71","72","73","80","81","B01","C03","C04","C05","C06","C07","H01","H02","H03"],"unique":["A0","18","36","64","65","70","71","72","73","80","81","B01","C03","C04","C05","C06","C07","H01","H02","H03","B02","B03"]},"book":[{"id":"A0","title":"存在","text":"至少有一样东西存在。形式上，指定的对象范围里有成员","notes":"采用单列存在的约定。在已给出人名和对象的记录中，非空性往往已经隐含。","source":"","prop":"Nonempty w.X","ref":"Canon.Existence.A0","ordinal":1},{"id":"01","title":"解释判断","text":"凡受造的都藉道而有","notes":"","source":"约 1:3","prop":"∀ e, a.made e → a.through a.word e","ref":"Role.check .via","ordinal":3},{"id":"03","title":"一般原则","text":"施作者不能参与创造自己的本体","notes":"","source":"","prop":"∀ p, a.made (a.essence p) → ¬a.through p (a.essence p)","ref":"Role.check .selfBan","ordinal":4},{"id":"04","title":"信仰前提","text":"从两者向下找共同根据，可保有后者已通过的一项检验，涵盖实在、善性、分辨和供给四类","notes":"这是一组保留性质的要求，包含四类检验。按一个编号计数并不表示它只承诺一件事。","source":"","prop":"Source.four v","ref":"Role.check .meet","ordinal":5},{"id":"05","title":"信仰前提","text":"每个所论位格的本体，都没有与它不同的更低根据","notes":"","source":"","prop":"Source.basic v","ref":"Role.check .bare","ordinal":6},{"id":"06","title":"一般原则","text":"每个所考虑的情境至少有一样实在之物","notes":"","source":"","prop":"∀ w, ∃ x, a.real w x","ref":"Role.check .inhabitedWorld","ordinal":7},{"id":"08","title":"一般原则","text":"每种选为正的性质都至少有一个实例","notes":"","source":"","prop":"∀ g, a.positive g → ∃ x, g x","ref":"Role.check .goodExample","ordinal":8},{"id":"10","title":"解释判断","text":"通往每个人至少有一条传授路径，沿途接收者若是成员，传者也是成员","notes":"","source":"","prop":"Transport.parent v","ref":"Role.check .earlier","ordinal":9},{"id":"11","title":"经文记录","text":"祷文的起始传授者称呼父","notes":"","source":"太 6:9","prop":"a.address a.first = a.father","ref":"Role.check .ourFather","ordinal":10},{"id":"12","title":"解释判断","text":"沿每次传授保持所称呼的对象","notes":"","source":"太 6:9","prop":"∀ i j, a.sends i j → a.address i = a.address j","ref":"Role.check .sameAddress","ordinal":11},{"id":"13","title":"一般原则","text":"每两个不同情境至少有一个观察者能分清","notes":"","source":"","prop":"∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y","ref":"Role.check .separate","ordinal":12},{"id":"16","title":"经文记录","text":"有一件可见的受造物","notes":"","source":"西 1:16","prop":"∃ e, a.visible e ∧ a.made e","ref":"Role.check .seen","ordinal":13},{"id":"17","title":"经文记录","text":"有一件不可见的受造物","notes":"","source":"西 1:16","prop":"∃ e, ¬a.visible e ∧ a.made e","ref":"Role.check .unseen","ordinal":14},{"id":"18","title":"解释判断","text":"在说受孕的这一条里，孩子名叫耶稣","notes":"","source":"路 1:31","prop":"a.named a.conceived = some a.jesus","ref":"Role.check .namesake","ordinal":15},{"id":"20","title":"解释判断","text":"道是受生者","notes":"","source":"约 1:14","prop":"a.begotten a.word","ref":"Role.check .son","ordinal":2},{"id":"21","title":"信仰前提","text":"同一本体内，是否为父、是否受生都一样，就认作同一位","notes":"在第 01、05 题等条件下，这条判断已经限制了位格数量。见正文第 7 页。","source":"","prop":"Role.separates v","ref":"Role.check .onlySon","ordinal":16},{"id":"22","title":"经文记录","text":"有一处创世前的情境，父与道共享荣耀","notes":"","source":"约 17:5","prop":"∃ w, a.prior w ∧ a.gloryBefore w a.father a.word","ref":"Role.check .formerGlory","ordinal":17},{"id":"23","title":"信仰前提","text":"若所承载的本体实在，位格就在场","notes":"","source":"","prop":"∀ w p, a.real w (a.essence p) → a.present w p","ref":"Role.check .presence","ordinal":18},{"id":"24","title":"解释判断","text":"受生者的像不丢失其本体的可辨区别","notes":"","source":"来 1:3","prop":"∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y","ref":"Role.check .icon","ordinal":19},{"id":"25","title":"信仰前提","text":"父不处在受生的位置","notes":"","source":"","prop":"¬a.begotten a.father","ref":"Role.check .notBorn","ordinal":20},{"id":"26","title":"解释判断","text":"父不从父自己发出","notes":"","source":"","prop":"¬a.origin a.father a.father","ref":"Role.check .notOwnSource","ordinal":21},{"id":"27","title":"解释判断","text":"耶稣在这次差遣中不差遣自己","notes":"","source":"约 15:26","prop":"¬a.mission a.jesus a.jesus","ref":"Role.check .notOwnSender","ordinal":22},{"id":"28","title":"解释判断","text":"耶稣与圣灵有别","notes":"","source":"约 14:16、约 14:26","prop":"a.jesus ≠ a.spirit","ref":"Role.check .relations","ordinal":23},{"id":"29","title":"解释判断","text":"至少有一位受托给子的人","notes":"","source":"约 17:6","prop":"∃ i, a.people i","ref":"Role.check .given","ordinal":24},{"id":"30","title":"解释判断","text":"对受托的人，道以给予生命为目的","notes":"","source":"约 6:40","prop":"∀ i, a.people i → a.goalLife a.word i","ref":"Role.check .lifeGoal","ordinal":25},{"id":"31","title":"解释判断","text":"对受生者和受托的人，给生命的使命含使其复起","notes":"","source":"约 6:40","prop":"∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i","ref":"Role.check .raiseGoal","ordinal":26},{"id":"32","title":"解释判断","text":"所生孩子的母亲是马利亚","notes":"","source":"太 1:18-25","prop":"a.mother a.delivered = a.mary","ref":"Role.check .mother","ordinal":27},{"id":"33","title":"解释判断","text":"在所生孩子的记录中，马利亚是童女","notes":"","source":"太 1:18-25","prop":"a.virgin a.mary a.delivered","ref":"Role.check .virgin","ordinal":28},{"id":"34","title":"解释判断","text":"所生孩子的记录把受孕放在同房以前","notes":"","source":"太 1:18-25","prop":"a.beforeUnion a.delivered","ref":"Role.check .early","ordinal":29},{"id":"35","title":"解释判断","text":"所生孩子的记录把来源归给保惠师","notes":"","source":"太 1:18-25","prop":"a.source a.delivered = a.helper","ref":"Role.check .agency","ordinal":30},{"id":"36","title":"信仰前提","text":"把这次受孕所指的孩子认作道","notes":"受孕记录中的指称与出生记录的归属在模型中分别处理。这里并没有自动把两份记录的对象认作同一个孩子。","source":"约 1:14","prop":"a.named a.conceived = some a.word","ref":"Role.check .childWord","ordinal":31},{"id":"37","title":"信仰前提","text":"神性无始","notes":"","source":"","prop":"a.eternal a.deity","ref":"Role.check .ever","ordinal":32},{"id":"38","title":"信仰前提","text":"所取的人性有起点","notes":"形式上只要求所取人性不具有永恒属性。哪一天开始承载人性另见 40。","source":"","prop":"¬a.eternal a.humanity","ref":"Role.check .begins","ordinal":33},{"id":"39","title":"信仰前提","text":"受生者从取人性的起点起承载神性","notes":"","source":"约 1:1","prop":"∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t","ref":"Role.check .divineBearer","ordinal":34},{"id":"40","title":"解释判断","text":"道自设定的时刻起承载人性","notes":"","source":"约 1:14","prop":"∀ t, a.start ≤ t → a.bears a.word a.humanity t","ref":"Role.check .assumes","ordinal":35},{"id":"41","title":"信仰前提","text":"从这个起点算，受生者所承载的本性限于神性和人性","notes":"","source":"","prop":"∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity","ref":"Role.check .twoKinds","ordinal":36},{"id":"42","title":"信仰前提","text":"任取四项需要，都有同一位能获准并承担这四项","notes":"一次要求对任选四种需要都有同一位能够同时满足，这比每项各有不同人能满足要强。","source":"","prop":"Role.four a.Repairs","ref":"Role.check .supply","ordinal":37},{"id":"44","title":"解释判断","text":"所论位格若在第零级获准且能承担，就算作人","notes":"","source":"提前 2:5","prop":"∀ p, a.Repairs (some p) 0 → a.human (some p)","ref":"Role.check .license","ordinal":38},{"id":"45","title":"信仰前提","text":"算作人却不受生的位格，至少有一级未获授权","notes":"","source":"","prop":"∀ p, a.human (some p) → ¬a.begotten p → ∃ n, ¬a.authorized (some p) n","ref":"Role.check .embodied","ordinal":39},{"id":"47","title":"信仰前提","text":"其他人合在一起，至少有一级没法同时获准并承担","notes":"","source":"","prop":"Finite.outside v","ref":"Role.check .finiteAgent","ordinal":40},{"id":"48","title":"解释判断","text":"受生者承载神性就满足代表的神性判据","notes":"","source":"","prop":"∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p)","ref":"Role.check .divinity","ordinal":41},{"id":"49","title":"经文记录","text":"有彼拉多交付的记录","notes":"","source":"可 15:15","prop":"a.pilate a.order","ref":"Role.check .governor","ordinal":42},{"id":"50","title":"经文记录","text":"有钉十字架的记录","notes":"","source":"可 15:24","prop":"a.crucified a.cross","ref":"Role.check .crucifixion","ordinal":43},{"id":"51","title":"经文记录","text":"有断气的记录","notes":"","source":"可 15:37","prop":"a.deadAt a.expiry","ref":"Role.check .death","ordinal":44},{"id":"52","title":"经文记录","text":"有安葬的记录","notes":"","source":"可 15:46","prop":"a.buried a.grave","ref":"Role.check .grave","ordinal":45},{"id":"53","title":"经文记录","text":"交付的对象是耶稣","notes":"","source":"可 15:15","prop":"a.who a.order = some a.jesus","ref":"Role.check .prisoner","ordinal":46},{"id":"57","title":"解释判断","text":"交付、钉十字架、断气、安葬，相邻两幕所指相同","notes":"","source":"可 15:15、可 15:24、可 15:37、可 15:46","prop":"∀ x y, DirectText.adjacent v x y → a.who x = a.who y","ref":"Role.check .sameVictim","ordinal":47},{"id":"58","title":"解释判断","text":"这四幕的相邻记录依次向后","notes":"","source":"可 15:15、可 15:24、可 15:37、可 15:46","prop":"∀ x y, DirectText.adjacent v x y → a.tick x \u003c a.tick y","ref":"Role.check .later","ordinal":48},{"id":"60","title":"解释判断","text":"这次断气若属实，所指者在死亡日按人性不活","notes":"","source":"可 15:37","prop":"∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died","ref":"Role.check .trulyDead","ordinal":49},{"id":"61","title":"信仰前提","text":"采用为罪而死的解释","notes":"第 16 题也含这一判断。为罪而死的解释在这里已经作为前提给出。","source":"林前 15:3","prop":"a.forSins a.expiry","ref":"Role.check .atoning","ordinal":50},{"id":"62","title":"信仰前提","text":"受托者在所论医治范围内","notes":"","source":"彼前 2:24","prop":"∀ i, a.people i → a.included i","ref":"Role.check .covered","ordinal":51},{"id":"63","title":"信仰前提","text":"为罪而死且能代偿的这位，使范围内的人得医治","notes":"","source":"彼前 2:24","prop":"∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i","ref":"Role.check .benefit","ordinal":52},{"id":"64","title":"经文记录","text":"在死后至第三日的窗口内至少有一次显现见证","notes":"","source":"路 24:13-36","prop":"∃ t, a.died \u003c t ∧ t ≤ a.third ∧ v.testimony a.jesus t","ref":"Role.check .report","ordinal":53},{"id":"65","title":"信仰前提","text":"所采纳的显现见证足以担保所指之人当时按人性活着","notes":"第 64 项只给显现见证。此条再认定该见证足以证明按人性活着。","source":"路 24:39","prop":"∀ p t, v.testimony p t → a.lives p t","ref":"Role.check .bodily","ordinal":54},{"id":"66","title":"解释判断","text":"死后次日仍未按人性复生","notes":"","source":"","prop":"¬a.lives a.jesus (a.died + 1)","ref":"Role.check .restDay","ordinal":55},{"id":"67","title":"解释判断","text":"这位死后再有生命，就算复活宣告所指的事件","notes":"","source":"林前 15:4","prop":"∀ t, a.died \u003c t → a.lives a.jesus t → a.event","ref":"Role.check .resurrection","ordinal":56},{"id":"68","title":"解释判断","text":"降生起点不晚于死亡日","notes":"","source":"","prop":"a.start ≤ a.died","ref":"Role.check .alreadyBorn","ordinal":57},{"id":"69","title":"信仰前提","text":"神性所承担的生命不受人性死亡中断","notes":"","source":"","prop":"∀ p t, a.bears p a.deity t → a.livesAs p a.deity t","ref":"Role.check .divineLife","ordinal":58},{"id":"70","title":"信仰前提","text":"耶稣在死后若再活着，次日仍活着","notes":"","source":"罗 6:9","prop":"∀ t, a.died \u003c t → a.lives a.jesus t → a.lives a.jesus (t+1)","ref":"Role.check .permanent","ordinal":59},{"id":"71","title":"经文记录","text":"按叙事，升天的是道所指的那一位","notes":"","source":"徒 1:9","prop":"a.ascends a.word a.ascent","ref":"Role.check .ascentRecord","ordinal":60},{"id":"72","title":"解释判断","text":"若耶稣这天升天，他就在这天得尊荣","notes":"","source":"徒 2:33","prop":"a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent","ref":"Role.check .honor","ordinal":61},{"id":"73","title":"解释判断","text":"若耶稣这天得尊荣，他就在这天登位","notes":"","source":"诗 110:1","prop":"a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus","ref":"Role.check .installation","ordinal":62},{"id":"75","title":"经文记录","text":"所论者中有活人","notes":"","source":"徒 10:42","prop":"∃ i, a.live i","ref":"Role.check .living","ordinal":63},{"id":"77","title":"解释判断","text":"这次审判所论之人全属活人或死者","notes":"","source":"徒 10:42","prop":"∀ i, a.live i ∨ a.dead i","ref":"Role.check .everyone","ordinal":64},{"id":"79","title":"信仰前提","text":"再临时的君王审判活人及被唤起者","notes":"","source":"太 25:31-32","prop":"∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i","ref":"Role.check .jurisdiction","ordinal":65},{"id":"80","title":"解释判断","text":"升天不早于所说第三日","notes":"","source":"徒 1:3","prop":"a.third ≤ a.ascent","ref":"Role.check .afterThird","ordinal":66},{"id":"81","title":"信仰前提","text":"只从升天日算起，在位者次日仍活着就不换人","notes":"","source":"路 1:32-33","prop":"∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p","ref":"Role.check .succession","ordinal":67},{"id":"82","title":"解释判断","text":"在这个用语中，配受敬拜者也得称为主","notes":"","source":"","prop":"∀ p, a.worship p → a.lord p","ref":"Role.check .lordName","ordinal":68},{"id":"83","title":"信仰前提","text":"受托的人有圣灵内住","notes":"","source":"罗 8:9-11","prop":"∀ i, a.people i → a.dwells a.spirit i","ref":"Role.check .guest","ordinal":69},{"id":"84","title":"信仰前提","text":"复活事件成立时，父藉内住者使其居所之人复生","notes":"","source":"罗 8:11","prop":"a.event → ∀ i, a.dwells a.spirit i → a.revives a.father a.spirit i","ref":"Role.check .renew","ordinal":70},{"id":"85","title":"经文记录","text":"保惠师从父出来","notes":"","source":"约 15:26","prop":"a.origin a.father a.helper","ref":"Role.check .sourceHelp","ordinal":71},{"id":"86","title":"解释判断","text":"父与圣灵有别","notes":"","source":"约 15:26","prop":"a.father ≠ a.spirit","ref":"Role.check .sourceSpirit","ordinal":72},{"id":"88","title":"经文记录","text":"耶稣差遣保惠师","notes":"","source":"约 15:26","prop":"a.mission a.jesus a.helper","ref":"Role.check .sendHelp","ordinal":73},{"id":"89","title":"信仰前提","text":"本体非受造，且有一位同本体者参与一切创造，这位就配受敬拜","notes":"","source":"启 4:11","prop":"Source.esteem v","ref":"Role.check .revere","ordinal":74},{"id":"90","title":"解释判断","text":"只问这三位，配得敬拜就配得荣耀","notes":"","source":"启 4:11","prop":"∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p","ref":"Role.check .praise","ordinal":75},{"id":"91","title":"经文记录","text":"所选先知有一次起始言说","notes":"","source":"彼后 1:21","prop":"a.speaks a.prophet a.firstWord","ref":"Role.check .utter","ordinal":76},{"id":"92","title":"信仰前提","text":"所选先知受保惠师推动","notes":"","source":"彼后 1:21","prop":"a.moved a.helper a.prophet","ref":"Role.check .inspire","ordinal":77},{"id":"93","title":"解释判断","text":"先知若受圣灵感动说出这里的话，这句话归于圣灵","notes":"","source":"彼后 1:21","prop":"a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord","ref":"Role.check .sourceText","ordinal":78},{"id":"94","title":"解释判断","text":"原话到末端至少有一条保留来源的实际传述链","notes":"","source":"","prop":"Transport.record v","ref":"Role.check .chainText","ordinal":79},{"id":"97","title":"解释判断","text":"成员之间相传时，双方同属一个身体","notes":"","source":"林前 12:13","prop":"Source.internal v","ref":"Role.check .keepBody","ordinal":80},{"id":"98","title":"经文记录","text":"有一位成员的恩赐不同于第一人","notes":"","source":"林前 12:4-11","prop":"∃ i, a.member i ∧ a.gift i ≠ a.gift a.first","ref":"Role.check .different","ordinal":81},{"id":"99","title":"解释判断","text":"这批传授起于使徒","notes":"","source":"弗 2:20","prop":"a.apostolic a.first","ref":"Role.check .apostle","ordinal":82},{"id":"100","title":"信仰前提","text":"起始者被分别出来","notes":"","source":"","prop":"a.setApart a.first","ref":"Role.check .dedicated","ordinal":83},{"id":"101","title":"信仰前提","text":"进入这条成员传授链时保留奉献身份","notes":"","source":"","prop":"∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j","ref":"Role.check .carry","ordinal":84},{"id":"102","title":"解释判断","text":"起始者受派到一个起始族群","notes":"","source":"太 28:19","prop":"a.membersSent a.first v.field","ref":"Role.check .firstField","ordinal":85},{"id":"103","title":"信仰前提","text":"通往每族至少有一条能延续差遣的路径","notes":"","source":"","prop":"Transport.mission v","ref":"Role.check .connected","ordinal":86},{"id":"105","title":"解释判断","text":"成员若属同一身体，洗礼就同类型","notes":"","source":"弗 4:4-6","prop":"∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j","ref":"Role.check .oneRite","ordinal":87},{"id":"106","title":"经文记录","text":"成员中至少有一位悔改","notes":"","source":"徒 2:37-41","prop":"∃ i, a.member i ∧ a.turns i","ref":"Role.check .penitent","ordinal":88},{"id":"107","title":"信仰前提","text":"所论成员悔改时得到赦免","notes":"","source":"徒 2:38","prop":"∀ i, a.member i → a.turns i → a.forgiven i","ref":"Role.check .forgive","ordinal":89},{"id":"108","title":"经文记录","text":"所论者中有死者","notes":"","source":"约 11:14","prop":"∃ i, a.dead i","ref":"Role.check .deadWitness","ordinal":90},{"id":"109","title":"信仰前提","text":"每位死者听见召唤","notes":"","source":"约 5:28","prop":"∀ i, a.dead i → a.hears i","ref":"Role.check .hearAll","ordinal":91},{"id":"110","title":"信仰前提","text":"所说听见召唤的死者应声出来","notes":"","source":"约 5:28-29","prop":"∀ i, a.dead i → a.hears i → a.emerges i","ref":"Role.check .answer","ordinal":92},{"id":"111","title":"解释判断","text":"这里死者出来表示复起","notes":"","source":"约 5:29","prop":"∀ i, a.dead i → a.emerges i → a.raised i","ref":"Role.check .emergence","ordinal":93},{"id":"112","title":"解释判断","text":"新创造的起点不早于再临","notes":"","source":"","prop":"a.coming ≤ a.beginning","ref":"Role.check .afterComing","ordinal":94},{"id":"113","title":"信仰前提","text":"至少有一人蒙接纳","notes":"正文保留此项。只按第 31 题字面和未来亲见，可以不要求确实有人蒙接纳。","source":"启 7:9","prop":"∃ i, a.welcomed i","ref":"Role.check .received","ordinal":95},{"id":"114","title":"信仰前提","text":"蒙接纳者在起点得以同住","notes":"","source":"启 21:3","prop":"∀ i, a.welcomed i → a.home i a.beginning","ref":"Role.check .entry","ordinal":96},{"id":"115","title":"信仰前提","text":"只问蒙接纳者，新创造中的同住延续到次日","notes":"","source":"启 22:5","prop":"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1)","ref":"Role.check .noExile","ordinal":97},{"id":"116","title":"解释判断","text":"只问蒙接纳者，新创造中的同住带来生命","notes":"","source":"","prop":"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t","ref":"Role.check .inhabit","ordinal":98},{"id":"117","title":"信仰前提","text":"只问蒙接纳者，新创造中的同住排除眼泪","notes":"","source":"启 21:4","prop":"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t","ref":"Role.check .noTears","ordinal":99},{"id":"B01","title":"王位","text":"把大卫的王位与第 21 题中耶稣升天后所坐的王位认作同一个","notes":"同一人能有两个职分。仅仅由同一个人在位，推不出两个王位相同。","source":"","prop":"w.david = w.b.m .exalted","ref":"JointWitness.extra .david","ordinal":100},{"id":"B02","title":"身份判据","text":"凡是基督的，都曾在大卫的王位上至少在位一次","notes":"这是必要条件，单凭一次在位还认不出基督。","source":"","prop":"LastDay.royal","ref":"JointWitness.extra .king","ordinal":101},{"id":"B03","title":"身份判据","text":"凡是基督的，每次在位以后还会有更晚一次在位","notes":"它排除最后一次在位，允许中间有间断。","source":"","prop":"LastDay.continuing","ref":"JointWitness.extra .later","ordinal":102},{"id":"B04","title":"应许","text":"如果西面去世，他在去世之前一定亲眼见过某一位基督","notes":"此处接受保证的内容为真。若依据仅来自已经认定耶稣是基督，论证会循环。","source":"路 2:26","prop":"Simeon.assurance","ref":"JointWitness.extra .assurance","ordinal":103},{"id":"B05","title":"事实判断","text":"西面确实会去世","notes":"没有这一步，上一个条件句可能永远用不上。","source":"","prop":"Simeon.dies","ref":"JointWitness.extra .death","ordinal":104},{"id":"C01","title":"王职","text":"把诗篇第 18 篇所指的受膏王位与大卫的王位认作同一个","notes":"这里假定两个名称指同一个王位。","source":"","prop":"w.song = w.david","ref":"CompleteWork.newPay .song","ordinal":105},{"id":"C02","title":"权柄","text":"凡配受敬拜者，均对每一位所论活人或死者有权柄","notes":"这比只说耶稣有权柄强。权柄也不能代替个人的信从。","source":"","prop":"Service.sacred","ref":"CompleteWork.newPay .right","ordinal":106},{"id":"C03","title":"传讲","text":"耶稣在指定的传讲使命中得到能力","notes":"C03 至 C05 须是同一项使命。","source":"","prop":"w.empowered (jesus w) w.mission","ref":"Supplement.asksFor .strength","ordinal":107},{"id":"C04","title":"传讲","text":"耶稣领受了这项使命的委派","notes":"能说一件事与受命说这件事是两个判断。","source":"","prop":"w.mandated (jesus w) w.mission","ref":"Supplement.asksFor .commission","ordinal":108},{"id":"C05","title":"传讲","text":"耶稣实际传达了这项使命所托付的信息","notes":"受命不自动保证已经完成。","source":"","prop":"w.delivered (jesus w) w.mission","ref":"Supplement.asksFor .teaching","ordinal":109},{"id":"C06","title":"祭司","text":"在升天的那一天，耶稣担任祭司","notes":"这里指定从哪一天起算。","source":"","prop":"w.priest (jesus w) (day w)","ref":"Supplement.asksFor .initial","ordinal":110},{"id":"C07","title":"祭司","text":"从升天日起，若耶稣当天是祭司且次日仍活着，次日仍任祭司","notes":"配合 18 题和第 80 项，逐日推出祭司职分持续。","source":"","prop":"Threefold.stays","ref":"Supplement.asksFor .tenure","ordinal":111},{"id":"F01","title":"父的旨意","text":"若耶稣的使命包括使某人复起，父就定意赐生命给这个人","notes":"把子的使命接到父的旨意上。","source":"","prop":"∀ i, v.a.goalRaise v.a.jesus i → x.plan v.a.root i","ref":"Basis.Inventory.Waiting.asks v x .purpose","ordinal":112},{"id":"F02","title":"圣灵的凭据","text":"圣灵内住于谁，谁就从圣灵所共有的神性得到凭据","notes":"受托者和领受凭据的人必须是同一个人。","source":"","prop":"(applyTo v.a x).rule .gift","ref":"Basis.Inventory.Waiting.asks v x .gift","ordinal":113},{"id":"F03","title":"应许兑现","text":"若同一来源对同一人既有旨意又给了凭据，必有一天兑现","notes":"这是关于神信实的实质前提，单凭同一本体得不到。","source":"","prop":"(applyTo v.a x).rule .faithful","ref":"Basis.Inventory.Waiting.asks v x .faithful","ordinal":114},{"id":"F04","title":"死亡止息","text":"从兑现日起，所论人群中不再有人死亡","notes":"范围是整个模型所论的人，强于只说领受者不死。","source":"","prop":"(applyTo v.a x).rule .death","ref":"Basis.Inventory.Waiting.asks v x .death","ordinal":115},{"id":"F05","title":"生命延续","text":"从兑现日起，领受者持续活着","notes":"死亡不再发生，单独看仍不能保证有人活着。","source":"","prop":"(applyTo v.a x).rule .life","ref":"Basis.Inventory.Waiting.asks v x .life","ordinal":116},{"id":"F06","title":"相见地点","text":"从兑现日起，领受者一直住在更新的人间","notes":"这一步指定地点。只有相见还可能是在别处。","source":"","prop":"(applyTo v.a x).rule .home","ref":"Basis.Inventory.Waiting.asks v x .home","ordinal":117},{"id":"F07","title":"亲身相见","text":"若中保所共有的神性向某人兑现应许，此人将在当天或以后亲见这位中保","notes":"这是重要信仰前提。只有应许兑现，还推不出面对面相见。","source":"","prop":"(applyTo v.a x).rule .meeting","ref":"Basis.Inventory.Waiting.asks v x .meeting","ordinal":118},{"id":"F08","title":"当下观察","text":"提问的今天仍有人死亡","notes":"结合 F04，可排除应许在今天或更早已兑现。","source":"","prop":"(applyTo v.a x).rule .pending","ref":"Basis.Inventory.Waiting.asks v x .pending","ordinal":119},{"id":"F09","title":"时间定位","text":"耶稣升天的日子不晚于提问的今天","notes":"把相见放在升天之后。","source":"","prop":"v.a.ascent ≤ x.today","ref":"Basis.Inventory.Waiting.asks v x .past","ordinal":120},{"id":"F10","title":"显现的含义","text":"若一位在更新的人间与人亲身相见，就把这位记为当天显现","notes":"规则对任意位格和日子适用。","source":"","prop":"observed v.a x","ref":"Basis.Inventory.Waiting.asks v x .observation","ordinal":121},{"id":"F11","title":"日历约定","text":"若有人在更新的人间亲见子，且从此这人长存、死亡止息，就把最早满足这些条件的日子记为再来日","notes":"它给旧表的日期栏定含义。日子是否存在另由前面的条件推出。","source":"","prop":"calendar v.a x","ref":"Basis.Inventory.Waiting.asks v x .date","ordinal":122},{"id":"H01","title":"圣灵的见证","text":"采用约翰的见证，圣灵降下，停留在耶稣身上。","notes":"这是对特定见证和所指人物的采信。经文说到用圣灵施洗，也说到神的儿子。H01 只取停留的记号。","source":"约 1:32–34","prop":"r.rests (name s)","ref":"Basis.Inventory.Edition.test s r .descent","ordinal":123},{"id":"H02","title":"职分与委任","text":"谁受能力、受差遣并传达所托的信息，长任祭司，又长坐大卫的王位，就认定谁受托承担圣约使命。","notes":"把三项职分合成足以确认委任的条件，是这套解释的选择。长任、长坐各指从某日起一直如此。","source":"路 1:32–33，来 7:24，徒 3:22","prop":"∀ x, ministry s x → r.covenant x","ref":"Basis.Inventory.Edition.test s r .covenant","ordinal":124},{"id":"H03","title":"称号判据","text":"凡同时有圣灵停留的记号、又受托承担圣约使命的人，都称为基督。","notes":"从记号认定称号的充分条件。徒 2:36 直接谈耶稣，本条推广到任何人选，须独立辩护。","source":"徒 10:38，徒 2:36","prop":"∀ x, signs s r x → entitled s x","ref":"Basis.Inventory.Edition.test s r .title","ordinal":125},{"id":"G01","title":"发出召集","text":"每逢有人在更新的人间亲见耶稣、从此长存，且死亡从此止息，当天就有召集。","notes":"把符合终局条件的相见与召集放在同一天。没有指定公历日期。","source":"可 13:27，帖前 4:16","prop":"∀ t, finalDay s t → r.call t","ref":"Basis.Inventory.Edition.test s r .summons","ordinal":126},{"id":"G02","title":"生命册","text":"每一位蒙接纳的人，名字都记在羔羊的生命册上。","notes":"把“蒙接纳”与准许进入圣城对应起来。本条方向只从蒙接纳走到记名。","source":"启 21:27","prop":"∀ i, received s i → r.written i","ref":"Basis.Inventory.Edition.test s r .book","ordinal":127},{"id":"G03","title":"参加聚集","text":"凡记在册上的人，一有召集，当天就参加聚集。","notes":"以记名者为召聚范围，并假定没有一人缺席。","source":"可 13:27，帖前 4:17","prop":"∀ i t, r.written i → r.call t → r.attends i t","ref":"Basis.Inventory.Edition.test s r .gather","ordinal":128},{"id":"G04","title":"亲见耶稣","text":"每一位参加聚集的人，都在聚集当天亲见耶稣。","notes":"把与主相遇理解为每个人都亲眼见到耶稣。","source":"帖前 4:17，启 22:4","prop":"∀ i t, r.attends i t → met s i t","ref":"Basis.Inventory.Edition.test s r .face","ordinal":129},{"id":"G05","title":"同日所在","text":"每一位参加聚集的人，当天也在更新的人间。","notes":"帖前说在空中相遇。同日在更新的人间是额外的地点和时间判断，模型不描述移动过程。","source":"启 21:1–3，帖前 4:17","prop":"∀ i t, r.attends i t → s.x.land i t","ref":"Basis.Inventory.Edition.test s r .place","ordinal":130},{"id":"R01","title":"死者改变","text":"死者若已复起并参加聚集，就在聚集那天经历改变。","notes":"把复起和改变分开记录。这里还要用已复起及参加聚集两个条件。","source":"林前 15:52，帖前 4:16","prop":"∀ i t, (data s).dead i → (data s).raised i → r.attends i t → r.changed i t","ref":"Basis.Inventory.Edition.test s r .departed","ordinal":131},{"id":"R02","title":"活人改变","text":"属于活人一组的人若参加聚集，就在当天经历改变。","notes":"允许活人经历改变，条件里没有要求他们先死亡。","source":"林前 15:51–52","prop":"∀ i t, (data s).live i → r.attends i t → r.changed i t","ref":"Basis.Inventory.Edition.test s r .living","ordinal":132},{"id":"R03","title":"穿上不朽坏","text":"每个人在经历改变的当天穿上不朽坏。","notes":"模型把身体改变与不朽坏分作两个判断，未给出生理机制。","source":"林前 15:53–54","prop":"∀ i t, r.changed i t → r.clothed i t","ref":"Basis.Inventory.Edition.test s r .clothing","ordinal":133},{"id":"R04","title":"不朽坏延续","text":"一个人若已穿上不朽坏，而次日所论人群中无人死亡，他次日仍穿着不朽坏。","notes":"按相邻两天表述延续的规则，用于逐日推理。","source":"林前 15:54，启 21:4","prop":"∀ i t, r.clothed i t → ¬(history s).mortality (t+1) → r.clothed i (t+1)","ref":"Basis.Inventory.Edition.test s r .keep","ordinal":134},{"id":"R05","title":"衔接两日","text":"一个人从经历改变的当天起，直到新创造开始那天，都持续活着。","notes":"若两天不同，填补这段时间。两个端点都包括在内，起点晚于终点时不约束任何日子。","source":"帖前 4:17，林前 15:52–54","prop":"∀ i t, r.changed i t → ∀ u, t ≤ u → u ≤ (data s).beginning → (data s).alive i u","ref":"Basis.Inventory.Edition.test s r .passage","ordinal":135},{"id":"S01","title":"内住与归属","text":"凡有圣灵内住的人，都属基督。","notes":"“没有基督的灵，就不属基督”只能给出必要方向。这里另取内住足以确认归属的解释。","source":"罗 8:9、14–15","prop":"∀ i, spiritIn s i → r.belongs i","ref":"Basis.Inventory.Edition.test s r .indwelling","ordinal":136},{"id":"S02","title":"记名与归属","text":"凡名字记在羔羊生命册上的人，都属基督。","notes":"把记名理解成归属羔羊。这个解释不单靠一节经文的字面得出。","source":"启 21:27，启 14:4","prop":"∀ i, r.written i → r.belongs i","ref":"Basis.Inventory.Edition.test s r .lamb","ordinal":137},{"id":"S03","title":"儿女的名分","text":"若一个人属基督，且耶稣差遣了圣灵，这个人就得儿女的名分。","notes":"加 4:6 从已有名分说到神差儿子的灵。本条把归属与子的差遣合用，另须解释施行者和推理方向。","source":"加 4:4–7，罗 8:14–15","prop":"∀ i, r.belongs i → (data s).mission (data s).jesus (data s).spirit → r.adopted i","ref":"Basis.Inventory.Edition.test s r .adoption","ordinal":138},{"id":"S04","title":"承受产业","text":"凡得儿女名分的人，也是后嗣，可以承受产业。","notes":"这里只取儿女与后嗣的关系，未处理同受苦与同得荣耀的条件。","source":"罗 8:17，加 4:7","prop":"∀ i, r.adopted i → r.heir i","ref":"Basis.Inventory.Edition.test s r .inherit","ordinal":139},{"id":"S05","title":"长久代求","text":"若一个人属基督，且耶稣长任祭司，耶稣就为这个人代求。","notes":"用属基督者解释经文所说靠他来到神面前的人，须说明这两个范围的对应。","source":"来 7:24–25","prop":"∀ i, r.belongs i → Threefold.office (story s) (name s) → r.pleads i","ref":"Basis.Inventory.Edition.test s r .advocate","ordinal":140},{"id":"S06","title":"审判与定罪","text":"若耶稣为某人代求，也审判他，且耶稣为罪而死并复活，就不定这人的罪。","notes":"这是对代求效力的信仰判断。它没有把所有受审者都列为蒙赦免者。","source":"罗 8:33–34","prop":"∀ i, r.pleads i → (data s).judges (data s).jesus i → (data s).forSins (data s).expiry → (data s).event → ¬r.condemned i","ref":"Basis.Inventory.Edition.test s r .verdict","ordinal":141},{"id":"L01","title":"开始事奉","text":"凡是后嗣又参加聚集的人，在聚集那天事奉神。","notes":"把参加聚集的后嗣归入事奉者，并指定从聚集当天开始。","source":"启 22:3，罗 8:17","prop":"∀ i t, r.heir i → r.attends i t → r.serves i t","ref":"Basis.Inventory.Edition.test s r .worship","ordinal":142},{"id":"L02","title":"继续事奉","text":"若一个人今天事奉神，次日仍穿着不朽坏，他次日也事奉神。","notes":"“今天”可指所考察的任何一天。用一日到次日的规则表达持续事奉。","source":"启 22:3–5","prop":"∀ i t, r.serves i t → r.clothed i (t+1) → r.serves i (t+1)","ref":"Basis.Inventory.Edition.test s r .enduring","ordinal":143},{"id":"L03","title":"实行相爱","text":"若甲当天事奉神，乙是另一位记名的人，甲当天就实际爱乙。","notes":"从相爱的命令到实际遵行，需要另作假设。这里先给出一个方向，交换两人后才得到彼此相爱。","source":"约 13:34，林前 13:8","prop":"∀ i j t, i ≠ j → r.serves i t → r.written j → r.loves i j t","ref":"Basis.Inventory.Edition.test s r .love","ordinal":144}],"qs":[{"id":"01","title":"共同根据","text":"恰有一个共同根据，在所论情境中必然、完满，为各位格所共有。","note":"恰有一个共同根据，在每个所论情境中实在，具备所选的正面性质，也是各位格共有的本体。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t01)","needs":[]},{"id":"02","title":"称父","text":"所有人的祷告都指向父，共同祈求的对象恰有一位。","note":"所论每个人的祷告都指向父。所有人共同祈求的对象恰有一位。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t02)","needs":[]},{"id":"03","title":"辨知与能力","text":"根源所见能分辨所论的是非问题，也能提供其他地方可给的选择。","note":"凭根源所见，可以回答关于这些情境的任一是非问题。其他地方能给出的选择，根源也能给出。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t03)","needs":[]},{"id":"04","title":"创造的范围","text":"根源先于且有别于受造物。可见和不可见之物各有藉耶稣而造的例子。","note":"根源先于每一受造物。可见与不可见的受造物中，各有藉耶稣而有的实例。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t04)","needs":[]},{"id":"05","title":"耶稣与道","text":"耶稣就是道。他受生，凡受生者都与他是同一位。","note":"耶稣与道是同一位。耶稣受生，且凡受生者都与他同一。","source":"06 与 13","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t05)","needs":[]},{"id":"06","title":"创世以前","text":"耶稣在各情境中都在场，创世前与父共享荣耀。受生者恰有一位。","note":"耶稣在每个所论情境中都在场，创世前与父共享荣耀。受生者恰有一位。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t06)","needs":[]},{"id":"07","title":"受生者的像","text":"按模型对“像”的定义，耶稣的像能分辨所论情境中的问题。","note":"按模型对“像”的解释，耶稣的像能够分辨所论情境中的问题。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t07)","needs":[]},{"id":"08","title":"三位一体","text":"父、耶稣、圣灵彼此有别，只有这三个位格，共有必然且完满的本体。","note":"父、耶稣、圣灵彼此有别，穷尽所论位格，共有同一必然且完满的本体。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t08)","needs":[]},{"id":"09","title":"受生与受造","text":"耶稣受生，他的本体没有受造。","note":"耶稣受生，他的本体没有受造。这里区分了受生与受造。","source":"04、08 与 13","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t09)","needs":[]},{"id":"10","title":"藉子创造","text":"每一个受造物都藉耶稣而有。","note":"每一个受造物都藉耶稣而有。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t10)","needs":[]},{"id":"11","title":"赐生命","text":"确有人被托付给耶稣。他要使他们复起、赐生命，并能承担其需要。","note":"确实有人被托付给耶稣。他的使命是赐给他们生命，使他们复起。他也获准且有能力承担他们的需要。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t11)","needs":[]},{"id":"12","title":"童女与孩子","text":"马利亚是童女，未同房已从圣灵怀孕。受孕记录中的孩子指向道。","note":"出生记录称马利亚是童女，同房前已从圣灵怀孕。受孕记录中的孩子指道。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t12)","needs":[]},{"id":"13","title":"一位两性","text":"耶稣就是道，受生并兼具相异的两性。神性永恒，人性并非永恒。","note":"从指定时刻起，耶稣兼有相异的两性。神性永恒，人性并非永恒。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t13)","needs":[]},{"id":"14","title":"唯一中保","text":"只有耶稣获准且能承担各级需要，且他同时符合人性与神性两项判据。","note":"只有耶稣获准且能承担各级需要。他符合人性和神性两项判据。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t14)","needs":[]},{"id":"15","title":"受难与安葬","text":"交付、受刑、断气、安葬指向同一位。他确实经历了人性上的死亡。","note":"交付、受刑、断气、安葬都指向道。交付早于断气和安葬，受刑早于安葬。按人性来说，那一天他确实死了。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t15)","needs":[]},{"id":"16","title":"为罪与医治","text":"为罪而死并受葬的是同一位。所指范围内的人都得医治，且确有其人。","note":"同一位为罪而死并被安葬。医治覆盖所设范围，且有人确实得到医治。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t16)","needs":[]},{"id":"17","title":"复活日期","text":"按所给见证和生命判据，耶稣死后首次重新活着，恰在所说的第三日。","note":"按所给见证和生命判据，耶稣复活了。他死后第一次重新活着，恰在表中所说的第三日。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t17)","needs":[]},{"id":"18","title":"两种生命","text":"人性死亡当天神性生命仍在。从第三日起，他持续承载人性并活着。","note":"人性死亡当日神性生命仍在。从第三日起，他持续承载人性并活着。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t18)","needs":[]},{"id":"19","title":"升天与再来","text":"耶稣升天、得荣、登位，在指定日显现。这题没有说那天晚于今天。","note":"耶稣升天、得荣、登位，并在指定日显现。只凭本题，不能确定那一天在提问者的今天之前还是之后。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t19)","needs":[]},{"id":"20","title":"审判","text":"耶稣审判所论每个人，其中确有彼此不同的活人和死者。","note":"耶稣审判所论每个人，其中确有彼此不同的活人和死者。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t20)","needs":[]},{"id":"21","title":"持续在位","text":"从升天日开始，每一天在位的都是同一位耶稣。","note":"从升天日开始，每一天在位的都是同一位耶稣。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t21)","needs":[]},{"id":"22","title":"主的称号","text":"保惠师和圣灵都称为主。圣灵与耶稣有别，“主”可指不止一位。","note":"保惠师和圣灵都称为主，圣灵与耶稣有别。“主”不只可指一位。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t22)","needs":[]},{"id":"23","title":"内住与复生","text":"确有人由父藉圣灵复生。这也适用于每一位有圣灵内住的人。","note":"确有人由父藉圣灵复生。这也适用于模型中每位有圣灵内住的人。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t23)","needs":[]},{"id":"24","title":"保惠师","text":"保惠师就是圣灵。从父出来又被耶稣差遣的，恰有一位。","note":"保惠师就是圣灵。从父出来又被耶稣差遣的，恰有一位。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t24)","needs":[]},{"id":"25","title":"敬拜与荣耀","text":"父、耶稣、圣灵都配得敬拜与荣耀。","note":"父、耶稣和圣灵都配得敬拜与荣耀。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t25)","needs":[]},{"id":"26","title":"先知的言说","text":"先知受圣灵感动发言。起始话语与末端传述都以圣灵为来源。","note":"指定先知受圣灵感动发言，起始话语与末端传述都保留圣灵为来源。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t26)","needs":[]},{"id":"27","title":"一个身体","text":"所有成员共有一个身体。确有两人同属这身体，恩赐却不同。","note":"所有成员共有的身体恰有一个。确有两个成员同属这身体而恩赐有别。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t27)","needs":[]},{"id":"28","title":"差遣与各族","text":"成员分别为圣，传授可追溯到使徒。各族都有同属一体的成员奉派前往。","note":"每个成员都被分别出来，所受的传授都可追溯到使徒。每个族群都有成员受派前往，且与起始者同属一体。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t28)","needs":[]},{"id":"29","title":"洗礼与赦免","text":"成员的洗礼同属一类。悔改的成员得赦，且确实有人悔改得赦。","note":"众成员的洗礼同属一个类型。悔改的成员得赦，且有这样的实例。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t29)","needs":[]},{"id":"30","title":"死者复起","text":"所论死者都听见、出来、复起，且至少有一位这样的死者。","note":"所论死者都听见、出来、复起，且至少有一位这样的死者。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t30)","needs":[]},{"id":"31","title":"新创造","text":"新创造不早于再来。蒙接纳者同住、长存、无泪无死。另保证有人长存。","note":"新创造不早于再来。蒙接纳者从起点起持续同住、活着，无泪无死，且有人一直活着。","source":"","ref":"Basis.Inventory.Conclusions.Claim.original (Canon.Free.Item.t31)","needs":[]},{"id":"32","title":"唯一基督","text":"在所论人选中，耶稣是基督，凡是基督的都与他是同一位。","note":"在所论人选中，耶稣是基督，凡是基督的都与他是同一位。","source":"","ref":"Basis.Inventory.Conclusions.Claim.christ","needs":[]},{"id":"33","title":"西面亲见","text":"西面有离世之日，他在离世以前曾亲眼见过耶稣。","note":"西面有离世之日，他在离世以前曾亲眼见过耶稣。","source":"","ref":"Basis.Inventory.Conclusions.Claim.seen","needs":[]},{"id":"34","title":"先知职分","text":"耶稣在同一项传讲使命中得到能力、领受委派并传达了所托的信息。","note":"耶稣在同一项传讲使命中得到能力、领受委派并传达了所托的信息。","source":"","ref":"Basis.Inventory.Conclusions.Claim.voice","needs":[]},{"id":"35","title":"祭司职分","text":"从某一天起，耶稣每天都担任祭司。","note":"从某一天起，耶稣每天都担任祭司。","source":"","ref":"Basis.Inventory.Conclusions.Claim.priest","needs":[]},{"id":"36","title":"君王职分","text":"从某一天起，耶稣一直在诗篇所指的受膏王位上掌权。","note":"从某一天起，耶稣一直在诗篇所指的受膏王位上掌权。","source":"","ref":"Basis.Inventory.Conclusions.Claim.king","needs":[]},{"id":"37","title":"主称","text":"耶稣得称为主。","note":"耶稣得称为主。","source":"","ref":"Basis.Inventory.Conclusions.Claim.lord","needs":[]},{"id":"38","title":"权柄","text":"耶稣对每一位所论的活人或死者都有权柄。","note":"耶稣对每一位所论的活人或死者都有权柄。","source":"","ref":"Basis.Inventory.Conclusions.Claim.authority","needs":[]},{"id":"40","title":"未来的日期","text":"所说的再来日严格晚于提问的今天。","note":"所说的再来日严格晚于提问的今天。","source":"","ref":"Basis.Inventory.Conclusions.Claim.future","needs":[]},{"id":"41","title":"首次亲见","text":"再来日是第一次有这样的相见。有人在更新的人间亲见耶稣，从此长存，所论人群也从那天起不再有人死亡。","note":"再来日是第一次有这样的相见。有人在更新的人间亲见耶稣，从此长存，所论人群也从那天起不再有人死亡。","source":"","ref":"Basis.Inventory.Conclusions.Claim.opening","needs":[]},{"id":"43","title":"最终的中保","text":"兼为普遍中保、又在未来满足第 41 项亲见与生命条件的，只有一位。","note":"兼为普遍中保、又在未来满足第 41 项亲见与生命条件的，只有一位。","source":"14、40 与 41","ref":"Basis.Inventory.Conclusions.Claim.finalOne","needs":[]},{"id":"45","title":"双重记号","text":"在所论人选中，恰好耶稣一人既有圣灵停留的记号，又受托承担圣约使命。","note":"H01 给出第一个记号。三项职分借 H02 给出第二个。H03 与称号唯一性一起排除其他人选。","source":"","ref":"Basis.Inventory.Edition.Topic.credentials","needs":["H01","H02","H03"]},{"id":"46","title":"同日亲见","text":"至少有一人蒙接纳。每一位蒙接纳者都在再来日参加聚集、在更新的人间亲见耶稣。","note":"先由终局相见引出召集，再把每一位蒙接纳者都列入名册。记名者参加聚集，由此得到地点与亲见。","source":"","ref":"Basis.Inventory.Edition.Topic.meeting","needs":["G01","G02","G03","G04","G05"]},{"id":"47","title":"改变与长存","text":"每一位蒙接纳者都在再来日经历改变，从当天起每天活着。","note":"活人和复起的死者分别经 R02 和 R01 得到改变。R05 把改变日至新创造之始连起来，此后用第 31 项。","source":"","ref":"Basis.Inventory.Edition.Topic.renewal","needs":["G01","G02","G03","R01","R02","R05"]},{"id":"48","title":"持续不朽坏","text":"每一位蒙接纳者从再来日起，每天都穿着不朽坏。","note":"改变当天由 R03 起步。此后每日都没有死亡，R04 把这项性质传到下一天。","source":"","ref":"Basis.Inventory.Edition.Topic.lasting","needs":["G01","G02","G03","R01","R02","R03","R04"]},{"id":"49","title":"儿女与后嗣","text":"每一位有圣灵内住的人，以及每一位蒙接纳的人，都得儿女名分并成为后嗣。","note":"内住者与记名者各有一条归属依据。结合耶稣差遣圣灵的结论，得到名分及后嗣身份。","source":"","ref":"Basis.Inventory.Edition.Topic.family","needs":["G02","S01","S02","S03","S04"]},{"id":"50","title":"代求与判决","text":"对有圣灵内住或蒙接纳的每一个人，耶稣为他代求，他也不被定罪。","note":"由归属和长任祭司得到代求。再用审判、为罪而死、复活以及 S06 对代求效力的判断。","source":"","ref":"Basis.Inventory.Edition.Topic.judgement","needs":["G02","S01","S02","S05","S06"]},{"id":"51","title":"持续事奉","text":"每一位蒙接纳者从再来日开始，每一天都事奉神。","note":"后嗣参加聚集，当天开始事奉。用每日延续的不朽坏和 L02，逐日推出持续事奉。","source":"","ref":"Basis.Inventory.Edition.Topic.service","needs":["G01","G02","G03","R01","R02","R03","R04","S02","S03","S04","L01","L02"]},{"id":"52","title":"彼此相爱","text":"任取两位不同的蒙接纳者，二人从再来日起每天彼此相爱。","note":"把甲事奉与乙记名接起来，再把甲乙交换。全称句本身没有保证蒙接纳者至少两人，另有两人都蒙接纳的模型。","source":"","ref":"Basis.Inventory.Edition.Topic.charity","needs":["G01","G02","G03","R01","R02","R03","R04","S02","S03","S04","L01","L02","L03"]}],"vs":{"H01":[["JOH 1:32","约翰又作见证说：「我曾看见圣灵，仿佛鸽子从天降下，住在他的身上。"],["JOH 1:33","我先前不认识他，只是那差我来用水施洗的、对我说：『你看见圣灵降下来，住在谁的身上，谁就是用圣灵施洗的。』"],["JOH 1:34","我看见了，就证明这是　神的儿子。」"]],"H02":[["LUK 1:32","他要为大，称为至高者的儿子；主　神要把他祖大卫的位给他。"],["LUK 1:33","他要作雅各家的王，直到永远；他的国也没有穷尽。」"],["HEB 7:24","这位既是永远常存的，他祭司的职任就长久不更换。"],["ACT 3:22","摩西曾说：『主—　神要从你们弟兄中间给你们兴起一位先知像我，凡他向你们所说的，你们都要听从。"]],"H03":[["ACT 10:38","神怎样以圣灵和能力膏拿撒勒人耶稣，这都是你们知道的。他周流四方，行善事，医好凡被魔鬼压制的人，因为　神与他同在。"],["ACT 2:36","「故此，以色列全家当确实地知道，你们钉在十字架上的这位耶稣，　神已经立他为主，为基督了。」"]],"G01":[["MAR 13:27","他要差遣天使，把他的选民，从四方，从地极直到天边，都招聚了来。」"],["1TH 4:16","因为主必亲自从天降临，有呼叫的声音和天使长的声音，又有　神的号[吹响]；那在基督里死了的人必先复活。"]],"G02":[["REV 21:27","凡不洁净的，并那行可憎与虚谎之事的，总不得进那城；只有名字写在羔羊生命册上的[才得进去]。"]],"G03":[["MAR 13:27","他要差遣天使，把他的选民，从四方，从地极直到天边，都招聚了来。」"],["1TH 4:17","以后我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在。"]],"G04":[["1TH 4:17","以后我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在。"],["REV 22:4","也要见他的面。他的名字必写在他们的额上。"]],"G05":[["REV 21:1","我又看见一个新天新地；因为先前的天地已经过去了，海也不再有了。"],["REV 21:2","我又看见圣城新耶路撒冷由　神那里从天而降，预备好了，就如新妇妆饰整齐，等候丈夫。"],["REV 21:3","我听见有大声音从宝座出来说：「看哪，　神的帐幕在人间。他要与人同住，他们要作他的子民。　神要亲自与他们同在，作他们的　神。"],["1TH 4:17","以后我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在。"]],"R01":[["1CO 15:52","就在一霎时，眨眼之间，号筒末次吹响的时候。因号筒要响，死人要复活成为不朽坏的，我们也要改变。"],["1TH 4:16","因为主必亲自从天降临，有呼叫的声音和天使长的声音，又有　神的号[吹响]；那在基督里死了的人必先复活。"]],"R02":[["1CO 15:51","我如今把一件奥秘的事告诉你们：我们不是都要睡觉，乃是都要改变，"],["1CO 15:52","就在一霎时，眨眼之间，号筒末次吹响的时候。因号筒要响，死人要复活成为不朽坏的，我们也要改变。"]],"R03":[["1CO 15:53","这必朽坏的总要变成不朽坏的，这必死的总要变成不死的。"],["1CO 15:54","这必朽坏的既变成不朽坏的，这必死的既变成不死的，那时[经上]所记「死被得胜吞灭」的话就应验了。"]],"R04":[["1CO 15:54","这必朽坏的既变成不朽坏的，这必死的既变成不死的，那时[经上]所记「死被得胜吞灭」的话就应验了。"],["REV 21:4","神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。」"]],"R05":[["1TH 4:17","以后我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在。"],["1CO 15:52","就在一霎时，眨眼之间，号筒末次吹响的时候。因号筒要响，死人要复活成为不朽坏的，我们也要改变。"],["1CO 15:53","这必朽坏的总要变成不朽坏的，这必死的总要变成不死的。"],["1CO 15:54","这必朽坏的既变成不朽坏的，这必死的既变成不死的，那时[经上]所记「死被得胜吞灭」的话就应验了。"]],"S01":[["ROM 8:9","如果　神的灵住在你们心里，你们就不属肉体，乃属[圣]灵了。人若没有基督的灵，就不是属基督的。"],["ROM 8:14","因为凡被　神的灵引导的，都是　神的儿子。"],["ROM 8:15","你们所受的，不是奴仆的心，仍旧害怕；所受的，乃是儿子的心，因此我们呼叫：「阿爸！父！」"]],"S02":[["REV 21:27","凡不洁净的，并那行可憎与虚谎之事的，总不得进那城；只有名字写在羔羊生命册上的[才得进去]。"],["REV 14:4","这些人未曾沾染妇女，他们原是童身。羔羊无论往哪里去，他们都跟随他。他们是从人间买来的，作初熟的果子归与　神和羔羊。"]],"S03":[["GAL 4:4","及至时候满足，　神就差遣他的儿子，为女子所生，且生在律法以下，"],["GAL 4:5","要把律法以下的人赎出来，叫我们得着儿子的名分。"],["GAL 4:6","你们既为儿子，　神就差他儿子的灵进入你们的心，呼叫：「阿爸！父！」"],["GAL 4:7","可见，从此以后，你不是奴仆，乃是儿子了；既是儿子，就靠着　神为后嗣。"],["ROM 8:14","因为凡被　神的灵引导的，都是　神的儿子。"],["ROM 8:15","你们所受的，不是奴仆的心，仍旧害怕；所受的，乃是儿子的心，因此我们呼叫：「阿爸！父！」"]],"S04":[["ROM 8:17","既是儿女，便是后嗣，就是　神的后嗣，和基督同作后嗣。如果我们和他一同受苦，也必和他一同得荣耀。"],["GAL 4:7","可见，从此以后，你不是奴仆，乃是儿子了；既是儿子，就靠着　神为后嗣。"]],"S05":[["HEB 7:24","这位既是永远常存的，他祭司的职任就长久不更换。"],["HEB 7:25","凡靠着他进到　神面前的人，他都能拯救到底；因为他是长远活着，替他们祈求。"]],"S06":[["ROM 8:33","谁能控告　神所拣选的人呢？有　神称他们为义了。"],["ROM 8:34","谁能定他们的罪呢？有基督耶稣已经死了，而且从死里复活，现今在　神的右边，也替我们祈求。"]],"L01":[["REV 22:3","以后再没有咒诅；在城里有　神和羔羊的宝座；他的仆人都要事奉他，"],["ROM 8:17","既是儿女，便是后嗣，就是　神的后嗣，和基督同作后嗣。如果我们和他一同受苦，也必和他一同得荣耀。"]],"L02":[["REV 22:3","以后再没有咒诅；在城里有　神和羔羊的宝座；他的仆人都要事奉他，"],["REV 22:4","也要见他的面。他的名字必写在他们的额上。"],["REV 22:5","不再有黑夜；他们也不用灯光、日光，因为主　神要光照他们。他们要作王，直到永永远远。"]],"L03":[["JOH 13:34","我赐给你们一条新命令，乃是叫你们彼此相爱；我怎样爱你们，你们也要怎样相爱。"],["1CO 13:8","爱是永不止息。先知讲道之能终必归于无有；说方言之能终必停止；知识也终必归于无有。"]]},"meet":["G01","G02","G03","G04"]}</script>
+    <script>"use strict";
+window.addEventListener("DOMContentLoaded", () => {
+  const $ = id => document.getElementById(id);
+  const {book, qs, vs, meet, routes} = JSON.parse($("values").textContent);
+  const extra = book.slice(122), more = qs.slice(41);
+  const escape = x => String(x).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+  const link = (what,id,name=id) => '<a class="tag" href="#'+what+'/'+escape(id)+'">'+escape(name)+'</a>';
+  const checked = () => new Set(Array.from($("controls").querySelectorAll("input:checked"), x => x.value));
+  const missing = (ns, set) => ns.filter(id=>!set.has(id));
+  const groups = [["H","称号与记号"],["G","召集与亲见"],["R","改变与长存"],["S","归属与代求"],["L","事奉与相爱"]];
+  let which = "", active = "";
+  $("controls").innerHTML = groups.map(([letter,title]) =>
+    '<fieldset><legend>'+title+'</legend><div class="checks">'+extra.filter(x=>x.id[0]===letter).map(x=>
+    '<div class="check"><label title="'+escape(x.text)+'"><input type="checkbox" value="'+x.id+'" aria-label="'+x.id+' '+escape(x.title)+'" checked><span>'+escape(x.title)+'</span></label>'+
+    link("inputs",x.id)+'</div>').join('')+'</div></fieldset>').join('');
+  function update(){
+    const set=checked(); let n=0;
+    const cards=more.map(q=>{
+      const fail=missing(q.needs,set);
+      if(!fail.length) n++;
+      const desc=fail.length? "缺少 "+fail.join("、"):"所需 "+q.needs.length+" 条都已采用";
+      return '<div class="item '+(fail.length?'off':'on')+'"><div><span>'+q.id+'</span><a href="#answers/'+q.id+'">'+q.title+
+        '</a><small>'+(fail.length?"失去保证":"可推出")+'</small></div><p>'+escape(q.text)+'</p><div class="why">'+desc+
+        '</div><button type="button" data-only="'+q.id+'">只选这题需要的 '+q.needs.length+' 条</button></div>';
+    });
+    $('chips').innerHTML=cards.join("");
+    $("num").textContent=122+set.size;
+    $("score").textContent=41+n;
+    $("progress").textContent="前提 "+(122+set.size)+" 条　可推出 "+(41+n)+" 项";
+    $("extra").textContent=n;
+    const partial=missing(meet,set);
+    $("same").innerHTML='<b>同一个人既蒙接纳又亲见耶稣</b><br>'+
+      (partial.length?'暂时不能保证，还缺 '+partial.join("、")+'。':'可推出。只需要再加 G01、G02、G03、G04。')+' <a href="#p5">读证明</a>';
+  }
+  function switchTo(ids){
+    for(const c of $("controls").querySelectorAll("input")) c.checked=ids.includes(c.value);
+    update();
+  }
+  $("controls").addEventListener('change', update);
+  $("clear").addEventListener("click",()=>switchTo([]));
+  $("reset").addEventListener("click",()=>switchTo(extra.map(x=>x.id)));
+  $("chips").addEventListener("click",e=>{
+    const b=e.target.closest("[data-only]");
+    if(b) switchTo(more.find(q=>q.id===b.dataset.only).needs);
+  });
+  function show(entry){
+    const right=$("entry");
+    if(!entry){right.innerHTML='<h2>没有找到对应条目</h2><p>可清空输入框，或切换到全部范围。</p>';return;}
+    const x=entry, isInput=which==="inputs", n=isInput?+x.ordinal:+x.id;
+    const title=isInput?(n<=122?"沿用旧表":"本次加入"):(n<=43?"沿用的结论":"本次新增的结论");
+    let content='<div class="kicker">'+title+'　/　'+(isInput?"前提 ":"第 ")+x.id+(isInput?"":" 题")+'</div>'+
+      '<h2>'+escape(x.title)+'</h2><p class="maintext">'+escape(x.text)+'</p>';
+    if(isInput){
+      if(x.notes) content+='<div class="info">'+escape(x.notes)+(n<=122?"<br><small>此处页码和题号按原表的注释理解。</small>":"")+'</div>';
+      if(n>122){
+        const affected=more.filter(q=>q.needs.includes(x.id));
+        content+='<h3>只撤掉这一条</h3><p>定本的 49 项里仍能推出 '+(49-affected.length)+' 项。下面的题失去保证。</p>'+
+          '<div class="tags">'+affected.map(q=>link('answers',q.id,q.id+' '+q.title)).join('')+'</div>';
+      }
+      if(x.source) content+='<h3>经文线索</h3><p>'+escape(x.source)+'</p>';
+      if(vs[x.id])content+='<details><summary>展开本地经文</summary>'+
+         vs[x.id].map(([id,text])=>'<p><b>'+escape(id)+'</b>　'+escape(text)+'</p>').join('')+
+         '<p class="micro">取自项目内的和合本简体经文。经文和判断的对应由人解释。</p></details>';
+      content+='<h3>形式表达</h3><code>'+escape(x.prop)+'</code>';
+    }else{
+      if(x.text!==x.note) content+='<div class="info">'+escape(x.note)+'</div>';
+      if(x.needs.length){
+        content+='<h3>固定原 122 条，另需 '+x.needs.length+' 条</h3><div class="tags">'+
+          x.needs.map(id=>link('inputs',id,id+' '+book.find(z=>z.id===id).title)).join('')+
+          '</div><button class="goTest" data-choose="'+x.id+'">只选这些前提试算</button>';
+      }else{
+        content+='<h3>结论之间的关系</h3><p>'+(x.source?'可由第 '+escape(x.source)+' 题推回。':'属于保留的 46 项之一。')+
+          '这题由原表推出，新加的条目不影响它。</p>';
+      }
+    }
+    content+='<h3>Lean 定位</h3><code>'+escape(x.ref)+'</code>';
+    const page=isInput?(n<=122?14+[18,36,54,72,90,104].filter(b=>book.indexOf(x)>=b).length:(n<=130?8:n<=137?9:10)):
+        (n<=13?11:n<=27?12:n<=43?13:7);
+    content+='<p class="footlinks"><a href="#p'+page+'">在第 '+page+' 页读原表</a>　<a href="#test">返回删项试验</a></p>';
+    right.innerHTML=content;
+  }
+  function results(requested="",byClick=false){
+    const s=$("query").value.trim().toLowerCase();
+    const range=$("range").value;
+    const src=which==="inputs"?book:qs;
+    const pool=src.filter((d,j)=>{
+      const was=j<(which==="inputs"?122:41);
+      return (range==="all"||(range==="new"&&!was)||(range==="old"&&was));
+    });
+    const exact=pool.find(d=>d.id.toLowerCase()===s);
+    const list=exact?[exact]:pool.filter(d=>[d.id,d.text,d.title,d.notes,d.source,d.note,d.ref,d.prop].join(" ").toLowerCase().includes(s));
+    $("numItems").textContent=list.length+" 项";
+    let focus=list.find(x=>x.id===requested)||list[0];
+    active=focus?focus.id:"";
+    $("menu").innerHTML=list.map(x=>'<a '+(x.id===active?'aria-current="true"':'')+' href="#'+which+'/'+x.id+'"><span>'+x.id+'</span><div><b>'+escape(x.title)+'</b><small>'+escape(x.text)+'</small></div></a>').join("");
+    show(focus);
+    const here=$("menu").querySelector('[aria-current]');
+    if(here&&requested) $("menu").scrollTop=here.offsetTop-$("menu").offsetTop-44;
+    else $("menu").scrollTop=0;
+    if (byClick && matchMedia("(max-width: 720px)").matches) $("entry").scrollIntoView();
+  }
+  $("query").addEventListener("input",()=>results());
+  $("range").addEventListener("change",()=>results());
+  $("entry").addEventListener("click",e=>{
+    const b=e.target.closest("[data-choose]");
+    if(b){switchTo(more.find(q=>q.id===b.dataset.choose).needs);location.hash="test";}
+  });
+
+  const common=routes.simeon.filter(x=>routes.signs.includes(x));
+  const kings=routes.unique.filter(x=>!routes.signs.includes(x));
+  const witness=routes.simeon.filter(x=>!routes.unique.includes(x));
+  const jobs=routes.signs.filter(x=>!routes.simeon.includes(x));
+  const possible=[...new Set([...routes.signs,...routes.simeon])];
+  const scenarios={...routes,both:possible};
+  const groupings=[
+    ["两问共用",common],["王位限制",kings],["西面的见证",witness],["职分与记号",jobs]
+  ];
+  $('people').innerHTML=groupings.map(([label,group])=>'<fieldset><legend>'+label+'　<small>'+group.length+' 条</small></legend>'+
+    group.map(id=>'<div class="smallrule">'+link('inputs',id)+'<label><input type="checkbox" value="'+id+'" aria-label="'+id+' '+escape(book.find(x=>x.id===id).text)+'"><span>'+
+      escape(book.find(x=>x.id===id).text)+'</span></label></div>').join("")+'</fieldset>').join("");
+  const choiceNames={simeon:'西面见证',signs:'职分与记号',unique:'职分、记号及王位限制'};
+  const refreshTitle=()=>{
+    const set=new Set([...$("people").querySelectorAll("input:checked")].map(q=>q.value));
+    const remain=Object.fromEntries(Object.entries(routes).map(([k,t])=>[k,missing(t,set)]));
+    const yes=k=>remain[k].length===0;
+    const positive=yes("simeon")||yes("signs");
+    const sole=yes("simeon")||yes("unique");
+    $("verdict").dataset.outcome=positive?(sole?"unique":"positive"):"neither";
+    $("verdict").dataset.count=set.size;
+    const line=(title,v)=>'<div class="judge '+(v?'ok':'no')+'"><b>'+title+'</b><span>'+(v?"可推出":"不能推出")+'</span></div>';
+    const why=(k)=>'<div class="depend"><b>'+choiceNames[k]+'　'+routes[k].length+' 条</b><p>'+(yes(k)?'已具备全部前提。':'还缺 '+remain[k].join("、")+'。')+'</p></div>';
+    $("verdict").innerHTML='<div class="idhead">当前采用 <b>'+set.size+'</b> 条前提</div>'+
+      line('耶稣是基督',positive)+line('唯有耶稣是基督',sole)+
+      '<h3>三组最少前提</h3>'+why('signs')+why('unique')+why('simeon');
+    for(const button of $("presets").querySelectorAll("button")){
+      const desired=scenarios[button.dataset.route];
+      button.setAttribute("aria-pressed",String(set.size===desired.length&&!missing(desired,set).length));
+    }
+  };
+  function preset(name){
+    for(const box of $("people").querySelectorAll("input")) box.checked=scenarios[name].includes(box.value);
+    refreshTitle();
+  }
+  $("presets").addEventListener('click',e=>{
+    const b=e.target.closest("[data-route]");
+    if(b) preset(b.dataset.route);
+  });
+  $("people").addEventListener("change",refreshTitle);
+  $("readResult").addEventListener("click",()=>$("same").scrollIntoView({block:"start"}));
+  preset("signs");
+
+  function navigate(){
+    const [place, id]=(location.hash.slice(1)||"p1").split("/");
+    const mode=["inputs","answers","test","title"].includes(place)?place:"read";
+    const before=which;
+    which=mode;
+    $("document").hidden=which!=="read";
+    $("catalog").hidden=!["inputs","answers"].includes(which);
+    $("trial").hidden=which!=="test";
+    $("identity").hidden=which!=="title";
+    for(const v of document.querySelectorAll("[data-key]")){
+      if(v.dataset.key===mode)v.setAttribute("aria-current","page");else v.removeAttribute("aria-current");
+    }
+    if(mode==="read"){
+      const page=/^p([1-9]|1[0-9]|2[01])$/.test(place)?place:"p1";
+      $(page).scrollIntoView();
+      if(page==="p1") window.scrollTo(0,0);
+      return;
+    }
+    if(mode==="title"){window.scrollTo(0,0);return;}
+    if(mode==="test"){window.scrollTo(0,0);update();return;}
+    if(before!==mode||!id){
+      $("query").value="";
+      $("range").innerHTML='<option value="all">全部</option><option value="old">沿用旧表</option><option value="new">本次新增</option>';
+      $("catTitle").textContent=mode==="inputs"?"144 条公理":"49 项有条件的结论";
+      window.scrollTo(0,0);
+    }
+    results(id,!!id);
+  }
+  window.addEventListener("hashchange",navigate);
+  update();
+  navigate();
+});
+</script><main id="document"><article class="sheet opener" id="p1"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>研究进度　 /　 2026 年 12 月</span></div><div class="content"><h1>144 条公理，能推出什么？</h1><p class="lead">原来的 122 条全部保留，本次增加 22 条。公理表封定在 144 条。</p><div class="hero"><div class="number">49 <span>项</span></div><p class=""><b>接受这 144 条，就能推出本册列出的 49 项结论。</b>其中 41 项沿用上次的分题，8 项是本次新增。把答案单独拿出来，保留 46 项就足以推回全部 49 项。</p></div><h3>这次解决了哪几个问题</h3><p class=""><b>耶稣是基督。</b> 即使拿掉关于西面的两条前提，仍有一条路。它使用 20 条前提。若要再说“唯有耶稣是基督”，需要 22 条。最关键的解释是 H03。</p><p class=""><b>谁会见到他？</b> 从前只能分别保证有人蒙接纳、有人亲见耶稣。现在能把这两件事落到同一个人身上，并且对每位蒙接纳者都成立。</p><p class=""><b>公理能否更少？</b> 在本项目已列出的候选条目中，把任意一条从定本删去，就无法保证全部 49 项。即使允许用旧备选条目替换，最少仍为 144 条。</p><aside class="note warm"><b>“能推出”有一个前提。</b> 我们先接受一组关于见证、神学解释和时间的判断，再检查哪些结论随之成立。仅凭“有东西存在”，这 49 项中能推出的仍是 0 项。</aside><p class="after small">本次新增的 22 条是推理的起点。它们与早期讨论过的 22 项教义没有一一对应关系。</p><h3>从问题进入</h3><nav class="index"><a href="#p2">为什么要做形式化证明 <span>02</span></a><a href="#p3">耶稣是基督，如何避免循环 <span>03</span></a><a href="#p4">三位一体与未来的再来 <span>04</span></a><a href="#p5">同一个人，还是两个人 <span>05</span></a><a href="#p6">从 122 条到 144 条 <span>06</span></a><a href="#p7">新增 8 项的最少前提 <span>07</span></a><a href="#p8">新增 22 条逐条核对 <span>08</span></a><a href="#p11">原有 41 项结论 <span>11</span></a><a href="#p14">保留的 122 条公理 <span>14</span></a><a href="#p21">怎样复查证明与进度 <span>21</span></a></nav></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>01 / 21</strong></div></article><article class="sheet " id="p2"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>01　 /　 研究方法</span></div><div class="content"><h2>为什么要做形式化证明</h2><p class="lead">如果在所有符合这套公理的可能世界里，某个结论都成立，它就是这套公理的逻辑后果。</p><h3>一句话里藏着几次跳跃？</h3><p class="">“有人蒙接纳，有人亲见耶稣，所以有一位蒙接纳者亲见了耶稣。”读得快时，前后像是在说同一个人。把两个人的名字填进去，就会发现中间少了一步。</p><table class="example"><colgroup><col style="width:27%"><col style="width:12%"><col style="width:12%"><col style="width:49%"></colgroup><thead><tr><th>一个可能的安排</th><th>甲</th><th>乙</th><th>我们现在知道什么</th></tr></thead><tbody><tr class=""><td>蒙接纳</td><td>是</td><td>否</td><td>至少有一人蒙接纳。</td></tr><tr class=""><td>亲见耶稣</td><td>否</td><td>是</td><td>至少有一人见到耶稣。</td></tr><tr class=""><td>两件事都发生</td><td>否</td><td>否</td><td>推不出同一个人经历两件事。</td></tr></tbody></table><p class="after">这个例子解释推理的缺口。旧版还在满足全部旧候选条件的模型里做过同样的检查。两种安排都能成立。我们必须说明为何两组人会重合。</p><h3>Lean 4 检查三个问题</h3><div class="proof"><div class="digit">1</div><div><h3>结论是怎样来的</h3><p class="">把每个“所以”写成有前提、有结论的步骤，交给内核逐步检查。比如把“这人”换成“另一人”时，就需要给出两人相同的依据。</p></div></div><div class="proof"><div class="digit">2</div><div><h3>所有前提能否一起成立</h3><p class="">我们给出一份具体安排。它满足全部 144 条，里面有两个不同的人蒙接纳。这样可以排除靠互相矛盾的前提推出任意答案。</p></div></div><div class="proof"><div class="digit">3</div><div><h3>哪一步真的需要这个前提</h3><p class="">去掉一条，保留其余条件，寻找一个能让某项结论落空的安排。这叫反例。反例否定的是“其余条件已经足够”这句话。</p></div></div><aside class="note"><b>证明的边界</b>　Lean 能检查从这些判断到结论的推导。见证是否可靠、经文应如何解释、抽象模型与现实是否相符，都要另外讨论。</aside><p class="source">可查 Scope.Witness.twoModels、Minimum.jointly、Minimum.cut 和 Zero.simultaneous。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>02 / 21</strong></div></article><article class="sheet " id="p3"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>02　 /　 身份</span></div><div class="content"><h2>耶稣是基督，如何避免循环？</h2><p class="lead">为什么称耶稣为基督？为什么唯独是他？这两问需要的根据不同。</p><h3>两条路线共用的 12 条</h3><p class="">先接受存在公理 A0。前提 18 和 36 指向同一个孩子，把耶稣和道联系起来。64、65、70 用显现见证与生命延续说明他仍活着。71、72、73、80、81 把升天、得荣、登位和在位延续连起来。B01 把这王位认作大卫的王位。</p><table class="routes"><colgroup><col style="width:23%"><col style="width:60%"><col style="width:17%"></colgroup><thead><tr><th>路线</th><th>在这 12 条之上还接受什么</th><th>最少用量</th></tr></thead><tbody><tr class=""><td>西面见证</td><td>B02、B03 限制谁可以是基督。B04、B05 保证西面离世前见过一位基督。两者合起来确定此人就是耶稣。</td><td>16 条<br>含唯一性</td></tr><tr class=""><td>职分与记号</td><td>C03 至 C07 建立传讲与祭司职分，配合王位和 H01 至 H03，得到耶稣符合基督的称号。</td><td>20 条<br>确认称号</td></tr><tr class=""><td>再查唯一性</td><td>再加 B02、B03。任何基督都曾在位，且每次在位以后还有更晚一次。永远在位的耶稣排除了另一人。</td><td>22 条<br>含唯一性</td></tr></tbody></table><p class="after">为什么 20 条还不能保证唯一？在这 20 条都成立的解释里，另一人也可能被称为基督。他甚至从未坐上这个王位。只有再限制这个称号与王位的关系，才排除了这个可能。</p><h3>最需要辩护的是 H03</h3><p class="">H01 采信圣灵停留在耶稣身上的见证。H02 把传讲、祭司与君王三项职分解释为圣约的委任。H03 规定，凡是同时具有这两个记号的人，都有资格称为基督。</p><aside class="note warm"><b>形式上的循环已避开。</b> 20 条路线没有把“耶稣是基督”或西面的见证当作已知，也不用“凡是基督的人……”来认定他。<b>理由上的循环仍需防范。</b> 如果相信 H03 的唯一理由恰好是先相信耶稣是基督，论证仍会绕回来。</aside><p class="after">《使徒行传》2 章 36 节直接表达了对耶稣的认信。本册把它列作比较材料。它本身没有给出适用于任何人选的 H03。保留 B04 的独立用途是第 33 题，即西面亲眼见过耶稣。</p><p class="source">Paths.positive 与 Paths.unique 给出全部充分组合。exact16、exact20、exact22 均计入 A0。H01 至 H03 为本册编号。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>03 / 21</strong></div></article><article class="sheet " id="p4"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>03　 /　 三位一体与时间</span></div><div class="content"><h2>为什么说再来还在未来？</h2><p class="lead">三位一体帮助我们把父的旨意、子的使命和圣灵所给的凭据联系起来。要推到将来的亲身相见，还得说明应许一定兑现、兑现会带来什么。</p><div class="proof"><div class="digit">1</div><div><h3>父所定意的，指向子所受托的同一个人</h3><p class="">第 08 题给出父、子、圣灵彼此有别且共享同一本体。第 11 题给出至少一位受托者。前提 F01 把子使他复起的使命，接到父赐他生命的旨意上。</p></div></div><div class="proof"><div class="digit">2</div><div><h3>圣灵给这人凭据</h3><p class="">前提 83 与 F02 让这个人也领受凭据。三位共享同一本体，因此可以把旨意与凭据追溯到同一神圣来源。F03 另外保证，既已定意又给了凭据，就有兑现的一天。</p></div></div><div class="proof"><div class="digit">3</div><div><h3>今天仍有死亡，所以兑现日尚未到来</h3><p class="">F04 说从兑现那天起，所论人群中不再有人死亡。F08 说今天仍有人死亡。若兑现是在昨天或更早，今天就不该再有人死亡。若是今天兑现，也一样矛盾。</p></div></div><div class="proof"><div class="digit">4</div><div><h3>从应许兑现走到与耶稣相见</h3><p class="">F05、F06 给出长存与更新的人间。F07 再给出与中保亲见的保证。第 14 题确定耶稣是唯一能承担所论全部需要的中保。于是，未来至少有一次满足条件的相见。</p></div></div><div class="proof"><div class="digit">5</div><div><h3>从有一天走到最早那一天</h3><p class="">我们按天编号。既然符合条件的日子至少有一个，就有最早的一个。F11 把它称作再来日。从这天起死亡止息，所以它也必须晚于今天。F09、F10 把它和升天之后的显现联系起来。</p></div></div><aside class="note warm"><b>哪一步最强？</b>　F03 给出兑现的保证，F04 把死亡止息扩大到所论人群，F07 保证亲见。只说三位共享本体，还得不到这些判断。这条推导也没有算出公历日期。</aside><h3>只有三位一体，能推出再来吗？</h3><p class="">不能。单看结论之间的关系，可以让第 08 题成立，却让第 40 题“再来日晚于今天”不成立。要把“今天”放在再来日以前，我们在第 3 步真正用到了死亡尚未止息这一事实。</p><p class="source">反例见 Outputs.alone 对第 40 题的应用。经文线索有约 6:39–40、弗 1:13–14、林前 15:26、启 21:3–4、约 14:3。定本采用 F10，未选直接承诺显现的旧候选 74。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>04 / 21</strong></div></article><article class="sheet " id="p5"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>04　 /　 同一个人</span></div><div class="content"><h2>谁会亲见耶稣？</h2><p class="lead">在这些前提下，每一位蒙接纳者都在再来日亲见耶稣。前提 113 保证至少有一人蒙接纳。</p><h3>把原来两句“有人”接起来</h3><table class="steps"><colgroup><col style="width:21%"><col style="width:79%"></colgroup><thead><tr><th>新增条目</th><th>放在同一个人身上读</th></tr></thead><tbody><tr class=""><td>G01　召集</td><td>再来日满足终局条件，所以这一天有召集。</td></tr><tr class=""><td>G02　记名</td><td>任选一位蒙接纳者，称他为甲。甲的名字在生命册上。</td></tr><tr class=""><td>G03　到场</td><td>既然甲在册上，当天又有召集，甲就参加聚集。</td></tr><tr class=""><td>G04　亲见</td><td>甲既然到场，当天就亲见耶稣。我们一直在说同一个甲。</td></tr></tbody></table><p class="after">固定原 122 条，这四条对于“至少一位蒙接纳者亲见耶稣”恰好够用。删去其中任何一条，即使其余新增前提全都保留，仍可能找不到这样的同一个人。</p><h3>为什么还要另写 G05 和 R05？</h3><p class="">G05 让我们进一步说，甲当天也在更新的人间。R05 处理另一个问题。原来只保证从新创造开始，蒙接纳者每天都有生命。如果再来日与新创造开始相隔一段时间，中间几天怎么办？</p><div class="timeline"><div><b>第 9 天</b><span>甲参加聚集并改变</span></div><div><b>第 10 天</b><span>靠 R05 保证仍活着</span></div><div><b>第 11 天起</b><span>第 31 题接续保证</span></div></div><p class="">这是反例中的时间编号。暂去 R05，模型可以让甲在第 9 天和第 11 天活着，却让“甲在第 10 天活着”为假。即使写着“此后无人死亡”，模型也没有自动把它解释成每个人逐日活着。</p><aside class="note"><b>新进度</b>　现在同一位蒙接纳者的亲见、改变、长存、事奉与同住可以连成一段。第 52 题还处理两位不同的蒙接纳者彼此相爱的情形。</aside><h3>这里还没有说什么</h3><p class="">“每位蒙接纳者都会见到耶稣”并不等于“所有人都会蒙接纳”。我们也没有从“至少一位”推出“至少两位”。两人模型说明彼此相爱的例子可以成立。</p><p class="source">Detail.four、Detail.fourMinimum、Trials.fails、oneWitness 和 firstForEveryOne。日序用于测试推理。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>05 / 21</strong></div></article><article class="sheet " id="p6"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>05　 /　 进度与计数</span></div><div class="content"><h2>从 122 条到 144 条，变了什么？</h2><p class="lead">“用了多少条公理”和“要保留多少项结论”是两道不同的题。前者从起点往下推，后者假设答案已经在手。</p><table class="counts"><colgroup><col style="width:37%"><col style="width:21%"><col style="width:20%"><col style="width:22%"></colgroup><thead><tr><th>阶段</th><th>采用的前提</th><th>列出的结论</th><th>最少保留的结论</th></tr></thead><tbody><tr class=""><td>只假设存在</td><td>1 条</td><td>0 项可推出</td><td>无</td></tr><tr class=""><td>上次核对</td><td>122 条</td><td>41 项</td><td>38 项</td></tr><tr class=""><td>本册定本</td><td>144 条</td><td>49 项</td><td>46 项</td></tr></tbody></table><h3>怎样数出 49 项</h3><p class="">原有 31 道题，再加 13 个分开核对的判断，共 44 项。第 39 题照用 F09，第 44 题照用 113，第 42 题在第 19 题中已经出现。这三项不重复计入，余下 41 项。现在增加第 45 至 52 题，共 49 项。题内的每个“并且”没有另计。</p><p class="">如果只给结论，第 05 题可由 06、13 推回，第 09 题可由 04、08、13 推回，第 43 题可由 14、40、41 推回。其余 46 项少掉任何一项，就不能仅靠别的答案恢复全表。</p><h3>同样短的清单为何不止一种</h3><p class="">旧表的 122 条中包含前提 113。它单独保证有人蒙接纳。上次只追求 41 项时，最低是 121 条。本次第 46 题要求确有人蒙接纳，这个缺口不能再留。</p><table class="swaps"><colgroup><col style="width:20%"><col style="width:33%"><col style="width:47%"></colgroup><thead><tr><th>比较位置</th><th>定本选择</th><th>旧表里可等量换入的条目</th></tr></thead><tbody><tr class=""><td>受生</td><td>20　道是受生者</td><td>46　在起点承载人性就认作受生者。</td></tr><tr class=""><td>显现</td><td>F10　从相见认出显现</td><td>74　由升天直接给出显现的保证。</td></tr><tr class=""><td>时间</td><td>F09　升天不晚于今天</td><td>78　升天不晚于再来。仅在只要求 49 项时可用。</td></tr></tbody></table><aside class="note">还要求保留旧表全部内容时，前两处各有两种选法，共 4 种。只追求 49 项时，第三处也能选，共 8 种。每种最短选法都是 144 条。<b>本册保留中间一列。</b></aside><p class="source">只在既有候选里比较。未选的 20 条不进入定本。若重新分拆或把多条合写成一句，最少数可能改变。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>06 / 21</strong></div></article><article class="sheet " id="p7"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>06　 /　 依赖核对</span></div><div class="content"><h2>8 项新结论，各要多接受什么？</h2><p class="lead">先固定原 122 条。下表最后一栏列全了每题还需要的前提。只加这些就够。任缺一条，即使把其他新增前提全选上，这题仍可能失败。</p><table class="need"><colgroup><col style="width:9%"><col style="width:52%"><col style="width:9%"><col style="width:30%"></colgroup><thead><tr><th>题号</th><th>要推出的完整意思</th><th>条数</th><th>必需的新增前提</th></tr></thead><tbody><tr class=""><td>45</td><td><b>双重记号</b>　在所论人选中，恰好耶稣一人既有圣灵停留的记号，又受托承担圣约使命。</td><td>3</td><td><span class="range">H01–H03</span></td></tr><tr class=""><td>46</td><td><b>同日亲见</b>　至少有一人蒙接纳。每一位蒙接纳者都在再来日参加聚集、在更新的人间亲见耶稣。</td><td>5</td><td><span class="range">G01–G05</span></td></tr><tr class=""><td>47</td><td><b>改变与长存</b>　每一位蒙接纳者都在再来日经历改变，从当天起每天活着。</td><td>6</td><td><span class="range">G01–G03</span>、<wbr><span class="range">R01–R02</span>、<wbr><span class="range">R05</span></td></tr><tr class=""><td>48</td><td><b>持续不朽坏</b>　每一位蒙接纳者从再来日起，每天都穿着不朽坏。</td><td>7</td><td><span class="range">G01–G03</span>、<wbr><span class="range">R01–R04</span></td></tr><tr class=""><td>49</td><td><b>儿女与后嗣</b>　每一位有圣灵内住的人，以及每一位蒙接纳的人，都得儿女名分并成为后嗣。</td><td>5</td><td><span class="range">G02</span>、<wbr><span class="range">S01–S04</span></td></tr><tr class=""><td>50</td><td><b>代求与判决</b>　对有圣灵内住或蒙接纳的每一个人，耶稣为他代求，他也不被定罪。</td><td>5</td><td><span class="range">G02</span>、<wbr><span class="range">S01–S02</span>、<wbr><span class="range">S05–S06</span></td></tr><tr class=""><td>51</td><td><b>持续事奉</b>　每一位蒙接纳者从再来日开始，每一天都事奉神。</td><td>12</td><td><span class="range">G01–G03</span>、<wbr><span class="range">R01–R04</span>、<wbr><span class="range">S02–S04</span>、<wbr><span class="range">L01–L02</span></td></tr><tr class=""><td>52</td><td><b>彼此相爱</b>　任取两位不同的蒙接纳者，二人从再来日起每天彼此相爱。</td><td>13</td><td><span class="range">G01–G03</span>、<wbr><span class="range">R01–R04</span>、<wbr><span class="range">S02–S04</span>、<wbr><span class="range">L01–L03</span></td></tr></tbody></table><h3>试着撤掉一条</h3><p class=""><b>删去 G02。</b> 不能再确定蒙接纳的人都有记名。第 46 至 52 题都失去保证。第 45 题仍成立。原有 41 项也都还在，共 42 项。</p><p class=""><b>删去 R05。</b> 第 47 题失去保证。第 48 题仍成立，因为它用的是“穿上不朽坏”这个判断。系统没有偷偷把两个词当作同一个意思。</p><aside class="note"><b>举例算一次。</b>　第 51 题要 12 条。第 52 题要 13 条，其中前 12 条完全共用。两题一起要 13 条，因为只须另加 L03。</aside><p class="source">Detail.precise 与 Detail.minimumFor 对任意选取的新增条目成立。多题共用前提，表中条数不能相加当作总数。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>07 / 21</strong></div></article><article class="sheet " id="p8"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>07　 /　 新增前提  01–08</span></div><div class="content"><h2>谁符合称号，谁参加聚集</h2><p class="lead">H 组说明在什么条件下承认某人是基督。G 组把一个人的相见和众人的聚集联系起来。经文帮助我们核对这些判断的来历。</p><table class="newrules"><colgroup><col style="width:11%"><col style="width:68%"><col style="width:21%"></colgroup><thead><tr><th>编号</th><th>采用的判断与经文线索</th><th>单删影响题号</th></tr></thead><tbody><tr class=""><td>H01</td><td><b>圣灵的见证</b>　采用约翰的见证，圣灵降下，停留在耶稣身上。<span class="verse">约 1:32–34</span></td><td>45</td></tr><tr class=""><td>H02</td><td><b>职分与委任</b>　谁受能力、受差遣并传达所托的信息，长任祭司，又长坐大卫的王位，就认定谁受托承担圣约使命。<span class="verse">路 1:32–33，来 7:24，徒 3:22</span></td><td>45</td></tr><tr class=""><td>H03</td><td><b>称号判据</b>　凡同时有圣灵停留的记号、又受托承担圣约使命的人，都称为基督。<span class="verse">徒 10:38，徒 2:36</span></td><td>45</td></tr><tr class=""><td>G01</td><td><b>发出召集</b>　每逢有人在更新的人间亲见耶稣、从此长存，且死亡从此止息，当天就有召集。<span class="verse">可 13:27，帖前 4:16</span></td><td>46、47、48、51、52</td></tr><tr class=""><td>G02</td><td><b>生命册</b>　每一位蒙接纳的人，名字都记在羔羊的生命册上。<span class="verse">启 21:27</span></td><td>46、47、48、49、50、51、52</td></tr><tr class=""><td>G03</td><td><b>参加聚集</b>　凡记在册上的人，一有召集，当天就参加聚集。<span class="verse">可 13:27，帖前 4:17</span></td><td>46、47、48、51、52</td></tr><tr class=""><td>G04</td><td><b>亲见耶稣</b>　每一位参加聚集的人，都在聚集当天亲见耶稣。<span class="verse">帖前 4:17，启 22:4</span></td><td>46</td></tr><tr class=""><td>G05</td><td><b>同日所在</b>　每一位参加聚集的人，当天也在更新的人间。<span class="verse">启 21:1–3，帖前 4:17</span></td><td>46</td></tr></tbody></table><aside class="note warm"><b>经文说到哪里？</b>　约翰见证圣灵停留，H02 与 H03 另外提出身份判据。帖前 4:17 说在空中与主相遇。G05 把聚集当天也在更新的人间列为独立判断。</aside><p class="source">影响范围只看第 45 至 52 题。失去保证表示存在反例。每条的完整公式、解释限制和本地经文另见随附表格。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>08 / 21</strong></div></article><article class="sheet " id="p9"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>08　 /　 新增前提  09–15</span></div><div class="content"><h2>改变、生命与归属</h2><p class="lead">R 组处理活人、死者与改变之后的每一天。S01 与 S02 分别从圣灵内住和生命册的记名出发，回答一个人归属于谁。</p><table class="newrules"><colgroup><col style="width:11%"><col style="width:68%"><col style="width:21%"></colgroup><thead><tr><th>编号</th><th>采用的判断与经文线索</th><th>单删影响题号</th></tr></thead><tbody><tr class=""><td>R01</td><td><b>死者改变</b>　死者若已复起并参加聚集，就在聚集那天经历改变。<span class="verse">林前 15:52，帖前 4:16</span></td><td>47、48、51、52</td></tr><tr class=""><td>R02</td><td><b>活人改变</b>　属于活人一组的人若参加聚集，就在当天经历改变。<span class="verse">林前 15:51–52</span></td><td>47、48、51、52</td></tr><tr class=""><td>R03</td><td><b>穿上不朽坏</b>　每个人在经历改变的当天穿上不朽坏。<span class="verse">林前 15:53–54</span></td><td>48、51、52</td></tr><tr class=""><td>R04</td><td><b>不朽坏延续</b>　一个人若已穿上不朽坏，而次日所论人群中无人死亡，他次日仍穿着不朽坏。<span class="verse">林前 15:54，启 21:4</span></td><td>48、51、52</td></tr><tr class=""><td>R05</td><td><b>衔接两日</b>　一个人从经历改变的当天起，直到新创造开始那天，都持续活着。<span class="verse">帖前 4:17，林前 15:52–54</span></td><td>47</td></tr><tr class=""><td>S01</td><td><b>内住与归属</b>　凡有圣灵内住的人，都属基督。<span class="verse">罗 8:9、14–15</span></td><td>49、50</td></tr><tr class=""><td>S02</td><td><b>记名与归属</b>　凡名字记在羔羊生命册上的人，都属基督。<span class="verse">启 21:27，启 14:4</span></td><td>49、50、51、52</td></tr></tbody></table><aside class="note warm"><b>方向不能颠倒。</b>　罗 8:9 说，没有基督的灵便不属基督。即使先把“有基督的灵”与“圣灵内住”对应起来，也只能据此从属基督推到有圣灵。S01 走另一个方向，须另给理由。</aside><p class="source">影响范围只看第 45 至 52 题。失去保证表示存在反例。每条的完整公式、解释限制和本地经文另见随附表格。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>09 / 21</strong></div></article><article class="sheet " id="p10"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>09　 /　 新增前提  16–22</span></div><div class="content"><h2>儿女名分、代求与相爱</h2><p class="lead">这里的后嗣指能承受产业的儿女。S 组讨论归属带来的名分和判决。L 组从一位事奉者出发，再追问他与另一人之间的关系。</p><table class="newrules"><colgroup><col style="width:11%"><col style="width:68%"><col style="width:21%"></colgroup><thead><tr><th>编号</th><th>采用的判断与经文线索</th><th>单删影响题号</th></tr></thead><tbody><tr class=""><td>S03</td><td><b>儿女的名分</b>　若一个人属基督，且耶稣差遣了圣灵，这个人就得儿女的名分。<span class="verse">加 4:4–7，罗 8:14–15</span></td><td>49、51、52</td></tr><tr class=""><td>S04</td><td><b>承受产业</b>　凡得儿女名分的人，也是后嗣，可以承受产业。<span class="verse">罗 8:17，加 4:7</span></td><td>49、51、52</td></tr><tr class=""><td>S05</td><td><b>长久代求</b>　若一个人属基督，且耶稣长任祭司，耶稣就为这个人代求。<span class="verse">来 7:24–25</span></td><td>50</td></tr><tr class=""><td>S06</td><td><b>审判与定罪</b>　若耶稣为某人代求，也审判他，且耶稣为罪而死并复活，就不定这人的罪。<span class="verse">罗 8:33–34</span></td><td>50</td></tr><tr class=""><td>L01</td><td><b>开始事奉</b>　凡是后嗣又参加聚集的人，在聚集那天事奉神。<span class="verse">启 22:3，罗 8:17</span></td><td>51、52</td></tr><tr class=""><td>L02</td><td><b>继续事奉</b>　若一个人今天事奉神，次日仍穿着不朽坏，他次日也事奉神。<span class="verse">启 22:3–5</span></td><td>51、52</td></tr><tr class=""><td>L03</td><td><b>实行相爱</b>　若甲当天事奉神，乙是另一位记名的人，甲当天就实际爱乙。<span class="verse">约 13:34，林前 13:8</span></td><td>52</td></tr></tbody></table><aside class="note warm"><b>两处额外判断。</b>　加 4:6 从已有儿女名分谈到神差遣儿子的灵，S03 另外把归属与耶稣差遣圣灵合用。约 13:34 是彼此相爱的命令。L03 进一步假定事奉者确实会照着做。</aside><p class="source">影响范围只看第 45 至 52 题。失去保证表示存在反例。每条的完整公式、解释限制和本地经文另见随附表格。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>10 / 21</strong></div></article><article class="sheet " id="p11"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>10　 /　 原有结论  01–13</span></div><div class="content"><h2>从共同根据到一位两性</h2><p class="lead">本册中的“所有人”“各情境”“完满”等说法，都以模型选定的对象和检验为范围。这里先读前 13 题。</p><table class="original"><colgroup><col style="width:9%"><col style="width:19%"><col style="width:59%"><col style="width:13%"></colgroup><thead><tr><th>题号</th><th>主题</th><th>用日常语言读结论</th><th>46 项表</th></tr></thead><tbody><tr class=""><td>01</td><td>共同根据</td><td>恰有一个共同根据，在所论情境中必然、完满，为各位格所共有。</td><td>保留</td></tr><tr class=""><td>02</td><td>称父</td><td>所有人的祷告都指向父，共同祈求的对象恰有一位。</td><td>保留</td></tr><tr class=""><td>03</td><td>辨知与能力</td><td>根源所见能分辨所论的是非问题，也能提供其他地方可给的选择。</td><td>保留</td></tr><tr class=""><td>04</td><td>创造的范围</td><td>根源先于且有别于受造物。可见和不可见之物各有藉耶稣而造的例子。</td><td>保留</td></tr><tr class=""><td>05</td><td>耶稣与道</td><td>耶稣就是道。他受生，凡受生者都与他是同一位。</td><td><em>可推回</em></td></tr><tr class=""><td>06</td><td>创世以前</td><td>耶稣在各情境中都在场，创世前与父共享荣耀。受生者恰有一位。</td><td>保留</td></tr><tr class=""><td>07</td><td>受生者的像</td><td>按模型对“像”的定义，耶稣的像能分辨所论情境中的问题。</td><td>保留</td></tr><tr class=""><td>08</td><td>三位一体</td><td>父、耶稣、圣灵彼此有别，只有这三个位格，共有必然且完满的本体。</td><td>保留</td></tr><tr class=""><td>09</td><td>受生与受造</td><td>耶稣受生，他的本体没有受造。</td><td><em>可推回</em></td></tr><tr class=""><td>10</td><td>藉子创造</td><td>每一个受造物都藉耶稣而有。</td><td>保留</td></tr><tr class=""><td>11</td><td>赐生命</td><td>确有人被托付给耶稣。他要使他们复起、赐生命，并能承担其需要。</td><td>保留</td></tr><tr class=""><td>12</td><td>童女与孩子</td><td>马利亚是童女，未同房已从圣灵怀孕。受孕记录中的孩子指向道。</td><td>保留</td></tr><tr class=""><td>13</td><td>一位两性</td><td>耶稣就是道，受生并兼具相异的两性。神性永恒，人性并非永恒。</td><td>保留</td></tr></tbody></table><aside class="note"><b>读第 08 题时要特别留意前提 21。</b>　它用是否为父、是否受生来限制位格的区分。结合其他前提，才得到恰好三位。光是存在推不出这个数目。</aside><p class="source">原编号继续使用。“保留”指可恢复所有答案的 46 项表。这里所有结论都以接受所用前提为条件。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>11 / 21</strong></div></article><article class="sheet " id="p12"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>11　 /　 原有结论  14–27</span></div><div class="content"><h2>从中保到一个身体</h2><p class="lead">同一个人可以有多个职分。对人性的死亡和神性的生命也分别使用不同判断。这样可以检查哪些叙述确实落在同一位身上。</p><table class="original"><colgroup><col style="width:9%"><col style="width:19%"><col style="width:59%"><col style="width:13%"></colgroup><thead><tr><th>题号</th><th>主题</th><th>用日常语言读结论</th><th>46 项表</th></tr></thead><tbody><tr class=""><td>14</td><td>唯一中保</td><td>只有耶稣获准且能承担各级需要，且他同时符合人性与神性两项判据。</td><td>保留</td></tr><tr class=""><td>15</td><td>受难与安葬</td><td>交付、受刑、断气、安葬指向同一位。他确实经历了人性上的死亡。</td><td>保留</td></tr><tr class=""><td>16</td><td>为罪与医治</td><td>为罪而死并受葬的是同一位。所指范围内的人都得医治，且确有其人。</td><td>保留</td></tr><tr class=""><td>17</td><td>复活日期</td><td>按所给见证和生命判据，耶稣死后首次重新活着，恰在所说的第三日。</td><td>保留</td></tr><tr class=""><td>18</td><td>两种生命</td><td>人性死亡当天神性生命仍在。从第三日起，他持续承载人性并活着。</td><td>保留</td></tr><tr class=""><td>19</td><td>升天与再来</td><td>耶稣升天、得荣、登位，在指定日显现。这题没有说那天晚于今天。</td><td>保留</td></tr><tr class=""><td>20</td><td>审判</td><td>耶稣审判所论每个人，其中确有彼此不同的活人和死者。</td><td>保留</td></tr><tr class=""><td>21</td><td>持续在位</td><td>从升天日开始，每一天在位的都是同一位耶稣。</td><td>保留</td></tr><tr class=""><td>22</td><td>主的称号</td><td>保惠师和圣灵都称为主。圣灵与耶稣有别，“主”可指不止一位。</td><td>保留</td></tr><tr class=""><td>23</td><td>内住与复生</td><td>确有人由父藉圣灵复生。这也适用于每一位有圣灵内住的人。</td><td>保留</td></tr><tr class=""><td>24</td><td>保惠师</td><td>保惠师就是圣灵。从父出来又被耶稣差遣的，恰有一位。</td><td>保留</td></tr><tr class=""><td>25</td><td>敬拜与荣耀</td><td>父、耶稣、圣灵都配得敬拜与荣耀。</td><td>保留</td></tr><tr class=""><td>26</td><td>先知的言说</td><td>先知受圣灵感动发言。起始话语与末端传述都以圣灵为来源。</td><td>保留</td></tr><tr class=""><td>27</td><td>一个身体</td><td>所有成员共有一个身体。确有两人同属这身体，恩赐却不同。</td><td>保留</td></tr></tbody></table><aside class="note"><b>第 16、17 题的起点。</b>　“为罪而死”已经由前提 61 给出。显现见证与生命之间用了前提 65。所得结论不能充当对原始见证的独立历史鉴定。</aside><p class="source">原编号继续使用。“保留”指可恢复所有答案的 46 项表。这里所有结论都以接受所用前提为条件。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>12 / 21</strong></div></article><article class="sheet " id="p13"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>12　 /　 原有结论  28–43</span></div><div class="content"><h2>从差遣到最终的中保</h2><p class="lead">第 32 题的称号和第 43 题的中保资格是两个问题。第 40 题说的是将来，第 41 题还要找满足全部条件的最早一天。</p><table class="original"><colgroup><col style="width:9%"><col style="width:19%"><col style="width:59%"><col style="width:13%"></colgroup><thead><tr><th>题号</th><th>主题</th><th>用日常语言读结论</th><th>46 项表</th></tr></thead><tbody><tr class=""><td>28</td><td>差遣与各族</td><td>成员分别为圣，传授可追溯到使徒。各族都有同属一体的成员奉派前往。</td><td>保留</td></tr><tr class=""><td>29</td><td>洗礼与赦免</td><td>成员的洗礼同属一类。悔改的成员得赦，且确实有人悔改得赦。</td><td>保留</td></tr><tr class=""><td>30</td><td>死者复起</td><td>所论死者都听见、出来、复起，且至少有一位这样的死者。</td><td>保留</td></tr><tr class=""><td>31</td><td>新创造</td><td>新创造不早于再来。蒙接纳者同住、长存、无泪无死。另保证有人长存。</td><td>保留</td></tr><tr class=""><td>32</td><td>唯一基督</td><td>在所论人选中，耶稣是基督，凡是基督的都与他是同一位。</td><td>保留</td></tr><tr class=""><td>33</td><td>西面亲见</td><td>西面有离世之日，他在离世以前曾亲眼见过耶稣。</td><td>保留</td></tr><tr class=""><td>34</td><td>先知职分</td><td>耶稣在同一项传讲使命中得到能力、领受委派并传达了所托的信息。</td><td>保留</td></tr><tr class=""><td>35</td><td>祭司职分</td><td>从某一天起，耶稣每天都担任祭司。</td><td>保留</td></tr><tr class=""><td>36</td><td>君王职分</td><td>从某一天起，耶稣一直在诗篇所指的受膏王位上掌权。</td><td>保留</td></tr><tr class=""><td>37</td><td>主称</td><td>耶稣得称为主。</td><td>保留</td></tr><tr class=""><td>38</td><td>权柄</td><td>耶稣对每一位所论的活人或死者都有权柄。</td><td>保留</td></tr><tr class=""><td>40</td><td>未来的日期</td><td>所说的再来日严格晚于提问的今天。</td><td>保留</td></tr><tr class=""><td>41</td><td>首次亲见</td><td>再来日是第一次有这样的相见。有人在更新的人间亲见耶稣，从此长存，所论人群也从那天起不再有人死亡。</td><td>保留</td></tr><tr class=""><td>43</td><td>最终的中保</td><td>兼为普遍中保、又在未来满足第 41 项亲见与生命条件的，只有一位。</td><td><em>可推回</em></td></tr></tbody></table><aside class="note"><b>三个跳号。</b>　第 39 题复述 F09，第 42 题已在第 19 题中，第 44 题复述 113。三个判断在定本中都成立。这里按旧版计数约定略去它们。</aside><p class="source">原编号继续使用。“保留”指可恢复所有答案的 46 项表。这里所有结论都以接受所用前提为条件。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>13 / 21</strong></div></article><article class="sheet archive" id="p14"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 1 / 7</span></div><div class="content"><h2>存在、共同根据与位格</h2><p class="lead">以下七页完整列出保留的 122 条。原编号来自更大的候选表，未入选的编号留空。每行算一条。A0 也算在内。</p><table class="oldlist group0"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>A0</td><td>存在</td><td>至少有一样东西存在。形式上，指定的对象范围里有成员</td></tr><tr class=""><td>01</td><td>解释判断</td><td>凡受造的都藉道而有</td></tr><tr class=""><td>03</td><td>一般原则</td><td>施作者不能参与创造自己的本体</td></tr><tr class=""><td>04</td><td>信仰前提</td><td>从两者向下找共同根据，可保有后者已通过的一项检验，涵盖实在、善性、分辨和供给四类</td></tr><tr class=""><td>05</td><td>信仰前提</td><td>每个所论位格的本体，都没有与它不同的更低根据</td></tr><tr class=""><td>06</td><td>一般原则</td><td>每个所考虑的情境至少有一样实在之物</td></tr><tr class=""><td>08</td><td>一般原则</td><td>每种选为正的性质都至少有一个实例</td></tr><tr class=""><td>10</td><td>解释判断</td><td>通往每个人至少有一条传授路径，沿途接收者若是成员，传者也是成员</td></tr><tr class=""><td>11</td><td>经文记录</td><td>祷文的起始传授者称呼父</td></tr><tr class=""><td>12</td><td>解释判断</td><td>沿每次传授保持所称呼的对象</td></tr><tr class=""><td>13</td><td>一般原则</td><td>每两个不同情境至少有一个观察者能分清</td></tr><tr class=""><td>16</td><td>经文记录</td><td>有一件可见的受造物</td></tr><tr class=""><td>17</td><td>经文记录</td><td>有一件不可见的受造物</td></tr><tr class=""><td>18</td><td>解释判断</td><td>在说受孕的这一条里，孩子名叫耶稣</td></tr><tr class=""><td>20</td><td>解释判断</td><td>道是受生者</td></tr><tr class=""><td>21</td><td>信仰前提</td><td>同一本体内，是否为父、是否受生都一样，就认作同一位</td></tr><tr class=""><td>22</td><td>经文记录</td><td>有一处创世前的情境，父与道共享荣耀</td></tr><tr class=""><td>23</td><td>信仰前提</td><td>若所承载的本体实在，位格就在场</td></tr></tbody></table><aside class="note">第 04 条的直观意思是，两样东西若要往下找共同解释，可以要求这个解释保留其中一项已知性质。把多类检验放在同一条中，会影响“最少几条”的计数。</aside><p class="source">本页 18 条，旧表累计 18 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>14 / 21</strong></div></article><article class="sheet archive" id="p15"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 2 / 7</span></div><div class="content"><h2>父、子、圣灵和受孕记录</h2><p class="lead">“受托的人”指交托给子的人。“受生”在这里描述位格关系，和某个人在某一天出生是两种用法。</p><table class="oldlist group1"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>24</td><td>解释判断</td><td>受生者的像不丢失其本体的可辨区别</td></tr><tr class=""><td>25</td><td>信仰前提</td><td>父不处在受生的位置</td></tr><tr class=""><td>26</td><td>解释判断</td><td>父不从父自己发出</td></tr><tr class=""><td>27</td><td>解释判断</td><td>耶稣在这次差遣中不差遣自己</td></tr><tr class=""><td>28</td><td>解释判断</td><td>耶稣与圣灵有别</td></tr><tr class=""><td>29</td><td>解释判断</td><td>至少有一位受托给子的人</td></tr><tr class=""><td>30</td><td>解释判断</td><td>对受托的人，道以给予生命为目的</td></tr><tr class=""><td>31</td><td>解释判断</td><td>对受生者和受托的人，给生命的使命含使其复起</td></tr><tr class=""><td>32</td><td>解释判断</td><td>所生孩子的母亲是马利亚</td></tr><tr class=""><td>33</td><td>解释判断</td><td>在所生孩子的记录中，马利亚是童女</td></tr><tr class=""><td>34</td><td>解释判断</td><td>所生孩子的记录把受孕放在同房以前</td></tr><tr class=""><td>35</td><td>解释判断</td><td>所生孩子的记录把来源归给保惠师</td></tr><tr class=""><td>36</td><td>信仰前提</td><td>把这次受孕所指的孩子认作道</td></tr><tr class=""><td>37</td><td>信仰前提</td><td>神性无始</td></tr><tr class=""><td>38</td><td>信仰前提</td><td>所取的人性有起点</td></tr><tr class=""><td>39</td><td>信仰前提</td><td>受生者从取人性的起点起承载神性</td></tr><tr class=""><td>40</td><td>解释判断</td><td>道自设定的时刻起承载人性</td></tr><tr class=""><td>41</td><td>信仰前提</td><td>从这个起点算，受生者所承载的本性限于神性和人性</td></tr></tbody></table><aside class="note">前提 18 给出名字，36 把同一记录中的孩子认作道。这里已经接受了对这份记录的解释。仅凭存在，无法选定历史中的某个人。</aside><p class="source">本页 18 条，旧表累计 36 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>15 / 21</strong></div></article><article class="sheet archive" id="p16"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 3 / 7</span></div><div class="content"><h2>中保、受难与显现见证</h2><p class="lead">中保的资格要逐级检查。能否处理某个需要和是否获准处理这个需要分开记录。后半页逐步连接受难与显现的记载。</p><table class="oldlist group2"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>42</td><td>信仰前提</td><td>任取四项需要，都有同一位能获准并承担这四项</td></tr><tr class=""><td>44</td><td>解释判断</td><td>所论位格若在第零级获准且能承担，就算作人</td></tr><tr class=""><td>45</td><td>信仰前提</td><td>算作人却不受生的位格，至少有一级未获授权</td></tr><tr class=""><td>47</td><td>信仰前提</td><td>其他人合在一起，至少有一级没法同时获准并承担</td></tr><tr class=""><td>48</td><td>解释判断</td><td>受生者承载神性就满足代表的神性判据</td></tr><tr class=""><td>49</td><td>经文记录</td><td>有彼拉多交付的记录</td></tr><tr class=""><td>50</td><td>经文记录</td><td>有钉十字架的记录</td></tr><tr class=""><td>51</td><td>经文记录</td><td>有断气的记录</td></tr><tr class=""><td>52</td><td>经文记录</td><td>有安葬的记录</td></tr><tr class=""><td>53</td><td>经文记录</td><td>交付的对象是耶稣</td></tr><tr class=""><td>57</td><td>解释判断</td><td>交付、钉十字架、断气、安葬，相邻两幕所指相同</td></tr><tr class=""><td>58</td><td>解释判断</td><td>这四幕的相邻记录依次向后</td></tr><tr class=""><td>60</td><td>解释判断</td><td>这次断气若属实，所指者在死亡日按人性不活</td></tr><tr class=""><td>61</td><td>信仰前提</td><td>采用为罪而死的解释</td></tr><tr class=""><td>62</td><td>信仰前提</td><td>受托者在所论医治范围内</td></tr><tr class=""><td>63</td><td>信仰前提</td><td>为罪而死且能代偿的这位，使范围内的人得医治</td></tr><tr class=""><td>64</td><td>经文记录</td><td>在死后至第三日的窗口内至少有一次显现见证</td></tr><tr class=""><td>65</td><td>信仰前提</td><td>所采纳的显现见证足以担保所指之人当时按人性活着</td></tr></tbody></table><aside class="note">前提 42 中的“四项”对任意四项需要都适用。47 限制其他人的合力。这两条都承担实质工作，不能单靠“有人需要帮助”得出。</aside><p class="source">本页 18 条，旧表累计 54 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>16 / 21</strong></div></article><article class="sheet archive" id="p17"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 4 / 7</span></div><div class="content"><h2>复活、在位、审判与内住</h2><p class="lead">这里的“次日”指时间序列里紧接着的一个日子。给出起始事实和相邻两天之间的延续规则，才能逐天向后推。</p><table class="oldlist group3"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>66</td><td>解释判断</td><td>死后次日仍未按人性复生</td></tr><tr class=""><td>67</td><td>解释判断</td><td>这位死后再有生命，就算复活宣告所指的事件</td></tr><tr class=""><td>68</td><td>解释判断</td><td>降生起点不晚于死亡日</td></tr><tr class=""><td>69</td><td>信仰前提</td><td>神性所承担的生命不受人性死亡中断</td></tr><tr class=""><td>70</td><td>信仰前提</td><td>耶稣在死后若再活着，次日仍活着</td></tr><tr class=""><td>71</td><td>经文记录</td><td>按叙事，升天的是道所指的那一位</td></tr><tr class=""><td>72</td><td>解释判断</td><td>若耶稣这天升天，他就在这天得尊荣</td></tr><tr class=""><td>73</td><td>解释判断</td><td>若耶稣这天得尊荣，他就在这天登位</td></tr><tr class=""><td>75</td><td>经文记录</td><td>所论者中有活人</td></tr><tr class=""><td>77</td><td>解释判断</td><td>这次审判所论之人全属活人或死者</td></tr><tr class=""><td>79</td><td>信仰前提</td><td>再临时的君王审判活人及被唤起者</td></tr><tr class=""><td>80</td><td>解释判断</td><td>升天不早于所说第三日</td></tr><tr class=""><td>81</td><td>信仰前提</td><td>只从升天日算起，在位者次日仍活着就不换人</td></tr><tr class=""><td>82</td><td>解释判断</td><td>在这个用语中，配受敬拜者也得称为主</td></tr><tr class=""><td>83</td><td>信仰前提</td><td>受托的人有圣灵内住</td></tr><tr class=""><td>84</td><td>信仰前提</td><td>复活事件成立时，父藉内住者使其居所之人复生</td></tr><tr class=""><td>85</td><td>经文记录</td><td>保惠师从父出来</td></tr><tr class=""><td>86</td><td>解释判断</td><td>父与圣灵有别</td></tr></tbody></table><aside class="note">前提 70 只从死后再活着开始。81 只从升天日开始。两处都有限定起点，因此没有排除更早有人在位。</aside><p class="source">本页 18 条，旧表累计 72 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>17 / 21</strong></div></article><article class="sheet archive" id="p18"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 5 / 7</span></div><div class="content"><h2>敬拜、先知、教会与洗礼</h2><p class="lead">传授链是逐人转交话语的关系。模型分别追踪话语来源、所称呼的对象、团体归属、恩赐和奉派前往的族群。</p><table class="oldlist group4"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>88</td><td>经文记录</td><td>耶稣差遣保惠师</td></tr><tr class=""><td>89</td><td>信仰前提</td><td>本体非受造，且有一位同本体者参与一切创造，这位就配受敬拜</td></tr><tr class=""><td>90</td><td>解释判断</td><td>只问这三位，配得敬拜就配得荣耀</td></tr><tr class=""><td>91</td><td>经文记录</td><td>所选先知有一次起始言说</td></tr><tr class=""><td>92</td><td>信仰前提</td><td>所选先知受保惠师推动</td></tr><tr class=""><td>93</td><td>解释判断</td><td>先知若受圣灵感动说出这里的话，这句话归于圣灵</td></tr><tr class=""><td>94</td><td>解释判断</td><td>原话到末端至少有一条保留来源的实际传述链</td></tr><tr class=""><td>97</td><td>解释判断</td><td>成员之间相传时，双方同属一个身体</td></tr><tr class=""><td>98</td><td>经文记录</td><td>有一位成员的恩赐不同于第一人</td></tr><tr class=""><td>99</td><td>解释判断</td><td>这批传授起于使徒</td></tr><tr class=""><td>100</td><td>信仰前提</td><td>起始者被分别出来</td></tr><tr class=""><td>101</td><td>信仰前提</td><td>进入这条成员传授链时保留奉献身份</td></tr><tr class=""><td>102</td><td>解释判断</td><td>起始者受派到一个起始族群</td></tr><tr class=""><td>103</td><td>信仰前提</td><td>通往每族至少有一条能延续差遣的路径</td></tr><tr class=""><td>105</td><td>解释判断</td><td>成员若属同一身体，洗礼就同类型</td></tr><tr class=""><td>106</td><td>经文记录</td><td>成员中至少有一位悔改</td></tr><tr class=""><td>107</td><td>信仰前提</td><td>所论成员悔改时得到赦免</td></tr><tr class=""><td>108</td><td>经文记录</td><td>所论者中有死者</td></tr></tbody></table><aside class="note">第 27 题把“同一个身体”和“恩赐不同”放在一起。前提 98 正面要求有一例不同。它让合一与差异能够同时接受检验。</aside><p class="source">本页 18 条，旧表累计 90 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>18 / 21</strong></div></article><article class="sheet archive" id="p19"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 6 / 7</span></div><div class="content"><h2>从死者复起到西面的见证</h2><p class="lead">前半页讨论死者和新创造，后半页讨论大卫的王位与基督的称号。前提编号与第几题分开使用。</p><table class="oldlist group5"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>109</td><td>信仰前提</td><td>每位死者听见召唤</td></tr><tr class=""><td>110</td><td>信仰前提</td><td>所说听见召唤的死者应声出来</td></tr><tr class=""><td>111</td><td>解释判断</td><td>这里死者出来表示复起</td></tr><tr class=""><td>112</td><td>解释判断</td><td>新创造的起点不早于再临</td></tr><tr class=""><td>113</td><td>信仰前提</td><td>至少有一人蒙接纳</td></tr><tr class=""><td>114</td><td>信仰前提</td><td>蒙接纳者在起点得以同住</td></tr><tr class=""><td>115</td><td>信仰前提</td><td>只问蒙接纳者，新创造中的同住延续到次日</td></tr><tr class=""><td>116</td><td>解释判断</td><td>只问蒙接纳者，新创造中的同住带来生命</td></tr><tr class=""><td>117</td><td>信仰前提</td><td>只问蒙接纳者，新创造中的同住排除眼泪</td></tr><tr class=""><td>B01</td><td>王位</td><td>把大卫的王位与第 21 题中耶稣升天后所坐的王位认作同一个</td></tr><tr class=""><td>B02</td><td>身份判据</td><td>凡是基督的，都曾在大卫的王位上至少在位一次</td></tr><tr class=""><td>B03</td><td>身份判据</td><td>凡是基督的，每次在位以后还会有更晚一次在位</td></tr><tr class=""><td>B04</td><td>应许</td><td>如果西面去世，他在去世之前一定亲眼见过某一位基督</td></tr><tr class=""><td>B05</td><td>事实判断</td><td>西面确实会去世</td></tr></tbody></table><aside class="note">B04 采信的是西面必见一位基督的保证。暂时放下 B04 与 B05 仍可用职分和记号认定耶稣是基督。反过来，即使已认定他的身份，也不能据此说西面一定亲见了他。</aside><p class="source">本页 14 条，旧表累计 104 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>19 / 21</strong></div></article><article class="sheet archive" id="p20"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>13　 /　 原有前提　 7 / 7</span></div><div class="content"><h2>三重职分和再来的条件</h2><p class="lead">C 组把职分和记载联系起来。F 组连接旨意、凭据、兑现、亲见与时间。最早的相见如何确定，见第 4 页。</p><table class="oldlist group6"><colgroup><col style="width:11%"><col style="width:21%"><col style="width:68%"></colgroup><thead><tr><th>编号</th><th>类别</th><th>采用的前提</th></tr></thead><tbody><tr class=""><td>C01</td><td>王职</td><td>把诗篇第 18 篇所指的受膏王位与大卫的王位认作同一个</td></tr><tr class=""><td>C02</td><td>权柄</td><td>凡配受敬拜者，均对每一位所论活人或死者有权柄</td></tr><tr class=""><td>C03</td><td>传讲</td><td>耶稣在指定的传讲使命中得到能力</td></tr><tr class=""><td>C04</td><td>传讲</td><td>耶稣领受了这项使命的委派</td></tr><tr class=""><td>C05</td><td>传讲</td><td>耶稣实际传达了这项使命所托付的信息</td></tr><tr class=""><td>C06</td><td>祭司</td><td>在升天的那一天，耶稣担任祭司</td></tr><tr class=""><td>C07</td><td>祭司</td><td>从升天日起，若耶稣当天是祭司且次日仍活着，次日仍任祭司</td></tr><tr class=""><td>F01</td><td>父的旨意</td><td>若耶稣的使命包括使某人复起，父就定意赐生命给这个人</td></tr><tr class=""><td>F02</td><td>圣灵的凭据</td><td>圣灵内住于谁，谁就从圣灵所共有的神性得到凭据</td></tr><tr class=""><td>F03</td><td>应许兑现</td><td>若同一来源对同一人既有旨意又给了凭据，必有一天兑现</td></tr><tr class=""><td>F04</td><td>死亡止息</td><td>从兑现日起，所论人群中不再有人死亡</td></tr><tr class=""><td>F05</td><td>生命延续</td><td>从兑现日起，领受者持续活着</td></tr><tr class=""><td>F06</td><td>相见地点</td><td>从兑现日起，领受者一直住在更新的人间</td></tr><tr class=""><td>F07</td><td>亲身相见</td><td>若中保所共有的神性向某人兑现应许，此人将在当天或以后亲见这位中保</td></tr><tr class=""><td>F08</td><td>当下观察</td><td>提问的今天仍有人死亡</td></tr><tr class=""><td>F09</td><td>时间定位</td><td>耶稣升天的日子不晚于提问的今天</td></tr><tr class=""><td>F10</td><td>显现的含义</td><td>若一位在更新的人间与人亲身相见，就把这位记为当天显现</td></tr><tr class=""><td>F11</td><td>日历约定</td><td>若有人在更新的人间亲见子，且从此这人长存、死亡止息，就把最早满足这些条件的日子记为再来日</td></tr></tbody></table><aside class="note">F03、F04 和 F07 负担了重要判断。F11 说明“再来日”这个时间栏如何取值。给它取名并不能保证这样的日子存在。</aside><p class="source">本页 18 条，旧表累计 122 / 122。公式、旧注与 Lean 定位见随附《公理清单_144条》的同编号行。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>20 / 21</strong></div></article><article class="sheet " id="p21"><div class="running"><a href="#p1">道与证明　 /　 公理定本</a><span>14　 /　 复核</span></div><div class="content"><h2>怎样复查这次的结果</h2><p class="lead">从 A0 到第 144 条都有固定位置。定本只收录这一份选择。比较表里的旧候选只用来检验是否还能缩短清单。</p><h3>六个可以亲自复查的结果</h3><table class="look"><colgroup><col style="width:32%"><col style="width:32%"><col style="width:36%"></colgroup><thead><tr><th>想核对的说法</th><th>在定本目录中打开</th><th>查找名称</th></tr></thead><tbody><tr class=""><td>只接受存在，49 项可同时为假</td><td>Zero144.lean</td><td>Zero.simultaneous</td></tr><tr class=""><td>称号两条路线的最少用量</td><td>TwoRoutes144.lean</td><td>Paths.exact16、exact20、exact22</td></tr><tr class=""><td>每道新增问题缺哪条会失败</td><td>ByTopic144.lean</td><td>Detail.precise</td></tr><tr class=""><td>全部 144 条删一条都不够</td><td>Minimum144.lean</td><td>Minimum.cut</td></tr><tr class=""><td>49 项能否缩成 46 项</td><td>Outputs144.lean</td><td>Outputs.minimum46</td></tr><tr class=""><td>同长度的其他选法</td><td>Alternatives144.lean</td><td>Alternatives.shortest</td></tr></tbody></table><h3>证据保存在哪里</h3><p class="">打开项目中“公理定本144”目录的离线网页，可试用 3 组称号判据，或暂时取消勾选，查看哪些题还能推出。表格另附前提、结论、逐条依赖和经文对照。模拟选择不会改动定本。</p><p class="">双击“复验.cmd”可重编本册与直接依赖的 36 个模块，核对编号并重放证明。附加 --whole 可以从 Lean 的 Init 与 Std 开始重放本册依赖的 676 个项目模块。核验细节见 proof.log、kernel.log 和 whole.log。</p><aside class="note"><b>有两种“公理”。</b>　本册 144 条是前提表里的判断，以条件传给证明。内核核对没有发现新增的 Lean 逻辑公理。复验允许 Lean 已有的命题外延、商类型原则和经典选择。这与接受多少条神学前提是两种计数。</aside><h3>封定之后，仍须由人判断的部分</h3><p class="">第 3 页的称号判据是否有独立根据，第 4 页的应许如何理解，哪些人是经文所说的对象，这些都需要历史和释经上的论证。本册没有证明整本圣经，也没有把 49 项说成基督教一切教义。</p><p class="source">原 122 条与 41 项清单作为上期记录保留。本册经文对照取自项目内《和合本》简体文本，新增条目共涉及 38 节。</p></div><div class="folio"><span>形式化圣经证明　 ·　 144 条定本</span><span>Lean 4.14.0　 /　 2026.12.29</span><strong>21 / 21</strong></div></article></main></body></html>

@@ -1,0 +1,204 @@
+import Basis
+open Basis
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 16000
+example : ¬ ((0 : Nat) ≠ 0) := by decide
+example : ¬ (old.length = 21) := by decide
+example : ¬ (rest.length = 10) := by decide
+example : ¬ (keys.length = 117) := by decide
+example : ¬ (Saving.selected.length = 115) := by decide
+example : ¬ (Weaker.plan.length = 107) := by decide
+example : ¬ (Key.son ∈ Weaker.plan) := by decide
+example : ¬ (Key.exclusive ∈ Weaker.plan) := by decide
+example : ¬ (SmallPrice.core.length = 112) := by decide
+example : ¬ (SmallPrice.offered.length = 125) := by decide
+example : ¬ ((2:Nat)^22 = 4194303) := by decide
+example : ¬ (Letters.has Letters.a7 "受膏者" = true) := by decide
+example : ¬ (Reading.left.length = 3) := by decide
+example : ¬ (Reading.shared.length = 3) := by decide
+example : ¬ (Reading.all.length = 9) := by decide
+example : ¬ (Reading.right.length = 4) := by decide
+example : ¬ (Commission.entries.length = 5) := by decide
+example : ¬ (Reading.left.length + Commission.entries.length = 9) := by decide
+example : ¬ (Letters.direct Check.priest = false) := by decide
+example : ¬ (Letters.direct Letters.speech = true) := by decide
+example : ¬ (Letters.normal Clues.quote = Letters.normal Clues.again) := by decide
+example : ¬ (Voice.steps.length = 2) := by decide
+example : ¬ (Warrant.axes.length = 2) := by decide
+example : ¬ (Warrant.all.length = 13) := by decide
+example : ¬ (Thrones.edges.length = 3) := by decide
+example : ¬ (Duration.list.length = 6) := by decide
+example : ¬ (Calendar.slice.length = 10) := by decide
+example : ¬ ((2:Nat)^12 - 1 = 4094) := by decide
+example : ¬ (Clues.echo = false) := by decide
+example : ¬ (Clues.bank = false) := by decide
+example : ¬ (Letters.has Control.cyrus "所膏" = false) := by decide
+example : ¬ (Key.jointWork ∈ Plain.plan) := by decide
+example : ¬ (Plain.plan.length = 106) := by decide
+example : ¬ (Previous.budget.length = 93) := by decide
+example : ¬ (Short.menu.length = 89) := by decide
+example : ¬ (Key.afterThird ∈ Short.menu) := by decide
+example : ¬ (Refund.num .extra = 39) := by decide
+example : ¬ (Passion.bill.length = Passion.Split.list.length) := by decide
+example : ¬ (Passion.Split.list.length = 82) := by decide
+example : ¬ (Passion.Split.due.length = 32) := by decide
+example : ¬ ((97:Nat)*2^24 = 1610612736) := by decide
+example : ¬ (Focus.second.length > (Focus.route .t28).length) := by decide
+example : ¬ (Seven.options.length = 6) := by decide
+example : ¬ ((Seven.first .eighteen).length = 3) := by decide
+example : ¬ ((Mixed.bill .both).length = 111) := by decide
+example : ¬ (Folio.cost true .eighteen = 85) := by decide
+example : ¬ (Evidence.laws.length = 18) := by decide
+example : ¬ (Grouping.changeP.length = 6) := by decide
+example : ¬ (Grouping.absent.length = 6) := by decide
+example : ¬ (Letters.has Comparisons.speech "膏拿撒勒人耶稣" = false) := by decide
+example : ¬ (Triptych.ministry.any (fun s => Letters.has s "膏") = true) := by decide
+example : ¬ (Threefold.tests.length = 14) := by decide
+example : ¬ (Ties.tasks.length = 2) := by decide
+example : ¬ (Ties.bill.length = 13) := by decide
+example : ¬ (Evidence.Min.core.length = 14) := by decide
+example : ¬ ((Mixed.bill .eighteen).length + Supplement.five.length + 1 = 115) := by decide
+example : ¬ (Grouping.changeP.length = 4) := by decide
+example : ¬ (Named.bareSet.length = 15) := by decide
+example : ¬ (Named.allSet.length = Applied.entries.length) := by decide
+example : ¬ (Applied.needed.length = 14) := by decide
+example : ¬ (TenMore.all.length = 9) := by decide
+example : ¬ (Key.sameChild ∈ CloseRead.menu) := by decide
+example : ¬ (Key.justOne ∈ CloseRead.menu) := by decide
+example : ¬ (CloseRead.menu.length = 89) := by decide
+example : ¬ (CloseRead.restore.length = 17) := by decide
+example : ¬ (CloseRead.num .extra = 23) := by decide
+example : ¬ (Appointment.nine.length = Appointment.tests.length) := by decide
+example : ¬ (Appointment.seven.length = 6) := by decide
+example : ¬ (Simeon.Query.death ∉ Simeon.list) := by decide
+example : ¬ (Simeon.Query.assurance ∈ Simeon.first) := by decide
+example : ¬ (Letters.has TextTests.saying "耶稣" = true) := by decide
+example : ¬ (Letters.has TextTests.givenTitle "基督" = false) := by decide
+example : ¬ (Letters.has TextTests.cut "受膏者必被剪除" = false) := by decide
+example : ¬ (Letters.has Rivals.father "所罗门坐他父亲大卫的位" = false) := by decide
+example : ¬ (3 * 2 ^ Simeon.first.length = 2048) := by decide
+example : ¬ (JointWitness.more.length = 4) := by decide
+example : ¬ ((Canon.Existence.includeA0 JointWitness.order).length = 95) := by decide
+example : ¬ (JointWitness.All31.order.length = 111) := by decide
+example : ¬ ((CompleteWork.bill true).length = 120) := by decide
+example : ¬ ((CompleteWork.bill false).length = 102) := by decide
+example : ¬ (Key.toCross ∈ DirectText.menu) := by decide
+example : ¬ (DirectText.mark .later = .contained) := by decide
+example : ¬ (DirectText.mark .sameVictim = .extra) := by decide
+example : ¬ (DirectText.extras.length = 16) := by decide
+example : ¬ (DirectText.Details.plan.length = 84) := by decide
+example : ¬ (Role.extras.length = 23) := by decide
+example : ¬ (Role.fewer.length = 24) := by decide
+example : ¬ (Key.son ∈ Role.fixed) := by decide
+example : ¬ (Key.sonAlone ∈ Role.otherMenu) := by decide
+example : ¬ (decide (Key.sourceSpirit ∈ Role.menu) = false) := by decide
+example : ¬ (Anonymous.bill.length = 10) := by decide
+example : ¬ (Anointed.menu.length = 15) := by decide
+example : ¬ ((Anointed.route false .david).length = 12) := by decide
+example : ¬ ((Anointed.route true .saul).length = 11) := by decide
+example : ¬ (RoyalText.cyrusGreek.map RoyalText.lower = RoyalText.saulGreek) := by decide
+example : ¬ (RoyalText.lukeGreek.map RoyalText.lower ≠ RoyalText.saulGreek) := by decide
+example : ¬ (SixCases.edges.length = 6) := by decide
+example : ¬ (SixCases.head .s2 = .both) := by decide
+example : ¬ (SixCases.earlier = SixCases.middle) := by decide
+example : ¬ (SixCases.total.length = 14) := by decide
+example : ¬ (Letters.has Shepherds.found "包着布" = true) := by decide
+example : ¬ (Letters.has Shepherds.title "耶稣" = true) := by decide
+example : ¬ (Letters.has Shepherds.eighth "基督" = true) := by decide
+example : ¬ (Letters.has Shepherds.warning "诓哄他" = false) := by decide
+example : ¬ (Bethlehem.Test.naming ∈ Bethlehem.source) := by decide
+example : ¬ (Bethlehem.Test.knowledge ∈ Bethlehem.wordAndName) := by decide
+example : ¬ (Bethlehem.Entry.time .king ∈ Bethlehem.withName) := by decide
+example : ¬ (Bethlehem.Entry.record .naming ∈ Bethlehem.byOffice) := by decide
+example : ¬ (decide (Bethlehem.Entry.identify ∈ Bethlehem.byLife) = false) := by decide
+example : ¬ (Bethlehem.Components.order.length = 12) := by decide
+example : ¬ (Bethlehem.table.length = 21) := by decide
+example : ¬ (Christmas.branch.length = 12) := by decide
+example : ¬ (Replies.pool.length = 29) := by decide
+example : ¬ (Replies.page.length = 22) := by decide
+example : ¬ (Replies.shared.length = 2) := by decide
+example : ¬ (Replies.Step.atPlace .well .event ∈ Replies.reading .well) := by decide
+example : ¬ (Replies.Step.discerning ∈ Replies.history .court) := by decide
+example : ¬ (decide (Replies.Step.atPlace .court .link ∈ Replies.route .court) = false) := by decide
+example : ¬ ((Replies.self .well).any (fun k => match k with | .inl .commission => true | _ => false) = true) := by decide
+example : ¬ (2^Bethlehem.Components.order.length*2-1 = 32768) := by decide
+example : ¬ (Letters.has ReplyTexts.asks "莫非这就是基督吗" = false) := by decide
+example : ¬ (Letters.has ReplyTexts.respond "基督" = true) := by decide
+example : ¬ (Letters.has ReplyTexts.answer "基督" = true) := by decide
+example : ¬ (Letters.has ReplyTexts.pretend "我是基督" = true) := by decide
+example : ¬ (ReplyTexts.forms[2]! ≠ ReplyTexts.forms[1]!) := by decide
+example : ¬ (Letters.has ReplyTexts.sonQuestion "基督" = true) := by decide
+example : ¬ (Bethlehem.direct.length * Replies.shared.length = 35) := by decide
+example : ¬ (Bethlehem.direct.length * (Replies.localSteps .well).length * (Replies.localSteps .court).length = 767) := by decide
+example : ¬ (Rooted.mark .presence = .extra) := by decide
+example : ¬ (Rooted.extras.length = 11) := by decide
+example : ¬ (Key.arrive ∈ Rooted.menu) := by decide
+example : ¬ (Rooted.menu.length = 82) := by decide
+example : ¬ (Rooted.chronological.length = 83) := by decide
+example : ¬ (Rooted.givenOld.length = 76) := by decide
+example : ¬ (Rooted.varies.length = 8) := by decide
+example : ¬ (Sight.rules.length = 4) := by decide
+example : ¬ (Sight.Table.checks.length = 3) := by decide
+example : ¬ (Bethlehem.Test.commission ∈ Outcomes.Pair.eight) := by decide
+example : ¬ ((Outcomes.Pair.lower .well).length = 16) := by decide
+example : ¬ (Letters.has Jordan.Text.signal "基督" = true) := by decide
+example : ¬ (Letters.has Jordan.Text.tongues "施洗" = true) := by decide
+example : ¬ (Letters.has Outcomes.Text.plainly "耶稣" = false) := by decide
+example : ¬ (Letters.has Outcomes.Text.yourSon "未时" = true) := by decide
+example : ¬ (Jordan.items.length = 16) := by decide
+example : ¬ (Jordan.Test.divide ∈ Jordan.road0) := by decide
+example : ¬ (Jordan.Test.title ∉ Jordan.road0) := by decide
+example : ¬ (Jordan.ways.length = 6) := by decide
+example : ¬ (Jordan.Test.fireReading ∈ Jordan.road3) := by decide
+example : ¬ (3 < Weight.least 10 [7,7,7]) := by decide
+example : ¬ (Weight.least 10 [8,8,8] = 5) := by decide
+example : ¬ (Weight.most 10 [2,2,2] = 0) := by decide
+example : ¬ (Rooted.Local.targets.length = 22) := by decide
+example : ¬ (Rooted.Local.shared.length = 31) := by decide
+example : ¬ (Rooted.Local.principal.length = 15) := by decide
+example : ¬ (Key.different ∉ Rooted.Local.route .t20) := by decide
+example : ¬ (Key.different ∈ Rooted.Local.limited true true .t20) := by decide
+example : ¬ (Key.formerGlory ∉ Rooted.Local.limited true true .t06) := by decide
+example : ¬ ((Rooted.Local.core true).length = 16) := by decide
+example : ¬ (Key.death ∈ Rooted.Local.route .t16) := by decide
+example : ¬ (Key.twoKinds ∈ Rooted.Local.route .t14) := by decide
+example : ¬ (Key.different ∈ Rooted.Local.route .t28) := by decide
+example : ¬ (Screen.menu.length = 83) := by decide
+example : ¬ (Key.arrive ∈ Screen.menu) := by decide
+example : ¬ (Key.embodied ∈ Screen.menu) := by decide
+example : ¬ (Screen.mark .sonAlone = Audit.Relation.contained) := by decide
+example : ¬ (Screen.num .context = 1) := by decide
+example : ¬ ((Screen.ByQuestion.route .t05).length = 5) := by decide
+example : ¬ (Key.onlySon ∈ Screen.ByQuestion.route .t07) := by decide
+example : ¬ ((Screen.ByQuestion.route .t12).length = 8) := by decide
+example : ¬ (Key.sonAlone ∉ Screen.ByQuestion.route .t14) := by decide
+example : ¬ (Paired.everything.length = 47) := by decide
+example : ¬ (Paired.thirty.length = 29) := by decide
+example : ¬ (Seal.stages.length = 14) := by decide
+example : ¬ (Deed.steps.length = 7) := by decide
+example : ¬ ((2:Nat)^8+2^2 = 259) := by decide
+example : ¬ ((Deed.originRoute .well).length = 29) := by decide
+example : ¬ (Court.margin ⟨5,3,5,2⟩ = 5) := by decide
+example : ¬ ((3:Nat)+2 < 5) := by decide
+example : ¬ ((Correction.lines .court).length = 12) := by decide
+example : ¬ (Correction.inputs.length = 8) := by decide
+example : ¬ (Correction.rules.length = 3) := by decide
+example : ¬ (Screen.menu.length+(Correction.lines .well).length+1 = 105) := by decide
+example : ¬ (Hope.list.length = 11) := by decide
+example : ¬ (Hope.Step.oneSon ∈ Hope.needed .promise) := by decide
+example : ¬ (Hope.Step.meeting ∈ Hope.needed .rescue) := by decide
+example : ¬ ((Hope.needed .encounter).length = 8) := by decide
+example : ¬ ((Hope.needed .later).length = 10) := by decide
+example : ¬ (Hope.Step.life ∈ Hope.needed .later) := by decide
+example : ¬ (Hope.Step.pending ∉ Hope.needed .victory) := by decide
+example : ¬ (Hope.History.remaining.length = 80) := by decide
+example : ¬ (Key.returnPledge ∈ Hope.History.remaining) := by decide
+example : ¬ (Key.arrive ∈ Hope.History.remaining) := by decide
+example : ¬ (Key.guest ∈ Hope.History.remaining) := by decide
+example : ¬ (Key.given ∈ Hope.Footing.baseKeys) := by decide
+example : ¬ (Hope.Footing.going.length = 10) := by decide
+example : ¬ (Hope.Footing.seated.length = 13) := by decide
+example : ¬ (Hope.Name.sharedKeys.length = 14) := by decide
+example : ¬ (Key.returnPledge ∈ Hope.Name.sharedKeys) := by decide
+example : ¬ (Letters.has Hope.Text.wait "圣灵" = true) := by decide
+example : ¬ (Letters.has Hope.Text.seeGlory "第二次显现" = true) := by decide

@@ -1,0 +1,112 @@
+PROJECT_MODULES 36
+PROJECT_CONSTANTS 2303
+IDENTICAL_AUX_COUNT 0
+REPLAY_SKIPPED 1246
+PARTIAL_COMPILER_HELPERS 0
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.plus._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.order._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.plus._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Waiting.menu._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Waiting.menu._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Scope.Cases.meeting._spec_3
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Scope.Cases.meeting._spec_2
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Scope.Cases.meeting._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Scope.route._spec_1
+UNSAFE_COMPILER_STUB _private.Closed.0.Basis.Inventory.Scope.byEquality._at.Basis.Inventory.Scope.memChoice._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Inventory.Conclusions.consequences._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Inventory.Conclusions.small._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Conclusions.list._spec_1
+UNSAFE_COMPILER_STUB List.indexOf._at.Basis.Inventory.Conclusions.number._spec_1
+UNSAFE_COMPILER_STUB List.findIdx.go._at.Basis.Inventory.Conclusions.number._spec_2
+UNSAFE_COMPILER_STUB _private.Price.0.Basis.Inventory.Conclusions.Costs.byEquality._at.Basis.Inventory.Conclusions.Costs.memTicket._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Edition.plan._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Edition.plan._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Basis.Inventory.Edition.memOpt._spec_1
+UNSAFE_COMPILER_STUB _private.Recognition144.0.Basis.Inventory.Edition.byEquality._at.Basis.Inventory.Edition.memToken._spec_2
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Edition.memToken._spec_1
+UNSAFE_COMPILER_STUB _private.Recognition144.0.Basis.Inventory.Edition.byEquality._at.Basis.Inventory.Edition.memTicket._spec_1
+UNSAFE_COMPILER_STUB _private.Recognition144.0.Basis.Inventory.Edition.byEquality._at.Basis.Inventory.Edition.memOpt._spec_2
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Inventory.Edition.Floor.prev._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Edition.Outputs.joined._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Edition.Outputs.joined._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Edition.Paths.common0._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Edition.Alternatives.previous._spec_1
+CHECKED_MODULE Audit 68 3451
+MODULE_HEARTBEATS Audit 42362
+CHECKED_MODULE Coming 195 7965
+MODULE_HEARTBEATS Coming 166986
+CHECKED_MODULE Refine 27 4169
+MODULE_HEARTBEATS Refine 46807
+CHECKED_MODULE Scope 44 6695
+MODULE_HEARTBEATS Scope 71689
+CHECKED_MODULE Bridge 49 1098
+MODULE_HEARTBEATS Bridge 18531
+CHECKED_MODULE Cases 47 4701
+MODULE_HEARTBEATS Cases 125130
+CHECKED_MODULE Minimum 29 1529
+MODULE_HEARTBEATS Minimum 15376
+CHECKED_MODULE Routes 37 1276
+MODULE_HEARTBEATS Routes 13339
+CHECKED_MODULE Closed 65 1456
+MODULE_HEARTBEATS Closed 14560
+CHECKED_MODULE Witness 39 6020
+MODULE_HEARTBEATS Witness 147883
+CHECKED_MODULE Consequences 254 1601
+MODULE_HEARTBEATS Consequences 15699
+CHECKED_MODULE Separation 28 76
+MODULE_HEARTBEATS Separation 1804
+CHECKED_MODULE Tally 22 1993
+MODULE_HEARTBEATS Tally 18688
+CHECKED_MODULE Price 56 9573
+MODULE_HEARTBEATS Price 176011
+CHECKED_MODULE Bare 17 61
+MODULE_HEARTBEATS Bare 1935
+CHECKED_MODULE Register144 445 1910
+MODULE_HEARTBEATS Register144 17483
+CHECKED_MODULE Recognition144 118 2038
+MODULE_HEARTBEATS Recognition144 20563
+CHECKED_MODULE Detail144 87 961
+MODULE_HEARTBEATS Detail144 9121
+CHECKED_MODULE Results144 10 1015
+MODULE_HEARTBEATS Results144 9423
+CHECKED_MODULE Extend144 81 1282
+MODULE_HEARTBEATS Extend144 24869
+CHECKED_MODULE Trials144 41 6096
+MODULE_HEARTBEATS Trials144 150824
+CHECKED_MODULE Omit144 35 17
+MODULE_HEARTBEATS Omit144 180
+CHECKED_MODULE Floor144 28 111
+MODULE_HEARTBEATS Floor144 1593
+CHECKED_MODULE Recover144 12 128
+MODULE_HEARTBEATS Recover144 3342
+CHECKED_MODULE Minimum144 34 4431
+MODULE_HEARTBEATS Minimum144 41068
+CHECKED_MODULE Outputs144 73 860
+MODULE_HEARTBEATS Outputs144 8439
+CHECKED_MODULE Zero144 21 125
+MODULE_HEARTBEATS Zero144 2615
+CHECKED_MODULE Ordering144 6 3367
+MODULE_HEARTBEATS Ordering144 30958
+CHECKED_MODULE Core144 51 2353
+MODULE_HEARTBEATS Core144 77948
+CHECKED_MODULE Paths144 110 24
+MODULE_HEARTBEATS Paths144 459
+CHECKED_MODULE Mixture144 43 27
+MODULE_HEARTBEATS Mixture144 302
+CHECKED_MODULE TwoRoutes144 15 1368
+MODULE_HEARTBEATS TwoRoutes144 12788
+CHECKED_MODULE Alternatives144 34 4532
+MODULE_HEARTBEATS Alternatives144 39902
+CHECKED_MODULE Sparse144 45 9
+MODULE_HEARTBEATS Sparse144 101
+CHECKED_MODULE ByTopic144 34 95
+MODULE_HEARTBEATS ByTopic144 1122
+CHECKED_MODULE Edition144 3 1039
+MODULE_HEARTBEATS Edition144 9020
+REPLAYED_THEOREM_CONSTANTS 597
+REPLAYED_SAFE_CONSTANTS 1057
+FOUNDATION Quot.sound
+FOUNDATION Classical.choice
+FOUNDATION propext
+NEW_LOGICAL_AXIOMS 0
+KERNEL_REPLAY PASSED

@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "mode": "after",
+  "inventory_sha256": "5104f9f34848047fdd3cfe48bd12a929982330c48897757c755f76842402af49",
+  "listed": 422,
+  "same_bytes": 413,
+  "archive_sha256": "928b971cf6e44a2b9097e7552bd1f255506034534ebcf0ae2b665efd1968224a",
+  "changed_logs": [
+    "verification/lake-build.log",
+    "verification/result.json",
+    "verification/本机复验.md",
+    "从存在出发/verification/build.log",
+    "从存在出发/verification/older-build.log",
+    "从存在出发/verification/result.json",
+    "存在的内在结构/verification/build.log",
+    "存在的内在结构/verification/older-build.log",
+    "存在的内在结构/verification/result.json"
+  ],
+  "compared_except": [
+    "started",
+    "finished",
+    "duration",
+    "seconds"
+  ],
+  "volumes": {
+    "Logos": {
+      "started": "2026-12-27T23:09:47+08:00",
+      "finished": "2026-12-27T23:12:43+08:00",
+      "seconds": 176.11,
+      "modules": 132,
+      "named": 1421,
+      "comparison": 0,
+      "rejected": 33,
+      "replayed": 6526,
+      "comparison_replayed": 0,
+      "new_logical_axioms": 0,
+      "inputs_sha256": "ad2477955c41f78a927e2b0dc95dc7198543cdbc4800ecedbfc36cce371d99c3",
+      "trace_sha256": "2dac42aaba91a13a4d8fe07009f727742e74f592c7b42f18d3d858ab2f34f464",
+      "result_sha256": "5056d978644fbd6f3293c99135770d459e17f6fc39e8fcaf2dbb327ba477d8b4"
+    },
+    "Arche": {
+      "started": "2026-12-27T23:12:43+08:00",
+      "finished": "2026-12-27T23:14:03+08:00",
+      "seconds": 80.16,
+      "modules": 31,
+      "named": 317,
+      "comparison": 20,
+      "rejected": 16,
+      "replayed": 877,
+      "comparison_replayed": 30,
+      "new_logical_axioms": 0,
+      "inputs_sha256": "b56ebef6fe0ebc5b89cd1c603a2741d8b06401209e253581f8fac9d169d0b723",
+      "trace_sha256": "2922e5d5885628a0c77292c7d0cea490c161199d5f5f7e86f8fb7930606f2c2f",
+      "result_sha256": "80838b09808f4918bccf15cfd713c5d2695d4c29100698443a86f80a5069c187"
+    },
+    "Eidos": {
+      "started": "2026-12-27T23:14:04+08:00",
+      "finished": "2026-12-27T23:15:24+08:00",
+      "seconds": 80.39,
+      "modules": 40,
+      "named": 314,
+      "comparison": 26,
+      "rejected": 18,
+      "replayed": 616,
+      "comparison_replayed": 32,
+      "new_logical_axioms": 0,
+      "inputs_sha256": "c4cf6b694e1fff34cc8d733c1ccbd346241c14ab46736d0856a1cd85ee511169",
+      "trace_sha256": "013aa3b259aa50d34c957e23ff894daea3f19cb8f3596b3383fd59886c423efe",
+      "result_sha256": "2b236a877ead1c2329e73d3f69d4a02832aab8aa6776ce54f43b0285125091ea"
+    }
+  },
+  "purpose": "第一份三册测试包在独立目录中重新编译后的对照，记录第 32 条完成时的版本。后续条目、复验工具及说明更新后，最终压缩包另行核验。",
+  "archive": {
+    "result": "PASS",
+    "files": 423,
+    "verified": 422,
+    "bytes": 24409306,
+    "expanded": 53071396,
+    "sha256": "928b971cf6e44a2b9097e7552bd1f255506034534ebcf0ae2b665efd1968224a",
+    "manifest": 40627,
+    "checked": "2026-12-27T23:12:31+08:00"
+  },
+  "markdownLinks": 6992,
+  "readerTests": [
+    "tools/test_reader.py",
+    "tools/test_report.py",
+    "从存在出发/tools/test_book.py",
+    "存在的内在结构/tools/test_book.py"
+  ],
+  "test_reports_match": true
+}

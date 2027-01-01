@@ -1,0 +1,76 @@
+{
+  "pages": 17,
+  "source": "bb968175cb2dbf562f15e3a05a42e198e18392b7a1fba25b8cce6a350709ba8e",
+  "example": "3580f86257d411d3525c7b41fa3a1a228bfa3ef8f5aa45e47be0f102380cf9b5",
+  "lean": "PASS",
+  "widths": [
+    1440,
+    1024,
+    810,
+    790,
+    620,
+    390,
+    320
+  ],
+  "attachment": {
+    "bundle": "ea6dfcfd6c4aeb9adff2e8d6546a04e8dc189a4f0fffb2585c3e87f5c8cb71b8",
+    "project_named": 48,
+    "kernel": {
+      "PROJECT_MODULES": 1,
+      "PROJECT_CONSTANTS": 499,
+      "IDENTICAL_AUX_COUNT": 0,
+      "REPLAY_SKIPPED": 233,
+      "PARTIAL_COMPILER_HELPERS": 0,
+      "REPLAYED_THEOREM_CONSTANTS": 112,
+      "REPLAYED_SAFE_CONSTANTS": 266,
+      "NEW_LOGICAL_AXIOMS": 0,
+      "base": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "version": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+      "checker": "7870efe27fe32217d0f46b2e0d729d787006b7330fea0a6fb266fda57f6781cf"
+    },
+    "teaching_named": 8,
+    "files": {
+      "CommonHope": {
+        "sha256": "3eb380390f20dfc87e86f40920597210a6548d13ef41e59af6a93671acf0858f",
+        "theorems": 6
+      },
+      "Fulfilment": {
+        "sha256": "e4e776910ea63e6bc6e6434dea0351094097519520146ea897e78be957c57247",
+        "theorems": 7
+      },
+      "FreeHope": {
+        "sha256": "bcb67377ea3df5e05435a9ce8de6eae454a86bf2b8e9ded1819d363804ab36f6",
+        "theorems": 9
+      },
+      "PricesHope": {
+        "sha256": "05d22d315b8a1b9a8aab3ec7a2f1e86c0a60c4712fccbc329c310e7f8cbad643",
+        "theorems": 9
+      },
+      "SharedTime": {
+        "sha256": "a3c5a08433ab2114aa737edc9a92967bf608308deca46a4a0b303ee99382e588",
+        "theorems": 8
+      },
+      "SharedAct": {
+        "sha256": "b1def8db971f8b9fdb24444f8be58308c93112bdc77d94e382c28dc4242a616c",
+        "theorems": 3
+      },
+      "PledgeAudit": {
+        "sha256": "68b8000671c6c053bbfd5a2a9137d6807cb814839f95c0fad3a6011a8f160ad6",
+        "theorems": 6
+      }
+    }
+  },
+  "output": "5eb9378b3ebb997bc230bcdbf02bffcf983ac76868a358965267f3ed5e76e01b",
+  "internal": 22,
+  "external": 16,
+  "characters": "PASS",
+  "rendered": 17,
+  "bookmarks": 46,
+  "nonspace": 8603,
+  "ordered_text": "PASS",
+  "targets": "PASS"
+}

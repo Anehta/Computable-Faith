@@ -1,0 +1,402 @@
+{
+  "status": "PASS",
+  "checked": "2026-12-27T23:26:51+08:00",
+  "package": {
+    "result": "PASS",
+    "files": 430,
+    "verified": 429,
+    "bytes": 24432085,
+    "expanded": 53139856,
+    "sha256": "75de45802d24261658aa6e986349d90a45055a19411d4dac3039ee1a00a0a327",
+    "manifest": 41435,
+    "checked": "2026-12-27T23:21:02+08:00"
+  },
+  "files": {
+    "output/pdf/从我到邻舍.pdf": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+    "output/pdf/从存在到基督.pdf": "79831956badb27d93a59aef24260e9cb31f15a5c4477277e27ea207a036602a0",
+    "output/pdf/存在的内在结构.pdf": "bf2e02862d3ddfedae0e46fdf2236f0898f6bfccbcde9aeb0b49599206c8aa15",
+    "存在的内在结构/开始阅读.html": "9305de7b8ffa5d04ceeeded1ff36154f6866e7f114760d1c4a344068aa1d7636",
+    "研究进度.html": "903d4f76e5da112944088faaf60961f2668224e8aa15f1431dd1d153681da61c",
+    "研究进度.md": "3fbf24877793f26e32eb07f1f0fa3d643d2c7f76e6ecd2fccd50b55d9b5b8c37",
+    "存在的内在结构/记录/进度.jsonl": "22424c3169edbef7e1266ab38c19a2c6d74de30cfa7b51e567274dc1c8db0b0c",
+    "本地成果包.zip": "75de45802d24261658aa6e986349d90a45055a19411d4dac3039ee1a00a0a327"
+  },
+  "verifiedInNewFolder": true,
+  "temporaryCopyWithChineseAndSpaces": true,
+  "leanCacheInArchive": false,
+  "markdownLinks": 7020,
+  "threeVolumeCommand": "三册复验.cmd --no-pause",
+  "commandExit": 0,
+  "after": {
+    "status": "PASS",
+    "mode": "after",
+    "inventory_sha256": "319028df6961b5d14f9d76356cb5a5c885ba919710bca2731bf2a4e9d1b47ad5",
+    "listed": 429,
+    "same_bytes": 420,
+    "archive_sha256": "75de45802d24261658aa6e986349d90a45055a19411d4dac3039ee1a00a0a327",
+    "changed_logs": [
+      "verification/lake-build.log",
+      "verification/result.json",
+      "verification/本机复验.md",
+      "从存在出发/verification/build.log",
+      "从存在出发/verification/older-build.log",
+      "从存在出发/verification/result.json",
+      "存在的内在结构/verification/build.log",
+      "存在的内在结构/verification/older-build.log",
+      "存在的内在结构/verification/result.json"
+    ],
+    "compared_except": [
+      "started",
+      "finished",
+      "duration",
+      "seconds"
+    ],
+    "volumes": {
+      "Logos": {
+        "started": "2026-12-27T23:21:06+08:00",
+        "finished": "2026-12-27T23:24:05+08:00",
+        "seconds": 178.98,
+        "modules": 132,
+        "named": 1421,
+        "comparison": 0,
+        "rejected": 33,
+        "replayed": 6526,
+        "comparison_replayed": 0,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "ad2477955c41f78a927e2b0dc95dc7198543cdbc4800ecedbfc36cce371d99c3",
+        "trace_sha256": "2dac42aaba91a13a4d8fe07009f727742e74f592c7b42f18d3d858ab2f34f464",
+        "result_sha256": "d04f53989efcd6aa30551e13cfd28e0fb95dbcedd6b89925b915636b2acb061d"
+      },
+      "Arche": {
+        "started": "2026-12-27T23:24:06+08:00",
+        "finished": "2026-12-27T23:25:25+08:00",
+        "seconds": 79.62,
+        "modules": 31,
+        "named": 317,
+        "comparison": 20,
+        "rejected": 16,
+        "replayed": 877,
+        "comparison_replayed": 30,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "b56ebef6fe0ebc5b89cd1c603a2741d8b06401209e253581f8fac9d169d0b723",
+        "trace_sha256": "2922e5d5885628a0c77292c7d0cea490c161199d5f5f7e86f8fb7930606f2c2f",
+        "result_sha256": "a75dea53b804314b3e119c31906fd8773496c76cdcfdcc18fddbf2efc5154437"
+      },
+      "Eidos": {
+        "started": "2026-12-27T23:25:26+08:00",
+        "finished": "2026-12-27T23:26:46+08:00",
+        "seconds": 80.19,
+        "modules": 40,
+        "named": 314,
+        "comparison": 26,
+        "rejected": 18,
+        "replayed": 616,
+        "comparison_replayed": 32,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "c4cf6b694e1fff34cc8d733c1ccbd346241c14ab46736d0856a1cd85ee511169",
+        "trace_sha256": "013aa3b259aa50d34c957e23ff894daea3f19cb8f3596b3383fd59886c423efe",
+        "result_sha256": "80f9b29c2fcaa3eb20bf71270edf6a26a8c9f12c6c9a43f180981880ca83512e"
+      }
+    }
+  },
+  "standalone": {
+    "status": "PASS",
+    "mode": "fresh",
+    "started": "2026-12-27T23:17:43+08:00",
+    "finished": "2026-12-27T23:17:57+08:00",
+    "seconds": 14.02,
+    "lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+    "python": "3.12.11",
+    "modules": 40,
+    "theorems": 314,
+    "kernel": {
+      "PROJECT_MODULES": 40,
+      "PROJECT_CONSTANTS": 767,
+      "REPLAY_SKIPPED": 151,
+      "PARTIAL_COMPILER_HELPERS": 2,
+      "REPLAYED_THEOREM_CONSTANTS": 362,
+      "REPLAYED_SAFE_CONSTANTS": 616,
+      "NEW_LOGICAL_AXIOMS": 0
+    },
+    "direct_refs": 457,
+    "foundations": {
+      "none": 67,
+      "propext, Quot.sound": 69,
+      "propext, Classical.choice, Quot.sound": 154,
+      "propext": 8,
+      "Quot.sound": 11,
+      "propext, Classical.choice": 2,
+      "Classical.choice, Quot.sound": 1,
+      "Classical.choice": 2
+    },
+    "comparison": null,
+    "inputs": 47,
+    "older": 0,
+    "same_bytes": [
+      "axioms.log",
+      "kernel.log",
+      "trace.json",
+      "negative-expected.log",
+      "corrections.log"
+    ],
+    "finite_identical": true,
+    "rejected": 18,
+    "purpose": "在只含第三册 47 个输入的独立目录中运行 tools/verify.py --standalone，目录内没有前两册和对照文件，未设置 LEAN_PATH。核对主工程、声明、索引、拒错和枚举。"
+  },
+  "stageBuilds": {
+    "status": "PASS",
+    "started": "2026-12-27T23:15:21+08:00",
+    "finished": "2026-12-27T23:16:05+08:00",
+    "count": 23,
+    "inputs": 207,
+    "repeat_inputs_counted": true,
+    "older_sources": [
+      "记录/阶段13-Hidden.lean.txt"
+    ]
+  },
+  "extraAudit": {
+    "status": "PASS",
+    "imports": {
+      "Eidos": {
+        "files": 40,
+        "imports": {
+          "Eidos": 59,
+          "Std": 1
+        }
+      },
+      "Arche": {
+        "files": 31,
+        "imports": {
+          "Arche": 41,
+          "Std": 1
+        }
+      }
+    },
+    "verified_source_line_positions": 340,
+    "direct_edges": 457,
+    "acyclic": true,
+    "extra_links": {
+      "articles": 17,
+      "proofs": 8,
+      "progress": 9,
+      "network_requests": 0
+    },
+    "selected": {
+      "Recover.reconstruction": {
+        "path": "Eidos/Recover.lean",
+        "line": 59,
+        "foundations": [
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 6
+      },
+      "Bearer.characterization": {
+        "path": "Eidos/Bearer.lean",
+        "line": 36,
+        "foundations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 1
+      },
+      "Cardinal.exact_three": {
+        "path": "Eidos/Cardinal.lean",
+        "line": 59,
+        "foundations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 14
+      },
+      "Again.split": {
+        "path": "Eidos/Again.lean",
+        "line": 97,
+        "foundations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 8
+      },
+      "Evidence.useful": {
+        "path": "Eidos/Evidence.lean",
+        "line": 28,
+        "foundations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 30
+      },
+      "Before.all_lengths": {
+        "path": "Eidos/Before.lean",
+        "line": 147,
+        "foundations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 37
+      },
+      "Recognition.demo_identifies": {
+        "path": "Eidos/Recognition.lean",
+        "line": 75,
+        "foundations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "distinct_named_predecessors": 32
+      }
+    }
+  },
+  "readerChecks": {
+    "verification/报告检查.json": {
+      "status": "PASS",
+      "pages": 69,
+      "plain_explanations": 36,
+      "screen_widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "html_links": 652,
+      "proof_links": 251,
+      "pdf_links": 215,
+      "unique_reference_urls": 24,
+      "bookmarks": 186,
+      "pdf_bytes": 6956321,
+      "pdf_sha256": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+      "html_sha256": "64fbc1c8126991c59a4f4d00a1bcec33856638379a64cd109912b3d05cd2c77b",
+      "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+    },
+    "verification/阅读页检查.json": {
+      "structures": 104,
+      "fieldCount": 716,
+      "traced": 2021,
+      "cupModels": 32,
+      "twinChecks": 8,
+      "waterPairs": 99990,
+      "articles": 31,
+      "topicAnchors": 158,
+      "patterns": 384,
+      "accepted": 1,
+      "focusCases": 124,
+      "focusMarks": 66,
+      "cores": 278,
+      "cuts": 867,
+      "coreRows": 2852,
+      "witnesses": 15118,
+      "selectionsTried": 34,
+      "cfChecks": 16,
+      "cfAttempts": 6336,
+      "roundTrips": 1190,
+      "proofs": 1421,
+      "rows": 2496,
+      "drops": 539,
+      "conditional": 160,
+      "attempts": 4480,
+      "plans": 136962,
+      "pledges": 128,
+      "walks": 1085,
+      "networks": 10976,
+      "algebras": 8,
+      "schedules": 405,
+      "verses": 31021,
+      "chapters": 1189,
+      "cases": 265,
+      "numbers": 58,
+      "exactLookupTargets": 150,
+      "layouts": 185,
+      "local_links": 155,
+      "browser": "149.0.7827.55",
+      "network_requests": 0,
+      "console_errors": 0,
+      "status": "PASS",
+      "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+    },
+    "从存在出发/verification/报告检查.json": {
+      "pages": 72,
+      "bookmarks": 125,
+      "links": 474,
+      "destinations": 168,
+      "glyphs_checked": 46413,
+      "formula_explanations": 26,
+      "theorem_notes": 337,
+      "definition_page": 4,
+      "pdf_bytes": 5648081,
+      "pdf_sha256": "79831956badb27d93a59aef24260e9cb31f15a5c4477277e27ea207a036602a0",
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "opened_proofs": 337,
+      "third_day_matches": 18,
+      "experiments": {
+        "graph": 64,
+        "vote": 2048,
+        "delay": 18,
+        "shifts": 4,
+        "roads": 2,
+        "count": 1728
+      },
+      "html_bytes": 687623,
+      "html_sha256": "0f37f3f593e72157429ad9bc69d1ec77680b317ebf3112777d1c9c9b06b680b5",
+      "status": "PASS",
+      "network_requests": 0
+    },
+    "存在的内在结构/verification/报告检查.json": {
+      "pages": 92,
+      "bookmarks": 162,
+      "links": 636,
+      "destinations": 263,
+      "glyphs_checked": 55435,
+      "formula_explanations": 40,
+      "theorem_notes": 340,
+      "definition_page": 4,
+      "pdf_bytes": 6328147,
+      "pdf_sha256": "bf2e02862d3ddfedae0e46fdf2236f0898f6bfccbcde9aeb0b49599206c8aa15",
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "opened_proofs": 340,
+      "third_day_matches": 7,
+      "experiments": {
+        "scene": 512,
+        "trio": 6,
+        "care": 12,
+        "state": 256,
+        "wheel": 10,
+        "bound": 756,
+        "hidden": 14,
+        "line": 560
+      },
+      "html_bytes": 709110,
+      "html_sha256": "9305de7b8ffa5d04ceeeded1ff36154f6866e7f114760d1c4a344068aa1d7636",
+      "progress": {
+        "entries": 37,
+        "links": 154,
+        "file_sha256": "903d4f76e5da112944088faaf60961f2668224e8aa15f1431dd1d153681da61c"
+      },
+      "status": "PASS",
+      "network_requests": 0
+    }
+  },
+  "observations": {
+    "progressCount": 37,
+    "meaning": "独立指未导入前两册的教义模型。具名结果包括条件结论、辅助步骤和反例。仅由非空无条件推出的完整教义，当前研究为 0 条。",
+    "readingChange": "中间试包旧测试曾因切换目标超时。复现了可在旧经节上提前命中文字的情形，修订网页的检索核查，当前 150 个目标均在正式解压副本通过。",
+    "comparison": "用同一台 Windows 机器、同版 Lean 内核从空目录复验。输入索引、定理索引和四份阅读检查逐字节一致。新的运行时间与日志内容不纳入定理计数。"
+  }
+}

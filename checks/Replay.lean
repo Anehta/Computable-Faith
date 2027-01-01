@@ -1,0 +1,63 @@
+import Lean
+import Lean.Replay
+
+/-! Load a fresh Std environment, then kernel-replay every new safe declaration
+from the compiled library. Reject new safe axioms and nonstandard proof dependencies.
+This is a second pass with the same Lean kernel, not a separate proof assistant. -/
+open Lean
+
+def main : IO Unit := do
+  initSearchPath (← findSysroot)
+  let base ← importModules #[{module := `Init}, {module := `Std}] {} 0
+  let loaded ← importModules #[{module := `Logos}] {} 0
+  let mut extra : Std.HashMap Name ConstantInfo := {}
+  let mut modules : Nat := 0
+  let mut skipped : Nat := 0
+  let mut helpers : Array Name := #[]
+  let mut partialAux : Array Name := #[]
+  let mut theorems : Array Name := #[]
+  for idx in [:loaded.header.moduleNames.size] do
+    let mod := loaded.header.moduleNames[idx]!
+    unless base.header.moduleNames.contains mod do
+      unless (`Logos).isPrefixOf mod do
+        throw <| IO.userError s!"Unexpected import {mod}"
+      modules := modules+1
+      for c in loaded.header.moduleData[idx]!.constants do
+        if c.isPartial then
+          unless c.name.toString.endsWith "._unsafe_rec" do
+            throw <| IO.userError s!"Unexpected partial declaration {c.name}"
+          partialAux := partialAux.push c.name
+        if let .axiomInfo _ := c then
+          unless c.isUnsafe do throw <| IO.userError s!"New logical axiom {c.name}"
+          helpers := helpers.push c.name
+        if c.isUnsafe || c.isPartial then skipped := skipped + 1
+        if c.isTheorem then theorems := theorems.push c.name
+        if base.contains c.name then throw <| IO.userError s!"Redefinition {c.name}"
+        extra := extra.insert c.name c
+  IO.println s!"PROJECT_MODULES {modules}"
+  IO.println s!"PROJECT_CONSTANTS {extra.size}"
+  IO.println s!"REPLAY_SKIPPED {skipped}"
+  IO.println s!"PARTIAL_COMPILER_HELPERS {partialAux.size}"
+  for n in partialAux do IO.println s!"PARTIAL_AUX {n}"
+  for n in helpers do IO.println s!"UNSAFE_COMPILER_STUB {n}"
+  let checked ← Environment.replay extra base
+  for (n,c) in extra.toList do
+    unless c.isPartial || c.isUnsafe || checked.contains n do
+      throw <| IO.userError s!"Missing replayed declaration {n}"
+  let mut audited := 0
+  let mut seen : NameSet := {}
+  for n in theorems do
+    unless checked.contains n do throw <| IO.userError s!"Missing theorem {n}"
+    let ctx : Core.Context := {fileName := "replay", fileMap := default}
+    let (deps,_) ← Core.CoreM.toIO (collectAxioms n) ctx {env := checked}
+    for dep in deps do
+      if dep != `propext && dep != `Quot.sound && dep != `Classical.choice then
+        throw <| IO.userError s!"Unapproved dependency {dep} in {n}"
+      seen := seen.insert dep
+    audited := audited+1
+  if audited == 0 then throw <| IO.userError "Empty replay"
+  IO.println s!"REPLAYED_THEOREM_CONSTANTS {audited}"
+  IO.println s!"REPLAYED_SAFE_CONSTANTS {extra.size - skipped}"
+  for n in seen do IO.println s!"FOUNDATION {n}"
+  IO.println "NEW_LOGICAL_AXIOMS 0"
+  IO.println "KERNEL_REPLAY PASSED"

@@ -1,0 +1,132 @@
+study	Study	研读
+readNow	Start reading	开始阅读
+find	Search	搜索
+browse	Browse the collection	浏览目录
+back	Go back	返回
+skipTo	Go to an entry	按编号跳转
+nextQuestion	Next question	下一题
+nextStep	Next step	下一步
+keep	Keep this assumption	保留这条前提
+collapse	Hide details	收起详情
+checkAgain	Try another example	再试一个例子
+apply	Apply	应用
+languageOfBible	Language of the Bible	圣经语言
+languageOfGuide	Language of the study	读本语言
+bookNames	Names of the books of the Bible	圣经书卷名
+titlesIntro	Choose a language for the names of the books of the Bible.	请为圣经书卷名选择语言。
+titlesHint	Some languages have names for only a few books.	有些语言只收录了少数书卷的名称。
+bibleHint	The numbers of chapters and verses may differ in your Bible.	你使用的圣经可能采用不同的章、节编号。
+bibleOther	Look for another Bible translation	查找其他圣经译本
+bibleClick	Select a reference to find the passage in your own language.	选择一处经文，查找自己语言的译本。
+bibleDefault	Use the language of the study	跟随读本语言
+offline	Read offline	离线阅读
+externalBible	Open a Bible website	打开圣经网站
+guideOnly	Reading guide only	仅导读
+casesOnly	Questions from the first book	第一册习题
+basis	The main study	定本
+foundation	Existence	存在
+twoPaths	Two ways to reason about the title	确认称号的两条路线
+simeonOnly	Use the promise to Simeon	采用西面所领受的应许
+signsOnly	Use the two signs	采用两个记号
+signsExtra	Use the signs and the rules about the throne	采用两个记号和王位的限制
+notUnique	Can anyone else have this title?	还可能有其他人拥有这个称号吗？
+identityDetail	The two arguments share some assumptions. Each also needs steps of its own.	两条路线有些前提相同，另一些步骤各不相同。
+identityCommon	Each of these assumptions is needed for either argument.	无论走哪条路线，下面这些前提都需要。
+experiment	Explore the argument	推理试验
+experimentIntro	The results change as you select and remove assumptions.	增减前提时，下面的结果会随之变化。
+experimentNew	Only the new assumptions can be changed in this example.	这个试验只允许调整新增前提。
+experimentKeep	The earlier conclusions still follow from the assumptions we kept.	原来那组结论仍能从固定前提推出。
+experimentMaybe	When a result is no longer guaranteed, other reasons might still support it.	一项结论失去保证后，别的理由仍有可能支持它。
+newNeed	Additional assumptions needed	所需的新增前提
+backToTrial	Return to the experiment	返回试验
+sameShort	Seeing Jesus in person	亲眼看见耶稣
+sameNotCounted	We check this question separately. It does not add to the number of conclusions.	这个问题另行核对，未计入结论总数。
+sameDraw	Before we connect the two statements, both examples are possible.	在补上联系两句话的理由以前，下面两种情况都可能出现。
+welcomed	God welcomes this person.	这个人蒙神接纳。
+sawJesus	This person sees Jesus.	这个人亲眼看见耶稣。
+readRoute	Follow the steps	逐步阅读
+recoverHint	Try to recover the missing conclusion from the others shown here.	试着从列出的其他结论推回这一项。
+recoverLimit	We are counting conclusions here. We have set the starting assumptions aside.	这里数的是结论，推回时已经把最初的前提放在一边。
+block1	Scripture and interpretation	经文与解释
+block2	The life and work of Jesus	耶稣的生平与职分
+block3	Hope and the return of Jesus	盼望与主再来
+whyOpen	Two examples fit the same assumptions and give different answers.	有两种情况都满足所选前提，却给出不同的答案。
+whyYes	In every example that fits the selected assumptions the statement is true.	在符合所选前提的每一种情况里，命题都成立。
+whyCheck	Change a choice to see which examples are possible.	换一个选项，再看哪些情况可能发生。
+caseInfo	We test every combination of true and false for these letters.	我们把这些字母所有可能的真假组合逐一试过。
+caseGoalText	Read the statement you are testing first.	先读要检验的命题。
+caseFormula	How to read the symbols	怎样读这些符号
+andDef	Both statements are true.	两句话都成立。
+orDef	At least one statement is true.	至少有一句话成立。
+notDef	The statement is false.	这句话不成立。
+ifDef	If the first statement holds, the second one must also hold.	如果前一句成立，后一句也要成立。
+fits	The example fits the assumptions.	这个例子满足所选前提。
+whyFalse	The example fits the assumptions but the statement is false.	这个例子满足所选前提，命题却不成立。
+testNew	Result with your selection	按当前选择得到的结果
+caseRef	Read alongside	对照经文
+whatIf	What if we leave this out?	撤掉这条会怎样？
+caseAssume	What does each assumption say?	每条前提说了什么？
+proofHint	You can compare the original wording and the exact formal statement.	你可以对照原文和精确的形式表达。
+sourceHint	To follow links to local sources, keep the project files together.	如需打开本地原始资料，请保留整个工程目录。
+leanHint	The proofs were checked with Lean. Reading does not require installing any software.	证明使用 Lean 核对过。直接打开读本即可阅读。
+historyHint	The earlier books use different lists and count different questions.	早期各册采用了不同的清单和问题口径。
+countsHint	The smallest number depends on what we allow as a starting point.	最少要用多少条，取决于允许从哪些前提出发。
+notProof	The computer does not settle questions about history or the meaning of Scripture.	计算机不能裁定历史事实和经文的含义。
+churchHelp	For a group reading, let one person read the passage and another explain the assumption.	小组研读时，可以请一人读经，另一人复述这里的前提。
+guideSteps	Start with a passage, examine the assumptions and follow the argument.	先读经文，再看前提，最后跟着推理走一遍。
+openExample	Open the example	进入示例
+readOther	Read in another language	换一种语言阅读
+moreVersions	More languages	更多语言
+quickGuide	A short reading guide	简明导读
+seeOriginal	View the original	查看原文
+showEnglish	Show the English text	显示英文对照
+hideEnglish	Hide the English text	隐藏英文对照
+bookIndex	Book index	书卷索引
+searchBible	Search by book, chapter or verse	按书卷、章或节查找
+references	References	出处
+evidence	Evidence	证据
+suggest	Suggest a correction	建议修改
+reviewTip	Please check the names, the meaning of negative words and the difference between a command and an action.	请核对人名、否定词，以及命令和实际行为的区别。
+about	About this study	关于这项研究
+firstPassage	Start with a question	从一个问题开始
+proofScope	What the proof covers	证明的范围
+originalData	Original records	原始记录
+fieldCount	Translated entries	有译文的条目
+continue	Continue reading	继续阅读
+chapters	Contents	目录
+reader	Reader	读本
+share	Share	分享
+closeMenu	Close the menu	关闭菜单
+menu	Menu	菜单
+chooseTopic	Choose a topic	选择主题
+whole	Complete collection	全部内容
+viewOne	Read one entry	单条阅读
+caseType	Type of assumption	前提类型
+useHere	Use this selection	采用这组前提
+turnPage	Go to the next section	进入下一节
+lesson	Reading plan	阅读计划
+listen	Listen	朗读
+stop	Stop reading aloud	停止朗读
+noVoice	No voice for this language is available on this device.	这台设备没有安装可用的对应语言语音。
+font	Font size	字号
+notes	Notes	说明
+edition	Edition	版本
+reading1	Creation, one God and human dignity	创造、独一与人的尊严
+reading2	The fall, the law and the covenant	堕落、律法与盟约
+reading3	Choice, promise and responsibility in the historical books	历史书中的选择、应许与责任
+reading4	Wisdom, prayer and suffering	智慧、祷告与受苦
+reading5	The prophets, the return from exile and the new covenant	先知、归回与新约
+reading6	Father, Son, Holy Spirit and incarnation	父、子、圣灵与道成肉身
+reading7	The Sermon on the Mount and daily life in the kingdom	登山宝训与天国实践
+reading8	The kingdom, parables and following Jesus	天国、比喻与跟从
+reading9	The cross, the resurrection and witnesses	十字架、复活与见证
+reading10	Grace, faith, justification and holiness	恩典、信心、称义与成圣
+reading11	The church, sacraments, ministry and mission	教会、圣礼、职分与使命
+reading12	The Lord's Prayer, watchfulness, judgment and new creation	主祷文、警醒、审判与新创造
+reading13	Words of the creeds and the witness of the apostles	信经用语与使徒见证
+reading14	Faith, truth and the limits of interpretation	信仰、真理与解释边界
+reading15	Identity, events and promises in the creeds	信经中的身份、事件与应许
+reading16	The Sermon on the Mount, mission and the cost of discipleship	山上宝训、差遣与跟从的代价
+reading17	The sayings of Jesus, signs and disciples in John	约翰福音中的自称、记号与门徒
+reading18	Judgment, mercy and watchfulness in the parables	比喻中的判断、怜悯与末后的警醒
+reading19	Related stories and teachings in the four Gospels	四福音中相互照应的叙事与教导

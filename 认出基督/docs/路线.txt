@@ -1,0 +1,31 @@
+01|共同根据||via jointWork selfBan meet bare inhabitedWorld groundReal goodExample upGood
+02|同一位父||earlier ourFather sameAddress
+03|分辨与机会|01|separate informed resource
+24|保惠师与圣灵||sourceHelp sourceSpirit justOne sendHelp
+12|受孕与所生者|24|sameChild mother virgin early agency childWord
+05|道与耶稣|12|sameChild namesake son onlySon
+04|可见与不可见|01 05|via selfBan seen unseen
+06|先在和荣耀|01 05|formerGlory presence
+07|像与分辨|01 03 05|icon
+08|三位同体|01 05 24|notBorn notOwnSource notOwnSender relations justOne
+09|受生非受造|04 05 01|
+10|藉他而有|05|via
+13|一位二性|05|ever begins divineBearer assumes twoKinds
+14|中保|05 13|supply down license embodied sonAlone finiteAgent divinity
+27|一个身体||earlier parentMember keepBody different
+28|传承与万族|27|earlier parentMember apostle dedicated carry firstField connected continueMission
+29|一洗与赦免|27|oneRite penitent forgive
+11|使人得生命|05 14 29|given lifeGoal raiseGoal
+15|受难与埋葬|05|governor crucifixion death grave prisoner toCross toDeath toBurial sameVictim later deathIndex trulyDead
+16|为罪与医治|05 11 14 15|atoning covered benefit
+17|第三日||report bodily restDay resurrection
+18|死与不再死|05 13 15 17|alreadyBorn divineLife permanent
+19|升天和再来|05|ascentRecord honor installation returnPledge
+21|不更替|18 19|afterThird succession
+30|死者复起||deadWitness hearAll answer emergence
+20|审判范围|21 30|living exclusive everyone arrive jurisdiction
+25|敬拜与荣耀|05 10|jointWork selfBan revere praise
+22|圣灵称主|08 24 25|lordName
+23|赐生命|11 17|guest renew
+26|言说和归属|24|utter inspire sourceText chainText keepText
+31|同住与生命||afterComing received entry noExile inhabit noTears noDeath

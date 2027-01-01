@@ -1,0 +1,226 @@
+{
+  "pages": 76,
+  "outline": 184,
+  "pdf_links": 91,
+  "pdf_characters": 34781,
+  "footer_gap_min_px": 26,
+  "pdf_sha256": "c2aa666a9c3bb9fd2ce22b48c61274229f00c2927d95f0688b95bc6af0e6069d",
+  "walk": true,
+  "theorem_notes": 878,
+  "opened_proofs": 878,
+  "proof_links": 226,
+  "experiments": {
+    "titles": {
+      "modes": {
+        "titles": [
+          6,
+          5
+        ],
+        "named": [
+          12,
+          4
+        ],
+        "personal": [
+          12,
+          5
+        ],
+        "solo": [
+          1,
+          7
+        ]
+      },
+      "tested": 259
+    },
+    "plans": {
+      "routes": 84,
+      "deleted": 2830,
+      "missing": 41,
+      "common": 24
+    },
+    "seven": [
+      80,
+      48
+    ],
+    "price_settings": 90
+  },
+  "bible": {
+    "questions": 265,
+    "slots": 605,
+    "banks": {
+      "whole": 605,
+      "filtered": 599,
+      "shortest": 529,
+      "alternate": 530,
+      "shared": 525,
+      "middle": 527,
+      "allOne": 596,
+      "allTwo": 596
+    },
+    "lost_one_at_a_time": {
+      "shortest": 529,
+      "alternate": 530,
+      "shared": 525,
+      "middle": 527
+    },
+    "answers": {
+      "肯定": 232,
+      "未决": 32,
+      "否定": 1
+    }
+  },
+  "joint": {
+    "lengths": [
+      2352,
+      2520,
+      1680,
+      420,
+      0
+    ],
+    "shapes": [
+      28,
+      30,
+      20,
+      5,
+      0
+    ],
+    "removed": [
+      95956,
+      110856,
+      80204,
+      21626,
+      0
+    ],
+    "singles": [
+      [
+        44,
+        42
+      ],
+      [
+        46,
+        44
+      ],
+      [
+        46,
+        44
+      ],
+      [
+        47,
+        45
+      ]
+    ],
+    "compared": 2352,
+    "budgets": 208
+  },
+  "persons": {
+    "deletions": [
+      213900,
+      253560,
+      182900,
+      49190,
+      0
+    ],
+    "lists": [
+      5040,
+      5544,
+      3696,
+      924,
+      0
+    ],
+    "parts": [
+      60,
+      66,
+      44,
+      11,
+      0
+    ],
+    "risk": [
+      [
+        0,
+        "U",
+        48,
+        8
+      ],
+      [
+        0,
+        "B",
+        46,
+        8
+      ],
+      [
+        1,
+        "U",
+        52,
+        12
+      ],
+      [
+        1,
+        "B",
+        50,
+        12
+      ],
+      [
+        2,
+        "U",
+        56,
+        8
+      ],
+      [
+        2,
+        "B",
+        54,
+        8
+      ],
+      [
+        3,
+        "U",
+        61,
+        2
+      ],
+      [
+        3,
+        "B",
+        59,
+        2
+      ],
+      [
+        4,
+        "U",
+        null,
+        0
+      ],
+      [
+        4,
+        "B",
+        null,
+        0
+      ]
+    ],
+    "compared": 5040,
+    "budgets": 88
+  },
+  "cuts": {
+    "groups": 216,
+    "plans": 5040,
+    "samples": 250,
+    "successes": 68,
+    "byHand": [
+      33,
+      48
+    ],
+    "restorations": 749
+  },
+  "widths": [
+    1440,
+    1100,
+    975,
+    831,
+    800,
+    390,
+    320
+  ],
+  "file_links": 23,
+  "status": "PASS",
+  "network_requests": 0,
+  "html_sha256": "eafdda854b4e7d6f60dc13175f7e0f5cbd541cf9f8de87f790660fb8fa3e4eb1",
+  "html_bytes": 1736796
+}

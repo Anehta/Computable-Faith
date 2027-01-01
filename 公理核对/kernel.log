@@ -1,0 +1,47 @@
+PROJECT_MODULES 11
+PROJECT_CONSTANTS 685
+IDENTICAL_AUX_COUNT 0
+REPLAY_SKIPPED 375
+PARTIAL_COMPILER_HELPERS 1
+PARTIAL_AUX _private.Reverse.0.Basis.Inventory.Reverse.member._unsafe_rec
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.plus._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.order._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.plus._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Waiting.menu._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Waiting.menu._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Scope.Cases.meeting._spec_3
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Scope.Cases.meeting._spec_2
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at.Basis.Inventory.Scope.Cases.meeting._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Inventory.Scope.route._spec_1
+UNSAFE_COMPILER_STUB _private.Closed.0.Basis.Inventory.Scope.byEquality._at.Basis.Inventory.Scope.memChoice._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at._private.Reverse.0.Basis.Inventory.Reverse.member._spec_2
+UNSAFE_COMPILER_STUB _private.Init.Data.Sum.Basic.0.Sum.decEqSum.«_@».Init.Data.Sum.Basic._hyg.5._at._private.Reverse.0.Basis.Inventory.Reverse.member._spec_1
+CHECKED_MODULE Audit 68 3490
+MODULE_HEARTBEATS Audit 42362
+CHECKED_MODULE Coming 195 8120
+MODULE_HEARTBEATS Coming 166986
+CHECKED_MODULE Refine 27 4380
+MODULE_HEARTBEATS Refine 46807
+CHECKED_MODULE Scope 44 7055
+MODULE_HEARTBEATS Scope 71689
+CHECKED_MODULE Bridge 49 1124
+MODULE_HEARTBEATS Bridge 18531
+CHECKED_MODULE Cases 47 4980
+MODULE_HEARTBEATS Cases 125130
+CHECKED_MODULE Minimum 29 1551
+MODULE_HEARTBEATS Minimum 15376
+CHECKED_MODULE Routes 37 1294
+MODULE_HEARTBEATS Routes 13339
+CHECKED_MODULE Closed 65 1425
+MODULE_HEARTBEATS Closed 14560
+CHECKED_MODULE Witness 39 6319
+MODULE_HEARTBEATS Witness 147883
+CHECKED_MODULE Reverse 85 8289
+MODULE_HEARTBEATS Reverse 159427
+REPLAYED_THEOREM_CONSTANTS 184
+REPLAYED_SAFE_CONSTANTS 310
+FOUNDATION Quot.sound
+FOUNDATION Classical.choice
+FOUNDATION propext
+NEW_LOGICAL_AXIOMS 0
+KERNEL_REPLAY PASSED

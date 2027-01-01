@@ -1,0 +1,102 @@
+loveTitle	Do we love one another?	我们真的彼此相爱吗？
+loveCall	Jesus commands us to love one another.	耶稣吩咐我们彼此相爱。
+loveAsk	Does that mean we actually do it?	单凭这道命令，能断定我们已经做到了吗？
+loveStory	Two people hear the same command.	两个人听见了同一道命令。
+loveChoice	One shares a cup of water and the other keeps it all.	一个人愿意分出一杯水，另一个人把水全留给了自己。
+lovePoint	Hearing a command does not guarantee obedience.	听见命令，未必就会照着做。
+loveRule	In this study we add a rule about what people actually do.	要往下推，这里还要加一条关于人实际怎样做的前提。
+loveReverse	Now exchange the roles of the two people.	现在，交换两个人的位置，再推一次。
+loveEach	To show that they love each other, we must show that each one loves the other.	两个方向都成立，才能说他们彼此相爱。
+loveLimit	The rule for any two people does not tell us that there are at least two such people.	关于任意两个人的规则，本身不保证一定有两个这样的人。
+loveRead	Read this passage in your own Bible.	请翻开你熟悉的圣经，对照这段经文。
+loveQuestion	What does Jesus ask of you today?	今天，耶稣要你怎样待身边的人？
+studyName	A study of Christian faith and reasoning	信仰演算
+intro	We study the reasons Christians give for what they believe.	我们把基督徒相信一件事的理由，一步步写清楚。
+testAsk	If we accept these reasons, what follows?	如果接受这些理由，接下来能推出什么？
+studyHow	You can set one reason aside and see what changes.	你可以暂时放下一条理由，看看答案有什么变化。
+scope	The computer checks each step of our reasoning.	计算机核对每一步推理。
+limit	You still have to weigh the evidence and interpret the Bible.	证据是否可信、经文应当怎样理解，仍要由读者分辨。
+faith	No computer can decide what you believe.	任何计算机都不能替你作出信仰的回应。
+draft	A computer translated this text and it may contain mistakes.	这份译文由机器生成，可能有误。
+compareAdvice	Compare this translation with the original before you teach from it.	用于讲授或分享前，请先核对原文。
+what	How does a proof work?	这里说的证明是什么意思？
+premiseDef	A premise is a statement we accept as a starting point.	为了一起考察一个问题，我们先同意接受的说法，叫作前提。
+modelDef	A model is a possible situation that satisfies all our assumptions.	把选定的前提都满足的一种可能情形，叫作模型。
+claimDef	A conclusion follows if it is true in every such situation.	如果在每一种这样的情形里，某个说法都成立，就说它能从这些前提推出。
+noDef	One example where the conclusion fails is enough to show that the reasons are insufficient.	只要找到一个满足前提、结论却落空的例子，就知道理由还不够。
+notFalse	A gap in the argument does not make the belief false.	一段推理缺了理由，并不能说明这项信仰是假的。
+example	An empty tomb	一座空坟墓
+tomb1	Imagine two people who both find the tomb empty.	想象两个人都看见坟墓空了。
+tomb2	One believes that Jesus rose from the dead.	一个人相信耶稣从死里复活了。
+tomb3	The other thinks someone moved the body.	另一个人以为有人把遗体移走了。
+tomb4	The empty tomb alone does not settle the question.	单凭空墓，分不出这两种解释的高下。
+tomb5	What did the witnesses see, and why do we trust their testimony?	见证人看到了什么？我们为什么相信他们的见证？
+tomb6	We distinguish the report of an appearance from the judgment that the person was alive.	有人作证说见过他，与相信这足以证明他当时活着，是两步判断。
+counts	What do the numbers mean?	这些数字各在数什么？
+nonempty	At least one thing exists.	至少有一样东西存在。
+alone	Existence alone guarantees none of the conclusions in this study.	仅凭存在，定本里没有一项结论能得到保证。
+allintro	All the conclusions follow if we accept all the assumptions.	把选定的前提放在一起，可以推出这里列出的全部结论。
+minimum	The minimum applies only to these questions and this list of possible assumptions.	最少条数只对这份候选清单和这组问题有效。
+shorter	Now set the assumptions aside and use only the conclusions.	再换个问题。把所有前提放到一边，只看结论之间能否相互推出。
+recover	The remaining three conclusions follow from the others.	用保留的结论，可以把另外三项推回来。
+numbering	We keep the original numbers, so some numbers are missing.	我们保留了旧题号，编号里有空缺。
+canon	The passages are for you to read and compare.	经文供你对照阅读。
+distinguish	An interpretation can go beyond the words of a passage.	一步解释可能超出经文字面说的范围。
+sourceBible	The explanations here are not a translation of the Bible.	这里的说明是研究释义，不能当作圣经译本。
+whyTitle	How do we recognize Jesus as the Christ?	我们凭什么认出耶稣是基督？
+christ	Jesus is the Christ.	耶稣是基督。
+only	Jesus alone is the Christ.	唯有耶稣是基督。
+via1	Simeon was promised that he would see the Christ before he died.	西面曾得应许，在离世以前必看见基督。
+via2	Another argument uses the Holy Spirit resting on Jesus and the mission entrusted to him.	另一条路从圣灵停留在耶稣身上的记号和他所受的托付出发。
+via3	Why should those two signs be enough to identify anyone as the Christ?	为什么这两个记号合起来，就足以让我们称任何具备它们的人为基督？
+via4	If we accept this rule only because we already believe the answer, we are reasoning in a circle.	如果我们接受这条规则的唯一理由是早就认定了答案，论证就绕回了原点。
+via5	To establish that no one else is the Christ, the second argument also needs two conditions about the throne.	沿第二条路要排除其他人，还需补上两条关于王位的限制。
+separate	Keep these two questions separate.	请把下面两个问题分开看。
+returnTitle	Who will see Jesus when he returns?	耶稣再来时，谁会亲眼看见他？
+return1	God welcomes someone.	有一个人蒙神接纳。
+return2	Someone sees Jesus.	有一个人亲眼看见耶稣。
+return3	Are we talking about the same person?	这两句话说的是同一个人吗？
+return4	Those two statements could be true of different people.	两句话都可以成立，却指向不同的人。
+return5	Follow one person from the book of life to the gathering and then to the meeting with Jesus.	沿着同一个人，依次看他的名字记在生命册上、参加聚集、亲见耶稣。
+return6	To say where the meeting takes place, we need one more assumption.	要说出相见的地点，还得再加一条前提。
+return7	The argument gives no calendar date for the return of Jesus.	这套推理没有给出耶稣再来的公历日期。
+same	At least one person whom God welcomes sees Jesus on the day of his return.	至少有同一位蒙接纳者在再来日亲眼看见耶稣。
+trialIntro	Keep the earlier assumptions and choose which new ones to accept.	保留原来的前提，选择愿意再接受哪些新前提。
+trialDetail	Each result below shows which additional assumptions it needs.	下面逐题列出还需要的前提。
+trialHelp	If a necessary assumption is missing, the conclusion is no longer guaranteed.	少了一条必需的前提，结论就失去了保证。
+titlesHelp	Choose a set of reasons, then remove one to see what changes.	先选一组理由，再去掉一条，看看哪一步受到影响。
+checkIntro	The interactive examples use the results already checked by Lean.	交互试验使用 Lean 已检查过的结果。
+checkDetail	The computer checks formal statements, not the accuracy of the translations.	计算机核对形式命题。译文是否准确，还需另行核对。
+originals	The original books and research notes are in Chinese.	五册原著和研究记录保留中文原文。
+readHint	Start with a question that matters to you.	从一个你关心的问题读起。
+book1	Who is my neighbor?	谁是我的邻舍？
+book1a	Two people must share a cup of water.	两个人要分一杯水。
+book1b	Before you know which share will be yours, how much will you leave for the other person?	还不知道自己会拿到哪一份时，你愿意留多少水给另一个人？
+book1c	What changes when you know which share is yours?	等你知道自己拿哪一份，选择会变吗？
+book1d	In this example a commitment to love protects the other person's share.	在这个例子里，若把相爱的责任落实为承诺，就能保住另一人的那份水。
+book1e	Sharing water is only one way of caring for a neighbor.	分一杯水只是关怀邻舍的一种方式。
+book2	Can we start with existence alone?	只从存在出发，可以走多远？
+book2a	Two diaries say that a man died on the first day and was still dead on the second day.	两本日记都写着，一个人第一天死了，第二天仍没有活过来。
+book2b	On the third day one diary says he is alive and the other says he is still dead.	到第三天，一本说他又活了，另一本说他仍然死了。
+book2c	Both diaries agree that something exists.	两本日记都承认至少有一样东西存在。
+book2d	What more would we need to know to decide between them?	还要知道什么，才能分辨哪本日记说得对？
+book3	Is it the same person every day?	每天都是同一位吗？
+book3a	Every day someone sits on the throne.	每天都有人坐在王位上。
+book3b	The same person sits on the throne every day.	有同一个人每天都坐在王位上。
+book3c	If two kings take turns, the first statement is true and the second is false.	如果两位君王轮流在位，第一句成立，第二句就不成立。
+book3d	What would rule out a change of king?	还需要什么条件，才能排除换了一位君王的可能？
+book4	What must we assume?	我们多接受了哪些前提？
+book4a	Consider the claim that everything created came into being through the Word.	先考虑这句话，凡受造的都是藉着道而有的。
+book4b	Now assume that no one can take part in creating their own essence.	再接受一条原则，没有谁能参与创造自己的本体。
+book4c	If the essence of the Word were created, these two claims would contradict each other.	如果道的本体是受造的，这两句话就会冲突。
+book4d	What happens if we make an exception for the Word in the first claim?	如果把第一句话改成“除了道以外”，这段推理还能成立吗？
+book5	How do we recognize Christ?	我们怎样认出基督？
+book5a	A witness reports what happened.	见证人讲述所发生的事。
+book5b	We still have to explain why the report supports a particular conclusion.	我们还要说明，为什么这份见证足以支持某个结论。
+book5c	Can we defend the rule we use without assuming the very answer we seek?	能不能先不认定答案，独立说明所用的规则为什么可信？
+book5d	Then ask why Christians still look forward to the return of Jesus.	接着再问，基督徒为什么仍然盼望耶稣再来？
+group	Questions for a small group	一起读经时可以问
+group1	Which words come from the passage itself?	哪些话是经文本身说的？
+group2	Which part is our interpretation?	哪一步是我们所作的解释？
+group3	Which reason would you like to examine more closely?	你最想再查一查哪条理由？
+group4	What could you do for a neighbor today?	今天，你可以为身边的人做一件什么事？

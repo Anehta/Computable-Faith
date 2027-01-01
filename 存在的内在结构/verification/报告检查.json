@@ -1,0 +1,40 @@
+{
+  "pages": 92,
+  "bookmarks": 162,
+  "links": 636,
+  "destinations": 263,
+  "glyphs_checked": 55435,
+  "formula_explanations": 40,
+  "theorem_notes": 340,
+  "definition_page": 4,
+  "pdf_bytes": 6328147,
+  "pdf_sha256": "bf2e02862d3ddfedae0e46fdf2236f0898f6bfccbcde9aeb0b49599206c8aa15",
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "opened_proofs": 340,
+  "third_day_matches": 7,
+  "experiments": {
+    "scene": 512,
+    "trio": 6,
+    "care": 12,
+    "state": 256,
+    "wheel": 10,
+    "bound": 756,
+    "hidden": 14,
+    "line": 560
+  },
+  "html_bytes": 709110,
+  "html_sha256": "9305de7b8ffa5d04ceeeded1ff36154f6866e7f114760d1c4a344068aa1d7636",
+  "progress": {
+    "entries": 300,
+    "links": 1251,
+    "file_sha256": "be2ff14e9f1a59328dc5b6c80f31a877b33e918f1f47f0577052211416f86af8"
+  },
+  "status": "PASS",
+  "network_requests": 0
+}

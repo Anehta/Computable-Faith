@@ -1,0 +1,752 @@
+﻿记录	路径	类型	证明	另展开	定义模块
+Logos.Creed.Interpretation	m.q	Logos.Articles.World	0	Logos.Articles.World	Logos.Creed
+Logos.Creed.Interpretation	m.q.E	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.P	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.W	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.N	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.I	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.S	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.R	Type	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.b	Logos.Expression.Basis m.q.E m.q.P m.q.W	0	Logos.Expression.Basis	Logos.Articles
+Logos.Creed.Interpretation	m.q.b.algebra	Logos.Generation.System m.q.P	0	Logos.Generation.System	Logos.Expression
+Logos.Creed.Interpretation	m.q.b.algebra.seed	m.q.P	0		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.algebra.image	m.q.P → m.q.P	0		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.algebra.share	m.q.P → m.q.P → m.q.P	0		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.laws	Logos.Generation.Laws m.q.b.algebra	1	Logos.Generation.Laws	Logos.Expression
+Logos.Creed.Interpretation	m.q.b.laws.reflect	∀ (x : m.q.P), m.q.b.algebra.image (m.q.b.algebra.image x) = x	1		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.laws.alike	∀ (x : m.q.P), m.q.b.algebra.share x x = x	1		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.laws.exchange	∀ (x y : m.q.P), m.q.b.algebra.share x y = m.q.b.algebra.share y x	1		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.laws.recover	∀ (x y : m.q.P), m.q.b.algebra.share x (m.q.b.algebra.share x y) = y	1		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.laws.respect	"∀ (x y : m.q.P),
+  m.q.b.algebra.image (m.q.b.algebra.share x y) = m.q.b.algebra.share (m.q.b.algebra.image x) (m.q.b.algebra.image y)"	1		Logos.Generation
+Logos.Creed.Interpretation	m.q.b.moved	Logos.Generation.Moves m.q.b.algebra	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.generated	Logos.Generation.Generated m.q.b.algebra	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.gift	m.q.P → m.q.P → Prop	0		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.preserves	Logos.Expression.Invariant m.q.b.algebra m.q.b.gift	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.gives	∃ x y, x ≠ y ∧ m.q.b.gift x y	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.order	Logos.Origin.Order m.q.E	0	Logos.Origin.Order	Logos.Expression
+Logos.Creed.Interpretation	m.q.b.order.before	m.q.E → m.q.E → Prop	0		Logos.Origin
+Logos.Creed.Interpretation	m.q.b.order.refl	∀ (x : m.q.E), m.q.b.order.before x x	1		Logos.Origin
+Logos.Creed.Interpretation	m.q.b.order.trans	∀ {x y z : m.q.E}, m.q.b.order.before x y → m.q.b.order.before y z → m.q.b.order.before x z	1		Logos.Origin
+Logos.Creed.Interpretation	m.q.b.order.anti	∀ {x y : m.q.E}, m.q.b.order.before x y → m.q.b.order.before y x → x = y	1		Logos.Origin
+Logos.Creed.Interpretation	m.q.b.essence	m.q.P → m.q.E	0		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.communicates	∀ (x y : m.q.P), m.q.b.gift x y → m.q.b.order.before (m.q.b.essence x) (m.q.b.essence y)	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.supplies	∀ (e : m.q.E), ∃ p, m.q.b.order.before (m.q.b.essence p) e	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.real	m.q.W → m.q.E → Prop	0		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.here	m.q.W	0		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.domain	∀ (x : m.q.E), m.q.b.real m.q.b.here x	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.b.reasons	Logos.Ground.Reason m.q.b.order m.q.b.real m.q.b.here	1		Logos.Expression
+Logos.Creed.Interpretation	m.q.c	Logos.Derivation.Calling (Logos.Expression.source m.q.b) m.q.N	0	Logos.Derivation.Calling	Logos.Articles
+Logos.Creed.Interpretation	m.q.c.jesus	m.q.P	0		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.theory	Logos.Mediator.Theory (Option m.q.P)	0	Logos.Mediator.Theory	Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.theory.human	Option m.q.P → Prop	0		Logos.Mediator
+Logos.Creed.Interpretation	m.q.c.theory.divine	Option m.q.P → Prop	0		Logos.Mediator
+Logos.Creed.Interpretation	m.q.c.theory.authorized	Option m.q.P → Nat → Prop	0		Logos.Mediator
+Logos.Creed.Interpretation	m.q.c.theory.able	Option m.q.P → Nat → Prop	0		Logos.Mediator
+Logos.Creed.Interpretation	m.q.c.theory.representative	∀ (p : Option m.q.P) (n : Nat), m.q.c.theory.authorized p n → m.q.c.theory.human p	1		Logos.Mediator
+Logos.Creed.Interpretation	m.q.c.theory.limited	∀ (p : Option m.q.P), ¬m.q.c.theory.divine p → ∃ bound, ∀ (n : Nat), m.q.c.theory.able p n → n ≤ bound	1		Logos.Mediator
+Logos.Creed.Interpretation	m.q.c.divineOnly	∀ (x : Option m.q.P), m.q.c.theory.divine x → ∃ p, x = some p	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.sent	∀ (p : m.q.P), m.q.c.theory.authorized (some p) 0 → p = (Logos.Expression.source m.q.b).word	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.known	∀ (p : m.q.P), m.q.c.theory.human (some p) → p = m.q.c.jesus	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.down	"∀ (p : Option m.q.P) (m_1 n : Nat),
+  m_1 ≤ n → Logos.Mediator.Repairs m.q.c.theory p n → Logos.Mediator.Repairs m.q.c.theory p m_1"	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.provision	∀ (n : Nat), ∃ p, Logos.Mediator.Repairs m.q.c.theory p n	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.deity	m.q.N	0		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.humanity	m.q.N	0		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.eternal	m.q.N → Prop	0		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.immortal	m.q.c.eternal m.q.c.deity	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.creature	¬m.q.c.eternal m.q.c.humanity	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.bears	m.q.P → m.q.N → Nat → Prop	0		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.start	Nat	0		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.constant	∀ (t : Nat), m.q.c.bears (Logos.Expression.source m.q.b).word m.q.c.deity t	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.humanMeaning	∀ (p : m.q.P), m.q.c.theory.human (some p) → m.q.c.bears p m.q.c.humanity m.q.c.start	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.persists	"∀ (t : Nat),
+  m.q.c.start ≤ t → m.q.c.bears m.q.c.jesus m.q.c.humanity m.q.c.start → m.q.c.bears m.q.c.jesus m.q.c.humanity t"	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.c.scope	∀ (n : m.q.N) (t : Nat), m.q.c.bears (Logos.Expression.source m.q.b).word n t → n = m.q.c.deity ∨ n = m.q.c.humanity	1		Logos.Derivation
+Logos.Creed.Interpretation	m.q.v	Logos.Logic.Meaning	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.h	Logos.Articles.Story (Logos.Derivation.mission m.q.c) m.q.v	0	Logos.Articles.Story	Logos.Articles
+Logos.Creed.Interpretation	m.q.h.lives	m.q.P → m.q.N → Nat → Prop	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.h.death	Nat	0		Logos.Articles
+Logos.Creed.Interpretation	m.q.h.first	(Logos.Derivation.mission m.q.c).life.conception ≤ m.q.h.death	1		Logos.Articles
+Logos.Creed.Interpretation	m.q.h.mortal	¬m.q.h.lives (Logos.Derivation.mission m.q.c).life.jesus (Logos.Derivation.mission m.q.c).life.human m.q.h.death	1		Logos.Articles
+Logos.Creed.Interpretation	m.q.h.eternal	∀ (t : Nat), m.q.h.lives (Logos.Derivation.mission m.q.c).life.word (Logos.Derivation.mission m.q.c).life.divine t	1		Logos.Articles
+Logos.Creed.Interpretation	m.q.h.interpretation	"Logos.Joint.Risen m.q.v ↔
+  ∃ t,
+    m.q.h.death < t ∧
+      m.q.h.lives (Logos.Derivation.mission m.q.c).life.jesus (Logos.Derivation.mission m.q.c).life.human t"	1		Logos.Articles
+Logos.Creed.Interpretation	m.q.h.persists	"∀ (t : Nat),
+  m.q.h.death < t →
+    m.q.h.lives (Logos.Derivation.mission m.q.c).life.jesus (Logos.Derivation.mission m.q.c).life.human t →
+      m.q.h.lives (Logos.Derivation.mission m.q.c).life.jesus (Logos.Derivation.mission m.q.c).life.human (t + 1)"	1		Logos.Articles
+Logos.Creed.Interpretation	m.q.reports	Logos.Witness.Record m.q.S m.q.R	0	Logos.Witness.Record	Logos.Articles
+Logos.Creed.Interpretation	m.q.reports.path	m.q.R → m.q.S → Prop	0		Logos.Witness
+Logos.Creed.Interpretation	m.q.reports.says	m.q.R → Prop	0		Logos.Witness
+Logos.Creed.Interpretation	m.q.reports.allowed	(m.q.S → Prop) → Prop	0		Logos.Witness
+Logos.Creed.Interpretation	m.prayer	Logos.Articles.Prayer m.q	0	Logos.Articles.Prayer	Logos.Creed
+Logos.Creed.Interpretation	m.prayer.address	m.q.I → m.q.P	0		Logos.Making
+Logos.Creed.Interpretation	m.prayer.initial	m.q.I	0		Logos.Making
+Logos.Creed.Interpretation	m.prayer.passes	m.q.I → m.q.I → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.prayer.taught	m.q.divine.role (m.prayer.address m.prayer.initial) = Logos.Communion.Profile.unoriginate	1		Logos.Making
+Logos.Creed.Interpretation	m.prayer.received	∀ (i : m.q.I), Logos.Walk m.prayer.passes m.prayer.initial i	1		Logos.Making
+Logos.Creed.Interpretation	m.prayer.kept	∀ (i j : m.q.I), m.prayer.passes i j → m.prayer.address i = m.prayer.address j	1		Logos.Making
+Logos.Creed.Interpretation	m.ability	Logos.Articles.PowersOf m.q	0	Logos.Articles.PowersOf	Logos.Creed
+Logos.Creed.Interpretation	m.ability.Observation	Type	0		Logos.Making
+Logos.Creed.Interpretation	m.ability.Outcome	Type	0		Logos.Making
+Logos.Creed.Interpretation	m.ability.see	m.q.E → m.q.W → m.ability.Observation	0		Logos.Making
+Logos.Creed.Interpretation	m.ability.offer	m.q.E → m.q.I → m.ability.Outcome → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.ability.image	m.q.P → m.q.W → m.ability.Observation	0		Logos.Making
+Logos.Creed.Interpretation	m.works	Logos.Articles.Craft m.q	0	Logos.Articles.Craft	Logos.Creed
+Logos.Creed.Interpretation	m.works.made	m.q.E → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.works.visible	m.q.E → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.works.first	m.q.E → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.works.rank	m.q.E → Nat	0		Logos.Making
+Logos.Creed.Interpretation	m.works.step	m.q.E → m.q.E → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.works.through	m.q.P → m.q.E → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.works.stages	"∀ (x : m.q.E),
+  m.works.made x → m.works.first x ∨ ∃ y, m.works.made y ∧ m.works.rank y < m.works.rank x ∧ m.works.step y x"	1		Logos.Making
+Logos.Creed.Interpretation	m.works.begun	∀ (x : m.q.E), m.works.first x → m.works.through m.q.word x	1		Logos.Making
+Logos.Creed.Interpretation	m.works.retained	∀ (p : m.q.P) (y x : m.q.E), m.works.through p y → m.works.step y x → m.works.through p x	1		Logos.Making
+Logos.Creed.Interpretation	m.works.noSelf	∀ (p : m.q.P), ¬m.works.through p (m.q.b.essence p)	1		Logos.Making
+Logos.Creed.Interpretation	m.works.witnessed	(∃ x, m.works.made x ∧ m.works.visible x) ∧ ∃ y, m.works.made y ∧ ¬m.works.visible y	1		Logos.Making
+Logos.Creed.Interpretation	m.prior	Logos.Articles.Prior m.q	0	Logos.Articles.Prior	Logos.Creed
+Logos.Creed.Interpretation	m.prior.before	m.q.W → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.prior.present	m.q.W → m.q.P → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.prior.byNature	∀ (w : m.q.W) (p : m.q.P), m.q.b.real w (m.q.b.essence p) → m.prior.present w p	1		Logos.Making
+Logos.Creed.Interpretation	m.prior.glory	m.q.W → m.q.P → m.q.P → Prop	0		Logos.Making
+Logos.Creed.Interpretation	m.prior.shown	∃ w, m.prior.before w ∧ m.prior.glory w m.q.father m.q.word	1		Logos.Making
+Logos.Creed.Interpretation	m.charge	Logos.Articles.Commission m.q	0	Logos.Articles.Commission	Logos.Creed
+Logos.Creed.Interpretation	m.charge.people	m.q.I → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.entrusted	∃ i, m.charge.people i	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.need	m.q.I → Nat	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.intends	m.q.P → Logos.Articles.Aim m.q.I → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.sent	m.charge.intends m.q.word Logos.Articles.Aim.will	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.custody	"∀ (p : m.q.P) (i : m.q.I),
+  m.charge.intends p Logos.Articles.Aim.will → m.charge.people i → m.charge.intends p (Logos.Articles.Aim.preserve i)"	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.rescue	"∀ (p : m.q.P) (i : m.q.I),
+  m.charge.intends p (Logos.Articles.Aim.preserve i) → m.charge.intends p (Logos.Articles.Aim.raise i)"	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.charge.hope	"∀ (p : m.q.P) (i : m.q.I),
+  m.charge.intends p (Logos.Articles.Aim.raise i) → m.charge.intends p (Logos.Articles.Aim.life i)"	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending	Logos.Articles.Sending m.q	0	Logos.Articles.Sending	Logos.Creed
+Logos.Creed.Interpretation	m.sending.helper	m.q.P	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending.origin	m.q.P → m.q.P → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending.mission	m.q.P → m.q.P → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending.fromFather	m.sending.origin m.q.father m.sending.helper	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending.bySon	m.sending.mission m.q.jesus m.sending.helper	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending.differentSource	∀ (x : m.q.P), ¬m.sending.origin x x	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.sending.another	∀ (x : m.q.P), ¬m.sending.mission x x	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth	Logos.Articles.Nativity m.sending	0	Logos.Articles.Nativity	Logos.Creed
+Logos.Creed.Interpretation	m.birth.Woman	Type	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.Child	Type	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.mary	m.birth.Woman	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.mother	m.birth.Child → m.birth.Woman	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.named	m.birth.Child → Option m.q.P	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.source	m.birth.Child → m.q.P	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.beforeUnion	m.birth.Child → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.virgin	m.birth.Woman → m.birth.Child → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.conceived	m.birth.Child	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.delivered	m.birth.Child	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.toMary	m.birth.mother m.birth.conceived = m.birth.mary	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.attribution	m.birth.source m.birth.conceived = m.sending.helper	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.chronology	m.birth.beforeUnion m.birth.conceived	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.condition	m.birth.virgin m.birth.mary m.birth.conceived	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.carried	m.birth.Child → m.birth.Child → Prop	0		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.continuous	∀ (a b : m.birth.Child), m.birth.carried a b → a = b	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.chain	Logos.Walk m.birth.carried m.birth.conceived m.birth.delivered	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.birth.record	m.birth.named m.birth.delivered = some m.q.jesus	1		Logos.Redeemer
+Logos.Creed.Interpretation	m.account	Logos.Articles.Narrative m.q	0	Logos.Articles.Narrative	Logos.Creed
+Logos.Creed.Interpretation	m.account.Ref	Type	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.who	m.account.Ref → Option m.q.P	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.tick	m.account.Ref → Nat	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.next	m.account.Ref → m.account.Ref → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.transfer	∀ (i j : m.account.Ref), m.account.next i j → m.account.who i = m.account.who j	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.later	∀ (i j : m.account.Ref), m.account.next i j → m.account.tick i < m.account.tick j	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.order	m.account.Ref	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.cross	m.account.Ref	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.expiry	m.account.Ref	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.grave	m.account.Ref	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.pilate	m.account.Ref → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.crucified	m.account.Ref → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.dead	m.account.Ref → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.buried	m.account.Ref → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.account.subject	m.account.who m.account.order = some m.q.jesus	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.court	m.account.pilate m.account.order	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.nail	m.account.crucified m.account.cross	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.death	m.account.dead m.account.expiry	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.tomb	m.account.buried m.account.grave	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.handed	m.account.next m.account.order m.account.cross	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.final	m.account.next m.account.cross m.account.expiry	1		Logos.Custody
+Logos.Creed.Interpretation	m.account.laid	m.account.next m.account.expiry m.account.grave	1		Logos.Custody
+Logos.Creed.Interpretation	m.servant	Logos.Articles.Exposition m.account	0	Logos.Articles.Exposition	Logos.Creed
+Logos.Creed.Interpretation	m.servant.servant	m.q.P	0		Logos.Custody
+Logos.Creed.Interpretation	m.servant.expounded	m.q.P → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.servant.reference	Logos.ExactlyOne m.servant.expounded	1		Logos.Custody
+Logos.Creed.Interpretation	m.servant.passage	m.servant.expounded m.servant.servant	1		Logos.Custody
+Logos.Creed.Interpretation	m.servant.teaching	m.servant.expounded m.q.jesus	1		Logos.Custody
+Logos.Creed.Interpretation	m.servant.forSins	m.account.Ref → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.servant.confession	m.servant.forSins m.account.expiry	1		Logos.Custody
+Logos.Creed.Interpretation	m.servant.heals	m.q.P → m.q.I → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.servant.included	m.q.I → Prop	0		Logos.Custody
+Logos.Creed.Interpretation	m.servant.someone	∃ i, m.servant.included i	1		Logos.Custody
+Logos.Creed.Interpretation	m.servant.wounds	∀ (i : m.q.I), m.servant.included i → m.servant.heals m.servant.servant i	1		Logos.Custody
+Logos.Creed.Interpretation	m.days	Logos.Articles.Calendar m.q	0	Logos.Articles.Calendar	Logos.Creed
+Logos.Creed.Interpretation	m.days.sabbath	Nat	0		Logos.Pascha
+Logos.Creed.Interpretation	m.days.visit	Nat	0		Logos.Pascha
+Logos.Creed.Interpretation	m.days.afterPreparation	m.days.sabbath = m.q.died + 1	1		Logos.Pascha
+Logos.Creed.Interpretation	m.days.firstDay	m.days.visit = m.days.sabbath + 1	1		Logos.Pascha
+Logos.Creed.Interpretation	m.crown	Logos.Articles.Accession m.account	0	Logos.Articles.Accession	Logos.Creed
+Logos.Creed.Interpretation	m.crown.bearer	m.q.P	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.ascends	m.q.P → Nat → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.seat	m.q.P → Nat → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.appears	m.q.P → Nat → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.throne	Nat → Option m.q.P	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.ascent	Nat	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.coming	Nat	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.link	m.account.who m.account.grave = some m.crown.bearer	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.ascension	m.crown.ascends m.crown.bearer m.crown.ascent	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.placed	∀ (p : m.q.P) (t : Nat), m.crown.ascends p t → m.crown.seat p t	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.installed	∀ (p : m.q.P) (t : Nat), m.crown.seat p t → m.crown.throne t = some p	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.after	m.q.third ≤ m.crown.ascent	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.later	m.crown.ascent < m.crown.coming	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.crown.announced	∀ (p : m.q.P), m.crown.ascends p m.crown.ascent → m.crown.appears p m.crown.coming	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons	Logos.Articles.Summons m.q	0	Logos.Articles.Summons	Logos.Creed
+Logos.Creed.Interpretation	m.summons.live	m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.dead	m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.covers	∀ (i : m.q.I), m.summons.live i ∨ m.summons.dead i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.separate	∀ (i : m.q.I), m.summons.live i → ¬m.summons.dead i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.aliveOne	∃ i, m.summons.live i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.deadOne	∃ i, m.summons.dead i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.hears	m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.emerges	m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.raised	m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.Address	Type	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.first	m.summons.Address	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.place	m.q.I → m.summons.Address	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.extendsTo	m.summons.Address → m.summons.Address → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.declared	m.summons.Address → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.start	m.summons.declared m.summons.first	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.propagate	∀ (a b : m.summons.Address), m.summons.declared a → m.summons.extendsTo a b → m.summons.declared b	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.includes	∀ (i : m.q.I), m.summons.dead i → Logos.Walk m.summons.extendsTo m.summons.first (m.summons.place i)	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.response	∀ (i : m.q.I), m.summons.dead i → m.summons.declared (m.summons.place i) → m.summons.hears i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.comes	∀ (i : m.q.I), m.summons.hears i → m.summons.emerges i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.summons.meaning	∀ (i : m.q.I), m.summons.dead i → m.summons.emerges i → m.summons.raised i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.court	Logos.Articles.Judgment m.crown m.summons	0	Logos.Articles.Judgment	Logos.Creed
+Logos.Creed.Interpretation	m.court.sentFor	m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.court.judges	m.q.P → m.q.I → Prop	0		Logos.Kingdom
+Logos.Creed.Interpretation	m.court.present	∀ (i : m.q.I), m.summons.live i → m.court.sentFor i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.court.recalled	∀ (i : m.q.I), m.summons.raised i → m.court.sentFor i	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.court.court	"∀ (p : m.q.P) (i : m.q.I),
+  m.crown.appears p m.crown.coming → m.crown.throne m.crown.coming = some p → m.court.sentFor i → m.court.judges p i"	1		Logos.Kingdom
+Logos.Creed.Interpretation	m.lord	m.q.P → Prop	0		Logos.Creed
+Logos.Creed.Interpretation	m.promise	Logos.Articles.Promise m.sending	0	Logos.Articles.Promise	Logos.Creed
+Logos.Creed.Interpretation	m.promise.dwells	m.q.P → m.q.I → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.hasGuest	∃ i, m.promise.dwells m.sending.helper i	1		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.belongs	m.q.I → m.q.P → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.withChrist	∀ (i : m.q.I), m.promise.dwells m.sending.helper i → m.promise.belongs i m.q.jesus	1		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.pledged	m.q.P → m.q.I → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.share	∀ (i : m.q.I), m.promise.belongs i m.q.word → m.q.lives m.q.jesus m.q.third → m.promise.pledged m.q.father i	1		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.revivesThrough	m.q.P → m.q.P → m.q.I → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.promise.fulfill	"∀ (i : m.q.I) (p : m.q.P),
+  m.promise.pledged m.q.father i → m.promise.dwells p i → m.promise.revivesThrough m.q.father p i"	1		Logos.Spirit
+Logos.Creed.Interpretation	m.honor	Logos.Articles.Honor m.q	0	Logos.Articles.Honor	Logos.Creed
+Logos.Creed.Interpretation	m.honor.worship	m.q.P → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.honor.glory	m.q.P → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.honor.father	m.honor.worship m.q.father	1		Logos.Spirit
+Logos.Creed.Interpretation	m.honor.glorify	∀ (p : m.q.P), m.honor.worship p → m.honor.glory p	1		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle	Logos.Articles.Prophecy m.sending	0	Logos.Articles.Prophecy	Logos.Creed
+Logos.Creed.Interpretation	m.oracle.Text	Type	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.prophet	m.q.I	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.first	m.oracle.Text	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.last	m.oracle.Text	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.copied	m.oracle.Text → m.oracle.Text → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.transmission	Logos.Walk m.oracle.copied m.oracle.first m.oracle.last	1		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.moved	m.q.P → m.q.I → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.speaks	m.q.I → m.oracle.Text → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.behind	m.q.P → m.oracle.Text → Prop	0		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.human	m.oracle.speaks m.oracle.prophet m.oracle.first	1		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.inspiration	m.oracle.moved m.sending.helper m.oracle.prophet	1		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.credited	∀ (p : m.q.P) (i : m.q.I) (x : m.oracle.Text), m.oracle.moved p i → m.oracle.speaks i x → m.oracle.behind p x	1		Logos.Spirit
+Logos.Creed.Interpretation	m.oracle.faithful	∀ (p : m.q.P) (x y : m.oracle.Text), m.oracle.copied x y → m.oracle.behind p x → m.oracle.behind p y	1		Logos.Spirit
+Logos.Creed.Interpretation	m.assembly	Logos.Articles.Fellowship m.q	0	Logos.Articles.Fellowship	Logos.Creed
+Logos.Creed.Interpretation	m.assembly.Body	Type	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.Gift	Type	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.member	m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.body	m.q.I → m.assembly.Body	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.gift	m.q.I → m.assembly.Gift	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.first	m.q.I	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.sends	m.q.I → m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.start	m.assembly.member m.assembly.first	1		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.charter	∀ (i : m.q.I), m.assembly.member i → Logos.Walk m.assembly.sends m.assembly.first i	1		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.unites	∀ (i j : m.q.I), m.assembly.sends i j → m.assembly.body i = m.assembly.body j	1		Logos.Assembly
+Logos.Creed.Interpretation	m.assembly.variety	∃ i, m.assembly.member i ∧ m.assembly.gift i ≠ m.assembly.gift m.assembly.first	1		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach	Logos.Articles.Outreach m.assembly	0	Logos.Articles.Outreach	Logos.Creed
+Logos.Creed.Interpretation	m.outreach.People	Type	0		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.apostolic	m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.setApart	m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.membersSent	m.q.I → m.outreach.People → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.people	m.outreach.People	0		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.neighbor	m.outreach.People → m.outreach.People → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.network	∀ (x : m.outreach.People), Logos.Walk m.outreach.neighbor m.outreach.people x	1		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.founded	m.outreach.apostolic m.assembly.first	1		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.dedication	∀ (i : m.q.I), m.outreach.apostolic i → m.outreach.setApart i	1		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.through	∀ (i j : m.q.I), m.assembly.sends i j → m.outreach.setApart i → m.outreach.setApart j	1		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.homeland	m.outreach.membersSent m.assembly.first m.outreach.people	1		Logos.Assembly
+Logos.Creed.Interpretation	m.outreach.frontier	"∀ (i : m.q.I) (x y : m.outreach.People),
+  m.assembly.member i →
+    m.outreach.membersSent i x → m.outreach.neighbor x y → ∃ j, m.assembly.member j ∧ m.outreach.membersSent j y"	1		Logos.Assembly
+Logos.Creed.Interpretation	m.wash	Logos.Articles.Washing m.assembly	0	Logos.Articles.Washing	Logos.Creed
+Logos.Creed.Interpretation	m.wash.Kind	Type	0		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.rite	m.q.I → m.wash.Kind	0		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.joins	m.wash.Kind → m.assembly.Body → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.belongs	∀ (i : m.q.I), m.assembly.member i → m.wash.joins (m.wash.rite i) (m.assembly.body i)	1		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.sameName	∀ (k l : m.wash.Kind) (b : m.assembly.Body), m.wash.joins k b → m.wash.joins l b → k = l	1		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.turns	m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.inName	m.q.I → m.q.P → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.commissioned	∀ (i : m.q.I), m.assembly.member i → m.wash.inName i m.q.jesus	1		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.forgiven	m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.promise	∀ (i : m.q.I), m.wash.turns i → m.wash.inName i m.q.word → m.wash.forgiven i	1		Logos.Assembly
+Logos.Creed.Interpretation	m.wash.response	∃ i, m.assembly.member i ∧ m.wash.turns i	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future	Logos.Articles.Renewal m.crown	0	Logos.Articles.Renewal	Logos.Creed
+Logos.Creed.Interpretation	m.future.beginning	Nat	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.future	m.crown.coming ≤ m.future.beginning	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.welcomed	m.q.I → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.home	m.q.I → Nat → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.old	m.q.I → Nat → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.tears	m.q.I → Nat → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.perishes	m.q.I → Nat → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.alive	m.q.I → Nat → Prop	0		Logos.Assembly
+Logos.Creed.Interpretation	m.future.guests	∃ i, m.future.welcomed i	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.dwell	∀ (i : m.q.I), m.future.welcomed i → m.future.home i m.future.beginning	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.stays	∀ (i : m.q.I) (t : Nat), m.future.beginning ≤ t → m.future.home i t → m.future.home i (t + 1)	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.passes	∀ (i : m.q.I) (t : Nat), m.future.home i t → ¬m.future.old i t	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.grief	∀ (i : m.q.I) (t : Nat), m.future.tears i t → m.future.old i t	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.death	∀ (i : m.q.I) (t : Nat), m.future.perishes i t → m.future.old i t	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.enter	∀ (i : m.q.I), m.future.welcomed i → m.future.alive i m.future.beginning	1		Logos.Assembly
+Logos.Creed.Interpretation	m.future.continuity	∀ (i : m.q.I) (t : Nat), m.future.alive i t → ¬m.future.perishes i t → m.future.alive i (t + 1)	1		Logos.Assembly
+Canon.Sovereignty.Scene	m.m	Canon.Life.Account	0	Canon.Life.Account	Canon.AllClauses
+Canon.Sovereignty.Scene	m.m.a	Canon.Free.Data	0	Canon.Free.Data	Canon.Life
+Canon.Sovereignty.Scene	m.m.a.E	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.P	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.W	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.I	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.N	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Observation	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Outcome	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Woman	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Child	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Ref	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Text	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Body	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Gift	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.People	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.Kind	Type	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.father	m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.word	m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.jesus	m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.spirit	m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.helper	m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.essence	m.m.a.P → m.m.a.E	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.before	m.m.a.E → m.m.a.E → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.real	m.m.a.W → m.m.a.E → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.positive	(m.m.a.E → Prop) → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.address	m.m.a.I → m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.see	m.m.a.E → m.m.a.W → m.m.a.Observation	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.offer	m.m.a.E → m.m.a.I → m.m.a.Outcome → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.image	m.m.a.P → m.m.a.W → m.m.a.Observation	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.made	m.m.a.E → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.visible	m.m.a.E → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.through	m.m.a.P → m.m.a.E → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.begotten	m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.present	m.m.a.W → m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.prior	m.m.a.W → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.gloryBefore	m.m.a.W → m.m.a.P → m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.people	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.goalLife	m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.goalRaise	m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.need	m.m.a.I → Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.authorized	Option m.m.a.P → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.able	Option m.m.a.P → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.human	Option m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.divine	Option m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.mary	m.m.a.Woman	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.mother	m.m.a.Child → m.m.a.Woman	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.named	m.m.a.Child → Option m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.source	m.m.a.Child → m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.beforeUnion	m.m.a.Child → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.virgin	m.m.a.Woman → m.m.a.Child → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.conceived	m.m.a.Child	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.delivered	m.m.a.Child	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.deity	m.m.a.N	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.humanity	m.m.a.N	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.eternal	m.m.a.N → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.bears	m.m.a.P → m.m.a.N → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.start	Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.who	m.m.a.Ref → Option m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.tick	m.m.a.Ref → Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.order	m.m.a.Ref	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.cross	m.m.a.Ref	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.expiry	m.m.a.Ref	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.grave	m.m.a.Ref	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.pilate	m.m.a.Ref → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.crucified	m.m.a.Ref → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.deadAt	m.m.a.Ref → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.buried	m.m.a.Ref → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.forSins	m.m.a.Ref → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.heals	m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.included	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.livesAs	m.m.a.P → m.m.a.N → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.died	Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.event	Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.ascends	m.m.a.P → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.seat	m.m.a.P → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.appears	m.m.a.P → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.throne	Nat → Option m.m.a.P	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.ascent	Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.coming	Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.judges	m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.dead	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.live	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.lord	m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.dwells	m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.revives	m.m.a.P → m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.origin	m.m.a.P → m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.mission	m.m.a.P → m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.worship	m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.glory	m.m.a.P → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.prophet	m.m.a.I	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.firstWord	m.m.a.Text	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.lastWord	m.m.a.Text	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.moved	m.m.a.P → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.speaks	m.m.a.I → m.m.a.Text → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.behind	m.m.a.P → m.m.a.Text → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.member	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.body	m.m.a.I → m.m.a.Body	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.gift	m.m.a.I → m.m.a.Gift	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.first	m.m.a.I	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.sends	m.m.a.I → m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.apostolic	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.setApart	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.membersSent	m.m.a.I → m.m.a.People → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.rite	m.m.a.I → m.m.a.Kind	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.turns	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.forgiven	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.hears	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.emerges	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.raised	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.beginning	Nat	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.welcomed	m.m.a.I → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.home	m.m.a.I → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.tears	m.m.a.I → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.perishes	m.m.a.I → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.a.alive	m.m.a.I → Nat → Prop	0		Canon.Free
+Canon.Sovereignty.Scene	m.m.readers	Canon.Paul.Readers m.m.a.I	0	Canon.Paul.Readers	Canon.Life
+Canon.Sovereignty.Scene	m.m.readers.six	m.m.a.I → Prop	0		Canon.Paul
+Canon.Sovereignty.Scene	m.m.readers.fifteen	m.m.a.I → Prop	0		Canon.Paul
+Canon.Sovereignty.Scene	m.m.readers.justified	m.m.a.I → Prop	0		Canon.Paul
+Canon.Sovereignty.Scene	m.m.bound	m.m.a.I → Prop	0		Canon.Life
+Canon.Sovereignty.Scene	m.d	Canon.OneStory.Notes m.m	0	Canon.OneStory.Notes	Canon.AllClauses
+Canon.Sovereignty.Scene	m.d.Saying	Type	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.a	m.d.Saying	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.b	m.d.Saying	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.about	m.d.Saying → m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.found	m.m.a.P	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.brought	m.m.a.P	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.calls	m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.christ	m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.reports	m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.abides	m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.gives	m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.d.david	m.m.a.P → Prop	0		Canon.OneStory
+Canon.Sovereignty.Scene	m.log	Canon.SelfReport.Log	0	Canon.SelfReport.Log	Canon.AllClauses
+Canon.Sovereignty.Scene	m.log.text	Canon.SelfReport.Title → Prop	0		Canon.SelfReport
+Canon.Sovereignty.Scene	m.log.said	Canon.SelfReport.Title → Prop	0		Canon.SelfReport
+Canon.Sovereignty.Scene	m.log.thought	Canon.SelfReport.Title → Prop	0		Canon.SelfReport
+Canon.Sovereignty.Scene	m.aim	Canon.Sovereignty.Right m.m	0		Canon.AllClauses
+Canon.Sovereignty.Scene	m.authority	Canon.Sovereignty.Right m.m	0		Canon.AllClauses
+Canon.Sovereignty.Scene	m.reply	m.m.a.I → Prop	0		Canon.AllClauses
+Canon.Source.Domain	m.X	Type	0		Canon.Source
+Canon.Source.Domain	m.made	m.X → Prop	0		Canon.Source
+Canon.Source.Domain	m.via	m.X → m.X → Prop	0		Canon.Source
+Canon.SelfReport.Log	m.text	Canon.SelfReport.Title → Prop	0		Canon.SelfReport
+Canon.SelfReport.Log	m.said	Canon.SelfReport.Title → Prop	0		Canon.SelfReport
+Canon.SelfReport.Log	m.thought	Canon.SelfReport.Title → Prop	0		Canon.SelfReport
+Canon.Paul.Trial	m.X	Type	0		Canon.Paul
+Canon.Paul.Trial	m.audience	Canon.Paul.Readers m.X	0	Canon.Paul.Readers	Canon.Paul
+Canon.Paul.Trial	m.audience.six	m.X → Prop	0		Canon.Paul
+Canon.Paul.Trial	m.audience.fifteen	m.X → Prop	0		Canon.Paul
+Canon.Paul.Trial	m.audience.justified	m.X → Prop	0		Canon.Paul
+Canon.Paul.Trial	m.bound	m.X → Prop	0		Canon.Paul
+Canon.Paul.Trial	m.event	Prop	0		Canon.Paul
+Canon.Life.Account	m.a	Canon.Free.Data	0	Canon.Free.Data	Canon.Life
+Canon.Life.Account	m.a.E	Type	0		Canon.Free
+Canon.Life.Account	m.a.P	Type	0		Canon.Free
+Canon.Life.Account	m.a.W	Type	0		Canon.Free
+Canon.Life.Account	m.a.I	Type	0		Canon.Free
+Canon.Life.Account	m.a.N	Type	0		Canon.Free
+Canon.Life.Account	m.a.Observation	Type	0		Canon.Free
+Canon.Life.Account	m.a.Outcome	Type	0		Canon.Free
+Canon.Life.Account	m.a.Woman	Type	0		Canon.Free
+Canon.Life.Account	m.a.Child	Type	0		Canon.Free
+Canon.Life.Account	m.a.Ref	Type	0		Canon.Free
+Canon.Life.Account	m.a.Text	Type	0		Canon.Free
+Canon.Life.Account	m.a.Body	Type	0		Canon.Free
+Canon.Life.Account	m.a.Gift	Type	0		Canon.Free
+Canon.Life.Account	m.a.People	Type	0		Canon.Free
+Canon.Life.Account	m.a.Kind	Type	0		Canon.Free
+Canon.Life.Account	m.a.father	m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.word	m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.jesus	m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.spirit	m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.helper	m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.essence	m.a.P → m.a.E	0		Canon.Free
+Canon.Life.Account	m.a.before	m.a.E → m.a.E → Prop	0		Canon.Free
+Canon.Life.Account	m.a.real	m.a.W → m.a.E → Prop	0		Canon.Free
+Canon.Life.Account	m.a.positive	(m.a.E → Prop) → Prop	0		Canon.Free
+Canon.Life.Account	m.a.address	m.a.I → m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.see	m.a.E → m.a.W → m.a.Observation	0		Canon.Free
+Canon.Life.Account	m.a.offer	m.a.E → m.a.I → m.a.Outcome → Prop	0		Canon.Free
+Canon.Life.Account	m.a.image	m.a.P → m.a.W → m.a.Observation	0		Canon.Free
+Canon.Life.Account	m.a.made	m.a.E → Prop	0		Canon.Free
+Canon.Life.Account	m.a.visible	m.a.E → Prop	0		Canon.Free
+Canon.Life.Account	m.a.through	m.a.P → m.a.E → Prop	0		Canon.Free
+Canon.Life.Account	m.a.begotten	m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.present	m.a.W → m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.prior	m.a.W → Prop	0		Canon.Free
+Canon.Life.Account	m.a.gloryBefore	m.a.W → m.a.P → m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.people	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.goalLife	m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.goalRaise	m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.need	m.a.I → Nat	0		Canon.Free
+Canon.Life.Account	m.a.authorized	Option m.a.P → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.able	Option m.a.P → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.human	Option m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.divine	Option m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.mary	m.a.Woman	0		Canon.Free
+Canon.Life.Account	m.a.mother	m.a.Child → m.a.Woman	0		Canon.Free
+Canon.Life.Account	m.a.named	m.a.Child → Option m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.source	m.a.Child → m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.beforeUnion	m.a.Child → Prop	0		Canon.Free
+Canon.Life.Account	m.a.virgin	m.a.Woman → m.a.Child → Prop	0		Canon.Free
+Canon.Life.Account	m.a.conceived	m.a.Child	0		Canon.Free
+Canon.Life.Account	m.a.delivered	m.a.Child	0		Canon.Free
+Canon.Life.Account	m.a.deity	m.a.N	0		Canon.Free
+Canon.Life.Account	m.a.humanity	m.a.N	0		Canon.Free
+Canon.Life.Account	m.a.eternal	m.a.N → Prop	0		Canon.Free
+Canon.Life.Account	m.a.bears	m.a.P → m.a.N → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.start	Nat	0		Canon.Free
+Canon.Life.Account	m.a.who	m.a.Ref → Option m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.tick	m.a.Ref → Nat	0		Canon.Free
+Canon.Life.Account	m.a.order	m.a.Ref	0		Canon.Free
+Canon.Life.Account	m.a.cross	m.a.Ref	0		Canon.Free
+Canon.Life.Account	m.a.expiry	m.a.Ref	0		Canon.Free
+Canon.Life.Account	m.a.grave	m.a.Ref	0		Canon.Free
+Canon.Life.Account	m.a.pilate	m.a.Ref → Prop	0		Canon.Free
+Canon.Life.Account	m.a.crucified	m.a.Ref → Prop	0		Canon.Free
+Canon.Life.Account	m.a.deadAt	m.a.Ref → Prop	0		Canon.Free
+Canon.Life.Account	m.a.buried	m.a.Ref → Prop	0		Canon.Free
+Canon.Life.Account	m.a.forSins	m.a.Ref → Prop	0		Canon.Free
+Canon.Life.Account	m.a.heals	m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.included	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.livesAs	m.a.P → m.a.N → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.died	Nat	0		Canon.Free
+Canon.Life.Account	m.a.event	Prop	0		Canon.Free
+Canon.Life.Account	m.a.ascends	m.a.P → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.seat	m.a.P → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.appears	m.a.P → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.throne	Nat → Option m.a.P	0		Canon.Free
+Canon.Life.Account	m.a.ascent	Nat	0		Canon.Free
+Canon.Life.Account	m.a.coming	Nat	0		Canon.Free
+Canon.Life.Account	m.a.judges	m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.dead	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.live	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.lord	m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.dwells	m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.revives	m.a.P → m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.origin	m.a.P → m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.mission	m.a.P → m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.worship	m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.glory	m.a.P → Prop	0		Canon.Free
+Canon.Life.Account	m.a.prophet	m.a.I	0		Canon.Free
+Canon.Life.Account	m.a.firstWord	m.a.Text	0		Canon.Free
+Canon.Life.Account	m.a.lastWord	m.a.Text	0		Canon.Free
+Canon.Life.Account	m.a.moved	m.a.P → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.speaks	m.a.I → m.a.Text → Prop	0		Canon.Free
+Canon.Life.Account	m.a.behind	m.a.P → m.a.Text → Prop	0		Canon.Free
+Canon.Life.Account	m.a.member	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.body	m.a.I → m.a.Body	0		Canon.Free
+Canon.Life.Account	m.a.gift	m.a.I → m.a.Gift	0		Canon.Free
+Canon.Life.Account	m.a.first	m.a.I	0		Canon.Free
+Canon.Life.Account	m.a.sends	m.a.I → m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.apostolic	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.setApart	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.membersSent	m.a.I → m.a.People → Prop	0		Canon.Free
+Canon.Life.Account	m.a.rite	m.a.I → m.a.Kind	0		Canon.Free
+Canon.Life.Account	m.a.turns	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.forgiven	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.hears	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.emerges	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.raised	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.beginning	Nat	0		Canon.Free
+Canon.Life.Account	m.a.welcomed	m.a.I → Prop	0		Canon.Free
+Canon.Life.Account	m.a.home	m.a.I → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.tears	m.a.I → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.perishes	m.a.I → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.a.alive	m.a.I → Nat → Prop	0		Canon.Free
+Canon.Life.Account	m.readers	Canon.Paul.Readers m.a.I	0	Canon.Paul.Readers	Canon.Life
+Canon.Life.Account	m.readers.six	m.a.I → Prop	0		Canon.Paul
+Canon.Life.Account	m.readers.fifteen	m.a.I → Prop	0		Canon.Paul
+Canon.Life.Account	m.readers.justified	m.a.I → Prop	0		Canon.Paul
+Canon.Life.Account	m.bound	m.a.I → Prop	0		Canon.Life
+Canon.Free.Data	m.E	Type	0		Canon.Free
+Canon.Free.Data	m.P	Type	0		Canon.Free
+Canon.Free.Data	m.W	Type	0		Canon.Free
+Canon.Free.Data	m.I	Type	0		Canon.Free
+Canon.Free.Data	m.N	Type	0		Canon.Free
+Canon.Free.Data	m.Observation	Type	0		Canon.Free
+Canon.Free.Data	m.Outcome	Type	0		Canon.Free
+Canon.Free.Data	m.Woman	Type	0		Canon.Free
+Canon.Free.Data	m.Child	Type	0		Canon.Free
+Canon.Free.Data	m.Ref	Type	0		Canon.Free
+Canon.Free.Data	m.Text	Type	0		Canon.Free
+Canon.Free.Data	m.Body	Type	0		Canon.Free
+Canon.Free.Data	m.Gift	Type	0		Canon.Free
+Canon.Free.Data	m.People	Type	0		Canon.Free
+Canon.Free.Data	m.Kind	Type	0		Canon.Free
+Canon.Free.Data	m.father	m.P	0		Canon.Free
+Canon.Free.Data	m.word	m.P	0		Canon.Free
+Canon.Free.Data	m.jesus	m.P	0		Canon.Free
+Canon.Free.Data	m.spirit	m.P	0		Canon.Free
+Canon.Free.Data	m.helper	m.P	0		Canon.Free
+Canon.Free.Data	m.essence	m.P → m.E	0		Canon.Free
+Canon.Free.Data	m.before	m.E → m.E → Prop	0		Canon.Free
+Canon.Free.Data	m.real	m.W → m.E → Prop	0		Canon.Free
+Canon.Free.Data	m.positive	(m.E → Prop) → Prop	0		Canon.Free
+Canon.Free.Data	m.address	m.I → m.P	0		Canon.Free
+Canon.Free.Data	m.see	m.E → m.W → m.Observation	0		Canon.Free
+Canon.Free.Data	m.offer	m.E → m.I → m.Outcome → Prop	0		Canon.Free
+Canon.Free.Data	m.image	m.P → m.W → m.Observation	0		Canon.Free
+Canon.Free.Data	m.made	m.E → Prop	0		Canon.Free
+Canon.Free.Data	m.visible	m.E → Prop	0		Canon.Free
+Canon.Free.Data	m.through	m.P → m.E → Prop	0		Canon.Free
+Canon.Free.Data	m.begotten	m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.present	m.W → m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.prior	m.W → Prop	0		Canon.Free
+Canon.Free.Data	m.gloryBefore	m.W → m.P → m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.people	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.goalLife	m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.goalRaise	m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.need	m.I → Nat	0		Canon.Free
+Canon.Free.Data	m.authorized	Option m.P → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.able	Option m.P → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.human	Option m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.divine	Option m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.mary	m.Woman	0		Canon.Free
+Canon.Free.Data	m.mother	m.Child → m.Woman	0		Canon.Free
+Canon.Free.Data	m.named	m.Child → Option m.P	0		Canon.Free
+Canon.Free.Data	m.source	m.Child → m.P	0		Canon.Free
+Canon.Free.Data	m.beforeUnion	m.Child → Prop	0		Canon.Free
+Canon.Free.Data	m.virgin	m.Woman → m.Child → Prop	0		Canon.Free
+Canon.Free.Data	m.conceived	m.Child	0		Canon.Free
+Canon.Free.Data	m.delivered	m.Child	0		Canon.Free
+Canon.Free.Data	m.deity	m.N	0		Canon.Free
+Canon.Free.Data	m.humanity	m.N	0		Canon.Free
+Canon.Free.Data	m.eternal	m.N → Prop	0		Canon.Free
+Canon.Free.Data	m.bears	m.P → m.N → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.start	Nat	0		Canon.Free
+Canon.Free.Data	m.who	m.Ref → Option m.P	0		Canon.Free
+Canon.Free.Data	m.tick	m.Ref → Nat	0		Canon.Free
+Canon.Free.Data	m.order	m.Ref	0		Canon.Free
+Canon.Free.Data	m.cross	m.Ref	0		Canon.Free
+Canon.Free.Data	m.expiry	m.Ref	0		Canon.Free
+Canon.Free.Data	m.grave	m.Ref	0		Canon.Free
+Canon.Free.Data	m.pilate	m.Ref → Prop	0		Canon.Free
+Canon.Free.Data	m.crucified	m.Ref → Prop	0		Canon.Free
+Canon.Free.Data	m.deadAt	m.Ref → Prop	0		Canon.Free
+Canon.Free.Data	m.buried	m.Ref → Prop	0		Canon.Free
+Canon.Free.Data	m.forSins	m.Ref → Prop	0		Canon.Free
+Canon.Free.Data	m.heals	m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.included	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.livesAs	m.P → m.N → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.died	Nat	0		Canon.Free
+Canon.Free.Data	m.event	Prop	0		Canon.Free
+Canon.Free.Data	m.ascends	m.P → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.seat	m.P → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.appears	m.P → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.throne	Nat → Option m.P	0		Canon.Free
+Canon.Free.Data	m.ascent	Nat	0		Canon.Free
+Canon.Free.Data	m.coming	Nat	0		Canon.Free
+Canon.Free.Data	m.judges	m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.dead	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.live	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.lord	m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.dwells	m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.revives	m.P → m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.origin	m.P → m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.mission	m.P → m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.worship	m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.glory	m.P → Prop	0		Canon.Free
+Canon.Free.Data	m.prophet	m.I	0		Canon.Free
+Canon.Free.Data	m.firstWord	m.Text	0		Canon.Free
+Canon.Free.Data	m.lastWord	m.Text	0		Canon.Free
+Canon.Free.Data	m.moved	m.P → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.speaks	m.I → m.Text → Prop	0		Canon.Free
+Canon.Free.Data	m.behind	m.P → m.Text → Prop	0		Canon.Free
+Canon.Free.Data	m.member	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.body	m.I → m.Body	0		Canon.Free
+Canon.Free.Data	m.gift	m.I → m.Gift	0		Canon.Free
+Canon.Free.Data	m.first	m.I	0		Canon.Free
+Canon.Free.Data	m.sends	m.I → m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.apostolic	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.setApart	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.membersSent	m.I → m.People → Prop	0		Canon.Free
+Canon.Free.Data	m.rite	m.I → m.Kind	0		Canon.Free
+Canon.Free.Data	m.turns	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.forgiven	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.hears	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.emerges	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.raised	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.beginning	Nat	0		Canon.Free
+Canon.Free.Data	m.welcomed	m.I → Prop	0		Canon.Free
+Canon.Free.Data	m.home	m.I → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.tears	m.I → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.perishes	m.I → Nat → Prop	0		Canon.Free
+Canon.Free.Data	m.alive	m.I → Nat → Prop	0		Canon.Free
+Canon.Crown.Story	m.v	Canon.Sign.Scene	0	Canon.Sign.Scene	Canon.Crown
+Canon.Crown.Story	m.v.m	Canon.Reference.Record	0	Canon.Reference.Record	Canon.Sign
+Canon.Crown.Story	m.v.m.Person	Type	0		Canon.Reference
+Canon.Crown.Story	m.v.m.Saying	Type	0		Canon.Reference
+Canon.Crown.Story	m.v.m.word	m.v.m.Person	0		Canon.Reference
+Canon.Crown.Story	m.v.m.jesus	m.v.m.Person	0		Canon.Reference
+Canon.Crown.Story	m.v.m.former15	m.v.m.Saying	0		Canon.Reference
+Canon.Crown.Story	m.v.m.former30	m.v.m.Saying	0		Canon.Reference
+Canon.Crown.Story	m.v.m.about	m.v.m.Saying → m.v.m.Person → Prop	0		Canon.Reference
+Canon.Crown.Story	m.v.m.found	m.v.m.Person	0		Canon.Reference
+Canon.Crown.Story	m.v.m.presented	m.v.m.Person	0		Canon.Reference
+Canon.Crown.Story	m.v.m.callsMessiah	m.v.m.Person → Prop	0		Canon.Reference
+Canon.Crown.Story	m.v.m.messiah	m.v.m.Person → Prop	0		Canon.Reference
+Canon.Crown.Story	m.v.reports	m.v.m.Person → Prop	0		Canon.Sign
+Canon.Crown.Story	m.v.abides	m.v.m.Person → Prop	0		Canon.Sign
+Canon.Crown.Story	m.v.gives	m.v.m.Person → Prop	0		Canon.Sign
+Canon.Crown.Story	m.david	m.v.m.Person → Prop	0		Canon.Crown
+Canon.Crown.Story	m.lord	m.v.m.Person → Prop	0		Canon.Crown
+Canon.Court.Hearing	m.P	Type	0		Canon.Court
+Canon.Court.Hearing	m.I	Type	0		Canon.Court
+Canon.Court.Hearing	m.jesus	m.P	0		Canon.Court
+Canon.Court.Hearing	m.scope	m.I → Prop	0		Canon.Court
+Canon.Court.Hearing	m.judges	m.P → m.I → Prop	0		Canon.Court
+Canon.Court.Hearing	m.christ	m.P → Prop	0		Canon.Court
+Canon.Court.Hearing	m.aim	m.P → m.I → Prop	0		Canon.Court
+Canon.Court.Hearing	m.right	m.P → m.I → Prop	0		Canon.Court
+Canon.Court.Hearing	m.lord	m.P → Prop	0		Canon.Court
+Canon.Court.Hearing	m.assents	m.I → Prop	0		Canon.Court
+Canon.OneStory.Notes	d.Saying	Type	0		Canon.OneStory
+Canon.OneStory.Notes	d.a	d.Saying	0		Canon.OneStory
+Canon.OneStory.Notes	d.b	d.Saying	0		Canon.OneStory
+Canon.OneStory.Notes	d.about	d.Saying → model.a.P → Prop	0		Canon.OneStory
+Canon.OneStory.Notes	d.found	model.a.P	0		Canon.OneStory
+Canon.OneStory.Notes	d.brought	model.a.P	0		Canon.OneStory
+Canon.OneStory.Notes	d.calls	model.a.P → Prop	0		Canon.OneStory
+Canon.OneStory.Notes	d.christ	model.a.P → Prop	0		Canon.OneStory
+Canon.OneStory.Notes	d.reports	model.a.P → Prop	0		Canon.OneStory
+Canon.OneStory.Notes	d.abides	model.a.P → Prop	0		Canon.OneStory
+Canon.OneStory.Notes	d.gives	model.a.P → Prop	0		Canon.OneStory
+Canon.OneStory.Notes	d.david	model.a.P → Prop	0		Canon.OneStory

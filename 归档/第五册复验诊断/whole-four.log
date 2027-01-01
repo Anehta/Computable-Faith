@@ -1,0 +1,1128 @@
+IDENTICAL_AUX Basis.Variant.dim.eq_1
+IDENTICAL_AUX Canon.Free.Data.Repairs.eq_1
+IDENTICAL_AUX Basis.Variant.dim.eq_1
+IDENTICAL_AUX Canon.Free.Data.Repairs.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Canon.Free.Data.goal.eq_9
+IDENTICAL_AUX Canon.Free.Data.goal.eq_7
+IDENTICAL_AUX Canon.Free.Data.goal.eq_15
+IDENTICAL_AUX Canon.Free.Data.goal.eq_13
+IDENTICAL_AUX Canon.Free.Data.goal.eq_26
+IDENTICAL_AUX Canon.Free.Data.goal.eq_20
+IDENTICAL_AUX Canon.Free.Data.goal.eq_11
+IDENTICAL_AUX Canon.Free.Data.goal.eq_28
+IDENTICAL_AUX Canon.Free.Data.goal.eq_1
+IDENTICAL_AUX Canon.Free.Data.goal.eq_22
+IDENTICAL_AUX Canon.Free.Data.goal.eq_23
+IDENTICAL_AUX Canon.Free.Data.goal.eq_16
+IDENTICAL_AUX Canon.Free.Data.goal.eq_24
+IDENTICAL_AUX Canon.Free.Data.goal.eq_29
+IDENTICAL_AUX Canon.Free.Data.goal.eq_8
+IDENTICAL_AUX Canon.Free.Data.goal.eq_4
+IDENTICAL_AUX Canon.Free.Data.goal.eq_6
+IDENTICAL_AUX Canon.Free.Data.goal.eq_30
+IDENTICAL_AUX Canon.Free.Data.goal.eq_12
+IDENTICAL_AUX Canon.Free.Data.goal.eq_5
+IDENTICAL_AUX Canon.Free.Data.goal.eq_27
+IDENTICAL_AUX Canon.Free.Data.goal.eq_2
+IDENTICAL_AUX Canon.Free.Data.goal.eq_17
+IDENTICAL_AUX Canon.Free.Data.goal.eq_19
+IDENTICAL_AUX Canon.Free.Data.goal.eq_3
+IDENTICAL_AUX Canon.Free.Data.goal.eq_25
+IDENTICAL_AUX Canon.Free.Data.goal.eq_14
+IDENTICAL_AUX Canon.Free.Data.goal.eq_21
+IDENTICAL_AUX Canon.Free.Data.goal.eq_31
+IDENTICAL_AUX Canon.Free.Data.goal.eq_18
+IDENTICAL_AUX Canon.Free.Data.goal.eq_10
+IDENTICAL_AUX Logos.Joint.regular.eq_1
+IDENTICAL_AUX Logos.Joint.ordinary.eq_1
+IDENTICAL_AUX Basis.Diagram.Days.complete.eq_1
+IDENTICAL_AUX Basis.Diagram.Days.initial.eq_1
+PROJECT_MODULES 403
+PROJECT_CONSTANTS 50592
+IDENTICAL_AUX_COUNT 45
+REPLAY_SKIPPED 35289
+PARTIAL_COMPILER_HELPERS 36
+PARTIAL_AUX Basis.Letters.contains._unsafe_rec
+PARTIAL_AUX Basis.Letters.strip._unsafe_rec
+PARTIAL_AUX Basis.Spectrum.grow._unsafe_rec
+PARTIAL_AUX Logos.Dual.cover._unsafe_rec
+PARTIAL_AUX Logos.Logic.Expr.holds._unsafe_rec
+PARTIAL_AUX Logos.Logic.Expr.width._unsafe_rec
+PARTIAL_AUX Logos.Logic.Expr.test._unsafe_rec
+PARTIAL_AUX Logos.Logic.exhaust._unsafe_rec
+PARTIAL_AUX Logos.Logic.assumptions._unsafe_rec
+PARTIAL_AUX _private.Logos.Logic.0.Logos.Logic.decEqExpr.«_@».Logos.Logic._hyg.75._unsafe_rec
+PARTIAL_AUX Logos.Joint.untouched._unsafe_rec
+PARTIAL_AUX Logos.Finite.total._unsafe_rec
+PARTIAL_AUX Logos.Dynamics.history._unsafe_rec
+PARTIAL_AUX Logos.Dynamics.state._unsafe_rec
+PARTIAL_AUX Logos.Subject.Trace._unsafe_rec
+PARTIAL_AUX Logos.Theory.Omits._unsafe_rec
+PARTIAL_AUX Logos.Separation.rename._unsafe_rec
+PARTIAL_AUX Logos.Decision.compile._unsafe_rec
+PARTIAL_AUX Logos.Decision.Outcome._unsafe_rec
+PARTIAL_AUX Logos.Decision.tests._unsafe_rec
+PARTIAL_AUX Logos.Decision.height._unsafe_rec
+PARTIAL_AUX Logos.Survey.unique._unsafe_rec
+PARTIAL_AUX Logos.Scope.inside._unsafe_rec
+PARTIAL_AUX Logos.Scope.separate._unsafe_rec
+PARTIAL_AUX Canon.Scripture.unique._unsafe_rec
+PARTIAL_AUX Logos.Clean.atom._unsafe_rec
+PARTIAL_AUX Logos.Grace.stage._unsafe_rec
+PARTIAL_AUX _private.Logos.Generation.0.Logos.Generation.decEqTerm.«_@».Logos.Generation._hyg.157._unsafe_rec
+PARTIAL_AUX Logos.Generation.eval._unsafe_rec
+PARTIAL_AUX Logos.Rank.sum._unsafe_rec
+PARTIAL_AUX Logos.Powers.Word._unsafe_rec
+PARTIAL_AUX Logos.Powers.roster._unsafe_rec
+PARTIAL_AUX Logos.Powers.power._unsafe_rec
+PARTIAL_AUX Logos.Fold.repeatLetter._unsafe_rec
+PARTIAL_AUX Logos.Bits.fill._unsafe_rec
+PARTIAL_AUX Basis.Evidence.Run.run._unsafe_rec
+UNSAFE_COMPILER_STUB List.isPrefixOf._at.Basis.Letters.contains._spec_1
+UNSAFE_COMPILER_STUB Basis.Variant.good._elambda_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Basis.Variant.scene._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Spectrum.core29._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Spectrum.grow._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Spectrum.grow._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Spectrum.permitted._spec_1
+UNSAFE_COMPILER_STUB Basis.Warrant.change._elambda_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Basis.Warrant.sample._elambda_1._spec_1
+UNSAFE_COMPILER_STUB Basis.Warrant.sample._elambda_1
+UNSAFE_COMPILER_STUB Basis.Grant.fiction._elambda_1
+UNSAFE_COMPILER_STUB Basis.Grant.fiction._elambda_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Saving.selected._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Weaker.plan._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Audit.countIn._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Recheck.number._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Plain.plan._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Previous.budget._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.FinalAudit.number._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Inverse.num._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Short.menu._spec_1
+UNSAFE_COMPILER_STUB Canon.Existence.empty._elambda_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Existence.includeA0._spec_1
+UNSAFE_COMPILER_STUB Canon.Existence.point._elambda_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sign.names._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Crown.six._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Crown.text._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Dual.remove._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Dual.without._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Dual.remove._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Joint.targets._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Event.relevant._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Event.rest._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Survey.flexible._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Survey.fixed._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Survey.free._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.beqOption.«_@».Init.Data.Option.Basic._hyg.159._at.Logos.Survey.inFree._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Survey.fixed._spec_2
+UNSAFE_COMPILER_STUB List.indexOf._at.Logos.Support.compact._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.proves._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Support.allLaws._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.cuts._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.clauses._spec_1
+UNSAFE_COMPILER_STUB List.findIdx.go._at.Logos.Support.compact._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Support.proves._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.rows._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Scope.items._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Basis.allStudies._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Layers.ranks._spec_1
+UNSAFE_COMPILER_STUB List.hasDecEq._at.Logos.Layers.distinct._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Layers.tot._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Activity.idle._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Activity.tests._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Antecedents.misses._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Antecedents.misses._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Repair.allRows._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Repair.sizeAfter._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.only._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.only._spec_3
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.product._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.only._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Scripture.product._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.groups._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.groups._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.multiple._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.available._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.practices._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Scripture.brief._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Bank.witness._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Bank.objections._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Bank.single._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Bank.optionSets._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Contexts.statements._spec_3
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Contexts.statements._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Contexts.after._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Contexts.inactive._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Contexts.statements._spec_1._at.Logos.Contexts.statements._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Profiles.signed._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Profiles.blank._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Profiles.blank._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Bank.triples._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Bank.triples._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Bank.triples._spec_3
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Exchange.withoutShared._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Exchange.cleaned._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Exchange.rev._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Exchange.rev._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Exchange.made._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Canon.Word.Loss.base._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.candidates._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.outside._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.candidates._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Menu.Paths.combine._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.Paths.catalog._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.Paths.combine._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Menu.Paths.direct._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Clean.cleaned._spec_1
+UNSAFE_COMPILER_STUB Logos.Decomposition.exchange._elambda_2
+UNSAFE_COMPILER_STUB Logos.Decomposition.exchange._elambda_1
+UNSAFE_COMPILER_STUB Logos.GoldenRule.selfRule._elambda_1
+UNSAFE_COMPILER_STUB Logos.GoldenRule.recipientRule._elambda_1
+UNSAFE_COMPILER_STUB Logos.Grace.patient._elambda_2
+UNSAFE_COMPILER_STUB Logos.Grace.patient._elambda_1
+UNSAFE_COMPILER_STUB Logos.Model.divineLife._elambda_1
+UNSAFE_COMPILER_STUB Logos.Model.divineLife._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.single._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.midpoint._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.exclusive._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.exclusive._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.plane._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.rightOnly._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.single._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.midpoint._elambda_1
+UNSAFE_COMPILER_STUB Logos.Realization.source._elambda_1
+UNSAFE_COMPILER_STUB Logos.Expression.source._elambda_1
+UNSAFE_COMPILER_STUB Logos.Expression.part._elambda_1
+UNSAFE_COMPILER_STUB Logos.Expression.part._elambda_2
+UNSAFE_COMPILER_STUB Logos.Expression.exampleBasis._elambda_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Powers.grid._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Powers.grid._spec_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.worshipper._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.faculties._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.child._elambda_3
+UNSAFE_COMPILER_STUB Logos.Adaptation.commission._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.child._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.members._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.receipt._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.child._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.text._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.members._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.reign._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.text._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.faculties._elambda_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Bits.fill._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Bits.fill._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Exchange.reduced._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Meanings.remaining._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Links.rows._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.both._spec_6
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.both._spec_4
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Links.rows._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.both._spec_2
+UNSAFE_COMPILER_STUB Canon.Links.merge._at.Canon.Links.both._spec_5
+UNSAFE_COMPILER_STUB Canon.Links.merge._at.Canon.Links.both._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.merge._spec_1
+UNSAFE_COMPILER_STUB Canon.Links.merge._at.Canon.Links.both._spec_3
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_7
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_4
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_6
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_5
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_2
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_14
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_11
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_1
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_10
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_3
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_13
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_12
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_9
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_8
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Detail.masks._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.usual._spec_1
+UNSAFE_COMPILER_STUB Prod.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_1
+UNSAFE_COMPILER_STUB repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_7
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_12
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Sovereignty.skipEffects._spec_1
+UNSAFE_COMPILER_STUB repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_11
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_13
+UNSAFE_COMPILER_STUB repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_3
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_6
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Sovereignty.passing._spec_1
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_10
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_8
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_4
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.grounded._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.passing._spec_2
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_2
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_9
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_5
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.multiply._spec_1
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_3
+UNSAFE_COMPILER_STUB List.hasDecEq._at._private.Canon.Catalogue.0.Canon.Sovereignty.decEqPlan.«_@».Canon.Catalogue._hyg.43._spec_1
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_1
+UNSAFE_COMPILER_STUB repr._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_2
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_4
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Sovereignty.remaining._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Sovereignty.multiply._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_4
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_3
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.JointPrice.core._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.JointPrice.core._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Seven.options._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Mixed.offered._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Mixed.offered._spec_2
+UNSAFE_COMPILER_STUB Basis.AtDate.chart._elambda_1
+UNSAFE_COMPILER_STUB Basis.AtDate.chart._elambda_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Four.fixed._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.offered._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.royal._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.shared._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Casebook.chosen._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.offered._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Evidence.Min.standard._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Run.left._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Run.step._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Evidence.Run.step._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Min.avoid._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Min.clean._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Ties.facts._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Ties.bill._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Ties.who._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Ties.job._spec_1
+UNSAFE_COMPILER_STUB Prod.repr._at._private.Basis.Price20.0.Basis.Ties.reprInput.«_@».Basis.Price20._hyg.387._spec_1
+UNSAFE_COMPILER_STUB Prod.repr._at._private.Basis.Price20.0.Basis.Ties.reprInput.«_@».Basis.Price20._hyg.387._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Ties.bill._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Ties.bill._spec_3
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Supplement.bill._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Supplement.bill._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Passion.retained._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Passion.bill._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Refund.num._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Passion.keepExtra._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Passion.Split.list._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Folio.extend._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Folio.removed._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Folio.reduceList._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Folio.reduceList._spec_1
+CHECKED_MODULE Basis.Letters 110 349
+MODULE_HEARTBEATS Basis.Letters 4598
+CHECKED_MODULE Basis.Clues 259 1371
+MODULE_HEARTBEATS Basis.Clues 17062
+CHECKED_MODULE Basis.Reading 192 23
+MODULE_HEARTBEATS Basis.Reading 309
+CHECKED_MODULE Basis.Holdout 32 227
+MODULE_HEARTBEATS Basis.Holdout 2573
+CHECKED_MODULE Basis.Compare 64 243
+MODULE_HEARTBEATS Basis.Compare 2608
+CHECKED_MODULE Basis.Triptych 109 814
+MODULE_HEARTBEATS Basis.Triptych 9075
+CHECKED_MODULE Basis.Comparisons 54 214
+MODULE_HEARTBEATS Basis.Comparisons 2192
+CHECKED_MODULE Logos.Structure 31 4
+MODULE_HEARTBEATS Logos.Structure 56
+CHECKED_MODULE Canon.Minimum 3 15
+MODULE_HEARTBEATS Canon.Minimum 228
+CHECKED_MODULE Canon.Free 467 328
+MODULE_HEARTBEATS Canon.Free 3533
+CHECKED_MODULE Basis.Schema 57 128
+MODULE_HEARTBEATS Basis.Schema 1315
+CHECKED_MODULE Basis.Variant 80 2
+MODULE_HEARTBEATS Basis.Variant 18
+CHECKED_MODULE Basis.Switches 17 15
+MODULE_HEARTBEATS Basis.Switches 216
+CHECKED_MODULE Basis.Cube 12 59
+MODULE_HEARTBEATS Basis.Cube 778
+CHECKED_MODULE Basis.Spectrum 49 17
+MODULE_HEARTBEATS Basis.Spectrum 206
+CHECKED_MODULE Basis.AllRows 14 25
+MODULE_HEARTBEATS Basis.AllRows 738
+CHECKED_MODULE Basis.Closure 23 85
+MODULE_HEARTBEATS Basis.Closure 939
+CHECKED_MODULE Basis.Count 109 238
+MODULE_HEARTBEATS Basis.Count 2635
+CHECKED_MODULE Basis.Citations 61 527
+MODULE_HEARTBEATS Basis.Citations 5450
+CHECKED_MODULE Basis.House 52 425
+MODULE_HEARTBEATS Basis.House 4429
+CHECKED_MODULE Basis.Warrant 257 44
+MODULE_HEARTBEATS Basis.Warrant 553
+CHECKED_MODULE Basis.Drop 34 7
+MODULE_HEARTBEATS Basis.Drop 86
+CHECKED_MODULE Basis.Reasons 16 11
+MODULE_HEARTBEATS Basis.Reasons 159
+CHECKED_MODULE Basis.Chain 27 5
+MODULE_HEARTBEATS Basis.Chain 57
+CHECKED_MODULE Basis.Duration 165 30
+MODULE_HEARTBEATS Basis.Duration 442
+CHECKED_MODULE Basis.Tenure 35 56
+MODULE_HEARTBEATS Basis.Tenure 849
+CHECKED_MODULE Basis.Shared 11 38
+MODULE_HEARTBEATS Basis.Shared 635
+CHECKED_MODULE Basis.Grant 184 27
+MODULE_HEARTBEATS Basis.Grant 405
+CHECKED_MODULE Basis.Probe 84 26
+MODULE_HEARTBEATS Basis.Probe 406
+CHECKED_MODULE Basis.Local 98 27
+MODULE_HEARTBEATS Basis.Local 392
+CHECKED_MODULE Basis.Dated 8 29
+MODULE_HEARTBEATS Basis.Dated 466
+CHECKED_MODULE Basis.Terms 1437 84
+MODULE_HEARTBEATS Basis.Terms 1179
+CHECKED_MODULE Basis.Ground 77 31
+MODULE_HEARTBEATS Basis.Ground 483
+CHECKED_MODULE Basis.Community 7 7
+MODULE_HEARTBEATS Basis.Community 75
+CHECKED_MODULE Basis.Mediator 8 15
+MODULE_HEARTBEATS Basis.Mediator 193
+CHECKED_MODULE Basis.Future 8 18
+MODULE_HEARTBEATS Basis.Future 238
+CHECKED_MODULE Basis.All 76 1888
+MODULE_HEARTBEATS Basis.All 22393
+CHECKED_MODULE Basis.Saving 3 4
+MODULE_HEARTBEATS Basis.Saving 30
+CHECKED_MODULE Basis.Common 17 6
+MODULE_HEARTBEATS Basis.Common 80
+CHECKED_MODULE Basis.Transport 16 6
+MODULE_HEARTBEATS Basis.Transport 63
+CHECKED_MODULE Basis.Agents 18 13
+MODULE_HEARTBEATS Basis.Agents 180
+CHECKED_MODULE Basis.Finite 8 16
+MODULE_HEARTBEATS Basis.Finite 231
+CHECKED_MODULE Basis.Reduce 19 147
+MODULE_HEARTBEATS Basis.Reduce 1830
+CHECKED_MODULE Basis.Weaker 65 850
+MODULE_HEARTBEATS Basis.Weaker 9614
+CHECKED_MODULE Basis.Tests0 96 22
+MODULE_HEARTBEATS Basis.Tests0 300
+CHECKED_MODULE Basis.Tests4 110 37
+MODULE_HEARTBEATS Basis.Tests4 519
+CHECKED_MODULE Basis.Tests8 137 41
+MODULE_HEARTBEATS Basis.Tests8 608
+CHECKED_MODULE Basis.Price 10 22
+MODULE_HEARTBEATS Basis.Price 348
+CHECKED_MODULE Basis.Reactions 475 65
+MODULE_HEARTBEATS Basis.Reactions 993
+CHECKED_MODULE Basis.Certificate 3603 32
+MODULE_HEARTBEATS Basis.Certificate 562
+CHECKED_MODULE Basis.Single 71 37
+MODULE_HEARTBEATS Basis.Single 532
+CHECKED_MODULE Basis.TestPersons 29 23
+MODULE_HEARTBEATS Basis.TestPersons 256
+CHECKED_MODULE Basis.TestBirth 49 192
+MODULE_HEARTBEATS Basis.TestBirth 7695
+CHECKED_MODULE Basis.TestChain 60 227
+MODULE_HEARTBEATS Basis.TestChain 7578
+CHECKED_MODULE Basis.TestChurch 66 360
+MODULE_HEARTBEATS Basis.TestChurch 9747
+CHECKED_MODULE Basis.TestCourt 63 386
+MODULE_HEARTBEATS Basis.TestCourt 12493
+CHECKED_MODULE Basis.TestEvents 77 540
+MODULE_HEARTBEATS Basis.TestEvents 18753
+CHECKED_MODULE Basis.TestHope 68 325
+MODULE_HEARTBEATS Basis.TestHope 8265
+CHECKED_MODULE Basis.TestLife 60 406
+MODULE_HEARTBEATS Basis.TestLife 13477
+CHECKED_MODULE Basis.TestMediator 54 306
+MODULE_HEARTBEATS Basis.TestMediator 11314
+CHECKED_MODULE Basis.TestNames 59 229
+MODULE_HEARTBEATS Basis.TestNames 11510
+CHECKED_MODULE Basis.TestNatures 57 321
+MODULE_HEARTBEATS Basis.TestNatures 12493
+CHECKED_MODULE Basis.TestSignal 67 410
+MODULE_HEARTBEATS Basis.TestSignal 19691
+CHECKED_MODULE Basis.TestSource 67 352
+MODULE_HEARTBEATS Basis.TestSource 15864
+CHECKED_MODULE Basis.TestWitness 80 628
+MODULE_HEARTBEATS Basis.TestWitness 20027
+CHECKED_MODULE Basis.Minimum 8 6
+MODULE_HEARTBEATS Basis.Minimum 74
+CHECKED_MODULE Basis.Eight 11 30
+MODULE_HEARTBEATS Basis.Eight 349
+CHECKED_MODULE Basis.Direct 55 26
+MODULE_HEARTBEATS Basis.Direct 332
+CHECKED_MODULE Basis.Contrast 790 14
+MODULE_HEARTBEATS Basis.Contrast 205
+CHECKED_MODULE Basis.Indirect 9 14
+MODULE_HEARTBEATS Basis.Indirect 166
+CHECKED_MODULE Basis.Apart 62 411
+MODULE_HEARTBEATS Basis.Apart 14652
+CHECKED_MODULE Basis.FlexAgent 54 688
+MODULE_HEARTBEATS Basis.FlexAgent 26136
+CHECKED_MODULE Basis.FlexChurch 54 594
+MODULE_HEARTBEATS Basis.FlexChurch 16675
+CHECKED_MODULE Basis.FlexDays 64 777
+MODULE_HEARTBEATS Basis.FlexDays 25574
+CHECKED_MODULE Basis.FlexFuture 50 586
+MODULE_HEARTBEATS Basis.FlexFuture 13362
+CHECKED_MODULE Basis.FlexGround 58 486
+MODULE_HEARTBEATS Basis.FlexGround 20469
+CHECKED_MODULE Basis.FlexNames 55 614
+MODULE_HEARTBEATS Basis.FlexNames 20465
+CHECKED_MODULE Basis.FlexNature 41 206
+MODULE_HEARTBEATS Basis.FlexNature 9247
+CHECKED_MODULE Basis.FlexRecord 71 165
+MODULE_HEARTBEATS Basis.FlexRecord 2300
+CHECKED_MODULE Basis.FlexReign 74 1367
+MODULE_HEARTBEATS Basis.FlexReign 41740
+CHECKED_MODULE Basis.Classification 139 181
+MODULE_HEARTBEATS Basis.Classification 1951
+CHECKED_MODULE Basis.Balance 13 39
+MODULE_HEARTBEATS Basis.Balance 539
+CHECKED_MODULE Basis.Difference 31 31
+MODULE_HEARTBEATS Basis.Difference 397
+CHECKED_MODULE Basis.Strict 38 113
+MODULE_HEARTBEATS Basis.Strict 1877
+CHECKED_MODULE Basis.Recheck 43 135
+MODULE_HEARTBEATS Basis.Recheck 3429
+CHECKED_MODULE Basis.Reprice 31 887
+MODULE_HEARTBEATS Basis.Reprice 9274
+CHECKED_MODULE Basis.Source 22 6
+MODULE_HEARTBEATS Basis.Source 80
+CHECKED_MODULE Basis.Plain 33 1069
+MODULE_HEARTBEATS Basis.Plain 11169
+CHECKED_MODULE Basis.Price107 42 104
+MODULE_HEARTBEATS Basis.Price107 3017
+CHECKED_MODULE Basis.Thrones 228 16
+MODULE_HEARTBEATS Basis.Thrones 226
+CHECKED_MODULE Basis.Calendar 32 41
+MODULE_HEARTBEATS Basis.Calendar 505
+CHECKED_MODULE Basis.Menu 469 883
+MODULE_HEARTBEATS Basis.Menu 9431
+CHECKED_MODULE Basis.Remaining 3394 55
+MODULE_HEARTBEATS Basis.Remaining 795
+CHECKED_MODULE Basis.CreativeCases 47 2640
+MODULE_HEARTBEATS Basis.CreativeCases 50219
+CHECKED_MODULE Basis.BreakCases 40 2637
+MODULE_HEARTBEATS Basis.BreakCases 73394
+CHECKED_MODULE Basis.ResurrectionCases 51 3940
+MODULE_HEARTBEATS Basis.ResurrectionCases 111441
+CHECKED_MODULE Basis.Previous 321 512
+MODULE_HEARTBEATS Basis.Previous 5981
+CHECKED_MODULE Basis.AssumeCase 28 485
+MODULE_HEARTBEATS Basis.AssumeCase 4618
+CHECKED_MODULE Basis.DualCases 39 901
+MODULE_HEARTBEATS Basis.DualCases 8582
+CHECKED_MODULE Basis.DualCasesMore 44 1353
+MODULE_HEARTBEATS Basis.DualCasesMore 12802
+CHECKED_MODULE Basis.FoundationCases 42 1617
+MODULE_HEARTBEATS Basis.FoundationCases 19459
+CHECKED_MODULE Basis.Pieces 11 10
+MODULE_HEARTBEATS Basis.Pieces 135
+CHECKED_MODULE Basis.LongWay 69 170
+MODULE_HEARTBEATS Basis.LongWay 1817
+CHECKED_MODULE Basis.NamesCost 54 585
+MODULE_HEARTBEATS Basis.NamesCost 7043
+CHECKED_MODULE Basis.OnlyCases 31 455
+MODULE_HEARTBEATS Basis.OnlyCases 4317
+CHECKED_MODULE Basis.VacantCases 44 1062
+MODULE_HEARTBEATS Basis.VacantCases 11075
+CHECKED_MODULE Basis.LowerA 8 54
+MODULE_HEARTBEATS Basis.LowerA 680
+CHECKED_MODULE Basis.AgentCases 52 5247
+MODULE_HEARTBEATS Basis.AgentCases 156348
+CHECKED_MODULE Basis.GiftCases 42 2271
+MODULE_HEARTBEATS Basis.GiftCases 72385
+CHECKED_MODULE Basis.RealCases 45 2173
+MODULE_HEARTBEATS Basis.RealCases 75131
+CHECKED_MODULE Basis.SendCases 47 1370
+MODULE_HEARTBEATS Basis.SendCases 12841
+CHECKED_MODULE Basis.SourceCases 42 1816
+MODULE_HEARTBEATS Basis.SourceCases 62108
+CHECKED_MODULE Basis.LowerB 7 46
+MODULE_HEARTBEATS Basis.LowerB 527
+CHECKED_MODULE Basis.DeathCases 54 5560
+MODULE_HEARTBEATS Basis.DeathCases 146087
+CHECKED_MODULE Basis.HandCases 40 3376
+MODULE_HEARTBEATS Basis.HandCases 75814
+CHECKED_MODULE Basis.NatureCase 35 1099
+MODULE_HEARTBEATS Basis.NatureCase 31777
+CHECKED_MODULE Basis.VictimCases 46 5679
+MODULE_HEARTBEATS Basis.VictimCases 118213
+CHECKED_MODULE Basis.LowerC 7 136
+MODULE_HEARTBEATS Basis.LowerC 1413
+CHECKED_MODULE Basis.OnePerson 34 796
+MODULE_HEARTBEATS Basis.OnePerson 29027
+CHECKED_MODULE Basis.ReachCases 52 5894
+MODULE_HEARTBEATS Basis.ReachCases 155908
+CHECKED_MODULE Basis.ThroneCases 51 6505
+MODULE_HEARTBEATS Basis.ThroneCases 156981
+CHECKED_MODULE Basis.LowerD 7 66
+MODULE_HEARTBEATS Basis.LowerD 856
+CHECKED_MODULE Basis.LowerE 7 48
+MODULE_HEARTBEATS Basis.LowerE 648
+CHECKED_MODULE Basis.ChurchCases 52 6641
+MODULE_HEARTBEATS Basis.ChurchCases 143516
+CHECKED_MODULE Basis.LowerF 7 71
+MODULE_HEARTBEATS Basis.LowerF 906
+CHECKED_MODULE Basis.FocusOne 10 269
+MODULE_HEARTBEATS Basis.FocusOne 3024
+CHECKED_MODULE Basis.FocusTwo 6 386
+MODULE_HEARTBEATS Basis.FocusTwo 4041
+CHECKED_MODULE Basis.FocusThree 10 439
+MODULE_HEARTBEATS Basis.FocusThree 4650
+CHECKED_MODULE Basis.FocusFour 6 98
+MODULE_HEARTBEATS Basis.FocusFour 1185
+CHECKED_MODULE Basis.Optimum 10 23
+MODULE_HEARTBEATS Basis.Optimum 276
+CHECKED_MODULE Basis.NinetyFour 61 1582
+MODULE_HEARTBEATS Basis.NinetyFour 14970
+CHECKED_MODULE Basis.Return 19 142
+MODULE_HEARTBEATS Basis.Return 1802
+CHECKED_MODULE Basis.Ledger 42 81
+MODULE_HEARTBEATS Basis.Ledger 3208
+CHECKED_MODULE Basis.Review 26 868
+MODULE_HEARTBEATS Basis.Review 8410
+CHECKED_MODULE Basis.Inverse 43 135
+MODULE_HEARTBEATS Basis.Inverse 1848
+CHECKED_MODULE Basis.Residual 60 4403
+MODULE_HEARTBEATS Basis.Residual 103196
+CHECKED_MODULE Basis.Reversal 43 2767
+MODULE_HEARTBEATS Basis.Reversal 26937
+CHECKED_MODULE Basis.Short 43 2879
+MODULE_HEARTBEATS Basis.Short 27858
+CHECKED_MODULE Basis.Shift 58 174
+MODULE_HEARTBEATS Basis.Shift 3354
+CHECKED_MODULE Basis.Fewer 61 4669
+MODULE_HEARTBEATS Basis.Fewer 91211
+CHECKED_MODULE Basis.SixBack 9 55
+MODULE_HEARTBEATS Basis.SixBack 634
+CHECKED_MODULE Basis.When 5 597
+MODULE_HEARTBEATS Basis.When 5995
+CHECKED_MODULE Basis.Delay 57 1356
+MODULE_HEARTBEATS Basis.Delay 36083
+CHECKED_MODULE Canon.Existence 48 15
+MODULE_HEARTBEATS Canon.Existence 220
+CHECKED_MODULE Canon.Reference 176 25
+MODULE_HEARTBEATS Canon.Reference 365
+CHECKED_MODULE Canon.Sign 197 50
+MODULE_HEARTBEATS Canon.Sign 684
+CHECKED_MODULE Canon.Crown 126 32
+MODULE_HEARTBEATS Canon.Crown 500
+CHECKED_MODULE Logos.Dual 67 7
+MODULE_HEARTBEATS Logos.Dual 97
+CHECKED_MODULE Logos.Logic 267 47
+MODULE_HEARTBEATS Logos.Logic 765
+CHECKED_MODULE Logos.Binding 54 3
+MODULE_HEARTBEATS Logos.Binding 33
+CHECKED_MODULE Logos.Variation 36 6
+MODULE_HEARTBEATS Logos.Variation 91
+CHECKED_MODULE Logos.Readings.Creation 72 55
+MODULE_HEARTBEATS Logos.Readings.Creation 888
+CHECKED_MODULE Logos.Readings.Covenant 74 89
+MODULE_HEARTBEATS Logos.Readings.Covenant 1434
+CHECKED_MODULE Logos.Readings.History 79 78
+MODULE_HEARTBEATS Logos.Readings.History 1249
+CHECKED_MODULE Logos.Readings.Wisdom 84 79
+MODULE_HEARTBEATS Logos.Readings.Wisdom 1254
+CHECKED_MODULE Logos.Readings.Prophets 105 142
+MODULE_HEARTBEATS Logos.Readings.Prophets 2190
+CHECKED_MODULE Logos.Readings.Word 101 92
+MODULE_HEARTBEATS Logos.Readings.Word 1499
+CHECKED_MODULE Logos.Readings.Mountain 127 253
+MODULE_HEARTBEATS Logos.Readings.Mountain 3543
+CHECKED_MODULE Logos.Readings.Parables 87 99
+MODULE_HEARTBEATS Logos.Readings.Parables 1580
+CHECKED_MODULE Logos.Readings.Pascha 117 100
+MODULE_HEARTBEATS Logos.Readings.Pascha 1605
+CHECKED_MODULE Logos.Readings.Grace 96 108
+MODULE_HEARTBEATS Logos.Readings.Grace 1719
+CHECKED_MODULE Logos.Readings.Church 96 112
+MODULE_HEARTBEATS Logos.Readings.Church 1777
+CHECKED_MODULE Logos.Readings.Hope 87 116
+MODULE_HEARTBEATS Logos.Readings.Hope 1901
+CHECKED_MODULE Logos.Readings.Confession 118 122
+MODULE_HEARTBEATS Logos.Readings.Confession 1969
+CHECKED_MODULE Logos.Readings.Discernment 106 97
+MODULE_HEARTBEATS Logos.Readings.Discernment 1560
+CHECKED_MODULE Logos.Readings.Faith 98 122
+MODULE_HEARTBEATS Logos.Readings.Faith 1866
+CHECKED_MODULE Logos.Readings.Sermon 134 167
+MODULE_HEARTBEATS Logos.Readings.Sermon 2675
+CHECKED_MODULE Logos.Readings.Discourses 135 153
+MODULE_HEARTBEATS Logos.Readings.Discourses 2473
+CHECKED_MODULE Logos.Readings.ParableCases 112 160
+MODULE_HEARTBEATS Logos.Readings.ParableCases 2652
+CHECKED_MODULE Logos.Readings.Gospels 149 199
+MODULE_HEARTBEATS Logos.Readings.Gospels 3205
+CHECKED_MODULE Logos.Readings 0 0
+MODULE_HEARTBEATS Logos.Readings 0
+CHECKED_MODULE Logos.Assignment 2259 778
+MODULE_HEARTBEATS Logos.Assignment 8304
+CHECKED_MODULE Logos.Integration 13 6
+MODULE_HEARTBEATS Logos.Integration 85
+CHECKED_MODULE Logos.Questions 19 534
+MODULE_HEARTBEATS Logos.Questions 6108
+CHECKED_MODULE Logos.Origin 49 28
+MODULE_HEARTBEATS Logos.Origin 457
+CHECKED_MODULE Logos.Modal 36 4
+MODULE_HEARTBEATS Logos.Modal 49
+CHECKED_MODULE Logos.Ground 18 6
+MODULE_HEARTBEATS Logos.Ground 90
+CHECKED_MODULE Logos.Finite 50 61
+MODULE_HEARTBEATS Logos.Finite 1043
+CHECKED_MODULE Logos.Flow 44 17
+MODULE_HEARTBEATS Logos.Flow 266
+CHECKED_MODULE Logos.Dynamics 43 74
+MODULE_HEARTBEATS Logos.Dynamics 1250
+CHECKED_MODULE Logos.Subject 115 11
+MODULE_HEARTBEATS Logos.Subject 158
+CHECKED_MODULE Logos.Practice 21 37
+MODULE_HEARTBEATS Logos.Practice 628
+CHECKED_MODULE Logos.Perspectives 39 19
+MODULE_HEARTBEATS Logos.Perspectives 293
+CHECKED_MODULE Logos.Mediator 35 16
+MODULE_HEARTBEATS Logos.Mediator 256
+CHECKED_MODULE Logos.Compact 42 32
+MODULE_HEARTBEATS Logos.Compact 509
+CHECKED_MODULE Logos.Theory 27 7
+MODULE_HEARTBEATS Logos.Theory 103
+CHECKED_MODULE Logos.Separation 63 26
+MODULE_HEARTBEATS Logos.Separation 444
+CHECKED_MODULE Logos.Decision 82 38
+MODULE_HEARTBEATS Logos.Decision 645
+CHECKED_MODULE Logos.Event 73 1339
+MODULE_HEARTBEATS Logos.Event 14278
+CHECKED_MODULE Logos.Directory 932 68
+MODULE_HEARTBEATS Logos.Directory 972
+CHECKED_MODULE Logos.Survey 98 2206
+MODULE_HEARTBEATS Logos.Survey 24771
+CHECKED_MODULE Logos.Support 119 8
+MODULE_HEARTBEATS Logos.Support 107
+CHECKED_MODULE Logos.Scope 99 13
+MODULE_HEARTBEATS Logos.Scope 175
+CHECKED_MODULE Logos.Basis 6972 12136
+MODULE_HEARTBEATS Logos.Basis 139438
+CHECKED_MODULE Logos.Layers 55 4980
+MODULE_HEARTBEATS Logos.Layers 57447
+CHECKED_MODULE Logos.Activity 38 315
+MODULE_HEARTBEATS Logos.Activity 3785
+CHECKED_MODULE Logos.Antecedents 31 4545
+MODULE_HEARTBEATS Logos.Antecedents 46710
+CHECKED_MODULE Logos.Repair 130 5084
+MODULE_HEARTBEATS Logos.Repair 52930
+CHECKED_MODULE Canon.Scripture 61 8
+MODULE_HEARTBEATS Canon.Scripture 93
+CHECKED_MODULE Canon.Corpus 178 11543
+MODULE_HEARTBEATS Canon.Corpus 124982
+CHECKED_MODULE Canon.Stock 84 6735
+MODULE_HEARTBEATS Canon.Stock 72315
+CHECKED_MODULE Canon.Cover 33 5
+MODULE_HEARTBEATS Canon.Cover 64
+CHECKED_MODULE Canon.Objections 4481 5645
+MODULE_HEARTBEATS Canon.Objections 58564
+CHECKED_MODULE Canon.Rebuild 101 2088
+MODULE_HEARTBEATS Canon.Rebuild 21501
+CHECKED_MODULE Canon.CorpusMin 70 3404
+MODULE_HEARTBEATS Canon.CorpusMin 36902
+CHECKED_MODULE Logos.Contexts 66 3286
+MODULE_HEARTBEATS Logos.Contexts 36984
+CHECKED_MODULE Canon.Profiles 42 9335
+MODULE_HEARTBEATS Canon.Profiles 97435
+CHECKED_MODULE Canon.JointSheets 12 3022
+MODULE_HEARTBEATS Canon.JointSheets 29547
+CHECKED_MODULE Canon.Preserved 42 379
+MODULE_HEARTBEATS Canon.Preserved 3969
+CHECKED_MODULE Canon.Exchange 92 1613
+MODULE_HEARTBEATS Canon.Exchange 16850
+CHECKED_MODULE Canon.Valuations 72 902
+MODULE_HEARTBEATS Canon.Valuations 10184
+CHECKED_MODULE Canon.Word 236 15
+MODULE_HEARTBEATS Canon.Word 221
+CHECKED_MODULE Canon.Construct 43 16
+MODULE_HEARTBEATS Canon.Construct 218
+CHECKED_MODULE Canon.Witnesses 22 25
+MODULE_HEARTBEATS Canon.Witnesses 379
+CHECKED_MODULE Canon.Independence 50 164
+MODULE_HEARTBEATS Canon.Independence 1950
+CHECKED_MODULE Canon.Distinguish 108 178
+MODULE_HEARTBEATS Canon.Distinguish 2305
+CHECKED_MODULE Canon.Paul 112 7
+MODULE_HEARTBEATS Canon.Paul 99
+CHECKED_MODULE Canon.Life 256 45
+MODULE_HEARTBEATS Canon.Life 669
+CHECKED_MODULE Canon.Loss 8 38
+MODULE_HEARTBEATS Canon.Loss 553
+CHECKED_MODULE Canon.Ledger 24 20
+MODULE_HEARTBEATS Canon.Ledger 313
+CHECKED_MODULE Canon.Combine 31 49
+MODULE_HEARTBEATS Canon.Combine 1246
+CHECKED_MODULE Canon.Menu 150 629
+MODULE_HEARTBEATS Canon.Menu 5941
+CHECKED_MODULE Canon.Exceptions 101 183
+MODULE_HEARTBEATS Canon.Exceptions 7763
+CHECKED_MODULE Canon.Dates 69 258
+MODULE_HEARTBEATS Canon.Dates 7548
+CHECKED_MODULE Canon.Exact 19 120
+MODULE_HEARTBEATS Canon.Exact 1221
+CHECKED_MODULE Canon.Paths 127 10
+MODULE_HEARTBEATS Canon.Paths 117
+CHECKED_MODULE Canon.Antichain 10 3644
+MODULE_HEARTBEATS Canon.Antichain 37233
+CHECKED_MODULE Canon.Budget 28 2261
+MODULE_HEARTBEATS Canon.Budget 24847
+CHECKED_MODULE Logos.Clean 40 3313
+MODULE_HEARTBEATS Logos.Clean 32659
+CHECKED_MODULE Logos.Prudence 38 292
+MODULE_HEARTBEATS Logos.Prudence 4868
+CHECKED_MODULE Logos.Veil 28 84
+MODULE_HEARTBEATS Logos.Veil 1434
+CHECKED_MODULE Logos.Equivalence 27 50
+MODULE_HEARTBEATS Logos.Equivalence 844
+CHECKED_MODULE Logos.Continuity 13 2
+MODULE_HEARTBEATS Logos.Continuity 29
+CHECKED_MODULE Logos.Decomposition 49 27
+MODULE_HEARTBEATS Logos.Decomposition 396
+CHECKED_MODULE Logos.Freedom 43 20
+MODULE_HEARTBEATS Logos.Freedom 272
+CHECKED_MODULE Logos.Attributes 12 2
+MODULE_HEARTBEATS Logos.Attributes 26
+CHECKED_MODULE Logos.Communion 54 39
+MODULE_HEARTBEATS Logos.Communion 619
+CHECKED_MODULE Logos.Christology 61 12
+MODULE_HEARTBEATS Logos.Christology 173
+CHECKED_MODULE Logos.GoldenRule 51 4
+MODULE_HEARTBEATS Logos.GoldenRule 42
+CHECKED_MODULE Logos.Sharing 18 140
+MODULE_HEARTBEATS Logos.Sharing 2248
+CHECKED_MODULE Logos.Testimony 12 10
+MODULE_HEARTBEATS Logos.Testimony 159
+CHECKED_MODULE Logos.Grace 165 36
+MODULE_HEARTBEATS Logos.Grace 572
+CHECKED_MODULE Logos.Tensor 80 296
+MODULE_HEARTBEATS Logos.Tensor 5031
+CHECKED_MODULE Logos.Synthesis 84 23
+MODULE_HEARTBEATS Logos.Synthesis 347
+CHECKED_MODULE Logos.Model 110 16
+MODULE_HEARTBEATS Logos.Model 219
+CHECKED_MODULE Logos.Third 16 5
+MODULE_HEARTBEATS Logos.Third 71
+CHECKED_MODULE Logos.Obligation 34 6
+MODULE_HEARTBEATS Logos.Obligation 73
+CHECKED_MODULE Logos.Discipleship 21 27
+MODULE_HEARTBEATS Logos.Discipleship 391
+CHECKED_MODULE Logos.Fidelity 24 32
+MODULE_HEARTBEATS Logos.Fidelity 526
+CHECKED_MODULE Logos.Generation 114 12
+MODULE_HEARTBEATS Logos.Generation 180
+CHECKED_MODULE Logos.Triangle 67 10
+MODULE_HEARTBEATS Logos.Triangle 143
+CHECKED_MODULE Logos.Alternatives 137 45
+MODULE_HEARTBEATS Logos.Alternatives 634
+CHECKED_MODULE Logos.Derivation 79 20
+MODULE_HEARTBEATS Logos.Derivation 306
+CHECKED_MODULE Logos.Realization 29 9
+MODULE_HEARTBEATS Logos.Realization 143
+CHECKED_MODULE Logos.Expression 85 14
+MODULE_HEARTBEATS Logos.Expression 198
+CHECKED_MODULE Logos.Merging 34 18
+MODULE_HEARTBEATS Logos.Merging 270
+CHECKED_MODULE Logos.Reflection 31 34
+MODULE_HEARTBEATS Logos.Reflection 562
+CHECKED_MODULE Logos.Rank 49 75
+MODULE_HEARTBEATS Logos.Rank 1250
+CHECKED_MODULE Logos.Powers 90 38
+MODULE_HEARTBEATS Logos.Powers 639
+CHECKED_MODULE Logos.Fold 20 7
+MODULE_HEARTBEATS Logos.Fold 86
+CHECKED_MODULE Logos.Witness 57 25
+MODULE_HEARTBEATS Logos.Witness 369
+CHECKED_MODULE Logos.Consequence 13 5
+MODULE_HEARTBEATS Logos.Consequence 56
+CHECKED_MODULE Logos.Convergence 19 4
+MODULE_HEARTBEATS Logos.Convergence 54
+CHECKED_MODULE Logos.Foreknowledge 13 3
+MODULE_HEARTBEATS Logos.Foreknowledge 47
+CHECKED_MODULE Logos.Account 8 4
+MODULE_HEARTBEATS Logos.Account 43
+CHECKED_MODULE Logos.Articles 88 27
+MODULE_HEARTBEATS Logos.Articles 413
+CHECKED_MODULE Logos.Making 105 46
+MODULE_HEARTBEATS Logos.Making 716
+CHECKED_MODULE Logos.Redeemer 111 20
+MODULE_HEARTBEATS Logos.Redeemer 292
+CHECKED_MODULE Logos.Pascha 50 64
+MODULE_HEARTBEATS Logos.Pascha 1005
+CHECKED_MODULE Logos.Custody 76 15
+MODULE_HEARTBEATS Logos.Custody 224
+CHECKED_MODULE Logos.Bridges 251 26
+MODULE_HEARTBEATS Logos.Bridges 421
+CHECKED_MODULE Logos.Kingdom 105 41
+MODULE_HEARTBEATS Logos.Kingdom 618
+CHECKED_MODULE Logos.Spirit 83 23
+MODULE_HEARTBEATS Logos.Spirit 358
+CHECKED_MODULE Logos.Assembly 126 35
+MODULE_HEARTBEATS Logos.Assembly 542
+CHECKED_MODULE Logos.Creed 381 152
+MODULE_HEARTBEATS Logos.Creed 1752
+CHECKED_MODULE Logos.Requirements 31 18
+MODULE_HEARTBEATS Logos.Requirements 236
+CHECKED_MODULE Logos.Adaptation 198 24
+MODULE_HEARTBEATS Logos.Adaptation 320
+CHECKED_MODULE Logos.Bits 30 28
+MODULE_HEARTBEATS Logos.Bits 420
+CHECKED_MODULE Logos.Combinations 64 179
+MODULE_HEARTBEATS Logos.Combinations 2568
+CHECKED_MODULE Canon.Readings 151 22
+MODULE_HEARTBEATS Canon.Readings 311
+CHECKED_MODULE Canon.Link 14 22
+MODULE_HEARTBEATS Canon.Link 245
+CHECKED_MODULE Canon.Starter 26 15
+MODULE_HEARTBEATS Canon.Starter 192
+CHECKED_MODULE Canon.Return 10 13
+MODULE_HEARTBEATS Canon.Return 173
+CHECKED_MODULE Canon.Coupled 35 14
+MODULE_HEARTBEATS Canon.Coupled 178
+CHECKED_MODULE Canon.TextCost 21 3545
+MODULE_HEARTBEATS Canon.TextCost 35480
+CHECKED_MODULE Canon.Trade 25 7651
+MODULE_HEARTBEATS Canon.Trade 87779
+CHECKED_MODULE Canon.Frontier 7 33
+MODULE_HEARTBEATS Canon.Frontier 497
+CHECKED_MODULE Canon.Meanings 18 326
+MODULE_HEARTBEATS Canon.Meanings 3776
+CHECKED_MODULE Canon.Address 13 51
+MODULE_HEARTBEATS Canon.Address 920
+CHECKED_MODULE Canon.OneStory 42 15
+MODULE_HEARTBEATS Canon.OneStory 201
+CHECKED_MODULE Canon.United 8 309
+MODULE_HEARTBEATS Canon.United 4077
+CHECKED_MODULE Canon.SelfReport 168 13
+MODULE_HEARTBEATS Canon.SelfReport 157
+CHECKED_MODULE Canon.FinalCost 12 182
+MODULE_HEARTBEATS Canon.FinalCost 2903
+CHECKED_MODULE Canon.CombinedTitle 10 13
+MODULE_HEARTBEATS Canon.CombinedTitle 169
+CHECKED_MODULE Canon.SixRoutes 63 89
+MODULE_HEARTBEATS Canon.SixRoutes 1276
+CHECKED_MODULE Canon.Conclusion 9 140
+MODULE_HEARTBEATS Canon.Conclusion 2174
+CHECKED_MODULE Canon.Court 159 16
+MODULE_HEARTBEATS Canon.Court 218
+CHECKED_MODULE Canon.Personal 19 62
+MODULE_HEARTBEATS Canon.Personal 1207
+CHECKED_MODULE Canon.Assent 13 9
+MODULE_HEARTBEATS Canon.Assent 110
+CHECKED_MODULE Canon.Links 38 69
+MODULE_HEARTBEATS Canon.Links 1488
+CHECKED_MODULE Canon.Twelve 116 574
+MODULE_HEARTBEATS Canon.Twelve 6508
+CHECKED_MODULE Canon.Staged 10 155
+MODULE_HEARTBEATS Canon.Staged 2530
+CHECKED_MODULE Canon.Detail 252 48
+MODULE_HEARTBEATS Canon.Detail 769
+CHECKED_MODULE Canon.Patterns 31 1850
+MODULE_HEARTBEATS Canon.Patterns 19895
+CHECKED_MODULE Canon.Restored 6 86
+MODULE_HEARTBEATS Canon.Restored 1376
+CHECKED_MODULE Canon.CommonRight 99 8
+MODULE_HEARTBEATS Canon.CommonRight 110
+CHECKED_MODULE Canon.RightsCases 16 112
+MODULE_HEARTBEATS Canon.RightsCases 2893
+CHECKED_MODULE Canon.RightsBounds 15 108
+MODULE_HEARTBEATS Canon.RightsBounds 3375
+CHECKED_MODULE Canon.Simultaneous 13 11
+MODULE_HEARTBEATS Canon.Simultaneous 128
+CHECKED_MODULE Canon.RightsPrice 39 344
+MODULE_HEARTBEATS Canon.RightsPrice 5461
+CHECKED_MODULE Canon.DoctrineOnly 16 64
+MODULE_HEARTBEATS Canon.DoctrineOnly 1042
+CHECKED_MODULE Canon.RightsTable 170 1054
+MODULE_HEARTBEATS Canon.RightsTable 11342
+CHECKED_MODULE Canon.Catalogue 137 15
+MODULE_HEARTBEATS Canon.Catalogue 210
+CHECKED_MODULE Canon.Recognition 24 26
+MODULE_HEARTBEATS Canon.Recognition 524
+CHECKED_MODULE Canon.FourWays 131 324
+MODULE_HEARTBEATS Canon.FourWays 4657
+CHECKED_MODULE Canon.KeepDetails 8 24
+MODULE_HEARTBEATS Canon.KeepDetails 383
+CHECKED_MODULE Canon.JointDetails 8 114
+MODULE_HEARTBEATS Canon.JointDetails 1810
+CHECKED_MODULE Canon.AllClauses 185 950
+MODULE_HEARTBEATS Canon.AllClauses 9006
+CHECKED_MODULE Basis.Join 44 7
+MODULE_HEARTBEATS Basis.Join 80
+CHECKED_MODULE Basis.Release 54 5
+MODULE_HEARTBEATS Basis.Release 50
+CHECKED_MODULE Basis.Fusion 73 10
+MODULE_HEARTBEATS Basis.Fusion 119
+CHECKED_MODULE Basis.JointPrice 122 144
+MODULE_HEARTBEATS Basis.JointPrice 1531
+CHECKED_MODULE Basis.Price113 80 520
+MODULE_HEARTBEATS Basis.Price113 4908
+CHECKED_MODULE Basis.Variations 34 19
+MODULE_HEARTBEATS Basis.Variations 254
+CHECKED_MODULE Basis.Support 116 55
+MODULE_HEARTBEATS Basis.Support 909
+CHECKED_MODULE Basis.Reverse 9 16
+MODULE_HEARTBEATS Basis.Reverse 235
+CHECKED_MODULE Basis.Post 18 22
+MODULE_HEARTBEATS Basis.Post 293
+CHECKED_MODULE Basis.After 12 5
+MODULE_HEARTBEATS Basis.After 56
+CHECKED_MODULE Basis.Seven 241 78
+MODULE_HEARTBEATS Basis.Seven 936
+CHECKED_MODULE Basis.Routes 100 49
+MODULE_HEARTBEATS Basis.Routes 760
+CHECKED_MODULE Basis.Mixed 94 1037
+MODULE_HEARTBEATS Basis.Mixed 10220
+CHECKED_MODULE Basis.Service 12 23
+MODULE_HEARTBEATS Basis.Service 303
+CHECKED_MODULE Basis.Dues 10 14
+MODULE_HEARTBEATS Basis.Dues 187
+CHECKED_MODULE Basis.Nine 48 182
+MODULE_HEARTBEATS Basis.Nine 2026
+CHECKED_MODULE Basis.Unlinked 34 588
+MODULE_HEARTBEATS Basis.Unlinked 6514
+CHECKED_MODULE Basis.AtDate 19 23
+MODULE_HEARTBEATS Basis.AtDate 334
+CHECKED_MODULE Basis.Pointed 52 770
+MODULE_HEARTBEATS Basis.Pointed 7739
+CHECKED_MODULE Basis.Four 52 3203
+MODULE_HEARTBEATS Basis.Four 78423
+CHECKED_MODULE Basis.Square 69 2037
+MODULE_HEARTBEATS Basis.Square 18635
+CHECKED_MODULE Basis.Casebook 187 62
+MODULE_HEARTBEATS Basis.Casebook 808
+CHECKED_MODULE Basis.Gate 20 1501
+MODULE_HEARTBEATS Basis.Gate 39738
+CHECKED_MODULE Basis.Diagram 120 195
+MODULE_HEARTBEATS Basis.Diagram 1995
+CHECKED_MODULE Basis.Registrar 29 19
+MODULE_HEARTBEATS Basis.Registrar 300
+CHECKED_MODULE Basis.Days 97 41
+MODULE_HEARTBEATS Basis.Days 560
+CHECKED_MODULE Basis.AllCases 9 4
+MODULE_HEARTBEATS Basis.AllCases 50
+CHECKED_MODULE Basis.DirectLife 12 5
+MODULE_HEARTBEATS Basis.DirectLife 61
+CHECKED_MODULE Basis.Criteria 26 3
+MODULE_HEARTBEATS Basis.Criteria 30
+CHECKED_MODULE Basis.Pair 209 68
+MODULE_HEARTBEATS Basis.Pair 1015
+CHECKED_MODULE Basis.Words 115 36
+MODULE_HEARTBEATS Basis.Words 524
+CHECKED_MODULE Basis.Narrative 54 57
+MODULE_HEARTBEATS Basis.Narrative 684
+CHECKED_MODULE Basis.Blocks 16 3
+MODULE_HEARTBEATS Basis.Blocks 33
+CHECKED_MODULE Basis.Grouping 126 56
+MODULE_HEARTBEATS Basis.Grouping 762
+CHECKED_MODULE Basis.Fifteen 44 13
+MODULE_HEARTBEATS Basis.Fifteen 192
+CHECKED_MODULE Basis.Evidence 337 57
+MODULE_HEARTBEATS Basis.Evidence 967
+CHECKED_MODULE Basis.Rules 128 100
+MODULE_HEARTBEATS Basis.Rules 1316
+CHECKED_MODULE Basis.Kernel15 95 731
+MODULE_HEARTBEATS Basis.Kernel15 8132
+CHECKED_MODULE Basis.Minimum15 22 16
+MODULE_HEARTBEATS Basis.Minimum15 248
+CHECKED_MODULE Basis.Trees 23 12
+MODULE_HEARTBEATS Basis.Trees 152
+CHECKED_MODULE Basis.Engine 49 33
+MODULE_HEARTBEATS Basis.Engine 524
+CHECKED_MODULE Basis.BreakLoop 17 13
+MODULE_HEARTBEATS Basis.BreakLoop 161
+CHECKED_MODULE Basis.Gate15 34 8
+MODULE_HEARTBEATS Basis.Gate15 123
+CHECKED_MODULE Basis.Unsaid 14 37
+MODULE_HEARTBEATS Basis.Unsaid 521
+CHECKED_MODULE Basis.Assurance 43 8
+MODULE_HEARTBEATS Basis.Assurance 110
+CHECKED_MODULE Basis.LabelAudit 12 2
+MODULE_HEARTBEATS Basis.LabelAudit 27
+CHECKED_MODULE Basis.Grounds 11 43
+MODULE_HEARTBEATS Basis.Grounds 599
+CHECKED_MODULE Basis.Scope 19 2
+MODULE_HEARTBEATS Basis.Scope 26
+CHECKED_MODULE Basis.Land 70 3
+MODULE_HEARTBEATS Basis.Land 35
+CHECKED_MODULE Basis.Meeting 42 15
+MODULE_HEARTBEATS Basis.Meeting 183
+CHECKED_MODULE Basis.Threefold 114 8
+MODULE_HEARTBEATS Basis.Threefold 108
+CHECKED_MODULE Basis.Portraits 11 19
+MODULE_HEARTBEATS Basis.Portraits 252
+CHECKED_MODULE Basis.Protocol 180 28
+MODULE_HEARTBEATS Basis.Protocol 390
+CHECKED_MODULE Basis.NoAlias 110 7
+MODULE_HEARTBEATS Basis.NoAlias 92
+CHECKED_MODULE Basis.Paths 49 28
+MODULE_HEARTBEATS Basis.Paths 419
+CHECKED_MODULE Basis.Commission 125 12
+MODULE_HEARTBEATS Basis.Commission 187
+CHECKED_MODULE Basis.Cost 114 13
+MODULE_HEARTBEATS Basis.Cost 199
+CHECKED_MODULE Basis.Office 78 10
+MODULE_HEARTBEATS Basis.Office 147
+CHECKED_MODULE Basis.Voice 110 7
+MODULE_HEARTBEATS Basis.Voice 82
+CHECKED_MODULE Basis.OpenWorld 13 2
+MODULE_HEARTBEATS Basis.OpenWorld 33
+CHECKED_MODULE Basis.Ties 216 14
+MODULE_HEARTBEATS Basis.Ties 198
+CHECKED_MODULE Basis.NamedRole 18 22
+MODULE_HEARTBEATS Basis.NamedRole 314
+CHECKED_MODULE Basis.Price20 155 42
+MODULE_HEARTBEATS Basis.Price20 714
+CHECKED_MODULE Basis.Supplement 183 44
+MODULE_HEARTBEATS Basis.Supplement 691
+CHECKED_MODULE Basis.Supper 194 773
+MODULE_HEARTBEATS Basis.Supper 7958
+CHECKED_MODULE Basis.Passion 224 255
+MODULE_HEARTBEATS Basis.Passion 3020
+CHECKED_MODULE Basis.Editorial 26 2040
+MODULE_HEARTBEATS Basis.Editorial 19608
+CHECKED_MODULE Basis.Margins 59 2540
+MODULE_HEARTBEATS Basis.Margins 68323
+CHECKED_MODULE Basis.Price82 82 3100
+MODULE_HEARTBEATS Basis.Price82 28723
+CHECKED_MODULE Basis.Scale 43 2215
+MODULE_HEARTBEATS Basis.Scale 20476
+CHECKED_MODULE Basis.Sincerity 41 1610
+MODULE_HEARTBEATS Basis.Sincerity 46949
+CHECKED_MODULE Basis.Refund 50 3026
+MODULE_HEARTBEATS Basis.Refund 80360
+CHECKED_MODULE Basis.RefundCost 43 1762
+MODULE_HEARTBEATS Basis.RefundCost 15809
+CHECKED_MODULE Basis.Ledger82 22 1728
+MODULE_HEARTBEATS Basis.Ledger82 15995
+CHECKED_MODULE Basis.Narrow 34 1480
+MODULE_HEARTBEATS Basis.Narrow 39735
+CHECKED_MODULE Basis.Split 24 2541
+MODULE_HEARTBEATS Basis.Split 24456
+CHECKED_MODULE Basis.Price81 27 3158
+MODULE_HEARTBEATS Basis.Price81 28979
+CHECKED_MODULE Basis.Ledger81 13 3684
+MODULE_HEARTBEATS Basis.Ledger81 34538
+CHECKED_MODULE Basis.Folio 77 33
+MODULE_HEARTBEATS Basis.Folio 529
+CHECKED_MODULE Basis.Fold 9 803
+MODULE_HEARTBEATS Basis.Fold 7603
+CHECKED_MODULE Basis.FolioCost 57 4361
+MODULE_HEARTBEATS Basis.FolioCost 39333
+CHECKED_MODULE Basis.ServiceCost 20 3506
+MODULE_HEARTBEATS Basis.ServiceCost 32418
+CHECKED_MODULE Basis.SmallPrice 79 458
+MODULE_HEARTBEATS Basis.SmallPrice 4465
+CHECKED_MODULE Basis.Trials 53 2559
+MODULE_HEARTBEATS Basis.Trials 51364
+CHECKED_MODULE Basis 0 0
+MODULE_HEARTBEATS Basis 0
+REPLAYED_THEOREM_CONSTANTS 7876
+REPLAYED_SAFE_CONSTANTS 15303
+FOUNDATION Quot.sound
+FOUNDATION Classical.choice
+FOUNDATION propext
+NEW_LOGICAL_AXIOMS 0
+KERNEL_REPLAY PASSED

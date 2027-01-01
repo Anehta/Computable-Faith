@@ -1,0 +1,118 @@
+via|解|凡受造的都藉道而有|JHN 1:3|∀ e, a.made e → a.through a.word e
+jointWork|信|所论每一位都参与道的创造行动|1CO 8:6|∀ p e, a.made e → a.through a.word e → a.through p e
+selfBan|理|施作者不能参与创造自己的本体|—|∀ p, a.made (a.essence p) → ¬a.through p (a.essence p)
+meet|理|任两项有一个共同根据，容许等于其中一项|—|∀ x y, ∃ e, a.before e x ∧ a.before e y
+bare|理|非受造者没有与自己不同的更低根据|—|∀ e x, ¬a.made x → a.before e x → e = x
+inhabitedWorld|理|每个所考虑的情境至少有一样实在之物|—|∀ w, ∃ x, a.real w x
+groundReal|理|若某物实在，它所依赖的根据也实在|—|∀ w e x, a.before e x → a.real w x → a.real w e
+goodExample|理|每种选为正的性质都至少有一个实例|—|∀ g, a.positive g → ∃ x, g x
+upGood|信|一种正性质能沿根据关系追到源头|—|∀ g, a.positive g → ∀ e x, a.before e x → g x → g e
+earlier|理|除第一人外，每人都有一位层次更低的传授者|—|∀ i, i ≠ a.first → ∃ j, a.sends j i ∧ v.depth j < v.depth i
+ourFather|文|祷文的起始传授者称呼父|MAT 6:9|a.address a.first = a.father
+sameAddress|解|沿每次传授保持所称呼的对象|MAT 6:9|∀ i j, a.sends i j → a.address i = a.address j
+separate|理|每两个不同情境至少有一个观察者能分清|—|∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y
+informed|信|授予某物存在的根据能保留其可见的区别|PSA 139:1-4|∀ e z, a.before e z → ∀ x y, a.see e x = a.see e y → a.see z x = a.see z y
+resource|信|每个可提供的具体选项都能追溯到其根据|—|∀ e z, a.before e z → ∀ i g, a.offer z i g → a.offer e i g
+seen|文|有一件可见的受造物|COL 1:16|∃ e, a.visible e ∧ a.made e
+unseen|文|有一件不可见的受造物|COL 1:16|∃ e, ¬a.visible e ∧ a.made e
+namesake|文|所生孩子被命名为耶稣|MAT 1:25|a.named a.delivered = some a.jesus
+sameChild|解|叙述受孕和分娩时在说同一孩子|MAT 1:18-25|a.conceived = a.delivered
+son|解|按受生的读法理解道与父的关系|JHN 1:14|a.begotten a.word
+onlySon|信|受生这个特定关系至多指一位|JHN 3:16|∀ p q, a.begotten p → a.begotten q → p = q
+formerGlory|文|有一处创世前的情境，父与道共享荣耀|JHN 17:5|∃ w, a.prior w ∧ a.gloryBefore w a.father a.word
+presence|信|若所承载的本体实在，位格就在场|—|∀ w p, a.real w (a.essence p) → a.present w p
+icon|解|受生者的像不丢失其本体的可辨区别|HEB 1:3|∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y
+notBorn|信|父不处在受生的位置|—|¬a.begotten a.father
+notOwnSource|理|发出的关系不指回自身|—|∀ p, ¬a.origin p p
+notOwnSender|解|此处差遣保惠师的关系不指回自身|JHN 15:26|∀ p, ¬a.mission p p
+relations|信|凡非父且不受生的位格，都从父发出|—|∀ p, p ≠ a.father → ¬a.begotten p → a.origin a.father p
+given|解|这里所说悔改的成员都在受托的人之列|JHN 6:37-40|∀ i, a.member i → a.turns i → a.people i
+lifeGoal|解|对受托的人，道以给予生命为目的|JHN 6:40|∀ i, a.people i → a.goalLife a.word i
+raiseGoal|解|对受托的人，给生命的使命含使其复起|JHN 6:39-40|∀ p i, a.people i → a.goalLife p i → a.goalRaise p i
+mother|文|受孕叙事中的母亲是马利亚|MAT 1:18|a.mother a.conceived = a.mary
+virgin|文|受孕叙事将母亲描述为童女|MAT 1:23|a.virgin a.mary a.conceived
+early|文|受孕记在同居之前|MAT 1:18|a.beforeUnion a.conceived
+agency|解|受孕归于保惠师所指的那一位|MAT 1:20|a.source a.conceived = a.helper
+childWord|信|把这次受孕所指的孩子认作道|JHN 1:14|a.named a.conceived = some a.word
+ever|信|神性无始|—|a.eternal a.deity
+begins|信|所取的人性有起点|—|¬a.eternal a.humanity
+divineBearer|信|受生者一直承载神性|JHN 1:1|∀ p, a.begotten p → ∀ t, a.bears p a.deity t
+assumes|解|道自设定的时刻起承载人性|JHN 1:14|∀ t, a.start ≤ t → a.bears a.word a.humanity t
+twoKinds|信|在所论范围中，所承载的本性限于神性和人性|—|∀ p n t, a.bears p n t → n = a.deity ∨ n = a.humanity
+supply|信|每个有限的需要层次都有人获准并能承担|—|∀ n, ∃ p, a.Repairs p n
+down|理|能且获准承担高层需要，就能且获准承担低层|—|∀ p i j, i ≤ j → a.Repairs p j → a.Repairs p i
+license|解|连最小的代偿也须由人来代表人|1TI 2:5|∀ p, a.authorized p 0 → a.human p
+embodied|解|位格若算作人，就在某时承载人性|—|∀ p, a.human (some p) → ∃ t, a.bears p a.humanity t
+sonAlone|信|所论神圣位格中，只有受生者能取人性|—|∀ p t, a.bears p a.humanity t → a.begotten p
+finiteAgent|信|归作其他代表的合并选项至少有一级无能为力|—|∃ n, ¬a.able none n
+divinity|解|承载神性就满足代表的神性判据|—|∀ p t, a.bears p a.deity t → a.divine (some p)
+governor|文|有彼拉多交付的记录|MRK 15:15|a.pilate a.order
+crucifixion|文|有钉十字架的记录|MRK 15:24|a.crucified a.cross
+death|文|有断气的记录|MRK 15:37|a.deadAt a.expiry
+grave|文|有安葬的记录|MRK 15:46|a.buried a.grave
+prisoner|文|交付的对象是耶稣|MRK 15:15|a.who a.order = some a.jesus
+toCross|解|交付接上钉十字架|MRK 15:15-24|v.hand a.order a.cross
+toDeath|解|钉十字架接上死亡|MRK 15:24-37|v.hand a.cross a.expiry
+toBurial|解|死亡接上安葬|MRK 15:37-46|v.hand a.expiry a.grave
+sameVictim|解|每次交接不更换人|—|∀ x y, v.hand x y → a.who x = a.who y
+later|理|每次交接推进事件次序|—|∀ x y, v.hand x y → a.tick x < a.tick y
+deathIndex|解|死亡记录所在的时刻对准生命日历|—|a.tick a.expiry = a.died
+trulyDead|解|断气确为当事人按人性的死亡|—|∀ x p, a.deadAt x → a.who x = some p → ¬a.lives p (a.tick x)
+atoning|信|采用为罪而死的解释|1CO 15:3|a.forSins a.expiry
+covered|信|受托者在所论医治范围内|1PE 2:24|∀ i, a.people i → a.included i
+benefit|信|为罪而死且能代偿的这位，使范围内的人得医治|1PE 2:24|∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i
+report|文|在死后至第三日的窗口内至少有一次显现见证|LUK 24:13-36|∃ t, a.died < t ∧ t ≤ a.third ∧ v.testimony a.jesus t
+bodily|信|所采纳的显现见证足以担保所指之人当时按人性活着|LUK 24:39|∀ p t, v.testimony p t → a.lives p t
+restDay|解|死后次日仍未按人性复生|—|¬a.lives a.jesus (a.died + 1)
+resurrection|解|这位死后再有生命，就算复活宣告所指的事件|1CO 15:4|∀ t, a.died < t → a.lives a.jesus t → a.event
+alreadyBorn|解|降生起点不晚于死亡日|—|a.start ≤ a.died
+divineLife|信|神性所承担的生命不受人性死亡中断|—|∀ p t, a.bears p a.deity t → a.livesAs p a.deity t
+permanent|信|耶稣在死后若再活着，次日仍活着|ROM 6:9|∀ t, a.died < t → a.lives a.jesus t → a.lives a.jesus (t+1)
+ascentRecord|文|按叙事，升天的是道所指的那一位|ACT 1:9|a.ascends a.word a.ascent
+honor|解|这次升天包含得尊荣|ACT 2:33|∀ p, a.ascends p a.ascent → a.seat p a.ascent
+installation|解|这次的尊荣包含登位|PSA 110:1|∀ p, a.seat p a.ascent → a.throne a.ascent = some p
+returnPledge|信|这次升天者必按宣告再来|ACT 1:11|∀ p, a.ascends p a.ascent → a.appears p a.coming
+living|文|所论者中有活人|ACT 10:42|∃ i, a.live i
+exclusive|理|同一审判截面中活人和死人不重合|—|∀ i, a.dead i → ¬a.live i
+everyone|解|这次审判所论之人全属活人或死者|ACT 10:42|∀ i, a.live i ∨ a.dead i
+arrive|解|再临不早于升天|ACT 1:9-11|a.ascent ≤ a.coming
+jurisdiction|信|再临时的君王审判活人及被唤起者|MAT 25:31-32|∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i
+afterThird|解|升天不早于所说第三日|ACT 1:3|a.third ≤ a.ascent
+succession|信|若在位者次日仍活着，同一王位就不更替|LUK 1:32-33|∀ p t, a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p
+lordName|解|在这个用语中，配受敬拜者也得称为主|—|∀ p, a.worship p → a.lord p
+guest|信|受托的人有圣灵内住|ROM 8:9-11|∀ i, a.people i → a.dwells a.spirit i
+renew|信|复活事件成立时，父藉内住者使其居所之人复生|ROM 8:11|a.event → ∀ i, a.dwells a.spirit i → a.revives a.father a.spirit i
+sourceHelp|文|保惠师从父出来|JHN 15:26|a.origin a.father a.helper
+sourceSpirit|解|把真理的灵从父出来这件事归于圣灵|JHN 15:26|a.origin a.father a.spirit
+justOne|信|从父发出的专门关系至多有一个承受者|—|∀ x y, a.origin a.father x → a.origin a.father y → x = y
+sendHelp|文|耶稣差遣保惠师|JHN 15:26|a.mission a.jesus a.helper
+revere|信|本体非受造又参与一切创造的位格配得敬拜|REV 4:11|∀ p, ¬a.made (a.essence p) → (∀ x, a.made x → a.through p x) → a.worship p
+praise|解|配得敬拜就配得荣耀|REV 4:11|∀ p, a.worship p → a.glory p
+utter|文|所选先知有一次起始言说|2PE 1:21|a.speaks a.prophet a.firstWord
+inspire|信|所选先知受保惠师推动|2PE 1:21|a.moved a.helper a.prophet
+sourceText|解|受感且出言，就在所论话语上归于这一来源|2PE 1:21|∀ p i t, a.moved p i → a.speaks i t → a.behind p t
+chainText|解|从所录的开始到末端有一条实际传述链|—|Logos.Walk v.copy a.firstWord a.lastWord
+keepText|解|每次传述保留话语的来源归属|—|∀ x y p, v.copy x y → a.behind p x → a.behind p y
+parentMember|解|成员的这条传授链在群体内部|EPH 2:19-20|∀ i j, a.sends i j → a.member j → a.member i
+keepBody|解|传给成员时不改变身体归属|1CO 12:13|∀ i j, a.sends i j → a.member j → a.body i = a.body j
+different|文|有一位成员的恩赐不同于第一人|1CO 12:4-11|∃ i, a.member i ∧ a.gift i ≠ a.gift a.first
+apostle|解|这批传授起于使徒|EPH 2:20|a.apostolic a.first
+dedicated|信|起始者被分别出来|—|a.setApart a.first
+carry|信|进入这条成员传授链时保留奉献身份|—|∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j
+firstField|解|起始者受派到一个起始族群|MAT 28:19|a.membersSent a.first v.field
+connected|理|每个目标族群都能从起始族群经有限步抵达|—|∀ x, Logos.Walk v.travel v.field x
+continueMission|信|若已有成员受派，邻接的目标也有成员受派|MAT 28:19|∀ i x y, a.member i → a.membersSent i x → v.travel x y → ∃ j, a.member j ∧ a.membersSent j y
+oneRite|解|成员若属同一身体，洗礼就同类型|EPH 4:4-6|∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j
+penitent|文|成员中至少有一位悔改|ACT 2:37-41|∃ i, a.member i ∧ a.turns i
+forgive|信|所论成员悔改时得到赦免|ACT 2:38|∀ i, a.member i → a.turns i → a.forgiven i
+deadWitness|文|所论者中有死者|JHN 11:14|∃ i, a.dead i
+hearAll|信|每位死者听见召唤|JHN 5:28|∀ i, a.dead i → a.hears i
+answer|信|所说听见召唤的死者应声出来|JHN 5:28-29|∀ i, a.dead i → a.hears i → a.emerges i
+emergence|解|这里死者出来表示复起|JHN 5:29|∀ i, a.dead i → a.emerges i → a.raised i
+afterComing|解|新创造的起点不早于再临|—|a.coming ≤ a.beginning
+received|信|至少有一人蒙接纳|REV 7:9|∃ i, a.welcomed i
+entry|信|蒙接纳者在起点得以同住|REV 21:3|∀ i, a.welcomed i → a.home i a.beginning
+noExile|信|在新创造中已经同住的，次日仍同住|REV 22:5|∀ i t, a.beginning ≤ t → a.home i t → a.home i (t+1)
+inhabit|解|所论同住者有生命|—|∀ i t, a.home i t → a.alive i t
+noTears|信|新创造中的同住排除眼泪|REV 21:4|∀ i t, a.beginning ≤ t → a.home i t → ¬a.tears i t
+noDeath|信|新创造中的同住排除死亡|REV 21:4|∀ i t, a.beginning ≤ t → a.home i t → ¬a.perishes i t

@@ -1,0 +1,402 @@
+{
+  "status": "PASS",
+  "mode": "fresh",
+  "started": "2026-12-27T22:37:22+08:00",
+  "finished": "2026-12-27T22:38:42+08:00",
+  "seconds": 80.33,
+  "lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+  "python": "3.12.11",
+  "modules": 40,
+  "theorems": 314,
+  "kernel": {
+    "PROJECT_MODULES": 40,
+    "PROJECT_CONSTANTS": 767,
+    "REPLAY_SKIPPED": 151,
+    "PARTIAL_COMPILER_HELPERS": 2,
+    "REPLAYED_THEOREM_CONSTANTS": 362,
+    "REPLAYED_SAFE_CONSTANTS": 616,
+    "NEW_LOGICAL_AXIOMS": 0
+  },
+  "direct_refs": 457,
+  "foundations": {
+    "none": 67,
+    "propext, Quot.sound": 69,
+    "propext, Classical.choice, Quot.sound": 154,
+    "propext": 8,
+    "Quot.sound": 11,
+    "propext, Classical.choice": 2,
+    "Classical.choice, Quot.sound": 1,
+    "Classical.choice": 2
+  },
+  "comparison": {
+    "theorems": 26,
+    "kernel": {
+      "PROJECT_MODULES": 1,
+      "PROJECT_CONSTANTS": 41,
+      "REPLAY_SKIPPED": 9,
+      "PARTIAL_COMPILER_HELPERS": 0,
+      "REPLAYED_THEOREM_CONSTANTS": 29,
+      "REPLAYED_SAFE_CONSTANTS": 32,
+      "NEW_LOGICAL_AXIOMS": 0
+    },
+    "index": {
+      "Calibration.number": {
+        "path": "checks/Comparison.lean",
+        "line": 14,
+        "module": "VolumeLink"
+      },
+      "Calibration.generation": {
+        "path": "checks/Comparison.lean",
+        "line": 23,
+        "module": "VolumeLink"
+      },
+      "Calibration.all_choices": {
+        "path": "checks/Comparison.lean",
+        "line": 37,
+        "module": "VolumeLink"
+      },
+      "Calibration.forget_origin": {
+        "path": "checks/Comparison.lean",
+        "line": 50,
+        "module": "VolumeLink"
+      },
+      "Calibration.built_in": {
+        "path": "checks/Comparison.lean",
+        "line": 60,
+        "module": "VolumeLink"
+      },
+      "Calibration.eight": {
+        "path": "checks/Comparison.lean",
+        "line": 63,
+        "module": "VolumeLink"
+      },
+      "Calibration.named_points": {
+        "path": "checks/Comparison.lean",
+        "line": 67,
+        "module": "VolumeLink"
+      },
+      "Calibration.every_eighth": {
+        "path": "checks/Comparison.lean",
+        "line": 76,
+        "module": "VolumeLink"
+      },
+      "Calibration.no_second": {
+        "path": "checks/Comparison.lean",
+        "line": 82,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.clock": {
+        "path": "checks/Comparison.lean",
+        "line": 100,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.projection": {
+        "path": "checks/Comparison.lean",
+        "line": 115,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.admissible": {
+        "path": "checks/Comparison.lean",
+        "line": 121,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.same_law": {
+        "path": "checks/Comparison.lean",
+        "line": 128,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.reversible_needs_infinity": {
+        "path": "checks/Comparison.lean",
+        "line": 133,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.hidden_state": {
+        "path": "checks/Comparison.lean",
+        "line": 139,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.enough": {
+        "path": "checks/Comparison.lean",
+        "line": 148,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.insufficient": {
+        "path": "checks/Comparison.lean",
+        "line": 152,
+        "module": "VolumeLink"
+      },
+      "Calibration.Days.arbitrary_length": {
+        "path": "checks/Comparison.lean",
+        "line": 160,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.dated": {
+        "path": "checks/Comparison.lean",
+        "line": 182,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.coordinate": {
+        "path": "checks/Comparison.lean",
+        "line": 188,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.identification": {
+        "path": "checks/Comparison.lean",
+        "line": 195,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.actual_example": {
+        "path": "checks/Comparison.lean",
+        "line": 201,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.same_record": {
+        "path": "checks/Comparison.lean",
+        "line": 210,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.detected": {
+        "path": "checks/Comparison.lean",
+        "line": 222,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.nobody": {
+        "path": "checks/Comparison.lean",
+        "line": 236,
+        "module": "VolumeLink"
+      },
+      "Calibration.Joint.all_structure": {
+        "path": "checks/Comparison.lean",
+        "line": 241,
+        "module": "VolumeLink"
+      }
+    },
+    "foundations": {
+      "Calibration.number": [],
+      "Calibration.generation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.all_choices": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.forget_origin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.built_in": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.eight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.named_points": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.every_eighth": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.no_second": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.clock": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.projection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.admissible": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.same_law": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.reversible_needs_infinity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.hidden_state": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.enough": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.insufficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Days.arbitrary_length": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.dated": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.coordinate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.identification": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.actual_example": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.same_record": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.detected": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.nobody": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Calibration.Joint.all_structure": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "rejected": [
+    "二人中第一人等于第二人",
+    "把同时否决改说成一致同意",
+    "原样不动会翻转真假",
+    "常值操作保留了前一步差别",
+    "交换两步执行顺序总是一样",
+    "把第三日算成死亡后三整格",
+    "走两步和走三步必到同一处",
+    "可逆计数必在十步内回到 0",
+    "四格转盘第五日仍在第三格",
+    "走到末格就停的表会回到 0",
+    "两否两是就越过了四状态门槛",
+    "得看四个肯定日才能越过门槛",
+    "两条轨迹在八状态直线上同格起步",
+    "八状态直线的后起点第五天仍在第四格",
+    "六状态实例的两种延续在第三日相同",
+    "开关在第二日自动从关变为开",
+    "把两个匿名位置当成一个名字",
+    "反写动作串时忘记最新一步在表头"
+  ],
+  "finite": {
+    "worlds": {
+      "max_size": 4,
+      "families": 32902,
+      "with_bearer": 30839,
+      "fixed": 541,
+      "closed": 16991,
+      "with_common_ground": 984
+    },
+    "tables": {
+      "tested": {
+        "1": 1,
+        "2": 8,
+        "3": 729,
+        "4": 1048576
+      },
+      "total": 1049314,
+      "legal": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "relations": {
+        "1": 2,
+        "2": 4,
+        "3": 4,
+        "4": 4
+      }
+    },
+    "merges": {
+      "sizes": [
+        1,
+        2,
+        3
+      ],
+      "surjections": 17,
+      "families": 32,
+      "legal": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3
+        ]
+      ]
+    },
+    "clocks": {
+      "max_size": 5,
+      "laws": 3413,
+      "starts": 16739,
+      "readings": 517066,
+      "losses": 103184,
+      "lasting": 10590,
+      "smallest": {
+        "1": 3,
+        "2": 4,
+        "3": 5
+      },
+      "forks": {
+        "before_return": 480,
+        "after_return": 240
+      }
+    },
+    "constructions": {
+      "max_k": 30,
+      "max_m": 30,
+      "positive_pairs": 900
+    }
+  }
+}

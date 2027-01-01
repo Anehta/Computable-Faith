@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="272" viewBox="0 0 680 272">
+<rect x="1" y="1" width="678" height="270" rx="18" fill="#fcf8ec" stroke="#dbc498" stroke-width="2"/>
+<path transform="translate(18 136) scale(0.62)" d="M0-12 2.8-3 10 0 2.8 3 0 12-2.8 3-10 0-2.8-3Z" fill="#b58a49"/><path transform="translate(662 136) scale(0.62)" d="M0-12 2.8-3 10 0 2.8 3 0 12-2.8 3-10 0-2.8-3Z" fill="#b58a49"/><g transform="translate(25 14) scale(1)"><text x="107" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#13473f">1</text><g transform="translate(107,0)">
+    <path d="M-79 195V84l12-12v-5Q-65 31 0 30q65 1 67 37v5l12 12v111Z" fill="#b48042"/>
+    <path d="M-61 181V71Q-59 43 0 41q59 2 61 30v110Z" fill="#e4c289"/>
+    <path d="M-49 178V80Q-46 52 0 51q46 0 49 29v98Z" fill="#f2dba7"/>
+    <path d="M-57 183q7-60 42-61h30q35 1 42 61" fill="#175c52"/>
+    <path d="m-27 126 27 24 27-24 8 6-35 33-35-33z" fill="#f5c464"/>
+    <path d="M-12 112v15l12 13 12-13v-15z" fill="#a36542"/>
+    <path d="M-29 91q-5-29 8-35q20-12 41 0q15 8 10 37l2 24h-64z" fill="#352725"/>
+    <circle cx="-26" cy="97" r="6" fill="#a36542"/><circle cx="26" cy="97" r="6" fill="#a36542"/>
+    <path d="M-26 86v8q1 32 26 32t26-32v-8q-5-18-26-17t-26 17Z" fill="#a36542"/>
+    <path d="M-28 93V76Q-2 54 28 76L26 92 13 79Q0 87-22 85l-4 8Z" fill="#352725"/>
+    
+    <g fill="#302321"><circle cx="-11" cy="96" r="2.5"/><circle cx="11" cy="96" r="2.5"/></g>
+    <path d="M-7 110Q0 115 7 110" stroke="#352725" fill="none" stroke-linecap="round" stroke-width="2.8"/>
+    <path d="M-27 72l-6-29 18 14L0 35l15 22 18-14-6 29z" fill="#f6bd48" stroke="#8e5916" stroke-width="3"/>
+    <path d="m0 51 6 9-6 7-6-7z" fill="#175c52"/>
+    <path d="M-81 196v-42h29v31H52v-31h29v42z" fill="#996532"/>
+    <path d="M-81 152h29m104 0h29" stroke="#deb363" stroke-width="9" stroke-linecap="round"/>
+    <text x="0" y="231" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" fill="#175c52">A</text></g><text x="315" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#13473f">2</text><g transform="translate(315,0)">
+    <path d="M-79 195V84l12-12v-5Q-65 31 0 30q65 1 67 37v5l12 12v111Z" fill="#b48042"/>
+    <path d="M-61 181V71Q-59 43 0 41q59 2 61 30v110Z" fill="#e4c289"/>
+    <path d="M-49 178V80Q-46 52 0 51q46 0 49 29v98Z" fill="#f2dba7"/>
+    <path d="M-57 183q7-60 42-61h30q35 1 42 61" fill="#a75236"/>
+    <path d="m-27 126 27 24 27-24 8 6-35 33-35-33z" fill="#f5c464"/>
+    <path d="M-12 112v15l12 13 12-13v-15z" fill="#e7ac72"/>
+    <path d="M-29 91q-5-29 8-35q20-12 41 0q15 8 10 37l2 24h-64z" fill="#69402b"/>
+    <circle cx="-26" cy="97" r="6" fill="#e7ac72"/><circle cx="26" cy="97" r="6" fill="#e7ac72"/>
+    <path d="M-26 86v8q1 32 26 32t26-32v-8q-5-18-26-17t-26 17Z" fill="#e7ac72"/>
+    <path d="M-28 93V76Q-2 54 28 76L26 92 13 79Q0 87-22 85l-4 8Z" fill="#69402b"/>
+    <path d="M-26 96q3 16 19 12 8-5 16 0 15 4 17-12-1 34-26 39-25-6-26-39" fill="#69402b"/>
+    <g fill="#302321"><circle cx="-11" cy="96" r="2.5"/><circle cx="11" cy="96" r="2.5"/></g>
+    <path d="M-7 110Q0 115 7 110" stroke="#fac995" fill="none" stroke-linecap="round" stroke-width="2.8"/>
+    <path d="M-27 72l-6-29 18 14L0 35l15 22 18-14-6 29z" fill="#f6bd48" stroke="#8e5916" stroke-width="3"/>
+    <path d="m0 51 6 9-6 7-6-7z" fill="#a75236"/>
+    <path d="M-81 196v-42h29v31H52v-31h29v42z" fill="#996532"/>
+    <path d="M-81 152h29m104 0h29" stroke="#deb363" stroke-width="9" stroke-linecap="round"/>
+    <text x="0" y="231" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" fill="#a75236">B</text></g><text x="523" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#13473f">3</text><g transform="translate(523,0)">
+    <path d="M-79 195V84l12-12v-5Q-65 31 0 30q65 1 67 37v5l12 12v111Z" fill="#b48042"/>
+    <path d="M-61 181V71Q-59 43 0 41q59 2 61 30v110Z" fill="#e4c289"/>
+    <path d="M-49 178V80Q-46 52 0 51q46 0 49 29v98Z" fill="#f2dba7"/>
+    <path d="M-57 183q7-60 42-61h30q35 1 42 61" fill="#175c52"/>
+    <path d="m-27 126 27 24 27-24 8 6-35 33-35-33z" fill="#f5c464"/>
+    <path d="M-12 112v15l12 13 12-13v-15z" fill="#a36542"/>
+    <path d="M-29 91q-5-29 8-35q20-12 41 0q15 8 10 37l2 24h-64z" fill="#352725"/>
+    <circle cx="-26" cy="97" r="6" fill="#a36542"/><circle cx="26" cy="97" r="6" fill="#a36542"/>
+    <path d="M-26 86v8q1 32 26 32t26-32v-8q-5-18-26-17t-26 17Z" fill="#a36542"/>
+    <path d="M-28 93V76Q-2 54 28 76L26 92 13 79Q0 87-22 85l-4 8Z" fill="#352725"/>
+    
+    <g fill="#302321"><circle cx="-11" cy="96" r="2.5"/><circle cx="11" cy="96" r="2.5"/></g>
+    <path d="M-7 110Q0 115 7 110" stroke="#352725" fill="none" stroke-linecap="round" stroke-width="2.8"/>
+    <path d="M-27 72l-6-29 18 14L0 35l15 22 18-14-6 29z" fill="#f6bd48" stroke="#8e5916" stroke-width="3"/>
+    <path d="m0 51 6 9-6 7-6-7z" fill="#175c52"/>
+    <path d="M-81 196v-42h29v31H52v-31h29v42z" fill="#996532"/>
+    <path d="M-81 152h29m104 0h29" stroke="#deb363" stroke-width="9" stroke-linecap="round"/>
+    <text x="0" y="231" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" fill="#175c52">A</text></g></g>
+</svg>

@@ -1,0 +1,6 @@
+# Reproducible downloads stay separate from the source and historical PDFs.
+/Credo*.html
+/Credo*.sha256
+/Credo*.sources.json
+/Credo*.part
+/epub/

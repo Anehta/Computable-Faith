@@ -1,0 +1,133 @@
+{
+  "checked": {
+    "status": "PASS",
+    "mode": "after",
+    "inventory_sha256": "4f0e56962a80bd6c64de774ee368b772a400f349b4db7ec8e36f5abe298d6118",
+    "listed": 598,
+    "same_bytes": 587,
+    "archive_sha256": "b3c040c3e65a5cf2a8896b015fc486aa1a7361f3a6b7f63c3ecfd215b978e8bb",
+    "changed_logs": [
+      "verification/lake-build.log",
+      "verification/result.json",
+      "verification/本机复验.md",
+      "从存在出发/verification/build.log",
+      "从存在出发/verification/older-build.log",
+      "从存在出发/verification/result.json",
+      "存在的内在结构/verification/build.log",
+      "存在的内在结构/verification/older-build.log",
+      "存在的内在结构/verification/result.json",
+      "少量公理与教义/verification/build.log",
+      "少量公理与教义/verification/result.json"
+    ],
+    "compared_except": [
+      "started",
+      "finished",
+      "duration",
+      "seconds"
+    ],
+    "volumes": {
+      "Logos": {
+        "started": "2026-12-28T06:07:33+08:00",
+        "finished": "2026-12-28T06:10:29+08:00",
+        "seconds": 175.41,
+        "modules": 132,
+        "named": 1421,
+        "comparison": 0,
+        "rejected": 33,
+        "replayed": 6526,
+        "comparison_replayed": 0,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "ad2477955c41f78a927e2b0dc95dc7198543cdbc4800ecedbfc36cce371d99c3",
+        "trace_sha256": "2dac42aaba91a13a4d8fe07009f727742e74f592c7b42f18d3d858ab2f34f464",
+        "result_sha256": "8845ddb272ef20da3738d503ad45827522eafa9a9b34c58e0108d28fe2c24c84"
+      },
+      "Arche": {
+        "started": "2026-12-28T06:10:29+08:00",
+        "finished": "2026-12-28T06:11:49+08:00",
+        "seconds": 79.66,
+        "modules": 31,
+        "named": 317,
+        "comparison": 20,
+        "rejected": 16,
+        "replayed": 877,
+        "comparison_replayed": 30,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "b56ebef6fe0ebc5b89cd1c603a2741d8b06401209e253581f8fac9d169d0b723",
+        "trace_sha256": "2922e5d5885628a0c77292c7d0cea490c161199d5f5f7e86f8fb7930606f2c2f",
+        "result_sha256": "12bb6b5ce9123a2f457d4adf577eb6cdd0f7557fe102d444af9cdf5596e75c0c"
+      },
+      "Eidos": {
+        "started": "2026-12-28T06:11:49+08:00",
+        "finished": "2026-12-28T06:13:09+08:00",
+        "seconds": 80.31,
+        "modules": 40,
+        "named": 314,
+        "comparison": 26,
+        "rejected": 18,
+        "replayed": 616,
+        "comparison_replayed": 32,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "c4cf6b694e1fff34cc8d733c1ccbd346241c14ab46736d0856a1cd85ee511169",
+        "trace_sha256": "013aa3b259aa50d34c957e23ff894daea3f19cb8f3596b3383fd59886c423efe",
+        "result_sha256": "9f995a1da1bc435fe8dfb3734744e18cafab63192882d463de04ca580d188508"
+      },
+      "Canon": {
+        "started": "2026-12-28T06:13:10+08:00",
+        "finished": "2026-12-28T06:21:04+08:00",
+        "seconds": 473.64,
+        "modules": 106,
+        "named": 829,
+        "comparison": 0,
+        "rejected": 40,
+        "replayed": 3834,
+        "comparison_replayed": 0,
+        "new_logical_axioms": 0,
+        "inputs_sha256": "be6c7ddc626d31f23889c72ed48375bc875ec80ca7bf80ebf13e499e48327391",
+        "trace_sha256": "67b8b6a3966a48e1f614c14ea91e1d9bb566ca00c921fe4ccabb5a39d4063bef",
+        "result_sha256": "1da25a6f72facf7dfe5c79827097db8eaddc6f87cb9faea49dc839ab23b56441",
+        "imported": 110,
+        "combined_replayed": 9362,
+        "checked_plans": 5040
+      }
+    }
+  },
+  "before": {
+    "status": "PASS",
+    "mode": "inventory",
+    "inventory_sha256": "4f0e56962a80bd6c64de774ee368b772a400f349b4db7ec8e36f5abe298d6118",
+    "listed": 598,
+    "same_bytes": 598
+  },
+  "readerFiles": {
+    "status": "PASS",
+    "mode": "inventory",
+    "inventory_sha256": "4f0e56962a80bd6c64de774ee368b772a400f349b4db7ec8e36f5abe298d6118",
+    "listed": 598,
+    "same_bytes": 598
+  },
+  "checks": [
+    [
+      "tools/test_reader.py",
+      0
+    ],
+    [
+      "tools/test_report.py",
+      0
+    ],
+    [
+      "从存在出发/tools/test_book.py",
+      0
+    ],
+    [
+      "存在的内在结构/tools/test_book.py",
+      0
+    ],
+    [
+      "少量公理与教义/tools/test_book.py",
+      0
+    ]
+  ],
+  "batchExit": 0,
+  "scope": "第四册首轮解包，72 页，829 条。增加手算附录以前的记录。最终整包核验另存。",
+  "when": "2026-12-28T06:21:38+08:00"
+}

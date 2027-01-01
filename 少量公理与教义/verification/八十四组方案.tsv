@@ -1,0 +1,85 @@
+﻿方案	直接接受的旧题数	旧候选条目数	避开直收17及18	全部编号
+P01	29	29	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t18 t17 t23
+P02	28	30	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t18 t17 L.guest L.raise
+P03	28	30	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t18 L.rest link t23
+P04	27	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t18 L.rest link L.guest L.raise
+P05	28	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t18 L.rest L.overlap L.change L.warning t23
+P06	27	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t18 L.rest L.overlap L.change L.warning L.guest L.raise
+P07	28	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t17 L.livingGod L.endures L.embodiment t23
+P08	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t17 L.livingGod L.endures L.embodiment L.guest L.raise
+P09	28	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t17 L.livingGod L.endures start t23
+P10	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 t17 L.livingGod L.endures start L.guest L.raise
+P11	27	35	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment t23
+P12	26	36	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment L.guest L.raise
+P13	27	35	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start t23
+P14	26	36	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start L.guest L.raise
+P15	29	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t18 t17 t23
+P16	28	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t18 t17 L.guest L.raise
+P17	28	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t18 L.rest link t23
+P18	27	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t18 L.rest link L.guest L.raise
+P19	28	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t18 L.rest L.overlap L.change L.warning t23
+P20	27	35	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t18 L.rest L.overlap L.change L.warning L.guest L.raise
+P21	28	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t17 L.livingGod L.endures L.embodiment t23
+P22	27	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t17 L.livingGod L.endures L.embodiment L.guest L.raise
+P23	28	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t17 L.livingGod L.endures start t23
+P24	27	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 t17 L.livingGod L.endures start L.guest L.raise
+P25	27	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment t23
+P26	26	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment L.guest L.raise
+P27	27	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start t23
+P28	26	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start L.guest L.raise
+P29	28	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t18 t17 t23
+P30	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t18 t17 L.guest L.raise
+P31	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t18 L.rest link t23
+P32	26	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t18 L.rest link L.guest L.raise
+P33	27	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t18 L.rest L.overlap L.change L.warning t23
+P34	26	35	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t18 L.rest L.overlap L.change L.warning L.guest L.raise
+P35	27	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t17 L.livingGod L.endures L.embodiment t23
+P36	26	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t17 L.livingGod L.endures L.embodiment L.guest L.raise
+P37	27	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t17 L.livingGod L.endures start t23
+P38	26	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf t17 L.livingGod L.endures start L.guest L.raise
+P39	26	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment t23
+P40	25	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment L.guest L.raise
+P41	26	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start t23
+P42	25	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 t10 W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start L.guest L.raise
+P43	28	29	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t18 t17 t23
+P44	27	30	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t18 t17 L.guest L.raise
+P45	27	30	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t18 L.rest link t23
+P46	26	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t18 L.rest link L.guest L.raise
+P47	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t18 L.rest L.overlap L.change L.warning t23
+P48	26	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t18 L.rest L.overlap L.change L.warning L.guest L.raise
+P49	27	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t17 L.livingGod L.endures L.embodiment t23
+P50	26	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t17 L.livingGod L.endures L.embodiment L.guest L.raise
+P51	27	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t17 L.livingGod L.endures start t23
+P52	26	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 t17 L.livingGod L.endures start L.guest L.raise
+P53	26	35	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment t23
+P54	25	36	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment L.guest L.raise
+P55	26	35	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start t23
+P56	25	36	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via t04 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start L.guest L.raise
+P57	28	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t18 t17 t23
+P58	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t18 t17 L.guest L.raise
+P59	27	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t18 L.rest link t23
+P60	26	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t18 L.rest link L.guest L.raise
+P61	27	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t18 L.rest L.overlap L.change L.warning t23
+P62	26	35	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t18 L.rest L.overlap L.change L.warning L.guest L.raise
+P63	27	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t17 L.livingGod L.endures L.embodiment t23
+P64	26	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t17 L.livingGod L.endures L.embodiment L.guest L.raise
+P65	27	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t17 L.livingGod L.endures start t23
+P66	26	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 t17 L.livingGod L.endures start L.guest L.raise
+P67	26	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment t23
+P68	25	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment L.guest L.raise
+P69	26	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start t23
+P70	25	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible t09 L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start L.guest L.raise
+P71	27	31	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t18 t17 t23
+P72	26	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t18 t17 L.guest L.raise
+P73	26	32	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t18 L.rest link t23
+P74	25	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t18 L.rest link L.guest L.raise
+P75	26	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t18 L.rest L.overlap L.change L.warning t23
+P76	25	35	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t18 L.rest L.overlap L.change L.warning L.guest L.raise
+P77	26	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t17 L.livingGod L.endures L.embodiment t23
+P78	25	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t17 L.livingGod L.endures L.embodiment L.guest L.raise
+P79	26	33	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t17 L.livingGod L.endures start t23
+P80	25	34	否	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf t17 L.livingGod L.endures start L.guest L.raise
+P81	25	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment t23
+P82	24	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures L.embodiment L.guest L.raise
+P83	25	37	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start t23
+P84	24	38	是	t01 t02 t03 t06 t07 t08 t11 t12 t13 t14 t15 t16 t19 t20 t21 t22 t24 t25 t26 t27 t28 t29 t30 t31 W.via W.visible W.invisible W.noSelf L.rest L.byThird L.overlap L.change L.warning L.livingGod L.endures start L.guest L.raise

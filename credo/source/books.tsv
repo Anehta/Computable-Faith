@@ -1,0 +1,157 @@
+cupTitle	One cup of water	一杯水
+cup1	Imagine that each person has a share of the same cup of water.	设想一杯水分成两份，两人各有一份。
+cup2	Before learning which share will be yours, you decide to leave equal shares.	还不知道哪一份是自己的时候，你决定平分。
+cup3	Now you know which share you will receive. Imagine you want as much as the rules allow.	现在你知道自己拿哪一份了。设想你想在允许的范围内尽量多拿。
+cup4	Will you make a promise that protects the other person's share?	你愿意立下承诺，保住另一个人的那份水吗？
+cup5	If you make this binding promise, you can take only your own share.	如果你作出有约束力的承诺，就只能拿自己的那份。
+cup6	Without the promise, the rules allow you to take both shares.	如果没有这项承诺，规则容许你把两份都拿走。
+cup7	The two readers in the original example agree on all the Bible questions. They still act differently.	第一册这两个例子里，读者对全部经文题的答案相同，行动仍然可能不同。
+cup8	Here we assume the promise actually limits choices. We are not predicting how a real person will behave.	例子假设承诺实际限制选择。它没有预测现实中的人一定会怎样做。
+cup9	What would protect your neighbor's share in your own community?	在你的群体里，什么能保住邻舍的那一份？
+promise	Make a promise	立下承诺
+noPromise	Leave the choice open	暂不承诺
+mine	My share	我的份额
+neighbor	My neighbor's share	邻舍的份额
+parts	Shares	份数
+firstAccount	First diary	第一份记录
+secondAccount	Second diary	第二份记录
+timeTitle	Following one person through time	沿时间追踪同一个人
+switchKings	Let two kings take turns	两位君王轮流在位
+oneKing	Keep one king on the throne	同一位一直在位
+reasonOne	Each day there is someone on the throne.	每天都有人在位。
+reasonTwo	The same person rules every day.	有同一个人每天都在位。
+trueNow	True in this example	在这个例子中成立
+falseNow	False in this example	在这个例子中不成立
+wordTitle	Could the Word have been created?	道可能是受造物吗？
+wordRule	Consider all created things.	考虑一切受造物。
+wordException	Make an exception for the Word.	先把道排除在外。
+wordChange	The exception leaves the question about the Word unanswered.	排除道以后，关于道的问题就没有定论了。
+wordBoth	These two assumptions together exclude the possibility that the essence of the Word was created.	这两项前提合用，排除了道的本体受造的可能。
+wordLimit	This step alone leaves other questions about the divine nature open.	仅这一步仍不足以回答关于神性的其他问题。
+evidenceTitle	A report and a reason to trust it	有一份见证，为什么相信它？
+evidence1	Suppose someone says they saw Jesus alive.	假设有人说，他见到耶稣活着。
+evidence2	We know that someone made this statement.	我们知道有人说过这句话。
+evidence3	We also accept that this witness speaks truthfully and is correct about what happened.	我们另外接受这位见证人如实讲述，并准确了解当时发生的事。
+evidence4	The second step needs an independent reason. A report cannot establish its own reliability just by existing.	第二步需要独立的理由。见证的存在本身不能保证见证可靠。
+readingPath	Follow one question across the books	带着一个问题读五册
+notice	What to notice	留意什么
+proofTry	An example you can change	可以动手改的例子
+reflection	A question for you	留给你的问题
+groupIntro	Read the passage aloud. Let each person say which step they would like to examine further.	把经文读出来，轮流说说最想再核对哪一步。
+whyFuture	Why speak of a future return?	为什么说再来仍在将来？
+future1	In this argument we accept a promise and a rule that it will be fulfilled.	这条推理先接受一项应许，又加上它必兑现的前提。
+future2	We assume that no one in the group dies from the day of fulfillment onward.	这里假定，从兑现日起，所论人群中再也没有人死亡。
+future3	We also accept that someone in this group dies today.	我们也接受这个人群中今天还有人死亡。
+future4	The promise therefore cannot already have been fulfilled. Other steps connect its fulfillment with seeing Jesus.	所以，应许不可能已经兑现。接下来还要把兑现和亲见耶稣连起来。
+future5	The reasoning needs more than the belief that the Father, Son and Holy Spirit share one divine nature.	这条推理还需要父、子、圣灵同一本体以外的理由。
+future6	What reasons do we have to connect the promise with the end of death?	我们有什么理由把这项应许和死亡止息连起来？
+identitySteps	Why does Simeon's death matter?	为什么要提西面离世？
+simeon1	The promise says that before Simeon dies he will see the Christ.	应许说，西面在离世以前必看见基督。
+simeon2	We add that Simeon does die. We can then conclude that he has seen someone who is the Christ.	再加上西面确实离世，就能推出他曾见过一位是基督的人。
+simeon3	To identify this person with Jesus, the argument also uses conditions about David's throne.	要把这位基督认定为耶稣，这条路线还要用到关于大卫王位的条件。
+simeon4	The other argument can establish the title without this promise. A separate conclusion about Simeon still needs it.	另一条路线可以不用这份应许确认称号。单独谈西面亲见的那项结论还需要它。
+threeOffices	Prophet, priest and king	先知、祭司和君王
+signs1	The witness describes the Spirit remaining on Jesus.	见证人说，他看见圣灵停留在耶稣身上。
+signs2	A further rule connects the work of prophet, priest and king with a mission under the covenant.	另有一条规则，将先知、祭司和君王的职分与圣约使命相连。
+signs3	We then apply the rule about the title to anyone who has both signs.	再把称号判据用于任何同时具备两个记号的人。
+countsMore	Could we start with fewer assumptions?	能不能少接受几条前提？
+countA	There is an example that fits all the assumptions together.	有一个例子能让全部前提同时成立。
+countB	There is also an example in which something exists but all these conclusions fail together.	另有一个例子，至少有一样东西存在，所有这些结论却可以同时不成立。
+countC	Combining several claims into a single sentence would change the count.	把好几个判断合写成一句就会改变条数。
+countD	There can be several shortest lists of the same length.	同样短的清单可能有好几份。
+countE	The chosen list is one of the shortest lists that cover these conclusions.	本定本采用的清单，是能推出这些结论的最短清单之一。
+countF	An extra requirement about the ascension limits the choice further.	若另外要求升天已经发生，可选的清单就更少。
+countG	Number of shortest lists	最短清单的份数
+countH	If we also require that the ascension has already happened	另外要求升天已发生
+countI	For the listed conclusions	只要求推出所列结论
+detailsMore	What needs another reason?	哪些地方还需要说明？
+detailG	A passage speaks of meeting in the air. Being in the renewed world that same day is a further interpretation.	经文说在空中相遇。认定当天也在更新的人间，还多了一步解释。
+detailS	To say that something is necessary is different from saying that it is enough.	要区分缺了它就不行，和有了它就足够。
+detailL	A command can tell us what we ought to do while leaving open what we actually do.	命令可以告诉人应该做什么，实际有没有做到还要另问。
+detailR	We distinguish a body free from decay, an end to death and a person living every day.	这里把身体不朽坏、死亡止息、某人每天活着分开考察。
+detailA	The passage speaks of those who are already children. We need a reason for using it in the other direction.	经文说的是已经有儿女名分的人。若按另一个方向推，还需要说明理由。
+modelCheck	A possible situation can show why an argument fails even when we do not believe that situation actually happened.	即使我们不相信某个例子真的发生过，它仍能说明推理缺了哪一步。
+allPeople	Every person in a statement belongs to the group specified for that question.	每题说到的所有人，范围由该题的约定决定。
+nameGuide	The same name or title may have different uses in different passages.	同一个名字或称号，在不同经文里可能有不同用法。
+languageNotice	The source texts of the study are in Chinese. The English entries are short explanations.	研究原文是中文，英文条目是简明释义。
+localNotice	You can read this page without a network connection.	本页可以离线阅读。
+paper	Print or save as a document	打印或另存为文档
+sourceLean	Formal proof	形式证明
+sourceChinese	Chinese source	中文原文
+caseProof	Compare with the original question	对照原题
+questionsForUs	Questions for a Bible study group	查经小组讨论题
+general	General principles	一般原则
+textual	Scripture and testimony	经文与见证
+aboutFaith	Faith and doctrine	信仰与教义
+helpType	How to use this page	怎样使用本页
+footerText	Read the passage. Ask what follows. Examine the reasons.	读经文，听结论，查理由。
+downloadHint	This copy includes the study and the names of the books of the Bible. The original project files are separate.	本副本包含读本和圣经书卷名。原始工程文件另存。
+toggleRule	Change the rule	调整规则
+commandOnly	Keep only the command	只看命令
+stepRule	Add the assumption about obedience	加上实际遵行的前提
+givenOther	Keep all the other assumptions in the main study.	定本中其余前提保持不变。
+shortVersion	Brief reading	简短阅读
+readInOrder	Read in order	依次阅读
+jumpToSource	Go to the source material	转到原始资料
+primaryStudy	Main conclusions	主要结论
+sameLanguage	Use the same language	使用相同语言
+backHome	Back to the reading guide	回到导读
+enterQuestion	Choose a question	选一道题
+biblicalBooks	Books of the Bible	圣经书卷
+sectionTitle	Section	小节
+explain	Explanation	说明
+choice	Your choice	你的选择
+localNames	Book names in the selected language	所选语言的书卷名
+tryThis	Try this	试一试
+openBook	Read this book	读这一册
+noVersion	Use the reference to look up the passage in your Bible.	请用经文出处在自己的圣经里查阅。
+notScripture	These sentences explain the study. Read the passage in a Bible you trust.	这里的句子是研究释义。请用你信任的圣经译本对照经文。
+myCopy	My own Bible	我的圣经
+localBible	Open a Bible file from this device	打开本机的经文文件
+localBibleNote	You may use a text file from a Bible you have permission to read.	可以使用你有权阅读的圣经文本文件。
+fileFormat	File format	文件格式
+fileExample	Put the book code, chapter, verse and text on each line.	每行依次写书卷代码、章、节和经文。
+chooseFile	Choose files	选择文件
+noFile	We could not find any verses in this file.	未在文件中找到可识别的经节。
+viewFile	Your text stays on this device and is cleared when you reload the page.	经文只在本机读取，重新载入页面就会清除。
+clearFile	Clear the text you opened	清除打开的经文
+noVerse	This passage is missing from the file.	文件里没有这一处经文。
+loaded	Verses loaded	已载入经节
+localText	Text from your file	你打开的经文
+partialVerse	Part of this passage is missing.	这段经文有部分经节缺失。
+sourceText	Bible text used in the original study	原著所用的经文
+tryBible	Look up a passage	查一处经文
+shareCode	Share the language and the entry number with someone who has a copy.	对方也有读本时，可把语言和条目编号告诉他。
+readAlong	Read alongside a second language	双语并排阅读
+changeLanguage	Change language	更换语言
+sourceMatch	Compare with the Chinese text	对照中文原文
+readMode	Reading mode	阅读模式
+defaultSize	Default size	默认字号
+startLesson	Start with this example	从这个例子开始
+languageIndex	Language index	语言索引
+allLanguages	All languages	全部语言
+verseText	Verse text	经文正文
+separateStudy	This is an example from the first book. The main study uses a different list.	这个例子来自第一册。定本另有一份清单。
+samePassage	Other entries for this passage	引用这段经文的其他条目
+readInBible	Read in your Bible	对照圣经
+examples	Examples	示例
+bookLanguage	Bible book names	圣经书卷名
+suggested	Suggested languages	常用语言
+offlineCopy	Save an offline copy in this language	保存这种语言的离线副本
+activity	Try it yourself	亲手试一下
+address	Address	地址
+returnToList	Back to the list	返回清单
+studyTogether	Study together	一同查考
+versesOnly	References only	只列出处
+webHint	This link opens a different website.	此链接将在外部网站打开。
+translationScope	Translation coverage	译文覆盖范围
+proofLink	See how to check the proof	查看证明复验方法
+credits	Sources and acknowledgments	资料来源与致谢
+tabNotice	Save your edits to a file before closing this tab. Nothing is sent.	关闭这个标签页前，请把修改保存到文件。这里不会发送你的修改。
+onlyHere	Show only entries with a translation	只看已有译文的条目
+restoreText	Undo this edit	撤销这处修改
+newLanguage	Add a language	新增语言
+readBook	Read the book	阅读本册正文
+bookPages	Pages	页码
+pageSource	Open the original page	查看原版这一页
+proseNote	This reading edition follows the original page numbers. Check the original for diagrams, formulas and experiments.	阅读版沿用原书页码。图示、公式和实验请对照原版。

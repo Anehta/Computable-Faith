@@ -1,0 +1,47 @@
+import Canon
+open Canon
+set_option maxRecDepth 8192
+example : ¬ ((0 : Nat) ≠ 0) := by decide
+example : ¬ (Canon.Free.items.length = 18) := by decide
+example : ¬ (Canon.Menu.Paths.direct Canon.Menu.outside = 23) := by decide
+example : ¬ (Canon.Reference.four.length = 3) := by decide
+example : ¬ (@Eq Bool (Canon.Reference.loss .same).former15 (Canon.Reference.loss .same).former30) := by decide
+example : ¬ (Canon.Crown.seven.length = 6) := by decide
+example : ¬ (Canon.SelfReport.five.length = 4) := by decide
+example : ¬ (Canon.Court.further.length = 4) := by decide
+example : ¬ (Canon.Court.seven.length = 6) := by decide
+example : ¬ (Canon.Links.least false = 5) := by decide
+example : ¬ (Canon.Links.least true = Canon.Links.least false) := by decide
+example : ¬ ((Canon.Links.rows true).length = 11) := by decide
+example : ¬ ((Canon.Links.rows false).length = 1) := by decide
+example : ¬ ((Canon.Detail.missing .cross .cross) = true) := by decide
+example : ¬ (Canon.Detail.masks.length = 128) := by decide
+example : ¬ (Canon.Detail.needed.length = 5) := by decide
+example : ¬ (Canon.Detail.Key.words ∈ Canon.Detail.needed) := by decide
+example : ¬ (Canon.SelfReport.links.length = 1) := by decide
+example : ¬ (Canon.SelfReport.options.length = 5) := by decide
+example : ¬ (Canon.Menu.Paths.catalog.length = 83) := by decide
+example : ¬ (Canon.Menu.Paths.price true 31 = 29) := by decide
+example : ¬ (Logos.Refinement.options.length = 7) := by decide
+example : ¬ (Logos.Repair.removed.length = 5) := by decide
+example : ¬ (Canon.Scripture.practicalNames.length = 31) := by decide
+example : ¬ (Canon.Exchange.cost false 24 false false = 4) := by decide
+example : ¬ (Canon.Exchange.textPrice false false = 529) := by decide
+example : ¬ (7+2=10) := by decide
+example : ¬ (Canon.Exchange.cost true 31 true false = 31) := by decide
+example : ¬ (Canon.Sovereignty.charge Canon.Sovereignty.double = 1) := by decide
+example : ¬ (Canon.Sovereignty.saved Canon.Sovereignty.common = 0) := by decide
+example : ¬ (Canon.Sovereignty.cells.length = 27) := by decide
+example : ¬ (Canon.Sovereignty.allKeys.length = 79) := by decide
+example : ¬ (Canon.Sovereignty.ways.length = 3) := by decide
+example : ¬ (Canon.Sovereignty.lossCost 1 = 3) := by decide
+example : ¬ (Canon.Sovereignty.lossCost 3 = 12) := by decide
+example : ¬ (Canon.Persons.positive.length = 5) := by decide
+example : ¬ (Canon.Persons.all85.length = 84) := by decide
+example : ¬ (Canon.Persons.variants.length = 56) := by decide
+example : ¬ (Canon.Persons.zeroRate true = 7) := by decide
+example : ¬ (Canon.Persons.oneRate true true = 9) := by decide
+example : ¬ (Canon.Cuts.rows.length = 215) := by decide
+example : ¬ (Canon.Cuts.small.length = 31) := by decide
+example : ¬ (Canon.Cuts.fortyFour.length = 45) := by decide
+example : ¬ (Canon.Cuts.unused.length > 11) := by decide

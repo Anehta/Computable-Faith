@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究进度 · 从存在到基督</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1e3840;background:#f6f3eb;font:16px/1.8 "Microsoft YaHei",sans-serif}
+header{background:#123b44;color:#eef4e8;padding:38px 0 42px}header>div,main{width:min(940px,92vw);margin:auto}small,.meta,nav,footer{font-size:13px}header small{letter-spacing:.16em;color:#e5c88c}
+h1,h2{font-family:"Noto Serif SC",SimSun,serif;line-height:1.4;margin:8px 0 14px}h1{font-size:clamp(28px,5vw,44px)}h2{font-size:clamp(21px,3vw,26px)}
+header p{max-width:43em;margin:0;color:#cfe4da}.bar,.meta,.files,.index{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap}
+.index{margin-top:25px}.index a{color:#ffe2ae;text-underline-offset:4px}.bar{position:sticky;top:0;z-index:1;padding:15px 0;background:#f6f3ebf5}
+select,input,button{max-width:100%;padding:7px 10px;background:#fffefb;color:#194442;border:1px solid #a9c1b8;border-radius:5px;font:inherit;font-size:14px;line-height:1.5}
+input{min-width:120px;flex:1}button{cursor:pointer}.meta span,.bar output,footer{color:#4c686c}.meta b{background:#dcefe6;color:#145543;padding:2px 10px;border-radius:3px}.meta b.rust{color:#8b391d;background:#fae7d4}
+a{color:#075c58;text-underline-offset:4px}.meta a{margin-left:auto}article,.recent{border:1px solid #d5ddd6;padding:26px 32px;margin:0 0 22px;border-radius:9px;background:#fffefa;scroll-margin-top:100px}
+.discover{margin:26px auto 12px}.discover h2{margin:0 0 14px}.digest{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:14px}.digest a{color:#183944;display:block;text-decoration:none;padding:18px 20px;background:#fffefa;border:1px solid #d5ddd6;border-top:3px solid #11685d;border-radius:6px;line-height:1.68}.digest a:hover{background:#e7f3ec}.digest strong{display:block;font-size:18px;margin:.2em 0 .5em}.digest i,.discover .evidence{font-size:14px;color:#34685e;font-style:normal}.discover .evidence{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.recent{margin:24px 0 6px;background:#fef7e5;border-left:4px solid #ba7931}.recent p{margin:7px 0}.recent strong{color:#8a401f}
+dl{display:grid;grid-template-columns:125px 1fr;gap:12px 14px}dd{margin:0}dd:nth-of-type(3){font-weight:600}dt{color:#176556;font-weight:600}.files{font-size:14px;border-top:1px solid #cddad3;padding-top:15px}
+footer{padding-bottom:48px}.summary{margin:12px 0;font-size:14px;color:#496163}
+@media(max-width:620px){dl{display:block}dt{margin-top:10px}article,.recent{padding:17px}article{scroll-margin-top:154px}.bar{gap:5px}input{flex-basis:100%}header{padding:26px 0}h1{letter-spacing:-.02em}.meta{gap:5px}.meta a{margin-left:0}}
+@media print{.bar,button{display:none}article{break-inside:avoid}header{color:#17404b;background:#fff}header small,header p,.index a{color:#17404b}}
+</style></head>
+<body><header><div><small>道与证明　／　研究手记</small><h1>我们走到了哪一步</h1><p>{{intro}}</p>
+<nav class="index"><a href="output/pdf/我们的形式化系统.pdf">17 页系统导读</a><a href="我们的形式化系统.html">导读网页版</a><a href="认出基督/开始阅读.html">第五册读本</a><a href="认出基督/研究台.html">离线研究台</a><a href="output/pdf/认出基督.pdf">第五册 PDF</a><a href="少量公理与教义/开始阅读.html">第四册与七个实验</a><a href="output/pdf/少量公理与教义.pdf">第四册 PDF</a><a href="存在的内在结构/开始阅读.html">第三册与八个实验</a><a href="output/pdf/存在的内在结构.pdf">第三册 PDF</a><a href="研究报告.html#scope">为什么要做形式化证明</a><a href="从存在出发/开始阅读.html">从存在出发</a><a href="研究进度.md">纯文字记录</a></nav></div></header>
+<main><section class="recent"><small>最近更新　{{when}}　／　{{count}} 条记录</small><p><strong>本轮结果　</strong>{{most}}</p><p><strong>待查问题　</strong>{{next}}</p></section><section class="discover" id="fifth"><h2>第五册 · 谁会再来，为什么还要等候</h2>
+<div class="digest">
+<a href="#e284"><i>284　查旧题</i><strong>升天以后就是未来吗</strong>给足原有 31 题，仍可把显现填在提问日之前。移掉 74，其他 30 题允许没有显现。</a>
+<a href="#e289"><i>289　查循环</i><strong>亲见是推理，还是预设</strong>一人、一位中保、一个兑现日。把其余条件写清后，亲见与所求结论可以互推。</a>
+<a href="#e293"><i>293　分开计算</i><strong>先查身份，再问将来</strong>旧表中有 9 条可以说明身份、使命和升天。接上称号还需理由。将来的相遇另有前提。</a>
+</div>
+<p class="evidence"><a href="#e268">82 项如何得到</a><a href="#e278">自认与基督身份</a><a href="#e286">五个结果</a><a href="#e288">两种反例</a><a href="#e294">复算 4,096 种取舍</a><a href="#e295">导读示例</a><a href="#e297">随书源码</a></p>
+<p class="evidence"><a href="认出基督/开始阅读.html#p5">原先的循环</a><a href="认出基督/开始阅读.html#p41">逐题查表</a><a href="认出基督/开始阅读.html#p65">三位与再来</a><a href="认出基督/研究台.html">在研究台撤一项</a><a href="认出基督/verification/result.json">整体验证</a></p></section>
+<section class="discover" id="fourth"><h2>第四册 · 从哪些前提出发</h2>
+<div class="digest">
+<a href="#e60"><i>60　先试最小的一步</i><strong>道的本体可以受造吗</strong>若一切受造者都藉道而有，且不能产生自己的本体，就能排除这种情形。给“受造者”加一个例外，结论便保不住。</a>
+<a href="#e75"><i>75　称号与主权</i><strong>称他为主，和我有什么关系</strong>有这样的称号、权柄及于我、我愿意信从，分属三问。把前两句的根据都给齐，也无法替我回答第三句。</a>
+<a href="#e90"><i>90　三位的范围</i><strong>能不能再有第四位</strong>说清楚三位各是谁，仍不保证只有三位。即使保留其余七十九个旧候选，也可以让任意多位满足同一套条件。</a>
+</div>
+<p class="evidence"><a href="#e92">为何至少要直接接受 22 道</a><a href="#e93">若要撤回一条证词</a><a href="#e96">哪些条件不能同弃</a><a href="#e97">手算 33 与 48</a><a href="少量公理与教义/verification/位格方案.tsv">5,040 份清单</a></p></section>
+<section class="discover" id="discover"><h2>第三册的三个问题</h2>
+<div class="digest">
+<a href="#e21"><i>21　对象与性质</i><strong>谁能兼有全部性质</strong>若每幕都有人具备某个性质，就说它不可免。兼具所有这类性质的一位，恰好能在某一幕独自在场。这里允许问一切性质。</a>
+<a href="#e24"><i>24　运算与人数</i><strong>为什么会出现三</strong>多于一位时，要求任意一对都能不分先后、不偏姓名地选出一位，和要求恰有三位一样强。运算仍不能辨认其中哪一位是基督。</a>
+<a href="#e15"><i>15　有限观察与永远</i><strong>少看一天，结论就会变</strong>若最多有四种完整状态，最初亮、连续两日暗，再亮三日已能保证此后常亮。亮两日还可能再暗。</a>
+</div>
+<p class="evidence"><a href="#e29">第三册独立定理 314 条　·　跨册对照 26 条</a><a href="#e28">仅凭非空推出的完整教义 0 条</a><a href="#e30">查有限复算</a></p></section>
+<div class="summary">{{note}}</div><div class="bar"><input id="q" aria-label="搜索记录" placeholder="搜索问题、尝试和结论"><select id="phase" aria-label="研究阶段"><option value="">全部阶段</option>{{phases}}</select><select id="kind" aria-label="记录类型"><option value="">全部类型</option>{{kinds}}</select><button type="button" id="order">最早在前</button><output id="hits" aria-live="polite"></output></div>
+<div id="cards">{{cards}}</div><footer>道与证明　·　按实际检查时间记载。打开某条记录下的文件可以追查依据。</footer></main>
+<script>
+const el=k=>document.getElementById(k), articles=[...document.querySelectorAll('article')];
+function filter(){
+let n=0;for(const a of articles){a.hidden=!el('q').value.trim().toLowerCase().split(/\s+/).every(t=>a.textContent.toLowerCase().includes(t))||['phase','kind'].some(k=>el(k).value&&a.dataset[k]!==el(k).value);if(!a.hidden)n++;}
+el('hits').textContent=n+' 条';}
+for(const k of ['phase','kind','q'])el(k).oninput=filter;
+let reversed=false;el('order').onclick=()=>{reversed=!reversed;el('cards').replaceChildren(...articles.reverse());el('order').textContent=reversed?'最新在前':'最早在前';};filter()
+for(const link of document.querySelectorAll('.discover a[href^="#e"]'))link.addEventListener('click',()=>{for(const k of ['phase','kind','q'])el(k).value='';filter()});
+</script></body></html>

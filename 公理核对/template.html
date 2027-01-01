@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="逐条查看 31 道题、耶稣是基督、三职及未来再来的前提，含 Lean 4 形式化证明索引。">
+<title>我们的公理清单｜道与证明</title><style>__STYLE__</style>
+<style>@media screen{.sheet{scroll-margin-top:78px}}@media screen and (max-width:830px){body.reading #document{width:100%}.sheet{margin:4px 0;scroll-margin-top:78px;zoom:var(--fit,1)}}</style>
+</head>
+<body><div class="bar"><b>道与证明</b><button id="searchView" class="active">查清单</button><button id="labView">试删前提</button><button id="readView">按页读</button><button id="printView">打印正文</button></div>
+<main id="app">
+<h1>我们用了多少条前提？</h1>
+<div class="entry"><div class="summary"><p><strong>122 项</strong>给出选定的 31 题、唯一基督、西面生前相见、三职与权柄、今天以后的亲见，且有人蒙接纳。</p><p>若不要求确实有人蒙接纳，最少 <b>121 项</b>。两个最少数都限于本表。只给“存在”，目前推出的完整教义为 0 条。<button class="inline" data-target="p1">看推理</button>　<button class="inline" data-target="p19">差哪一项</button></p></div>
+<div class="picker"><label for="group">先选要查的方案</label><select id="group">__OPTIONS__</select>
+<div id="desc"></div></div></div>
+<div class="board">
+<div class="inputs">
+<label>搜索编号、中文、经文或 Lean 名称<input id="q" type="search" placeholder="例如 113、亲见、受生" autocomplete="off"></label>
+<label>按类别<select id="kind"></select></label>
+<label>按反推情况<select id="rev"></select></label>
+<button id="save" class="download">导出所选 CSV</button></div>
+<p class="explain">“直接”指从目标可反推。“借助”指另借条件恢复。“额外”指即使承认目标也还要另给。编号沿用对应候选表，有空号。点击任一行可看详情。</p>
+<div id="status"><strong id="count" aria-live="polite"></strong><span><button class="inline" id="toggle">展开全部</button><button id="reset">清除筛选</button></span></div></div>
+<div id="rows"></div>
+<footer>本地核对　2026 年 12 月 29 日　 ·　 Lean 4.14.0　 ·　 清单总数均含 A0<br>经文编号供查阅，不能单凭编号确认解释正确。<button class="inline" data-target="p18">看证明索引</button></footer>
+</main>
+<main id="lab" hidden>
+<div class="labtop"><h1>试着拿掉一条前提</h1>
+<p>这里只检查最后两种目标。勾选等于接受该条件，取消勾选表示暂不采用。若条件不够，仍有可能出现所问的情形。<button class="inline" data-target="p20">查看分类证明</button></p>
+<div class="presets"><label for="preset">从哪份清单开始<select id="preset"></select></label>
+<button id="drop113">切换 113</button><button id="alt20">切换 20 与 46</button><button id="alt410">切换 F10 与 74</button><button id="restart">恢复正文</button></div>
+</div>
+<div class="statuslab">
+<div class="flexlab"><strong id="selectedCount"></strong><button class="inline" id="labDownload">导出已选 CSV</button></div>
+<div class="dualresult" id="results" aria-live="polite"></div>
+<div id="anchor"></div>
+</div>
+<div class="labfilter"><label for="querylab">查找候选项<input id="querylab" type="search" placeholder="编号、中文或 Lean 名称"></label>
+<label for="filterlab">显示哪些项<select id="filterlab"><option value="all">全部候选</option><option value="on">已选</option><option value="off">未选</option><option value="gaps">可以补上的项</option><option value="changes">相对正文有改动的项</option></select></label><button id="clearFilters">显示全部</button></div>
+<p class="labhint" id="labCount"></p>
+<div id="selection"></div>
+<p class="labhint">判断依据为 Scope.fullClass。网页在本机比较所选编号和 Lean 导出的清单。没有在浏览器中运行 Lean。关闭页面后，临时选择不保留。</p>
+</main>
+<main id="document">__PAGES__</main>
+<script>
+"use strict";
+const sets=__DATA__, by=id=>document.getElementById(id), esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const group=by("group"),q=by("q"),kind=by("kind"),rev=by("rev"),root=by("rows"),columns=__FIELDS__,headers=__HEADERS__;
+let shown=[];
+function fit(){document.documentElement.style.setProperty('--fit',String(Math.min(1,document.documentElement.clientWidth/(210*96/25.4))))}
+fit();window.addEventListener('resize',fit);
+function readPage(id){
+ by("app").hidden=false;by("lab").hidden=true;by("labView").classList.remove("active");
+ document.body.classList.add("reading");by('readView').classList.add('active');by("searchView").classList.remove("active");
+ fit(); by(id).scrollIntoView({block:"start"});
+}
+by("readView").onclick=()=>readPage('p1');
+document.querySelectorAll("[data-target]").forEach(el=>el.onclick=()=>readPage(el.dataset.target));
+by("searchView").onclick=()=>{by("app").hidden=false;by("lab").hidden=true;by("labView").classList.remove("active");document.body.classList.remove("reading");by("readView").classList.remove("active");by("searchView").classList.add("active");window.scrollTo(0,0);if(location.hash)history.replaceState(null,"",location.pathname+location.search)};
+by("printView").onclick=()=>window.print();
+function opts(el,vals){el.replaceChildren(new Option('全部',''));for(let v of new Set(vals.filter(Boolean)))el.add(new Option(v,v))}
+function update(){
+ const all=sets[group.value].rows;
+ let query=q.value.trim().replace(/^#/,"").toLowerCase(),num=/^\d+$/.test(query);
+ shown=all.filter(r=>(!kind.value||r.kind===kind.value)&&(!rev.value||r.rev===rev.value)&&(!query||(num?(/^\d+$/.test(r.id)&&Number(r.id)===Number(query)):Object.values(r).join(" ").toLowerCase().includes(query))));
+ by('count').textContent='显示 '+shown.length+' 项　共 '+all.length+' 项';
+ by('save').disabled=!shown.length;by("toggle").textContent="展开全部";
+ root.innerHTML=shown.map(r=>'<details><summary><b>'+esc(r.id)+'</b><span class="cat">'+esc(r.kind)+'</span><span class="what">'+esc(r.plain)+'</span><span class="rv">'+esc(r.rev)+'</span></summary><div class="inset">'+(r.note?'<p>'+esc(r.note)+'</p>':'')+(r.ref?'<p>经文线索　'+esc(r.ref)+'</p>':'')+(r.lean?'<p>形式表达　<code>'+esc(r.lean)+'</code></p>':'')+'<p>定位　<code>'+esc(r.source)+'</code></p></div></details>').join("")||'<p style="padding:22px;background:white">当前方案没有符合筛选条件的条目。若想查看未选用的条件，请切到“142 项　全部候选”。</p>';
+}
+function init(){
+ const s=sets[group.value];by('desc').textContent=s.desc;opts(kind,s.rows.map(r=>r.kind));opts(rev,s.rows.map(r=>r.rev));
+ q.value='';update();
+}
+group.onchange=init; by("reset").onclick=init;[q,kind,rev].forEach(e=>e.oninput=update);
+by('toggle').onclick=()=>{let open=!!root.querySelector("details:not([open])");root.querySelectorAll("details").forEach(d=>d.open=open);by('toggle').textContent=open?"收起全部":"展开全部"};
+function downloadRows(data,fileTag){
+ const encode=ar=>ar.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',');
+ const content=[encode(headers.map((s,i)=>i===3?'按本方案说明反推':s)),...data.map(r=>encode(columns.map(k=>r[k])))].join("\r\n");
+ const u=URL.createObjectURL(new Blob(["\ufeff"+content],{type:"text/csv;charset=utf-8"}));const a=document.createElement("a");
+ a.href=u;a.download="公理清单_"+fileTag+"_"+data.length+"项.csv";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+};
+by("save").onclick=()=>downloadRows(shown,group.value);
+const pool=sets.catalogue.rows, identifiers=k=>sets[k].rows.map(t=>t.id), initial=new Set(identifiers("final"));
+const bundles=[["literal","plan010","plan001","plan011"],["final","plan110","plan101","plan111"]].map(group=>group.map(identifiers));
+const allpresets=["final","literal","catalogue","broad","base","plan110","plan101","plan111","plan010","plan001","plan011"];
+for (let k of allpresets)by("preset").add(new Option(sets[k].title,k));
+by('preset').add(new Option("只保留 A0","A0"));
+by('preset').add(new Option("清空全部","empty"));
+by('preset').add(new Option("自行勾选","custom",false,false));by("preset").lastElementChild.disabled=true;
+let picked=new Set(initial), gaps=new Set();
+function answersFor(chosen){
+ return bundles.map(group=>{
+  const missing=group.map(sample=>sample.filter(i=>!chosen.has(i)));
+  const least=Math.min(...missing.map(x=>x.length));
+  return {valid:least===0, count:least, solutions:missing.filter(a=>a.length===least)};
+ });
+}
+function recount(){
+ const checks=answersFor(picked);
+ by("selectedCount").textContent="已选 "+picked.size+" / "+pool.length+" 项";
+ by("labDownload").disabled=picked.size===0;
+ gaps=new Set(checks.flatMap(c=>c.solutions.flat()));
+ by("results").innerHTML=checks.map(({valid,count,solutions},i)=>{
+  const heading=i?"亲见且有人蒙接纳":"亲见，按原题字面";
+  const short=solutions[0].slice(0,7).join("、")+(count>7?" 等":"");
+  const more=solutions.length>1?"（有 "+solutions.length+" 种补法）":"";
+  return '<div data-ok="'+String(valid)+'"><div>'+heading+'</div><strong>'+(valid?"足够":"至少还需 "+count+" 项")+'</strong><small>'+(valid?"包含 "+solutions.length+" 套最短方案":"可补 "+short+more)+'</small></div>';
+ }).join("");
+ let msg="";
+ if(!picked.has("113")&&checks[0].valid)msg="第 113 项没有选中。即使有人亲见并一直活着，仍可能无人蒙接纳。";
+ else if(!picked.has("F07"))msg="F07 负责从应许兑现走到亲身相见。即使选择 74，也无法用指定日显现代替亲身相见。";
+ else if(!picked.has("20")&&!picked.has("46"))msg="需要 20 或 46 来确定道受生，任选一项即可补上这一处。";
+ else if(!picked.has("F10")&&!picked.has("74"))msg="需要 F10 或 74 来确定指定日显现，任选一项即可补上这一处。";
+ else if(checks[1].valid)msg="即使两种目标均可推出，也不能断定蒙接纳者就是亲见耶稣的人。";
+ else msg="目标包括全部 31 题、唯一基督、西面生前相见、三职、主称与权柄。";
+ by("anchor").textContent=msg;
+}
+function listLab(){
+ const term=by("querylab").value.trim().replace(/^#/,"").toLowerCase(), mode=by("filterlab").value;
+ const visible=pool.filter(r=>{
+  if((mode==="on"&&!picked.has(r.id))||(mode==="off"&&picked.has(r.id))||(mode==="gaps"&&!gaps.has(r.id))||(mode==="changes"&&picked.has(r.id)===initial.has(r.id)))return false;
+  return !term||(/^\d+$/.test(term)?(/^\d+$/.test(r.id)&&Number(term)===Number(r.id)):Object.values(r).join(" ").toLowerCase().includes(term));
+ });
+ by('labCount').textContent="显示 "+visible.length+" 项　　勾选后自动核对两个目标。";
+ by("selection").innerHTML=visible.map(r=>'<label class="candidate"><input type="checkbox" value="'+r.id+'" '+(picked.has(r.id)?"checked":"")+'><b>'+esc(r.id)+'</b><span>'+esc(r.kind)+'</span><span>'+esc(r.plain)+'</span></label>').join("")||'<p>没有符合筛选条件的候选项。</p>';
+}
+function newLab(k){picked=new Set(k==='empty'?[]:k==='A0'?['A0']:identifiers(k));by("preset").value=k;by("querylab").value="";by("filterlab").value="all";recount();listLab()}
+function editLab(x,y){
+ if(y){const keeping=picked.has(x);picked.delete(x);picked.delete(y);picked.add(keeping?y:x)}
+ else if(picked.has(x))picked.delete(x);else picked.add(x);
+ by("preset").value="custom";recount();listLab();
+}
+by("selection").onchange=ev=>{
+ let c=ev.target;if(c.type!=="checkbox")return;
+ if(c.checked)picked.add(c.value);else picked.delete(c.value);
+ by("preset").value="custom";recount();
+ if(by("filterlab").value!=="all")listLab();
+};
+by("querylab").oninput=listLab;by("filterlab").onchange=listLab;
+by("drop113").onclick=()=>editLab("113");
+by("alt20").onclick=()=>editLab("20","46");
+by("alt410").onclick=()=>editLab("F10","74");
+by("clearFilters").onclick=()=>{by("filterlab").value="all";by("querylab").value="";listLab()};
+by("preset").onchange=()=>newLab(by("preset").value);
+by("restart").onclick=()=>newLab("final");
+by("labDownload").onclick=()=>downloadRows(pool.filter(r=>picked.has(r.id)).map(r=>({...r,note:r.note.replace(/^正文(未选|选用)。/,"")})),"试选");
+by("labView").onclick=()=>{
+ document.body.classList.remove("reading");by("app").hidden=true;by("lab").hidden=false;
+ by("readView").classList.remove("active");by("searchView").classList.remove("active");by("labView").classList.add("active");
+ recount();listLab();window.scrollTo(0,0);
+ if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+};
+init();
+if(/^#p\d+$/.test(location.hash)&&by(location.hash.slice(1)))readPage(location.hash.slice(1));
+</script></body></html>

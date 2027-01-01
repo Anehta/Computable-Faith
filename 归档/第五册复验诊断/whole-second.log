@@ -1,0 +1,661 @@
+IDENTICAL_AUX Basis.Variant.dim.eq_1
+IDENTICAL_AUX Canon.Free.Data.Repairs.eq_1
+IDENTICAL_AUX Basis.Variant.dim.eq_1
+IDENTICAL_AUX Canon.Free.Data.Repairs.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Basis.Variant.bright.eq_1
+IDENTICAL_AUX Canon.Free.Data.goal.eq_9
+IDENTICAL_AUX Canon.Free.Data.goal.eq_7
+IDENTICAL_AUX Canon.Free.Data.goal.eq_15
+IDENTICAL_AUX Canon.Free.Data.goal.eq_13
+IDENTICAL_AUX Canon.Free.Data.goal.eq_26
+IDENTICAL_AUX Canon.Free.Data.goal.eq_20
+IDENTICAL_AUX Canon.Free.Data.goal.eq_11
+IDENTICAL_AUX Canon.Free.Data.goal.eq_28
+IDENTICAL_AUX Canon.Free.Data.goal.eq_1
+IDENTICAL_AUX Canon.Free.Data.goal.eq_22
+IDENTICAL_AUX Canon.Free.Data.goal.eq_23
+IDENTICAL_AUX Canon.Free.Data.goal.eq_16
+IDENTICAL_AUX Canon.Free.Data.goal.eq_24
+IDENTICAL_AUX Canon.Free.Data.goal.eq_29
+IDENTICAL_AUX Canon.Free.Data.goal.eq_8
+IDENTICAL_AUX Canon.Free.Data.goal.eq_4
+IDENTICAL_AUX Canon.Free.Data.goal.eq_6
+IDENTICAL_AUX Canon.Free.Data.goal.eq_30
+IDENTICAL_AUX Canon.Free.Data.goal.eq_12
+IDENTICAL_AUX Canon.Free.Data.goal.eq_5
+IDENTICAL_AUX Canon.Free.Data.goal.eq_27
+IDENTICAL_AUX Canon.Free.Data.goal.eq_2
+IDENTICAL_AUX Canon.Free.Data.goal.eq_17
+IDENTICAL_AUX Canon.Free.Data.goal.eq_19
+IDENTICAL_AUX Canon.Free.Data.goal.eq_3
+IDENTICAL_AUX Canon.Free.Data.goal.eq_25
+IDENTICAL_AUX Canon.Free.Data.goal.eq_14
+IDENTICAL_AUX Canon.Free.Data.goal.eq_21
+IDENTICAL_AUX Canon.Free.Data.goal.eq_31
+IDENTICAL_AUX Canon.Free.Data.goal.eq_18
+IDENTICAL_AUX Canon.Free.Data.goal.eq_10
+IDENTICAL_AUX Logos.Joint.regular.eq_1
+IDENTICAL_AUX Logos.Joint.ordinary.eq_1
+IDENTICAL_AUX Basis.Diagram.Days.complete.eq_1
+IDENTICAL_AUX Basis.Diagram.Days.initial.eq_1
+PROJECT_MODULES 403
+PROJECT_CONSTANTS 50592
+IDENTICAL_AUX_COUNT 45
+REPLAY_SKIPPED 35289
+PARTIAL_COMPILER_HELPERS 36
+PARTIAL_AUX Basis.Letters.contains._unsafe_rec
+PARTIAL_AUX Basis.Letters.strip._unsafe_rec
+PARTIAL_AUX Basis.Spectrum.grow._unsafe_rec
+PARTIAL_AUX Logos.Dual.cover._unsafe_rec
+PARTIAL_AUX Logos.Logic.Expr.holds._unsafe_rec
+PARTIAL_AUX Logos.Logic.Expr.width._unsafe_rec
+PARTIAL_AUX Logos.Logic.Expr.test._unsafe_rec
+PARTIAL_AUX Logos.Logic.exhaust._unsafe_rec
+PARTIAL_AUX Logos.Logic.assumptions._unsafe_rec
+PARTIAL_AUX _private.Logos.Logic.0.Logos.Logic.decEqExpr.«_@».Logos.Logic._hyg.75._unsafe_rec
+PARTIAL_AUX Logos.Joint.untouched._unsafe_rec
+PARTIAL_AUX Logos.Finite.total._unsafe_rec
+PARTIAL_AUX Logos.Dynamics.history._unsafe_rec
+PARTIAL_AUX Logos.Dynamics.state._unsafe_rec
+PARTIAL_AUX Logos.Subject.Trace._unsafe_rec
+PARTIAL_AUX Logos.Theory.Omits._unsafe_rec
+PARTIAL_AUX Logos.Separation.rename._unsafe_rec
+PARTIAL_AUX Logos.Decision.compile._unsafe_rec
+PARTIAL_AUX Logos.Decision.Outcome._unsafe_rec
+PARTIAL_AUX Logos.Decision.tests._unsafe_rec
+PARTIAL_AUX Logos.Decision.height._unsafe_rec
+PARTIAL_AUX Logos.Survey.unique._unsafe_rec
+PARTIAL_AUX Logos.Scope.inside._unsafe_rec
+PARTIAL_AUX Logos.Scope.separate._unsafe_rec
+PARTIAL_AUX Canon.Scripture.unique._unsafe_rec
+PARTIAL_AUX Logos.Clean.atom._unsafe_rec
+PARTIAL_AUX Logos.Grace.stage._unsafe_rec
+PARTIAL_AUX _private.Logos.Generation.0.Logos.Generation.decEqTerm.«_@».Logos.Generation._hyg.157._unsafe_rec
+PARTIAL_AUX Logos.Generation.eval._unsafe_rec
+PARTIAL_AUX Logos.Rank.sum._unsafe_rec
+PARTIAL_AUX Logos.Powers.Word._unsafe_rec
+PARTIAL_AUX Logos.Powers.roster._unsafe_rec
+PARTIAL_AUX Logos.Powers.power._unsafe_rec
+PARTIAL_AUX Logos.Fold.repeatLetter._unsafe_rec
+PARTIAL_AUX Logos.Bits.fill._unsafe_rec
+PARTIAL_AUX Basis.Evidence.Run.run._unsafe_rec
+UNSAFE_COMPILER_STUB List.isPrefixOf._at.Basis.Letters.contains._spec_1
+UNSAFE_COMPILER_STUB Basis.Variant.good._elambda_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Basis.Variant.scene._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Spectrum.core29._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Spectrum.grow._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Spectrum.grow._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Spectrum.permitted._spec_1
+UNSAFE_COMPILER_STUB Basis.Warrant.change._elambda_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Basis.Warrant.sample._elambda_1._spec_1
+UNSAFE_COMPILER_STUB Basis.Warrant.sample._elambda_1
+UNSAFE_COMPILER_STUB Basis.Grant.fiction._elambda_1
+UNSAFE_COMPILER_STUB Basis.Grant.fiction._elambda_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Saving.selected._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Weaker.plan._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Audit.countIn._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Recheck.number._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Plain.plan._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Previous.budget._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.FinalAudit.number._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Inverse.num._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Short.menu._spec_1
+UNSAFE_COMPILER_STUB Canon.Existence.empty._elambda_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Existence.includeA0._spec_1
+UNSAFE_COMPILER_STUB Canon.Existence.point._elambda_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sign.names._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Crown.six._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Crown.text._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Dual.remove._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Dual.without._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Dual.remove._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Joint.targets._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Event.relevant._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Event.rest._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Survey.flexible._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Survey.fixed._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Survey.free._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.beqOption.«_@».Init.Data.Option.Basic._hyg.159._at.Logos.Survey.inFree._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Survey.fixed._spec_2
+UNSAFE_COMPILER_STUB List.indexOf._at.Logos.Support.compact._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.proves._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Support.allLaws._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.cuts._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.clauses._spec_1
+UNSAFE_COMPILER_STUB List.findIdx.go._at.Logos.Support.compact._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Support.proves._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Support.rows._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Scope.items._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Basis.allStudies._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Layers.ranks._spec_1
+UNSAFE_COMPILER_STUB List.hasDecEq._at.Logos.Layers.distinct._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Layers.tot._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Activity.idle._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Activity.tests._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Antecedents.misses._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Antecedents.misses._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Repair.allRows._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Repair.sizeAfter._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.only._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.only._spec_3
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.product._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.only._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Scripture.product._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.groups._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Scripture.groups._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.multiple._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.available._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Scripture.practices._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Scripture.brief._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Bank.witness._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Bank.objections._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Bank.single._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Bank.optionSets._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Contexts.statements._spec_3
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Contexts.statements._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Contexts.after._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Contexts.inactive._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Contexts.statements._spec_1._at.Logos.Contexts.statements._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Profiles.signed._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Profiles.blank._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Profiles.blank._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Bank.triples._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Bank.triples._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Bank.triples._spec_3
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Exchange.withoutShared._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Exchange.cleaned._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Exchange.rev._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Exchange.rev._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Exchange.made._spec_1
+UNSAFE_COMPILER_STUB _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Canon.Word.Loss.base._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.candidates._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.outside._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.candidates._spec_2
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Menu.Paths.combine._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.Paths.catalog._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Menu.Paths.combine._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Menu.Paths.direct._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Logos.Clean.cleaned._spec_1
+UNSAFE_COMPILER_STUB Logos.Decomposition.exchange._elambda_2
+UNSAFE_COMPILER_STUB Logos.Decomposition.exchange._elambda_1
+UNSAFE_COMPILER_STUB Logos.GoldenRule.selfRule._elambda_1
+UNSAFE_COMPILER_STUB Logos.GoldenRule.recipientRule._elambda_1
+UNSAFE_COMPILER_STUB Logos.Grace.patient._elambda_2
+UNSAFE_COMPILER_STUB Logos.Grace.patient._elambda_1
+UNSAFE_COMPILER_STUB Logos.Model.divineLife._elambda_1
+UNSAFE_COMPILER_STUB Logos.Model.divineLife._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.single._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.midpoint._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.exclusive._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.exclusive._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.plane._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.rightOnly._elambda_1
+UNSAFE_COMPILER_STUB Logos.Alternatives.single._elambda_2
+UNSAFE_COMPILER_STUB Logos.Alternatives.midpoint._elambda_1
+UNSAFE_COMPILER_STUB Logos.Realization.source._elambda_1
+UNSAFE_COMPILER_STUB Logos.Expression.source._elambda_1
+UNSAFE_COMPILER_STUB Logos.Expression.part._elambda_1
+UNSAFE_COMPILER_STUB Logos.Expression.part._elambda_2
+UNSAFE_COMPILER_STUB Logos.Expression.exampleBasis._elambda_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Logos.Powers.grid._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Powers.grid._spec_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.worshipper._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.faculties._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.child._elambda_3
+UNSAFE_COMPILER_STUB Logos.Adaptation.commission._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.child._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.members._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.receipt._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.child._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.text._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.members._elambda_2
+UNSAFE_COMPILER_STUB Logos.Adaptation.reign._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.text._elambda_1
+UNSAFE_COMPILER_STUB Logos.Adaptation.faculties._elambda_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Bits.fill._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Logos.Bits.fill._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Exchange.reduced._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Meanings.remaining._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Links.rows._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.both._spec_6
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.both._spec_4
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Links.rows._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.both._spec_2
+UNSAFE_COMPILER_STUB Canon.Links.merge._at.Canon.Links.both._spec_5
+UNSAFE_COMPILER_STUB Canon.Links.merge._at.Canon.Links.both._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Links.merge._spec_1
+UNSAFE_COMPILER_STUB Canon.Links.merge._at.Canon.Links.both._spec_3
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_7
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_4
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_6
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_5
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_2
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_14
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_11
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_1
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_10
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_3
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_13
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_12
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_9
+UNSAFE_COMPILER_STUB Canon.Detail.change._elambda_8
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Detail.masks._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.usual._spec_1
+UNSAFE_COMPILER_STUB Prod.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_1
+UNSAFE_COMPILER_STUB repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_7
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_12
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Sovereignty.skipEffects._spec_1
+UNSAFE_COMPILER_STUB repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_11
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_13
+UNSAFE_COMPILER_STUB repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_3
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_6
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Sovereignty.passing._spec_1
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_10
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_8
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_4
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.grounded._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.passing._spec_2
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_2
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_9
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.RightsTable.0.Canon.Sovereignty.reprCell.«_@».Canon.RightsTable._hyg.246._spec_5
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.multiply._spec_1
+UNSAFE_COMPILER_STUB Std.Format.joinSep._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_3
+UNSAFE_COMPILER_STUB List.hasDecEq._at._private.Canon.Catalogue.0.Canon.Sovereignty.decEqPlan.«_@».Canon.Catalogue._hyg.43._spec_1
+UNSAFE_COMPILER_STUB List.repr._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_1
+UNSAFE_COMPILER_STUB repr._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_2
+UNSAFE_COMPILER_STUB List.foldl._at._private.Canon.Catalogue.0.Canon.Sovereignty.reprPlan.«_@».Canon.Catalogue._hyg.245._spec_4
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Canon.Sovereignty.remaining._spec_1
+UNSAFE_COMPILER_STUB List.flatMapTR.go._at.Canon.Sovereignty.multiply._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_4
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_3
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Canon.Sovereignty.keys._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.JointPrice.core._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.JointPrice.core._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Seven.options._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Mixed.offered._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Mixed.offered._spec_2
+UNSAFE_COMPILER_STUB Basis.AtDate.chart._elambda_1
+UNSAFE_COMPILER_STUB Basis.AtDate.chart._elambda_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Four.fixed._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.offered._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.royal._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.shared._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Casebook.chosen._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Casebook.offered._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Evidence.Min.standard._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Run.left._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Run.step._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Evidence.Run.step._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Min.avoid._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Evidence.Min.clean._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Ties.facts._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Ties.bill._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Ties.who._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Ties.job._spec_1
+UNSAFE_COMPILER_STUB Prod.repr._at._private.Basis.Price20.0.Basis.Ties.reprInput.«_@».Basis.Price20._hyg.387._spec_1
+UNSAFE_COMPILER_STUB Prod.repr._at._private.Basis.Price20.0.Basis.Ties.reprInput.«_@».Basis.Price20._hyg.387._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Ties.bill._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Ties.bill._spec_3
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Supplement.bill._spec_2
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Supplement.bill._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Passion.retained._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Passion.bill._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Refund.num._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Passion.keepExtra._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Passion.Split.list._spec_1
+UNSAFE_COMPILER_STUB List.filterMapTR.go._at.Basis.Folio.extend._spec_1
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Folio.removed._spec_1
+UNSAFE_COMPILER_STUB List.mapTR.loop._at.Basis.Folio.reduceList._spec_2
+UNSAFE_COMPILER_STUB List.filterTR.loop._at.Basis.Folio.reduceList._spec_1
+CHECKED_MODULE Basis.Letters 110 351
+CHECKED_MODULE Basis.Clues 259 1400
+CHECKED_MODULE Basis.Reading 192 21
+CHECKED_MODULE Basis.Holdout 32 231
+CHECKED_MODULE Basis.Compare 64 213
+CHECKED_MODULE Basis.Triptych 109 818
+CHECKED_MODULE Basis.Comparisons 54 206
+CHECKED_MODULE Logos.Structure 31 4
+CHECKED_MODULE Canon.Minimum 3 15
+CHECKED_MODULE Canon.Free 467 314
+CHECKED_MODULE Basis.Schema 57 114
+CHECKED_MODULE Basis.Variant 80 1
+CHECKED_MODULE Basis.Switches 17 15
+CHECKED_MODULE Basis.Cube 12 56
+CHECKED_MODULE Basis.Spectrum 49 14
+CHECKED_MODULE Basis.AllRows 14 24
+CHECKED_MODULE Basis.Closure 23 75
+CHECKED_MODULE Basis.Count 109 217
+CHECKED_MODULE Basis.Citations 61 495
+CHECKED_MODULE Basis.House 52 424
+CHECKED_MODULE Basis.Warrant 257 43
+CHECKED_MODULE Basis.Drop 34 6
+CHECKED_MODULE Basis.Reasons 16 11
+CHECKED_MODULE Basis.Chain 27 3
+CHECKED_MODULE Basis.Duration 165 30
+CHECKED_MODULE Basis.Tenure 35 52
+CHECKED_MODULE Basis.Shared 11 39
+CHECKED_MODULE Basis.Grant 184 27
+CHECKED_MODULE Basis.Probe 84 25
+CHECKED_MODULE Basis.Local 98 27
+CHECKED_MODULE Basis.Dated 8 30
+CHECKED_MODULE Basis.Terms 1437 79
+CHECKED_MODULE Basis.Ground 77 31
+CHECKED_MODULE Basis.Community 7 6
+CHECKED_MODULE Basis.Mediator 8 15
+CHECKED_MODULE Basis.Future 8 18
+CHECKED_MODULE Basis.All 76 1880
+CHECKED_MODULE Basis.Saving 3 3
+CHECKED_MODULE Basis.Common 17 6
+CHECKED_MODULE Basis.Transport 16 5
+CHECKED_MODULE Basis.Agents 18 12
+CHECKED_MODULE Basis.Finite 8 16
+CHECKED_MODULE Basis.Reduce 19 146
+CHECKED_MODULE Basis.Weaker 65 841
+CHECKED_MODULE Basis.Tests0 96 21
+CHECKED_MODULE Basis.Tests4 110 35
+CHECKED_MODULE Basis.Tests8 137 41
+CHECKED_MODULE Basis.Price 10 23
+CHECKED_MODULE Basis.Reactions 475 63
+CHECKED_MODULE Basis.Certificate 3603 32
+CHECKED_MODULE Basis.Single 71 38
+CHECKED_MODULE Basis.TestPersons 29 22
+CHECKED_MODULE Basis.TestBirth 49 192
+CHECKED_MODULE Basis.TestChain 60 234
+CHECKED_MODULE Basis.TestChurch 66 344
+CHECKED_MODULE Basis.TestCourt 63 373
+CHECKED_MODULE Basis.TestEvents 77 531
+CHECKED_MODULE Basis.TestHope 68 317
+CHECKED_MODULE Basis.TestLife 60 394
+CHECKED_MODULE Basis.TestMediator 54 291
+CHECKED_MODULE Basis.TestNames 59 219
+CHECKED_MODULE Basis.TestNatures 57 310
+CHECKED_MODULE Basis.TestSignal 67 402
+CHECKED_MODULE Basis.TestSource 67 338
+CHECKED_MODULE Basis.TestWitness 80 579
+CHECKED_MODULE Basis.Minimum 8 6
+CHECKED_MODULE Basis.Eight 11 28
+CHECKED_MODULE Basis.Direct 55 25
+CHECKED_MODULE Basis.Contrast 790 13
+CHECKED_MODULE Basis.Indirect 9 13
+CHECKED_MODULE Basis.Apart 62 393
+CHECKED_MODULE Basis.FlexAgent 54 677
+CHECKED_MODULE Basis.FlexChurch 54 561
+CHECKED_MODULE Basis.FlexDays 64 769
+CHECKED_MODULE Basis.FlexFuture 50 568
+CHECKED_MODULE Basis.FlexGround 58 483
+CHECKED_MODULE Basis.FlexNames 55 611
+CHECKED_MODULE Basis.FlexNature 41 202
+CHECKED_MODULE Basis.FlexRecord 71 174
+CHECKED_MODULE Basis.FlexReign 74 1324
+CHECKED_MODULE Basis.Classification 139 174
+CHECKED_MODULE Basis.Balance 13 37
+CHECKED_MODULE Basis.Difference 31 28
+CHECKED_MODULE Basis.Strict 38 113
+CHECKED_MODULE Basis.Recheck 43 123
+CHECKED_MODULE Basis.Reprice 31 864
+CHECKED_MODULE Basis.Source 22 7
+CHECKED_MODULE Basis.Plain 33 1051
+CHECKED_MODULE Basis.Price107 42 95
+CHECKED_MODULE Basis.Thrones 228 15
+CHECKED_MODULE Basis.Calendar 32 37
+CHECKED_MODULE Basis.Menu 469 898
+CHECKED_MODULE Basis.Remaining 3394 50
+CHECKED_MODULE Basis.CreativeCases 47 2562
+CHECKED_MODULE Basis.BreakCases 40 2598
+CHECKED_MODULE Basis.ResurrectionCases 51 3850
+CHECKED_MODULE Basis.Previous 321 520
+CHECKED_MODULE Basis.AssumeCase 28 485
+CHECKED_MODULE Basis.DualCases 39 895
+CHECKED_MODULE Basis.DualCasesMore 44 1335
+CHECKED_MODULE Basis.FoundationCases 42 1571
+CHECKED_MODULE Basis.Pieces 11 10
+CHECKED_MODULE Basis.LongWay 69 176
+CHECKED_MODULE Basis.NamesCost 54 565
+CHECKED_MODULE Basis.OnlyCases 31 463
+CHECKED_MODULE Basis.VacantCases 44 1066
+CHECKED_MODULE Basis.LowerA 8 52
+CHECKED_MODULE Basis.AgentCases 52 5101
+CHECKED_MODULE Basis.GiftCases 42 2176
+CHECKED_MODULE Basis.RealCases 45 2133
+CHECKED_MODULE Basis.SendCases 47 1355
+CHECKED_MODULE Basis.SourceCases 42 1688
+CHECKED_MODULE Basis.LowerB 7 43
+CHECKED_MODULE Basis.DeathCases 54 5379
+CHECKED_MODULE Basis.HandCases 40 3315
+CHECKED_MODULE Basis.NatureCase 35 1042
+CHECKED_MODULE Basis.VictimCases 46 5405
+CHECKED_MODULE Basis.LowerC 7 114
+CHECKED_MODULE Basis.OnePerson 34 766
+CHECKED_MODULE Basis.ReachCases 52 5613
+CHECKED_MODULE Basis.ThroneCases 51 6171
+CHECKED_MODULE Basis.LowerD 7 60
+CHECKED_MODULE Basis.LowerE 7 45
+CHECKED_MODULE Basis.ChurchCases 52 6285
+CHECKED_MODULE Basis.LowerF 7 74
+CHECKED_MODULE Basis.FocusOne 10 253
+CHECKED_MODULE Basis.FocusTwo 6 357
+CHECKED_MODULE Basis.FocusThree 10 423
+CHECKED_MODULE Basis.FocusFour 6 86
+CHECKED_MODULE Basis.Optimum 10 20
+CHECKED_MODULE Basis.NinetyFour 61 1531
+CHECKED_MODULE Basis.Return 19 135
+CHECKED_MODULE Basis.Ledger 42 82
+CHECKED_MODULE Basis.Review 26 853
+CHECKED_MODULE Basis.Inverse 43 138
+CHECKED_MODULE Basis.Residual 60 4178
+CHECKED_MODULE Basis.Reversal 43 2640
+CHECKED_MODULE Basis.Short 43 2838
+CHECKED_MODULE Basis.Shift 58 167
+CHECKED_MODULE Basis.Fewer 61 4561
+CHECKED_MODULE Basis.SixBack 9 59
+CHECKED_MODULE Basis.When 5 604
+CHECKED_MODULE Basis.Delay 57 1329
+CHECKED_MODULE Canon.Existence 48 13
+CHECKED_MODULE Canon.Reference 176 25
+CHECKED_MODULE Canon.Sign 197 50
+CHECKED_MODULE Canon.Crown 126 32
+CHECKED_MODULE Logos.Dual 67 7
+CHECKED_MODULE Logos.Logic 267 50
+CHECKED_MODULE Logos.Binding 54 2
+CHECKED_MODULE Logos.Variation 36 5
+CHECKED_MODULE Logos.Readings.Creation 72 55
+CHECKED_MODULE Logos.Readings.Covenant 74 88
+CHECKED_MODULE Logos.Readings.History 79 74
+CHECKED_MODULE Logos.Readings.Wisdom 84 78
+CHECKED_MODULE Logos.Readings.Prophets 105 131
+CHECKED_MODULE Logos.Readings.Word 101 93
+CHECKED_MODULE Logos.Readings.Mountain 127 246
+CHECKED_MODULE Logos.Readings.Parables 87 97
+CHECKED_MODULE Logos.Readings.Pascha 117 98
+CHECKED_MODULE Logos.Readings.Grace 96 105
+CHECKED_MODULE Logos.Readings.Church 96 112
+CHECKED_MODULE Logos.Readings.Hope 87 113
+CHECKED_MODULE Logos.Readings.Confession 118 118
+CHECKED_MODULE Logos.Readings.Discernment 106 94
+CHECKED_MODULE Logos.Readings.Faith 98 114
+CHECKED_MODULE Logos.Readings.Sermon 134 164
+CHECKED_MODULE Logos.Readings.Discourses 135 148
+CHECKED_MODULE Logos.Readings.ParableCases 112 158
+CHECKED_MODULE Logos.Readings.Gospels 149 194
+CHECKED_MODULE Logos.Readings 0 0
+CHECKED_MODULE Logos.Assignment 2259 730
+CHECKED_MODULE Logos.Integration 13 7
+CHECKED_MODULE Logos.Questions 19 516
+CHECKED_MODULE Logos.Origin 49 28
+CHECKED_MODULE Logos.Modal 36 4
+CHECKED_MODULE Logos.Ground 18 5
+CHECKED_MODULE Logos.Finite 50 60
+CHECKED_MODULE Logos.Flow 44 18
+CHECKED_MODULE Logos.Dynamics 43 76
+CHECKED_MODULE Logos.Subject 115 11
+CHECKED_MODULE Logos.Practice 21 37
+CHECKED_MODULE Logos.Perspectives 39 18
+CHECKED_MODULE Logos.Mediator 35 16
+CHECKED_MODULE Logos.Compact 42 31
+CHECKED_MODULE Logos.Theory 27 7
+CHECKED_MODULE Logos.Separation 63 25
+CHECKED_MODULE Logos.Decision 82 37
+CHECKED_MODULE Logos.Event 73 1321
+CHECKED_MODULE Logos.Directory 932 73
+CHECKED_MODULE Logos.Survey 98 2224
+CHECKED_MODULE Logos.Support 119 7
+CHECKED_MODULE Logos.Scope 99 12
+CHECKED_MODULE Logos.Basis 6972 11927
+CHECKED_MODULE Logos.Layers 55 5045
+CHECKED_MODULE Logos.Activity 38 324
+CHECKED_MODULE Logos.Antecedents 31 4613
+CHECKED_MODULE Logos.Repair 130 5218
+CHECKED_MODULE Canon.Scripture 61 7
+CHECKED_MODULE Canon.Corpus 178 11702
+CHECKED_MODULE Canon.Stock 84 6851
+CHECKED_MODULE Canon.Cover 33 5
+CHECKED_MODULE Canon.Objections 4481 5760
+CHECKED_MODULE Canon.Rebuild 101 2168
+CHECKED_MODULE Canon.CorpusMin 70 3497
+CHECKED_MODULE Logos.Contexts 66 3361
+CHECKED_MODULE Canon.Profiles 42 9315
+CHECKED_MODULE Canon.JointSheets 12 3104
+CHECKED_MODULE Canon.Preserved 42 391
+CHECKED_MODULE Canon.Exchange 92 1744
+CHECKED_MODULE Canon.Valuations 72 954
+CHECKED_MODULE Canon.Word 236 16
+CHECKED_MODULE Canon.Construct 43 16
+CHECKED_MODULE Canon.Witnesses 22 26
+CHECKED_MODULE Canon.Independence 50 179
+CHECKED_MODULE Canon.Distinguish 108 193
+CHECKED_MODULE Canon.Paul 112 8
+CHECKED_MODULE Canon.Life 256 44
+CHECKED_MODULE Canon.Loss 8 40
+CHECKED_MODULE Canon.Ledger 24 20
+CHECKED_MODULE Canon.Combine 31 48
+CHECKED_MODULE Canon.Menu 150 626
+CHECKED_MODULE Canon.Exceptions 101 175
+CHECKED_MODULE Canon.Dates 69 254
+CHECKED_MODULE Canon.Exact 19 119
+CHECKED_MODULE Canon.Paths 127 9
+CHECKED_MODULE Canon.Antichain 10 3724
+CHECKED_MODULE Canon.Budget 28 2272
+CHECKED_MODULE Logos.Clean 40 3376
+CHECKED_MODULE Logos.Prudence 38 291
+CHECKED_MODULE Logos.Veil 28 88
+CHECKED_MODULE Logos.Equivalence 27 49
+CHECKED_MODULE Logos.Continuity 13 2
+CHECKED_MODULE Logos.Decomposition 49 26
+CHECKED_MODULE Logos.Freedom 43 18
+CHECKED_MODULE Logos.Attributes 12 1
+CHECKED_MODULE Logos.Communion 54 38
+CHECKED_MODULE Logos.Christology 61 12
+CHECKED_MODULE Logos.GoldenRule 51 3
+CHECKED_MODULE Logos.Sharing 18 133
+CHECKED_MODULE Logos.Testimony 12 9
+CHECKED_MODULE Logos.Grace 165 36
+CHECKED_MODULE Logos.Tensor 80 302
+CHECKED_MODULE Logos.Synthesis 84 23
+CHECKED_MODULE Logos.Model 110 15
+CHECKED_MODULE Logos.Third 16 5
+CHECKED_MODULE Logos.Obligation 34 6
+CHECKED_MODULE Logos.Discipleship 21 32
+CHECKED_MODULE Logos.Fidelity 24 33
+CHECKED_MODULE Logos.Generation 114 12
+CHECKED_MODULE Logos.Triangle 67 10
+CHECKED_MODULE Logos.Alternatives 137 46
+CHECKED_MODULE Logos.Derivation 79 20
+CHECKED_MODULE Logos.Realization 29 9
+CHECKED_MODULE Logos.Expression 85 14
+CHECKED_MODULE Logos.Merging 34 19
+CHECKED_MODULE Logos.Reflection 31 35
+CHECKED_MODULE Logos.Rank 49 79
+CHECKED_MODULE Logos.Powers 90 37
+CHECKED_MODULE Logos.Fold 20 6
+CHECKED_MODULE Logos.Witness 57 22
+CHECKED_MODULE Logos.Consequence 13 4
+CHECKED_MODULE Logos.Convergence 19 4
+CHECKED_MODULE Logos.Foreknowledge 13 3
+CHECKED_MODULE Logos.Account 8 3
+CHECKED_MODULE Logos.Articles 88 29
+CHECKED_MODULE Logos.Making 105 46
+CHECKED_MODULE Logos.Redeemer 111 19
+CHECKED_MODULE Logos.Pascha 50 66
+CHECKED_MODULE Logos.Custody 76 14
+CHECKED_MODULE Logos.Bridges 251 28
+CHECKED_MODULE Logos.Kingdom 105 41
+CHECKED_MODULE Logos.Spirit 83 24
+CHECKED_MODULE Logos.Assembly 126 36
+CHECKED_MODULE Logos.Creed 381 152
+CHECKED_MODULE Logos.Requirements 31 17
+CHECKED_MODULE Logos.Adaptation 198 23
+CHECKED_MODULE Logos.Bits 30 26
+CHECKED_MODULE Logos.Combinations 64 177
+CHECKED_MODULE Canon.Readings 151 22
+CHECKED_MODULE Canon.Link 14 19
+CHECKED_MODULE Canon.Starter 26 14
+CHECKED_MODULE Canon.Return 10 13
+CHECKED_MODULE Canon.Coupled 35 13
+CHECKED_MODULE Canon.TextCost 21 3501
+CHECKED_MODULE Canon.Trade 25 7774
+CHECKED_MODULE Canon.Frontier 7 33
+CHECKED_MODULE Canon.Meanings 18 343
+CHECKED_MODULE Canon.Address 13 53
+CHECKED_MODULE Canon.OneStory 42 15
+CHECKED_MODULE Canon.United 8 336
+CHECKED_MODULE Canon.SelfReport 168 11
+CHECKED_MODULE Canon.FinalCost 12 186
+CHECKED_MODULE Canon.CombinedTitle 10 13
+CHECKED_MODULE Canon.SixRoutes 63 96
+CHECKED_MODULE Canon.Conclusion 9 138
+CHECKED_MODULE Canon.Court 159 14
+CHECKED_MODULE Canon.Personal 19 58
+CHECKED_MODULE Canon.Assent 13 8
+CHECKED_MODULE Canon.Links 38 65
+CHECKED_MODULE Canon.Twelve 116 591
+CHECKED_MODULE Canon.Staged 10 154
+CHECKED_MODULE Canon.Detail 252 47
+CHECKED_MODULE Canon.Patterns 31 1865
+CHECKED_MODULE Canon.Restored 6 89
+CHECKED_MODULE Canon.CommonRight 99 8
+CHECKED_MODULE Canon.RightsCases 16 112
+CHECKED_MODULE Canon.RightsBounds 15 122
+CHECKED_MODULE Canon.Simultaneous 13 9
+CHECKED_MODULE Canon.RightsPrice 39 360
+CHECKED_MODULE Canon.DoctrineOnly 16 70
+CHECKED_MODULE Canon.RightsTable 170 1071
+CHECKED_MODULE Canon.Catalogue 137 16
+CHECKED_MODULE Canon.Recognition 24 28
+CHECKED_MODULE Canon.FourWays 131 354
+CHECKED_MODULE Canon.KeepDetails 8 23
+CHECKED_MODULE Canon.JointDetails 8 123
+CHECKED_MODULE Canon.AllClauses 185 963
+CHECKED_MODULE Basis.Join 44 6
+CHECKED_MODULE Basis.Release 54 5
+CHECKED_MODULE Basis.Fusion 73 8
+CHECKED_MODULE Basis.JointPrice 122 142
+CHECKED_MODULE Basis.Price113 80 510
+CHECKED_MODULE Basis.Variations 34 17
+CHECKED_MODULE Basis.Support 116 59
+CHECKED_MODULE Basis.Reverse 9 18
+CHECKED_MODULE Basis.Post 18 23
+CHECKED_MODULE Basis.After 12 6
+CHECKED_MODULE Basis.Seven 241 81
+CHECKED_MODULE Basis.Routes 100 52
+CHECKED_MODULE Basis.Mixed 94 1069
+CHECKED_MODULE Basis.Service 12 24
+CHECKED_MODULE Basis.Dues 10 13
+CHECKED_MODULE Basis.Nine 48 192
+RETRY_WITH_MORE_HEARTBEATS Basis.Unlinked
+CHECKED_MODULE Basis.Unlinked 34 1070
+RETRY_WITH_MORE_HEARTBEATS Basis.AtDate
+CHECKED_MODULE Basis.AtDate 19 26
+RETRY_WITH_MORE_HEARTBEATS Basis.Pointed
+CHECKED_MODULE Basis.Pointed 52 798
+RETRY_WITH_MORE_HEARTBEATS Basis.Four
+CHECKED_MODULE Basis.Four 52 3176
+RETRY_WITH_MORE_HEARTBEATS Basis.Square
+CHECKED_MODULE Basis.Square 69 2017
+RETRY_WITH_MORE_HEARTBEATS Basis.Casebook
+uncaught exception: (kernel) deterministic timeout

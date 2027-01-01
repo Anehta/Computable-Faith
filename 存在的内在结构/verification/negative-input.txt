@@ -1,0 +1,20 @@
+import Eidos
+open Eidos
+example : (false : Bool) = true := by decide
+example : (!true) = true := by decide
+example : (id true) = false := by decide
+example : Change.reset false true ≠ Change.reset false false := by decide
+example : (Nat.succ ∘ (fun _ => 0)) 7 = ((fun _ => 0) ∘ Nat.succ) 7 := by decide
+example : 1 + 2 = 4 := by decide
+example : Step.it Nat.succ 0 2 = Step.it Nat.succ 0 3 := by decide
+example : Step.it Shift.tick 0 10 = 0 := by decide
+example : Step.it (Wheel.spin 4) 0 5 = 3 := by decide
+example : Step.it (Wheel.hold 2) 0 4 = 0 := by decide
+example : 4 < 2 + 2 := by decide
+example : ¬ (4 < 2 + 3) := by decide
+example : Step.it (Common.advance 2 2) 0 0 = Step.it (Common.advance 2 2) 4 0 := by decide
+example : Step.it (Common.advance 2 2) 0 5 = 4 := by decide
+example : Step.it (Before.law 2 true) 4 3 = Step.it (Before.law 2 false) 4 3 := by decide
+example : (Step.it Hidden.next (Hidden.seed false) 2).2 = true := by decide
+example : Names.Paint 0 1 2 (some true) = Names.Paint 0 1 2 (some false) := by decide
+example : Word.run (fun (b : Bool) (_ : Bool) => b) true [false,true] = true := by decide

@@ -1,0 +1,54 @@
+<stdin>:3:38: error: tactic 'decide' proved that the proposition
+  false = true
+is false
+<stdin>:4:31: error: tactic 'decide' proved that the proposition
+  (!true) = true
+is false
+<stdin>:5:34: error: tactic 'decide' proved that the proposition
+  id true = false
+is false
+<stdin>:6:67: error: tactic 'decide' proved that the proposition
+  Change.reset false true ≠ Change.reset false false
+is false
+<stdin>:7:74: error: tactic 'decide' proved that the proposition
+  (Nat.succ ∘ fun x => 0) 7 = ((fun x => 0) ∘ Nat.succ) 7
+is false
+<stdin>:8:26: error: tactic 'decide' proved that the proposition
+  1 + 2 = 4
+is false
+<stdin>:9:60: error: tactic 'decide' proved that the proposition
+  Step.it Nat.succ 0 2 = Step.it Nat.succ 0 3
+is false
+<stdin>:10:44: error: tactic 'decide' proved that the proposition
+  Step.it Shift.tick 0 10 = 0
+is false
+<stdin>:11:47: error: tactic 'decide' proved that the proposition
+  Step.it (Wheel.spin 4) 0 5 = 3
+is false
+<stdin>:12:47: error: tactic 'decide' proved that the proposition
+  Step.it (Wheel.hold 2) 0 4 = 0
+is false
+<stdin>:13:26: error: tactic 'decide' proved that the proposition
+  4 < 2 + 2
+is false
+<stdin>:14:30: error: tactic 'decide' proved that the proposition
+  ¬4 < 2 + 3
+is false
+<stdin>:15:84: error: tactic 'decide' proved that the proposition
+  Step.it (Common.advance 2 2) 0 0 = Step.it (Common.advance 2 2) 4 0
+is false
+<stdin>:16:53: error: tactic 'decide' proved that the proposition
+  Step.it (Common.advance 2 2) 0 5 = 4
+is false
+<stdin>:17:83: error: tactic 'decide' proved that the proposition
+  Step.it (Before.law 2 true) 4 3 = Step.it (Before.law 2 false) 4 3
+is false
+<stdin>:18:69: error: tactic 'decide' proved that the proposition
+  (Step.it Hidden.next (Hidden.seed false) 2).snd = true
+is false
+<stdin>:19:79: error: tactic 'decide' proved that the proposition
+  Names.Paint 0 1 2 (some true) = Names.Paint 0 1 2 (some false)
+is false
+<stdin>:20:83: error: tactic 'decide' proved that the proposition
+  Word.run (fun b x => b) true [false, true] = true
+is false

@@ -1,0 +1,82 @@
+read	Reading guide	导读
+premises	What we assume	前提
+claims	What we can conclude	结论
+identity	Who is Christ?	认出基督
+try	Remove an assumption	撤掉一条
+volumes	Five books	五册
+sources	Sources	原始资料
+language	Language	语言
+choose	Choose your language	选择语言
+findLang	Find a language	查找语言
+close	Close	关闭
+print	Print	打印
+search	Search by number or word	按编号或关键词查找
+empty	No results found	没有找到匹配的内容
+clear	Clear the selection	清空
+reset	Select all	全选
+restore	Restore this assumption	放回这条前提
+remove	Set this assumption aside	暂时撤掉这条
+all	All	全部
+old	Earlier entries	原表
+new	New entries	新增
+yes	The conclusion follows	可以推出
+no	The conclusion is not guaranteed	失去保证
+need	Assumptions needed	所需前提
+missing	Assumptions still needed	缺少的前提
+affected	Conclusions affected	受影响的结论
+chooseOnly	Use only these additions	只选这些新增前提
+given	What we start with	起点
+chosen	Selected assumptions	已选前提
+guaranteed	Conclusions that follow	可推出的结论
+counted	Conditional conclusions	有条件的结论
+fixed	Assumptions we keep	固定前提
+additional	Additional assumptions	新增前提
+possible	Possible assumptions	候选前提
+kept	Conclusions to keep	需要保留的结论
+recovered	Conclusions we can recover	可推回的结论
+scripture	Bible passages	经文出处
+note	How to read this	解读提示
+formal	Statement in formal logic	形式表达
+proof	Check the proof	核对证明
+recheck	Check the results again	复验结果
+compare	Compare languages	双语对读
+original	Original text	原文
+bookLink	Read the original book	读中文原著
+from	This follows from	可由这些结论推回
+readMore	Read more	接着读
+previous	Previous entry	上一条
+next	Next entry	下一条
+skip	Go to the main text	跳到正文
+again	Start again	重新开始
+withWitness	The testimony of Simeon	西面的见证
+signs	Offices and signs	职分与记号
+throne	David's throne	大卫的王位
+both	Both arguments	两条路线合用
+common	Assumptions in both arguments	共用前提
+unique	The only Christ	唯一的基督
+identityOnly	The title of Christ	基督的称号
+meeting	Gathering and meeting	聚集与相见
+change	Life and transformation	生命与改变
+family	Belonging to Christ	属基督
+service	Serving God and loving one another	事奉与相爱
+check	Verification	核验
+passage	Scripture	经文
+question	Question	问题
+assumption	An assumption	前提
+answer	A conclusion	结论
+why	How we reach this conclusion	推理
+church	Bible study	读经
+readTogether	Read together	一同研读
+more	More	更多
+top	Back to the top	回到页首
+overview	Overview	提纲
+exampleLink	Try the example	动手试一试
+counter	Counterexample	反例
+guideLanguage	Reading guide	导读
+translation	Translation	译文
+machine	Machine translation	机器译稿
+glossary	Key words	用词说明
+name	Title	标题
+list	List of entries	清单
+readText	Read the text	读正文
+technical	For further study	深入研究

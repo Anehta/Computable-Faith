@@ -1,0 +1,59 @@
+#document {display:block}
+.sheet .after,.sheet p.after {margin-top:3.4mm}
+.sheet .lead + table,.sheet .index {margin-top:2mm}
+.sheet p + table {margin-top:3.7mm}
+.sheet .example {margin-top:3.8mm}
+.sheet .verse {color:var(--muted);font-size:9.1pt;display:block;margin-top:1.1mm}
+.sheet .newrules td {padding:2.65mm 2.2mm;line-height:1.65}
+.sheet .newrules tr td:nth-child(3){font-weight:600;color:#813d24;font-size:10.1pt}
+.sheet .newrules td:first-child,.sheet .newrules th:first-child{text-align:center}
+.sheet .newrules b,.sheet .need b {color:var(--ink)}
+.sheet .need td,.sheet .need th {padding:2.2mm 1.6mm;font-size:9.95pt;line-height:1.55}
+.sheet .need tr td:nth-child(3) {font-weight:700;text-align:center;font-size:11pt}
+.sheet .need td:last-child {font-size:9.6pt;color:#643d2e}
+.sheet .counts td,.sheet .swaps td {padding:1.7mm 1.8mm;font-size:10pt}
+.sheet .original td {font-size:9.95pt;line-height:1.53;padding:1.85mm 1.6mm}
+.sheet .original td:first-child,.sheet .original th:first-child,.sheet .original td:last-child,.sheet .original th:last-child {text-align:center}
+.sheet .original td:nth-child(2){font-weight:600;color:#204c49}
+.sheet .original td:last-child {font-size:9.15pt;color:var(--muted)}
+.sheet .original + .note,.sheet .oldlist + .note {font-size:10pt;margin-top:4.3mm;padding:3.4mm 4mm}
+.sheet .oldlist td {padding:1.62mm 1.9mm;font-size:10.45pt;line-height:1.55}
+.sheet .oldlist td:first-child,.sheet .oldlist th:first-child {text-align:center;font-weight:700;font-size:10pt}
+.sheet .oldlist td:nth-child(2){font-size:9.7pt;color:var(--muted)}
+.sheet .oldlist.group6 td {font-size:9.95pt;padding:1.32mm 1.7mm}
+.sheet .look td,.sheet .look th {font-size:9.95pt;padding:1.9mm}
+.sheet .look td:last-child,.sheet .look td:nth-child(2) {font-family:Consolas,var(--sans);font-size:9.35pt}
+.sheet .timeline {background:#edf4f1;display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1.8pt solid #245652;margin:3.6mm 0 3.6mm}
+.sheet .timeline div {padding:3.4mm 3.4mm 3.9mm}
+.sheet .timeline div:nth-child(2){background:#faf0e5;color:#754128}
+.sheet .timeline b {display:block;font-size:11.5pt;line-height:1.5}
+.sheet .timeline span {font-size:9.8pt;line-height:1.5}
+.sheet .steps td:first-child {font-size:10.55pt}
+@media print{
+  html,body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{margin:0;box-shadow:none}
+  .screen{display:none!important}
+  #document{display:block!important}
+}
+
+@media print,screen and (min-width:837px){
+  .opener h1{font-size:27pt;margin:1mm 0 5mm}
+  .opener .hero{margin:6.5mm 0;padding:6mm 0}
+  .opener .index a{padding:2.8mm 0}
+  .opener .index{column-gap:8mm}
+  .opener p+p{margin-top:2.8mm}
+  .opener .note{margin-top:7mm}
+  .sheet span.range{white-space:nowrap}
+  #p3 .routes td{padding-top:2.9mm;padding-bottom:2.9mm}
+  #p4 .proof{padding-top:3.6mm;padding-bottom:3.6mm}
+  #p4 .proof p{font-size:11pt}
+  #p5 .steps td{padding-top:2.7mm;padding-bottom:2.7mm}
+  #p6 .swaps td{padding-top:2.3mm;padding-bottom:2.3mm}
+  #p7 .need td{padding-top:2.1mm;padding-bottom:2.1mm}
+  #p7 .need td:last-child{font-size:9.3pt}
+  #p7 table.need td:nth-child(3),#p7 table.need th:nth-child(3){text-align:center}
+  #p9 .newrules td{padding-top:3.5mm;padding-bottom:3.5mm}
+  #p10 .newrules td{padding-top:3.2mm;padding-bottom:3.2mm}
+  .sheet .oldlist.group5 td {padding:2.7mm 1.9mm;font-size:10.6pt}
+  .sheet .oldlist.group6 td {padding:1.6mm 1.7mm}
+}

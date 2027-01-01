@@ -1,0 +1,114 @@
+<stdin>:3:58: error: tactic 'decide' proved that the proposition
+  Experiment.legal false false true = false
+is false
+<stdin>:4:56: error: tactic 'decide' proved that the proposition
+  Experiment.legal true true false = true
+is false
+<stdin>:5:49: error: tactic 'decide' proved that the proposition
+  Experiment.settings.length = 128
+is false
+<stdin>:6:171: error: tactic 'decide' proved that the proposition
+  Contingent.payoff Finite.pair Finite.pair (Water.matrix 2 0) Water.follow id ≤
+    Contingent.payoff Finite.pair Finite.pair (Water.matrix 2 0) Water.equal id
+is false
+<stdin>:7:41: error: tactic 'decide' proved that the proposition
+  Creed.topics.length = 32
+is false
+<stdin>:8:53: error: tactic 'decide' proved that the proposition
+  2 ^ 7 * Combinations.ends.length = 512
+is false
+<stdin>:9:50: error: tactic 'decide' proved that the proposition
+  [false, false] ∈ Combinations.ends
+is false
+<stdin>:10:64: error: tactic 'decide' proved that the proposition
+  Articles.dates.visit = Articles.sample.died + 3
+is false
+<stdin>:11:65: error: tactic 'decide' proved that the proposition
+  (Selections.remaining Selections.all).length = 0
+is false
+<stdin>:12:69: error: tactic 'decide' proved that the proposition
+  Selections.fixedAt Selections.logicOnly "T01" = true
+is false
+<stdin>:13:46: error: tactic 'decide' proved that the proposition
+  Refinement.options.length = 7
+is false
+<stdin>:14:42: error: tactic 'decide' proved that the proposition
+  List.length Repair.removed = 5
+is false
+<stdin>:15:69: error: tactic 'decide' proved that the proposition
+  Counterfactual.install Counterfactual.basic 2 = none
+is false
+<stdin>:16:75: error: tactic 'decide' proved that the proposition
+  Counterfactual.install { future := false, promised := false, enduring := false, dominion := true } 709 = none
+is false
+<stdin>:17:84: error: tactic 'decide' proved that the proposition
+  Numbers.n084.value + 8200 + Numbers.n086.value = Numbers.n087.value
+is false
+<stdin>:18:94: error: tactic 'decide' proved that the proposition
+  Numbers.returnEzraCount + Numbers.returnNehCount ≤ Numbers.n137.value + 18546
+is false
+<stdin>:19:82: error: tactic 'decide' proved that the proposition
+  Reconciliation.radius Numbers.n129.value Numbers.n130.value ≤ 499
+is false
+<stdin>:20:38: error: tactic 'decide' proved that the proposition
+  22300 = 22000
+is false
+<stdin>:21:78: error: tactic 'decide' proved that the proposition
+  valid (assumptions (R10.premises.eraseIdx 1) R10.goal) = true
+is false
+<stdin>:22:65: error: tactic 'decide' proved that the proposition
+  valid (assumptions R09.premises R09.goal) = true
+is false
+<stdin>:23:65: error: tactic 'decide' proved that the proposition
+  Codex.follows [{ first := 1, last := 2, main := true }, { first := 2, last := 2, main := true }] 1 3 = true
+is false
+<stdin>:24:84: error: tactic 'decide' proved that the proposition
+  valid (assumptions [(Expr.atom 0).arrow (Expr.atom 1)] (Expr.atom 1)) = true
+is false
+<stdin>:25:72: error: tactic 'decide' proved that the proposition
+  Numeral.valid
+      (let __src := Numbers.n001;
+      { location := __src.location, text := __src.text, left := __src.left, glyph := __src.glyph, right := __src.right,
+        value := 131 }) =
+    true
+is false
+<stdin>:26:39: error: tactic 'decide' proved that the proposition
+  "独生" = "受造"
+is false
+<stdin>:27:60: error: tactic 'decide' proved that the proposition
+  Equivalence.precision Finite.pair 1 * 1 < 6
+is false
+<stdin>:28:67: error: tactic 'decide' proved that the proposition
+  Triangle.equalTest Generation.Term.point Generation.Term.point.reflect = true
+is false
+<stdin>:29:71: error: tactic 'decide' proved that the proposition
+  Reflection.back Finite.pair Flow.alternating false = 0
+is false
+<stdin>:30:87: error: tactic 'decide' proved that the proposition
+  Morning.admitReading
+      (let __src := Morning.exampleA;
+      { sameArrival := __src.sameArrival, lightBoundary := __src.lightBoundary, onePeter := __src.onePeter,
+        firstMessage := __src.firstMessage, lastMessage := true, sameParty := __src.sameParty,
+        maryAlone := __src.maryAlone, sameCount := __src.sameCount, exactlyOne := __src.exactlyOne,
+        sameAudience := __src.sameAudience, permanentSilence := __src.permanentSilence }) =
+    1
+is false
+<stdin>:31:86: error: tactic 'decide' proved that the proposition
+  Prudence.score Finite.pair Veil.hint Veil.focus (Prudence.cap 1) ≥ 10
+is false
+<stdin>:32:41: error: tactic 'decide' proved that the proposition
+  2 ^ 33 ≥ 12884901888
+is false
+<stdin>:33:64: error: tactic 'decide' proved that the proposition
+  List.length (Support.rows Antecedents.trial.yes) = 4
+is false
+<stdin>:34:97: error: tactic 'decide' proved that the proposition
+  Subject.twoLevels 1 0 false false = Subject.twoLevels 1 0 false true
+is false
+<stdin>:35:97: error: tactic 'decide' proved that the proposition
+  (Passages.morning.all fun x =>
+      Passages.verify
+        { ref := x.ref, before := x.before, phrase := "日出", after := x.after, xml := x.xml, plain := x.plain,
+          usfm := x.usfm }) =
+    true
+is false

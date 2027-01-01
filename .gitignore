@@ -1,0 +1,10 @@
+.lake/
+__pycache__/
+*.pyc
+.test/
+tmp/
+本地成果包.sha256
+*.zip
+!data/*.zip
+verification/*-temp.log
+verification/screens/

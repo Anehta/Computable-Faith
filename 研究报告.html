@@ -1,0 +1,1129 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>从「我」到邻舍 · 道与证明</title><style>*{box-sizing:border-box}
+:root{--paper:#fffdf7;--ink:#143b39;--text:#1d3435;--sea:#116756;--soft:#eaf2ec;--clay:#a43d21;--gold:#987037;--muted:#4d6765;--rule:#ccd7cc;
+ --serif:"Noto Serif SC","Source Han Serif SC","SimSun",serif;
+ --sans:"Noto Sans SC","Microsoft YaHei",sans-serif;
+ --mono:"Cascadia Mono","Consolas",monospace}
+@page{size:A4;margin:0}
+body{font:400 16.4px/1.79 var(--sans);color:var(--text);margin:0;background:#e7e9e2;letter-spacing:.01em;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:var(--sea);text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#8da9a2}
+a:hover{color:var(--clay);text-decoration-color:var(--clay)}
+h1,h2,h3,p,blockquote,ul,ol,details,figure{margin:0}
+h1,h2,h3{color:var(--ink);font-family:var(--serif);font-weight:700;line-height:1.37}
+h1{font-size:33.5px;letter-spacing:.025em}h2{font-size:21px;letter-spacing:.02em}
+p,li{overflow-wrap:anywhere;text-align:justify}strong{color:var(--ink);font-weight:650}
+.sheet{width:210mm;height:296.88mm;background:var(--paper);display:flex;flex-direction:column;padding:14.5mm 18.2mm 13mm;margin:22px auto;box-shadow:0 3px 20px #10272114;position:relative;break-after:page;scroll-margin-top:1.2em}
+.sheet:last-of-type{break-after:auto}
+.top,.base,.numline,.folio{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top,.base{font:500 12px/1.45 var(--sans);letter-spacing:.09em;color:var(--muted)}
+.top{border-bottom:1px solid var(--rule);padding-bottom:12px}
+.top a,.base a{color:inherit;text-decoration:none}
+.sign{display:inline-block;width:10px;height:10px;position:relative;margin-right:9px}
+.sign:before,.sign:after{content:"";position:absolute;background:var(--clay)}
+.sign:before{height:14px;top:-2px;left:4px;width:1.5px}
+.sign:after{width:10px;height:1.5px;top:3px;left:0}
+.top b{font-size:12px;letter-spacing:.19em;color:var(--clay)}
+.sheet-body{margin-top:26px;position:relative}
+.sheet-body>*+*{margin-top:12px}
+.sheet-body>*+h2{margin-top:21px}
+.sheet-body>h2+p,.sheet-body>h2+ul{margin-top:6px}
+.lead{font:550 18.4px/1.73 var(--serif);color:var(--sea);margin-top:12px;margin-bottom:19px;text-align:left}
+.q{border-left:3px solid var(--clay);padding:9px 16px;background:#f9efe6;line-height:1.72;font-size:15.2px}
+.q strong{color:#85341e}
+.eq{padding:11px 18px;background:var(--soft);color:var(--ink);font:500 19px/1.65 "Cambria Math","Times New Roman",var(--serif);letter-spacing:.018em;text-align:center;overflow-wrap:anywhere}
+.eq .plain{display:block;color:#175749;font:500 15.9px/1.67 var(--sans);letter-spacing:.01em;text-align:left}
+.eq .formula{border-top:1px solid #bfdbcb;margin-top:7px;padding-top:5px;font-size:17px;line-height:1.56}
+.eq{padding:10px 16px}
+.tight .eq .plain{font-size:15.6px;line-height:1.58}
+.tight .eq .formula{font-size:16.5px;margin-top:5px;padding-top:4px}
+.tight .eq{padding:9px 14px}
+.quote{font:600 18px/1.7 var(--serif);padding:9px 18px;border-left:2px solid var(--gold);color:#604627;line-break:strict}
+.quote cite{display:block;font:400 13px/1.6 var(--sans);margin-top:4px;color:var(--muted)}
+.quote a{text-decoration:none}
+ul,ol{padding-left:1.5em}li{padding-left:3px}li+li{margin-top:5px}li::marker{color:var(--clay);font-weight:600}
+code{font:500 14.4px/1.5 var(--mono);overflow-wrap:anywhere;letter-spacing:0;color:var(--ink)}
+table{width:100%;border-collapse:collapse;line-height:1.6;font-size:14.5px;letter-spacing:.003em}
+th,td{text-align:left;padding:7px 10px;vertical-align:top;overflow-wrap:anywhere}
+th{font-weight:600;color:#124f48;background:#e9f0e9}td{border-bottom:1px solid var(--rule)}
+td:first-child{font-weight:550;color:var(--ink)}
+th:first-child,td:first-child{min-width:5em}
+.nums td:not(:first-child),.nums th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.base{border-top:1px solid var(--rule);padding-top:10px;margin-top:11px}
+.base b{font:600 17px/1.1 "Noto Serif SC",serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+.sheet-foot{margin-top:auto}
+.refs{font:400 12px/1.6 var(--sans);padding:10px 0 0;display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px}
+.refs a{font:400 12px/1.5 var(--mono);color:#286355;max-width:100%;overflow-wrap:anywhere;text-decoration:none}
+.refs span{font-weight:600;letter-spacing:.07em;font-size:11.6px;color:var(--clay)}
+.more,.source{font-size:13.5px;color:var(--muted);line-height:1.7;text-align:left}
+.source a{white-space:normal}
+.more a,.source a,.q a{font-weight:500}
+.figure{padding:0 0 4px;text-align:center;background:transparent}
+.figure svg{width:100%;height:auto;display:block}
+.figure figcaption{margin-top:4px;color:var(--muted);font-size:13px;line-height:1.55;text-align:left}
+svg text{font-family:var(--sans)}
+svg .math{font-family:"Cambria Math",var(--serif)}
+.cover{background:#f9f5e9;overflow:hidden}
+.cover .signature{display:flex;justify-content:space-between;align-items:center;font:600 14px/1.5 var(--sans);letter-spacing:.17em;border-bottom:1px solid #c3ccbb;padding-bottom:15px;color:var(--sea)}
+.cover h1{font-size:67px;letter-spacing:.015em;margin:52px 0 14px}
+.cover h1 span{color:var(--clay)}.cover h2{font-weight:500;font-size:24px;letter-spacing:.07em}
+.cover .front{font:500 16px/1.5 var(--sans);margin-top:12px;color:#4a6965;letter-spacing:.07em}
+.cover .plate{display:block;margin-top:22px;width:100%;flex:0 0 auto}
+.cover .saying{font:600 23px/1.7 var(--serif);text-align:left}
+.cover .book{color:var(--gold);font-size:14px;letter-spacing:.12em;margin-top:6px}
+.cover .bottom{display:flex;align-items:center;justify-content:space-between;font:500 13px/1.5 var(--sans);letter-spacing:.09em;border-top:1px solid #c3ccbb;margin-top:auto;padding-top:16px;color:var(--sea)}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px;margin-top:20px;line-height:1.52}
+.toc article{break-inside:avoid}
+.toc h2{font:650 14px/1.6 var(--sans);letter-spacing:.08em;color:var(--clay);margin-bottom:5px}
+.toc a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:var(--ink);border-bottom:1px dotted #cdd4c6;padding:4px 0;font-size:14.2px}
+.toc a b{font:500 12px/1.4 var(--mono);color:var(--muted)}
+.toc a:hover{color:var(--clay);border-color:var(--clay)}
+.small table{font-size:13.6px}.small th,.small td{padding:5px 7px}
+.tight .sheet-body{font-size:15.8px;line-height:1.71;margin-top:22px}
+.tight .sheet-body>*+*{margin-top:10px}
+.tight .sheet-body>*+h2{margin-top:17px}
+.tight .sheet-body>h2+p{margin-top:5px}
+.tight .lead{font-size:18px;margin-bottom:14px}
+.loose .sheet-body{font-size:17.1px;line-height:1.88}
+.loose .sheet-body>*+*{margin-top:17px}
+.loose .sheet-body>*+h2{margin-top:26px}
+.loose .sheet-body>h2+p{margin-top:7px}
+.sticky{background:#f9f7efed;position:fixed;top:18px;right:max(12px,calc(50vw - 620px));padding:12px 16px;z-index:5;border:1px solid var(--rule);backdrop-filter:blur(12px);border-radius:6px;display:grid;gap:8px;font-size:14px}
+.sticky a{display:block;text-decoration:none}
+.sticky button{background:transparent;color:#175749;cursor:pointer;font:inherit;border:none;text-align:left;padding:0}
+.sticky button[aria-pressed=true]{font-weight:700;color:#893c21}
+@media screen{.plain-only .eq .formula,.plain-only .refs{display:none}}
+@media screen and (max-width:380px){body .sticky{gap:3px 9px;font-size:12.6px;padding:9px 6px}}
+.sticky span{font-size:12px;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:7px}
+@media screen and (max-width:1130px){.sticky{display:flex;flex-wrap:wrap;gap:4px 20px;right:0;left:0;top:0;padding:8px 16px;justify-content:center;border-radius:0}.sticky span{display:none}main{padding-top:38px}.sheet{scroll-margin-top:62px}}
+@media screen and (max-width:840px){body{background:var(--paper)}.sheet{width:100%;height:auto;margin:0;padding:40px max(20px,6vw);box-shadow:none;border-bottom:1px solid var(--rule);scroll-margin-top:40px}
+ .sheet-body,.tight .sheet-body,.loose .sheet-body{font-size:16px;line-height:1.8}
+ .sheet-foot{margin-top:20px}.sheet .top{font-size:12px;letter-spacing:.02em}.base{font-size:11px}
+ .cover h1{font-size:clamp(37px,8vw,60px);margin-top:32px}.cover h2{font-size:clamp(17px,4vw,23px)}.cover .signature,.cover .bottom{font-size:11px;letter-spacing:.045em}
+ .cover .front,.cover .book{font-size:13px}.cover .saying{font-size:19px}.cover .bottom{margin-top:40px}
+ h1{font-size:clamp(25px,5vw,32px)}h2{font-size:20px}.lead{font-size:17px}
+ .data{overflow:auto}.data table{min-width:435px}
+ .eq{font-size:18px;padding:12px}.sticky{gap:3px 14px;font-size:13px}
+ .figure{overflow:auto}.figure svg{min-width:465px}
+}
+@media screen and (max-width:600px){.toc{grid-template-columns:minmax(0,1fr);gap:18px}.toc a{padding:7px 0;font-size:15.6px}.cover .plate{margin-block:28px}.top,.base{gap:4px}.top b,.base{letter-spacing:.025em}}
+@media print{.sheet{margin:0;box-shadow:none}.sticky{display:none}a{text-decoration:none}.source a{text-decoration:underline;text-underline-offset:2px}p{orphans:2;widows:2}}
+
+.toc article + article{margin-top:16px}.toc-col{min-width:0}.sheet:not(.cover) .sheet-body{flex:0 0 auto}.sheet-foot{flex:0 0 auto}.cover .bottom{flex:0 0 auto}.toc+.more{margin-top:20px}.cover .bottom a{color:inherit;text-decoration:none}
+@media screen and (min-width:841px){.sheet{height:auto;min-height:296.88mm}}
+</style></head>
+        <body><nav class="sticky"><span></span><a href="#toc">目录上</a><a href="#contents">目录下</a>
+        <button id="math" aria-pressed="false" type="button">只读中文</button>
+        <a href="开始阅读.html">做实验</a><a href="output/pdf/从我到邻舍.pdf">读 PDF</a><a href="从存在出发/开始阅读.html">第二册</a></nav>
+        <main><section class="sheet cover" id="cover">
+        <div class="signature"><span><i class="sign"></i>道与证明</span><span>数学、经文与信仰</span></div>
+        <h1>从<span>「我」</span>到邻舍</h1>
+        <h2>基督教信仰的公理、模型与证明边界</h2>
+        <p class="front">通读版　·　从一个人的疑问，到可以检验的推理</p>
+        <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="两个不同的中心，交叠的圆与十字架" viewBox="0 0 660 475" class="plate"><title>两个不同的中心，交叠的圆与十字架</title><circle cx="228" cy="204" r="8.1" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="16.2" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="24.299999999999997" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="32.4" stroke="#116756" stroke-width="1.05" fill="none"/><circle cx="228" cy="204" r="40.5" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="48.599999999999994" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="56.699999999999996" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="64.8" stroke="#116756" stroke-width="1.05" fill="none"/><circle cx="228" cy="204" r="72.89999999999999" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="81.0" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="89.1" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="97.19999999999999" stroke="#116756" stroke-width="1.05" fill="none"/><circle cx="228" cy="204" r="105.3" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="113.39999999999999" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="121.5" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="129.6" stroke="#116756" stroke-width="1.05" fill="none"/><circle cx="228" cy="204" r="137.7" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="145.79999999999998" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="153.9" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="162.0" stroke="#116756" stroke-width="1.05" fill="none"/><circle cx="228" cy="204" r="170.1" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="178.2" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="186.29999999999998" stroke="#116756" stroke-width="0.54" fill="none"/><circle cx="228" cy="204" r="194.39999999999998" stroke="#116756" stroke-width="1.05" fill="none"/><path d="M427.0 204.0 L434.0 204.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M425.91 224.8 L428.89 225.11" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M422.65 245.37 L425.59 246.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M417.26 265.49 L420.11 266.42" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M409.8 284.94 L412.54 286.16" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M400.34 303.5 L406.4 307.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M388.99 320.97 L391.42 322.73" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M375.89 337.16 L378.12 339.16" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M361.16 351.89 L363.16 354.12" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M344.97 364.99 L346.73 367.42" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M327.5 376.34 L331.0 382.4" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M308.94 385.8 L310.16 388.54" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M289.49 393.26 L290.42 396.11" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M269.37 398.65 L270.0 401.59" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M248.8 401.91 L249.11 404.89" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M228.0 403.0 L228.0 410.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M207.2 401.91 L206.89 404.89" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M186.63 398.65 L186.0 401.59" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M166.51 393.26 L165.58 396.11" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M147.06 385.8 L145.84 388.54" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M128.5 376.34 L125.0 382.4" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M111.03 364.99 L109.27 367.42" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M94.84 351.89 L92.84 354.12" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M80.11 337.16 L77.88 339.16" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M67.01 320.97 L64.58 322.73" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M55.66 303.5 L49.6 307.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M46.2 284.94 L43.46 286.16" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M38.74 265.49 L35.89 266.42" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M33.35 245.37 L30.41 246.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M30.09 224.8 L27.11 225.11" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M29.0 204.0 L22.0 204.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M30.09 183.2 L27.11 182.89" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M33.35 162.63 L30.41 162.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M38.74 142.51 L35.89 141.58" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M46.2 123.06 L43.46 121.84" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M55.66 104.5 L49.6 101.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M67.01 87.03 L64.58 85.27" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M80.11 70.84 L77.88 68.84" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M94.84 56.11 L92.84 53.88" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M111.03 43.01 L109.27 40.58" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M128.5 31.66 L125.0 25.6" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M147.06 22.2 L145.84 19.46" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M166.51 14.74 L165.58 11.89" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M186.63 9.35 L186.0 6.41" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M207.2 6.09 L206.89 3.11" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M228.0 5.0 L228.0 -2.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M248.8 6.09 L249.11 3.11" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M269.37 9.35 L270.0 6.41" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M289.49 14.74 L290.42 11.89" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M308.94 22.2 L310.16 19.46" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M327.5 31.66 L331.0 25.6" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M344.97 43.01 L346.73 40.58" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M361.16 56.11 L363.16 53.88" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M375.89 70.84 L378.12 68.84" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M388.99 87.03 L391.42 85.27" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M400.34 104.5 L406.4 101.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M409.8 123.06 L412.54 121.84" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M417.26 142.51 L420.11 141.58" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M422.65 162.63 L425.59 162.0" fill="none" stroke="#116756" stroke-width="0.87" /><path d="M425.91 183.2 L428.89 182.89" fill="none" stroke="#116756" stroke-width="0.87" /><circle cx="228" cy="204" r="13" stroke="#116756" stroke-width="1.3" fill="#f9f5e9"/><circle cx="228" cy="204" r="5" stroke="none" stroke-width="1" fill="#116756"/><circle cx="432" cy="204" r="8.1" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="16.2" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="24.299999999999997" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="32.4" stroke="#987037" stroke-width="1.05" fill="none"/><circle cx="432" cy="204" r="40.5" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="48.599999999999994" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="56.699999999999996" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="64.8" stroke="#987037" stroke-width="1.05" fill="none"/><circle cx="432" cy="204" r="72.89999999999999" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="81.0" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="89.1" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="97.19999999999999" stroke="#987037" stroke-width="1.05" fill="none"/><circle cx="432" cy="204" r="105.3" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="113.39999999999999" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="121.5" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="129.6" stroke="#987037" stroke-width="1.05" fill="none"/><circle cx="432" cy="204" r="137.7" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="145.79999999999998" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="153.9" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="162.0" stroke="#987037" stroke-width="1.05" fill="none"/><circle cx="432" cy="204" r="170.1" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="178.2" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="186.29999999999998" stroke="#987037" stroke-width="0.54" fill="none"/><circle cx="432" cy="204" r="194.39999999999998" stroke="#987037" stroke-width="1.05" fill="none"/><path d="M631.0 204.0 L638.0 204.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M629.91 224.8 L632.89 225.11" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M626.65 245.37 L629.59 246.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M621.26 265.49 L624.11 266.42" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M613.8 284.94 L616.54 286.16" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M604.34 303.5 L610.4 307.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M592.99 320.97 L595.42 322.73" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M579.89 337.16 L582.12 339.16" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M565.16 351.89 L567.16 354.12" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M548.97 364.99 L550.73 367.42" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M531.5 376.34 L535.0 382.4" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M512.94 385.8 L514.16 388.54" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M493.49 393.26 L494.42 396.11" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M473.37 398.65 L474.0 401.59" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M452.8 401.91 L453.11 404.89" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M432.0 403.0 L432.0 410.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M411.2 401.91 L410.89 404.89" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M390.63 398.65 L390.0 401.59" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M370.51 393.26 L369.58 396.11" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M351.06 385.8 L349.84 388.54" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M332.5 376.34 L329.0 382.4" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M315.03 364.99 L313.27 367.42" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M298.84 351.89 L296.84 354.12" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M284.11 337.16 L281.88 339.16" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M271.01 320.97 L268.58 322.73" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M259.66 303.5 L253.6 307.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M250.2 284.94 L247.46 286.16" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M242.74 265.49 L239.89 266.42" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M237.35 245.37 L234.41 246.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M234.09 224.8 L231.11 225.11" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M233.0 204.0 L226.0 204.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M234.09 183.2 L231.11 182.89" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M237.35 162.63 L234.41 162.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M242.74 142.51 L239.89 141.58" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M250.2 123.06 L247.46 121.84" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M259.66 104.5 L253.6 101.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M271.01 87.03 L268.58 85.27" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M284.11 70.84 L281.88 68.84" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M298.84 56.11 L296.84 53.88" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M315.03 43.01 L313.27 40.58" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M332.5 31.66 L329.0 25.6" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M351.06 22.2 L349.84 19.46" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M370.51 14.74 L369.58 11.89" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M390.63 9.35 L390.0 6.41" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M411.2 6.09 L410.89 3.11" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M432.0 5.0 L432.0 -2.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M452.8 6.09 L453.11 3.11" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M473.37 9.35 L474.0 6.41" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M493.49 14.74 L494.42 11.89" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M512.94 22.2 L514.16 19.46" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M531.5 31.66 L535.0 25.6" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M548.97 43.01 L550.73 40.58" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M565.16 56.11 L567.16 53.88" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M579.89 70.84 L582.12 68.84" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M592.99 87.03 L595.42 85.27" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M604.34 104.5 L610.4 101.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M613.8 123.06 L616.54 121.84" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M621.26 142.51 L624.11 141.58" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M626.65 162.63 L629.59 162.0" fill="none" stroke="#987037" stroke-width="0.87" /><path d="M629.91 183.2 L632.89 182.89" fill="none" stroke="#987037" stroke-width="0.87" /><circle cx="432" cy="204" r="13" stroke="#987037" stroke-width="1.3" fill="#f9f5e9"/><circle cx="432" cy="204" r="5" stroke="none" stroke-width="1" fill="#987037"/><circle cx="330" cy="204" r="62" stroke="#f9f5e9" stroke-width="5" fill="#f9f5e9"/><circle cx="330" cy="204" r="60" stroke="#a43d21" stroke-width="1" fill="none"/><path d="M330 160 L330 249" fill="none" stroke="#a43d21" stroke-width="3" /><path d="M301 191 L359 191" fill="none" stroke="#a43d21" stroke-width="3" /><text x="228" y="435" text-anchor="middle" font-size="16" fill="#143b39" font-weight="500">我</text><text x="432" y="435" text-anchor="middle" font-size="16" fill="#143b39" font-weight="500">邻舍</text></svg>
+        <p class="saying">亲爱的[弟兄]啊，　神既是这样爱我们，我们也当彼此相爱。</p>
+        <p class="book">约翰一书　四章十一节</p>
+        <div class="bottom"><a href="#toc">进入目录</a><span>中文和合本　·　简体　·　六十六卷</span></div>
+        </section>
+<section id="toc" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>阅读次序　01</b></header>
+        <div class="sheet-body"><h1>目录　｜　从主体到基督论</h1>
+        <p class="lead">从共同前提出发，逐步检查哪些结论需要经文、解释、规范或信仰的支持。</p><div class="toc"><div class="toc-col"><article><h2>序　提问与方法</h2><a href="#opening"><span>如果世界里有两个我</span><b>04</b></a><a href="#layers"><span>怎样才算从公理中涌现</span><b>05</b></a><a href="#scope"><span>我们为什么要做形式化证明</span><b>06</b></a></article><article><h2>一上　谁是我</h2><a href="#self"><span>相同的程序，两个说话者</span><b>07</b></a><a href="#anonymity"><span>换掉名字，偏心还在</span><b>08</b></a><a href="#tomorrow"><span>为什么关心明天的我</span><b>09</b></a><a href="#merge"><span>合并两个人的名字会怎样</span><b>10</b></a><a href="#return"><span>只看一个人，两次回到自己</span><b>11</b></a><a href="#walk"><span>一次有限观察与长期均衡</span><b>12</b></a></article><article><h2>一下　从选择到行动</h2><a href="#prudence"><span>只为自己打算，怎么分水</span><b>13</b></a><a href="#signal"><span>九比一的提示会改变什么</span><b>14</b></a><a href="#scarcity"><span>只有一杯，也一定要均分吗</span><b>15</b></a><a href="#flexible"><span>等知道自己是谁，再分水</span><b>16</b></a><a href="#promise"><span>醒来以后，凭什么守约</span><b>17</b></a><a href="#golden"><span>你愿意怎样被人对待</span><b>18</b></a><a href="#enemy"><span>有一杯水，能给仇敌吗</span><b>19</b></a><a href="#tensor"><span>偏心需要记住多少身份</span><b>20</b></a><a href="#errors"><span>若有两种误差，差别还在吗</span><b>21</b></a></article></div><div class="toc-col"><article><h2>二上　万有与源头</h2><a href="#origin"><span>往前追问，必然会遇到一位吗</span><b>22</b></a><a href="#necessary"><span>从独立走向必然</span><b>23</b></a><a href="#modal"><span>把一切正性质放在一起</span><b>24</b></a><a href="#knowledge"><span>根怎样有知识、能力和意志</span><b>25</b></a><a href="#foreknow"><span>预知一件事，会取消选择吗</span><b>26</b></a><a href="#evil"><span>从错误提示到试探者</span><b>27</b></a><a href="#shared"><span>完全的爱需要第三位吗</span><b>28</b></a></article><article><h2>二下　生成与基督论</h2><a href="#algebra"><span>我们究竟构造了一个什么对象</span><b>29</b></a><a href="#seven"><span>七条规则，一条一条撤掉</span><b>30</b></a><a href="#essence"><span>三个位置如何谈一个本体</span><b>31</b></a><a href="#spirit"><span>名字、差遣和发出</span><b>32</b></a><a href="#mediator"><span>每件事有人能担，和一位能担一切</span><b>33</b></a><a href="#incarnation"><span>同一位主，按什么意义受死</span><b>34</b></a><a href="#grace"><span>恩典、信心与行为</span><b>35</b></a><a href="#mercy"><span>饶恕之后，还记得发生过什么</span><b>36</b></a></article></div></div><p class="more"><a href="#contents">续读下页目录</a>　·　<a href="开始阅读.html#home">打开互动阅读页</a></p></div>
+        <footer class="sheet-foot">
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>02</b></div></footer>
+        </section>
+<section id="contents" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>阅读次序　02</b></header>
+        <div class="sheet-body"><h1>目录　｜　从经文到生活</h1>
+        <p class="lead">回到经文，逐条核对前提、证据与条件解。最后把分开的推导放在同一个模型里检验。</p><div class="toc"><div class="toc-col"><article><h2>三上　从经文到推理</h2><a href="#text"><span>先确认我们读的是哪一行</span><b>37</b></a><a href="#cases"><span>一节经文怎样变成一道题</span><b>38</b></a><a href="#if"><span>把一个“若”字读掉了</span><b>39</b></a><a href="#shared-names"><span>让不同经卷说到同一件事</span><b>40</b></a><a href="#layers-table"><span>只读经文，先能确定多少</span><b>41</b></a><a href="#paths"><span>复活命题的五条最小路径</span><b>42</b></a><a href="#repairs"><span>真正要修的是哪六条</span><b>43</b></a><a href="#triggers"><span>不能让所有“若”同时成真</span><b>44</b></a><a href="#revision"><span>若无复活，至少要改几处</span><b>45</b></a><a href="#how-many"><span>265 个问题，答案有多少种</span><b>46</b></a><a href="#close"><span>把 34 道开放题再读一遍</span><b>47</b></a><a href="#open"><span>最后三道题为什么留白</span><b>48</b></a></article><article><h2>三下　复活与证据</h2><a href="#event"><span>把报告留在桌上，只改变事件</span><b>49</b></a><a href="#witness"><span>两份见证，能挡住一次失误吗</span><b>50</b></a><a href="#archive"><span>要证明一整部文献，需要什么</span><b>51</b></a><a href="#finite"><span>若有无限多份报告，能用有限份证明吗</span><b>52</b></a><a href="#tree"><span>能确定的事，一定有问法吗</span><b>53</b></a><a href="#third"><span>“第三日”是怎样推出来的</span><b>54</b></a><a href="#morning"><span>清晨的四段叙述可以怎样并读</span><b>55</b></a></article></div><div class="toc-col"><article><h2>四　数字与校勘</h2><a href="#flood"><span>玛土撒拉与洪水的年份</span><b>56</b></a><a href="#ledger"><span>同一批人，到底有多少</span><b>57</b></a><a href="#kings"><span>两位王的年龄和铜海的容量</span><b>58</b></a><a href="#rolls"><span>名册漏掉了谁</span><b>59</b></a></article><article><h2>五　合在一起</h2><a href="#bridge"><span>神先爱我们，这句话改变了什么</span><b>60</b></a><a href="#articles"><span>三十一项究竟是怎样数的</span><b>61</b></a><a href="#first-list"><span>从创造到安葬　01–16</span><b>62</b></a><a href="#last-list"><span>从复活到新创造　17–31</span><b>63</b></a><a href="#checks"><span>把九个附加条件逐个关掉</span><b>64</b></a><a href="#projection"><span>信经能让 265 题多确定几道</span><b>65</b></a><a href="#integrated"><span>同一位主、同一份见证与同一杯水</span><b>66</b></a><a href="#actions"><span>只改一个回答，水去了哪里</span><b>67</b></a></article><article><h2>附　复验与边界</h2><a href="#verify"><span>怎样知道程序真的检查过</span><b>68</b></a></article><article><h2>结　回到那杯水</h2><a href="#end"><span>那一杯水留给谁</span><b>69</b></a></article></div></div><p class="more"><a href="#toc">返回上页目录</a>　·　<a href="开始阅读.html#proof/Concordance.all_sheets">联合定理源码</a></p></div>
+        <footer class="sheet-foot">
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>03</b></div></footer>
+        </section>
+<section id="opening" class="sheet loose">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>序　提问与方法</b></header>
+        <div class="sheet-body"><h1>如果世界里有两个我</h1>
+        <p class="lead">设想隔壁有一台和我完全相同的机器。我们能回忆同一个童年，也都记得昨晚决定今天要读这本书。此刻只有一杯水。谁该喝？</p>
+<p>若我把杯子拿走，隔壁那一位会渴。若他先拿走，我会渴。就算我和他从头到脚一模一样，他喝下去的水也解不了我的渴。可是，我愿意为明天的自己留一杯水。为什么这份关切在时间上可以跨过一夜，在空间上却过不了一堵墙？</p>
+<blockquote class="quote">其次也相仿，就是要爱人如己。<cite><a href="开始阅读.html#bible/MAT%2022%3A39">太 22:39</a></cite></blockquote>
+<p>本书先让这道问题在没有道德命令的世界中接受检验。我们会遇到一个反例。即便要求所有人遵守同一条规则，又要求合并名字时每一份资源都守恒，<strong>把全部留给自己</strong>仍可能是唯一解。</p>
+<p>随后我们把问题换成一个可证明的命题。一个人只顾自己，却还不知道自己会站在哪个位置。有没有一种分法，使他无论怎样评价多一杯水的益处，只要每多喝一杯的好处不比上一杯大，都不愿改动？在什么条件下，这迫使他给每个人一样多？身份揭晓后，他还会照做吗？</p>
+<h2>回到基督</h2>
+<p>《约翰一书》把应当彼此相爱的理由放在一件先发生的事上。要理解这条理由，除了人与人的结构，还得问谁先爱了我们，我们怎样知道这件事，以及蒙爱与回应之间有什么关系。全书沿着这三道问题走回那杯水。</p>
+<p class="more">先做实验　<a href="开始阅读.html#lab">交换观察位置</a>　·　<a href="开始阅读.html#veil">遮住身份再分配</a>　·　<a href="开始阅读.html#case/D03">读约翰的论证</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Subject.equivalent_copies_distinct">Subject.equivalent_copies_distinct</a><a href="开始阅读.html#proof/Merging.classification">Merging.classification</a><a href="开始阅读.html#proof/Account.integrated">Account.integrated</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>04</b></div></footer>
+        </section>
+<section id="layers" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>序　提问与方法</b></header>
+        <div class="sheet-body"><h1>怎样才算从公理中涌现</h1>
+        <p class="lead">如果在所有符合你设定的公理的可能世界里，某个结论都必然成立，那么这个结论就是这些公理的逻辑后果。</p>
+<p>这里的“可能世界”可以想成一个符合全部已知条件的故事。假设你只知道桌上原有一杯水，现在杯子空了。能断定是小明喝的吗？</p>
+<p>小明喝了，故事讲得通。杯子被打翻，故事也讲得通。第二个故事就足以说明，凭这两件事还不能认定是小明喝的。我们把这样的故事叫作<strong>反例</strong>。</p>
+<div class="eq"><p class="plain">把已知条件叫作 Γ，要查的结论叫作 φ，一个可能的故事叫作 M。只要能讲出一个满足全部条件、结论却不成立的故事，就推不出这个结论。</p><div class="formula">Γ ⊨ φ　⇔　对每个模型 M，若 M ⊨ Γ，则 M ⊨ φ</div></div>
+<h2>还要防一件事</h2>
+<p>如果同时规定“杯子从未空过”和“杯子现在是空的”，连一个故事也编不出来。这时无论说谁喝了水，都找不到反例。所以本书会先检查这些条件能否一起成立。</p>
+<div class="data"><table><thead><tr><th>书里常见的记号</th><th>怎样读</th></tr></thead><tbody><tr><td>A → B</td><td>只要 A 成立，B 就得成立。还要另查 A 是否成立。</td></tr><tr><td>A ⇔ B</td><td>从左边能推出右边，从右边也能推出左边。</td></tr><tr><td>∀ 和 ∃</td><td>一个是“每一个”，另一个是“至少有一个”。先后顺序很重要。</td></tr><tr><td>¬A</td><td>A 不成立。只说“不知道 A”还没有走到这一步。</td></tr></tbody></table></div>
+<p class="q"><strong>怎样读这本书</strong>　先读绿色方框里的中文，跳过公式也能跟上。页脚的英文名可以在本地阅读页里找到对应的 Lean 证明。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Logic.certify">Logic.certify</a><a href="开始阅读.html#proof/Repair.equivalent">Repair.equivalent</a><a href="开始阅读.html#proof/Account.example_run">Account.example_run</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>05</b></div></footer>
+        </section>
+<section id="scope" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>序　提问与方法</b></header>
+        <div class="sheet-body"><h1>我们为什么要做形式化证明</h1>
+        <p class="lead">我可以对你说“我相信基督已经复活”。如果我再说“凭这些理由就能证明基督已经复活”，我就欠你一份交代。哪几条理由？每一步是怎么走的？</p>
+<p>我们把每句话的意思、起初接受的条件和一步步得出的结论分别写清楚，再让 Lean 4 检查每一步能不能从前面推出。这就是本书所说的<strong>形式化证明</strong>。</p>
+<h2>我们在自己的论证里发现了什么</h2>
+<p>本书有两道题都引用了《哥林多前书》十五章二十节。要问“基督既已复活，属他的人有什么盼望”，当然可以从这节经文出发。</p>
+<p>但若要用这两道题来证明基督已经复活，答案就早已写在了前提里。<strong>同一句宣认引用两次，仍然只有一个出处。</strong></p>
+<h2>先把答案拿开，再试一次</h2>
+<p>同一章第十七节说，“基督若没有复活，你们的信便是徒然”。只凭这句话，能推出基督已经复活吗？</p>
+<div class="eq"><p class="plain">只凭这句还不够。若另有理由相信“我们的信并非徒然”，就能推得基督已经复活。因为假如他没有复活，信就该是徒然的，和第二个前提矛盾。下式用 P 表示基督已复活，用 Q 表示信是徒然的。</p><div class="formula">（¬P → Q） ∧ ¬Q　⇒　P</div></div>
+<p><strong>我怎么知道自己的信并非徒然？</strong> 如果我唯一的理由仍是“因为基督已经复活”，我们就绕回了起点。</p>
+<p class="q">你可以同意我每一步都推得对，却仍然问我为什么接受那条前提。形式化证明让我们看清分歧在哪一句。至于一份见证是否可靠，还得去查见证本身。</p>
+<p class="more">接着读　<a href="#paths">第 42 页　五条推理路径</a>　·　<a href="#repairs">第 43 页　改了哪六处</a>　·　<a href="#event">第 49 页　见证与事件</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Readings.R07_open">Readings.R07_open</a><a href="开始阅读.html#proof/Readings.R08_audit">Readings.R08_audit</a><a href="开始阅读.html#proof/Readings.R06_audit">Readings.R06_audit</a><a href="开始阅读.html#proof/Account.identical_background">Account.identical_background</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>06</b></div></footer>
+        </section>
+<section id="self" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一上　谁是我</b></header>
+        <div class="sheet-body"><h1>相同的程序，两个说话者</h1>
+        <p class="lead">想象一张地图，画着整座城里的楼和街道。要用它找路，还差一个小红点，旁边写着“您在这里”。同一张地图，换个人拿，小红点就可能在别处。</p>
+<p>把所有位置记作 X，把说话者站的位置记作 p。两者放在一起写成 (X, p)。这就是我们给“我”的第一个定义。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="甲与乙对换时，双圈所指的我也随之移动。" viewBox="0 0 660 148" class="marked"><title>甲与乙对换时，双圈所指的我也随之移动。</title><path d="M61 71 L258 71" fill="none" stroke="#b3c6ba" stroke-width="1.4" /><circle cx="61" cy="71" r="35" stroke="#a43d21" stroke-width="1.3" fill="#fffdf7"/><text x="61" y="77" text-anchor="middle" font-size="18" fill="#a43d21" font-weight="500">甲</text><circle cx="61" cy="71" r="41" stroke="#a43d21" stroke-width="1" fill="none"/><text x="61" y="20" text-anchor="middle" font-size="14" fill="#a43d21" font-weight="500">我</text><text x="61" y="134" text-anchor="middle" font-size="14" fill="#a43d21" font-weight="500">只顾自己</text><circle cx="258" cy="71" r="35" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="258" y="77" text-anchor="middle" font-size="18" fill="#116756" font-weight="500">乙</text><text x="258" y="134" text-anchor="middle" font-size="14" fill="#116756" font-weight="500">他者</text><text x="160" y="59" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">同一程序</text><path d="M397 71 L594 71" fill="none" stroke="#b3c6ba" stroke-width="1.4" /><circle cx="397" cy="71" r="35" stroke="#a43d21" stroke-width="1.3" fill="#fffdf7"/><text x="397" y="77" text-anchor="middle" font-size="18" fill="#a43d21" font-weight="500">乙</text><circle cx="397" cy="71" r="41" stroke="#a43d21" stroke-width="1" fill="none"/><text x="397" y="20" text-anchor="middle" font-size="14" fill="#a43d21" font-weight="500">我</text><text x="397" y="134" text-anchor="middle" font-size="14" fill="#a43d21" font-weight="500">只顾自己</text><circle cx="594" cy="71" r="35" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="594" y="77" text-anchor="middle" font-size="18" fill="#116756" font-weight="500">甲</text><text x="594" y="134" text-anchor="middle" font-size="14" fill="#116756" font-weight="500">他者</text><text x="496" y="59" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">同一程序</text><path d="M330 24 L330 134" fill="none" stroke="#acbdb1" stroke-width="0.8" stroke-dasharray="3 5"/></svg><figcaption>交换甲乙时，表示“我”的双圈跟着说话者移动。两个人可以都只为自己取水。</figcaption></figure>
+<h2>一模一样的机器，是同一台吗</h2>
+<p>两台机器拿到同一份输入，执行同一个动作，记忆也按同样方式更新。第一步能彼此对上，第二步仍能对上。只要每一步都保持这种对应，给它们同一本操作手册，哪怕再长，执行完也能对上。</p>
+<p>这比两张照片看起来一样强得多。可是拔掉左边那台的电源，右边的机器仍然在运行。我们证明了两套过程相互对应，还没有证明它们只占一个位置。</p>
+<h2>如果明天出现了两个我</h2>
+<p>若两位继承者是不同的人，他们就不能各自都与今天的我严格相等。否则，既然两者都等于我，也就彼此相等了。记得同一段童年，和是同一个人，需要分别讨论。</p>
+<p class="q">小红点让我们知道谁在说“我”。它还没有解释，为什么说话者会有内心的体验。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Subject.same_dynamics">Subject.same_dynamics</a><a href="开始阅读.html#proof/Subject.equivalent_copies_distinct">Subject.equivalent_copies_distinct</a><a href="开始阅读.html#proof/Subject.no_unpointed_choice">Subject.no_unpointed_choice</a><a href="开始阅读.html#proof/Subject.split_not_identity">Subject.split_not_identity</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>07</b></div></footer>
+        </section>
+<section id="anonymity" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一上　谁是我</b></header>
+        <div class="sheet-body"><h1>换掉名字，偏心还在</h1>
+        <p class="lead">现在让每个位置对每个位置作出评价。L(i, j) 表示站在 i 的人怎样看待 j。这里甚至不要求评价是一个数。</p>
+<p>要求同时换掉说话者和对象的名字，评价不变。检验每一次交换两个人的操作就够了。这些交换能把任意一对相同的位置送到另一对相同的位置，也能把任意一对不同的位置送到另一对不同的位置。</p>
+<div class="eq"><p class="plain">把所有人的名字一起调换，规则仍可给自己一份价码、给别人另一份价码。两份价码可以相等，也可以相差很远。</p><div class="formula">L(i, j) = a　当 i = j　　　　 L(i, j) = b　当 i ≠ j</div></div>
+<div class="data"><table><thead><tr><th>例子</th><th>对自己 a</th><th>对别人 b</th><th>同时换名</th></tr></thead><tbody><tr><td>自己优先</td><td>9</td><td>1</td><td>通过</td></tr><tr><td>同等关切</td><td>1</td><td>1</td><td>通过</td></tr><tr><td>一切留给自己</td><td>1</td><td>0</td><td>通过</td></tr><tr><td>甚至完全忽略自己</td><td>0</td><td>1</td><td>通过</td></tr></tbody></table></div>
+<h2>父亲和一对双胞胎</h2>
+<p>父亲站在一个不动的位置。若交换两个孩子不改变评价，父亲对他们的评价相同。然而，要把左边孩子自己换成右边孩子，左边孩子这个观察点也跟着移动了。父亲对两个孩子一视同仁，与每个孩子都只珍惜自己，可以在同一幅图上同时为真。</p>
+<p class="q">所以“世界里没有谁的名字特别”与“我在考虑利益时不给自己例外”之间，还有一个需要论证的步骤。恰是等号 i = j，让第一人称的例外能在所有换名下保存。</p>
+<p class="source">参读　<a href="https://plato.stanford.edu/entries/impartiality/">斯坦福哲学百科 · 公正无偏</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Subject.classification">Subject.classification</a><a href="开始阅读.html#proof/Subject.selfish_is_anonymous">Subject.selfish_is_anonymous</a><a href="开始阅读.html#proof/Subject.fork_example">Subject.fork_example</a><a href="开始阅读.html#proof/Continuity.common_parent_gap">Continuity.common_parent_gap</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>08</b></div></footer>
+        </section>
+<section id="tomorrow" class="sheet loose">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一上　谁是我</b></header>
+        <div class="sheet-body"><h1>为什么关心明天的我</h1>
+        <p class="lead">给每个时刻、每个人各放一个点。只连接一个人今天和明天的位置。即便时间无限向前，两条各自连续的生命线仍可能永不相交。</p>
+<p>现在挑一个需要沿边保持的性质 P。例如“这项承诺也保护他”。只要一条边的两端总是同时具有或不具有 P，沿一条有限的链就能传递这个判断。因为传递的是相等，链可以正着走也可以反着走。</p>
+<div class="eq"><p class="plain">把允许的换位画成线。只要能沿线走过去，换位时始终不变的判断就分不出两端。没有路，就能找到区分两端的判断。</p><div class="formula">每个沿边不变的性质都分不出 x 和 y　⇔　x 与 y 在同一连通分量</div></div>
+<p>反过来，若 x 与 y 没有这样的链，取 P 为“这个点能连回 x”。它沿每一条边保持，在 x 处真，在 y 处假。由此可知连通性恰好刻画了这种推理能达到的全部范围。</p>
+<h2>共同过去能否填上距离</h2>
+<p>假如两人有某一共同祖先，且所论的资格沿每一条这类承继关系都真正保持，就可以由同一个源头传给他们。只承认血缘事实，仍缺少“资格也沿血缘不变”这一条。我的饥饿、我的银行余额和我的人格尊严，很可能遵守三种不同的传递规律。</p>
+<p>时间与空间还可分别处理。只要时间线上保持不变，每条横向联系哪怕只在某一个时刻见证相等，整条横向链的所有时刻也会相等。</p>
+<p class="q"><strong>检验自己的理由</strong>　如果我说“明天的他也值得喝水，因为他也会渴”，就应问隔壁的人是否同样满足这条理由。如果我说“因为那是我的未来”，还要解释这个限定词。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Continuity.criterion">Continuity.criterion</a><a href="开始阅读.html#proof/Continuity.time_not_space">Continuity.time_not_space</a><a href="开始阅读.html#proof/Continuity.from_common_past">Continuity.from_common_past</a><a href="开始阅读.html#proof/Continuity.across_space_and_time">Continuity.across_space_and_time</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>09</b></div></footer>
+        </section>
+<section id="merge" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一上　谁是我</b></header>
+        <div class="sheet-body"><h1>合并两个人的名字会怎样</h1>
+        <p class="lead">同样是丢掉身份标签，有人要求每一个人的地位保持，有人要求每一份水都算在账上。两个精确的要求会给出相反的答案。</p>
+<h2>保持每一对的评价</h2>
+<p>把甲、乙映到同一个新名字。若映射前后每一对的评价不变，原来的 L(甲,甲) 和 L(甲,乙) 就要等于同一项。再由换名分类，所有位置的 a 和 b 相等。哪怕只要求一个合并映射满足这种性质，已经足够。</p>
+<h2>保持一组人的总份额</h2>
+<p>换一种记账法。用整数分固定总量的水。两个家庭没有重合的成员，它们的水量可以相加。现在只给家庭起名，把同一家的人都算作一户。每一户领的水，必须恰好等于合并前全家各自该领的水加起来。</p>
+<p>把任意一个不含自己的非空群体标成“外”，其余人标成“内”。每个这样的群体都必须得到同一个数 b，因为它们合并后都对应相同的两点问题。取一个包含我和另两人的世界。两个外人的单人份额各为 b，合在一起仍为 b。</p>
+<div class="eq"><p class="plain">原来每人拿一张票。把两人合称为一组，如果这个组仍只能拿一张，原来的两张就对不上账。只有每人都拿零张时才对得上。</p><div class="formula">b + b = b　⇒　b = 0</div></div>
+<p>所以在这套规则里，只要一组人里没有我，他们的总份额就是零。这个推理甚至不要求每组人数有限。但它要求同一套规则在任意集合、任意合并下都适用。若新标签还带着人数或需要的资料，这个要求就可能太强。</p>
+<p class="q"><strong>修正方法</strong>　谈“忽略身份”时先说明保留的是逐人的资格、群体的总量，还是连同人口权重一起携带的记录。混用它们会让同一段话既能推出均分又能推出独占。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Subject.single_identification">Subject.single_identification</a><a href="开始阅读.html#proof/Merging.classification">Merging.classification</a><a href="开始阅读.html#proof/Merging.witness">Merging.witness</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>10</b></div></footer>
+        </section>
+<section id="return" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一上　谁是我</b></header>
+        <div class="sheet-body"><h1>只看一个人，两次回到自己</h1>
+        <p class="lead">还能否找到一条完全不提“人人一样重要”的数学条件，检查它什么时候恰好给出相同的权重？</p>
+<p>每个人有同样多的票，少说也有一张。随机抽一张，照票上的名字走到那个人的位置，再抽一次。规矩不能因换名字而改变。所以每人手里共 d 张票，写自己名字的有 a 张，写其他任意一人名字的各有 b 张。</p>
+<p>只看一个人。一步后在原处的机会是 a/d。两步后在原处，要么两次都没走，要么先出去再回来。算两种机会何时一样大。</p>
+<div class="eq"><p class="plain">想象第一步抽票决定去哪里，再在那里抽一次。如果一次和两次回到自己的机会相同，要么根本走不出去，要么每个人的票数都和自己一样。</p><div class="formula">a² + (d − a)b = da　⇔　(d − a)b = (d − a)a</div></div>
+<h2>恰好两种解</h2>
+<p>若 d = a，任何人都留在自己那里。若任何一行至少有一张票指向一个他者，换名不变便保证 d &gt; a，这时约去 d − a 就得到 b = a。反向也成立，两类方案都通过返回检验。</p>
+<div class="data"><table><thead><tr><th>每行两种票数</th><th>一步返回</th><th>两步返回</th><th>结论</th></tr></thead><tbody><tr><td>3 和 0，只有两人</td><td>1</td><td>1</td><td>封闭于自己</td></tr><tr><td>0 和 3，只有两人</td><td>0</td><td>1</td><td>轮流换位，检验失败</td></tr><tr><td>1 和 1，只有两人</td><td>1/2</td><td>1/2</td><td>同等权重</td></tr></tbody></table></div>
+<p class="q">若两行都固定给甲一张、乙两张，每个起点也能通过检验，却偏向乙。这说明换名条件不可略。要求返回概率稳定，本身也需要独立的理由。它没有直接命令人去爱。</p>
+<p class="more">手动改变票数　<a href="开始阅读.html#lab">观察返回概率和分配规则</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Reflection.dichotomy">Reflection.dichotomy</a><a href="开始阅读.html#proof/Reflection.exact_equal">Reflection.exact_equal</a><a href="开始阅读.html#proof/Reflection.no_uniform_symmetry">Reflection.no_uniform_symmetry</a><a href="开始阅读.html#proof/Reflection.no_self_check">Reflection.no_self_check</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>11</b></div></footer>
+        </section>
+<section id="walk" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一上　谁是我</b></header>
+        <div class="sheet-body"><h1>一次有限观察与长期均衡</h1>
+        <p class="lead">回到抽票换位的游戏。每人手里的票不必相同，只要求每人总共有 d 张，票数是正整数。现在要问，玩久了以后，每个人被轮到的机会会一样多吗？</p>
+<p>一共 n 个人，从指定的一个人 a 开始。把第一轮抽票前也算上，连续观察 k 次。每次都算在位置 j 的机会，再把这 k 个数相加除以 k，得到 Aₖ(a, j)。</p>
+<div class="eq"><p class="plain">例如两人每人两张票。观察至少 17 次，若两个平均值相差不超过八分之一，就通过检验。这里算进了所有走法，碰巧走出一条均匀的路不算。</p><div class="formula">q = n(d + 2)　　 k &gt; qd　　 最大 Aₖ − 最小 Aₖ ≤ 1/q</div></div>
+<h2>做到下面任何一条，另外三条都能推出</h2>
+<div class="data"><table><thead><tr><th>检验角度</th><th>具体看什么</th></tr></thead><tbody><tr><td>一次有限观察</td><td>从指定的一人出发，能找到一段时长通过上面的检验</td></tr><tr><td>长期表现</td><td>从谁出发都一样，越玩越久，各人的平均机会越接近均等</td></tr><tr><td>票面和去向</td><td>写着每人名字的票也各有 d 张，顺着票总能从任一人到任一人</td></tr><tr><td>重新整理票</td><td>能排出 d 轮换位，每轮每人恰有一个去处、也恰好接到一人，合起来仍处处可达</td></tr></tbody></table></div>
+<p><strong>为什么只看一个起点就够？</strong> 若谁都走不到甲，他的平均机会就是零。若写着乙的票太多，至少多一张。把每一步进出的人数按概率加起来，开头和结尾会造成一点误差。上面的时长和精度，正好让这点误差藏不住一张多出来的票。</p>
+<p class="q">两人不断交换位置，每一步都只有一个人在左边，长期看却各占一半。被轮到的次数相等，是否足以成为我们彼此关爱的理由，还得再问。</p>
+<p class="source">参读　<a href="https://people.csail.mit.edu/ronitt/COURSE/S20/NOTES/lec9-scribe.pdf">MIT · 马尔可夫链讲义</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Decomposition.one_person_iff">Decomposition.one_person_iff</a><a href="开始阅读.html#proof/Equivalence.exact_conditions">Equivalence.exact_conditions</a><a href="开始阅读.html#proof/Decomposition.characterization">Decomposition.characterization</a><a href="开始阅读.html#proof/Practice.oscillating">Practice.oscillating</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>12</b></div></footer>
+        </section>
+<section id="prudence" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>只为自己打算，怎么分水</h1>
+        <p class="lead">我要把 B 杯水一次分完，醒来才知道自己会站在哪个位置。即使我只顾自己，也未必知道第二杯水能带来多大好处。有没有一种分法，让我无论渴到什么程度都不后悔？</p>
+<p>用 μᵢ 表示我在第 i 个位置的相对机会，用 xᵢ 表示分给那里的整杯数。喝到 t 杯的好处记作 u(t)。约定好处用非负整数打分。每多喝一杯都不吃亏，但每杯新增的好处不能超过上一杯。书里把这叫作<strong>凹评价</strong>。</p>
+<div class="eq"><p class="plain">每个位置的水能给我多少好处，就乘上我落在那里的相对机会，最后全部相加。总水量固定，比较谁的总分高。</p><div class="formula">评分 = ∑ᵢ μᵢ u(xᵢ)　　　　 ∑ᵢ xᵢ = B</div></div>
+<h2>先问两类口渴的人</h2>
+<div class="data"><table><thead><tr><th>他怎样看待水</th><th>要让他挑不出更好的分法</th></tr></thead><tbody><tr><td>每杯都值一分</td><td>只给我最可能出现的位置分水。并列第一的都可以。</td></tr><tr><td>只喝前 k 杯，此后不加分。把各种 k 都试一遍</td><td>任何位置都不能比一个可能有我的位置多两杯或更多。</td></tr></tbody></table></div>
+<p>假设甲有四杯，乙有两杯，我有可能在乙。对喝满三杯就够的人，把甲的一杯挪给乙，甲仍够喝，乙却多得一分。原方案就不是最好的。</p>
+<h2>为什么够用</h2>
+<p>任何符合前面要求的评分，都能按每杯新增的分数来比较。把一杯从多的地方挪到少的地方，若两边机会相同，少的一方得到的好处不会更小。把每个位置的得失合起来，证明满足表中两条的分法对所有这类人都最优。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Prudence.characterization">Prudence.characterization</a><a href="开始阅读.html#proof/Prudence.caps_are_complete">Prudence.caps_are_complete</a><a href="开始阅读.html#proof/Prudence.supporting_line">Prudence.supporting_line</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>13</b></div></footer>
+        </section>
+<section id="signal" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>九比一的提示会改变什么</h1>
+        <p class="lead">有 n 个人，水刚好够每人 d 杯，每人至少一杯，分完也没有剩余。总杯数写成 B = nd。我可能在任何一个位置。上一页的两条要求会把我们带到哪里？</p>
+<div class="eq"><p class="plain">要找一个分法，让喜欢多喝水的人和喝一杯就满足的人都挑不出更好的，在这里就得让每个位置机会相同，水也平分。</p><div class="formula">所有凹评价有共同最优分法　⇔　每个位置等可能</div></div>
+<p>因为份额至多差一杯，平均数又恰好是整数，只能全部相等。每人都得到正份额，故每个位置都是可能性最高的位置。反过来，两项条件立即成立。</p>
+<h2>两个位置，两杯水</h2>
+<p>有人告诉我，醒来在甲的可能性是乙的九倍。先按这个提示给权，取 μ = (9, 1)。下面的数尚未除以十。</p>
+<div class="data"><table class="nums"><thead><tr><th>分法（甲，乙）</th><th>每杯都算</th><th>只计第一杯</th></tr></thead><tbody><tr><td>（2，0）</td><td>18</td><td>9</td></tr><tr><td>（1，1）</td><td>10</td><td>10</td></tr><tr><td>（0，2）</td><td>2</td><td>1</td></tr></tbody></table></div>
+<p>两种评价都很温和，却没有一种分法能同时令两种评分最高。更一般地，只要每个位置至少在某个信号下可能出现，一套固定方案想对每个信号、每种凹评价都最优，等价于每个信号给所有位置相同的权重，且这套方案恰是均分。</p>
+<p class="q"><strong>如果连凹性都不要呢？</strong>　允许所有非递减评价时，只要至少有两个位置可能且至少有两杯，解就不存在了。只关心凑足一整份的人和只关心第一口的人，要求会冲突。即使完全无知，单凭自利也不会自动得到均分。</p>
+<p class="more">实验　<a href="开始阅读.html#veil">改变份额、提示和收益上限</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Prudence.divisible">Prudence.divisible</a><a href="开始阅读.html#proof/Veil.ninety_ten">Veil.ninety_ten</a><a href="开始阅读.html#proof/Veil.signal">Veil.signal</a><a href="开始阅读.html#proof/Veil.arbitrary_utility">Veil.arbitrary_utility</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>14</b></div></footer>
+        </section>
+<section id="scarcity" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>只有一杯，也一定要均分吗</h1>
+        <p class="lead">当一份资源再也不能拆开，整除假设就成了问题。假如有三个人，只有两张当天必须用完的饭票，每张恰好换一份饭。仍能找到所有凹评价都赞同的方案吗？</p>
+<p>把位置称为“共同最高”，意思是无论收到哪个信号，这个位置的权重都排在并列第一之内。某次提示下单独排名第一，换个提示却可能落到第二。把所有共同最高的位置数记为 k。</p>
+<div class="eq"><p class="plain">先找出不管收到什么提示都最可能是我的位置。要么把饭票一人一张分给这些人就能分完，要么所有可能是我的人都排在第一位。</p><div class="formula">一个固定分法能对每个信号、每种凹评价都最优　⇔　份数不超过 k，或每个可能的位置都是共同最高</div></div>
+<h2>为什么差一份就会变</h2>
+<p>若每个位置至多拿一份，由线性评价可知正份额都给了共同最高的位置，一共不超过 k 份。否则有人拿到至少两份。对任何在某个信号下可能的位置，截断评价都要求它至少拿到一份。于是它也必须是共同最高。</p>
+<p>反过来，资源少就从共同最高中挑出需要的几个位置，每处一份。若所有可能位置都是共同最高，就在共同最高的位置中按商和余数分配，每处相差至多一份。</p>
+<h2>一次提示下的例子</h2>
+<p>取权重 4、4、1。只有两份时，分法 1、1、0 通过全部检验。若再多出一份，线性评价仍不肯给第三人。只看第一份的评价却要三人都有。增加一份资源反倒失去了共同最优解。</p>
+<p class="q">若第三人的权重从 1 变成 0，前两人就是全部可能位置。任意多份都能在他们之间分好。设谁是可能的“我”，在这里实实在在地影响了分配。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Scarcity.necessary">Scarcity.necessary</a><a href="开始阅读.html#proof/Scarcity.small">Scarcity.small</a><a href="开始阅读.html#proof/Scarcity.divide">Scarcity.divide</a><a href="开始阅读.html#proof/Scarcity.cutoff">Scarcity.cutoff</a><a href="开始阅读.html#proof/Scarcity.all_budgets">Scarcity.all_budgets</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>15</b></div></footer>
+        </section>
+<section id="flexible" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>等知道自己是谁，再分水</h1>
+        <p class="lead">上一轮只让人选定一种分法。可他完全可以事先写下另一种规则，“等我知道自己在哪一边，就把水都放到那一边。”允许这条规则，结论会变多少？</p>
+<p>事先写好每种提示到来时怎么办。把一杯水分成两份，提示甲或乙，也可能没有信息量。下表每对数依次是“我在甲、我在乙”的联合权重。三行看提示之前，在甲、在乙的总权重都是 2。</p>
+<div class="data"><table><thead><tr><th>提示的性质</th><th>提示甲时</th><th>提示乙时</th><th>对所有凹评价都最优的规则</th></tr></thead><tbody><tr><td>完全准确</td><td>2，0</td><td>0，2</td><td>给提示指向的位置两份</td></tr><tr><td>总是相反</td><td>0，2</td><td>2，0</td><td>给另一个位置两份</td></tr><tr><td>不提供信息</td><td>1，1</td><td>1，1</td><td>两位置各一份</td></tr></tbody></table></div>
+<h2>为什么可以逐行求最优</h2>
+<p>只要听到某个提示时换个分法能让我多得一点，其他时候的做法全保留，总分就会提高。所以每种提示下的分法，都得单独经得起检验。</p>
+<h2>九比一时的精确界限</h2>
+<p>想象十次里猜中九次。把第二口水挪到另一边，九次少喝第二口，损失九份 g₂。剩下那次终于喝到第一口，赚到一份 g₁。</p>
+<div class="eq"><p class="plain">提示有九成把握。要让我仍愿意平分，第一口水的好处至少得是第二口的九倍。恰好九倍时，两种分法一样好。</p><div class="formula">平分最优　⇔　g₁ ≥ 9g₂　　照提示全给最优　⇔　g₁ ≤ 9g₂</div></div>
+<p class="q">“自己不知道是谁”和“将来不能利用身份信息”是不同条件。即使最初完全对称，选择权保留到何时也会改变结论。</p>
+<p class="more">实验　<a href="开始阅读.html#water">改变提示可靠性、第一口和第二口的收益</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Contingent.rows">Contingent.rows</a><a href="开始阅读.html#proof/Contingent.cutoff">Contingent.cutoff</a><a href="开始阅读.html#proof/Water.same_marginals_opposite">Water.same_marginals_opposite</a><a href="开始阅读.html#proof/Water.nine">Water.nine</a><a href="开始阅读.html#proof/Water.follow_iff">Water.follow_iff</a><a href="开始阅读.html#proof/Water.tie">Water.tie</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>16</b></div></footer>
+        </section>
+<section id="promise" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>醒来以后，凭什么守约</h1>
+        <p class="lead">现在我知道自己就是甲。若水仍由我支配，且我只想拿得最多，原先的约定还有多牢固？</p>
+<p>设原计划给每个人 pⱼ 杯。有人受到承诺保护，这些人的配额不能减少。剩余的水可以任意处置。在所有遵守这些限制的分法中，选一个使我自己拿得最多的分法。把总数减去其他人受保护的配额，便得到一个恰能达到的上界。</p>
+<div class="eq"><p class="plain">假设原来你我各有一杯。你的那杯受承诺保护，我就只能拿一杯。把这层保护撤掉，在这个只顾自己的人手里，两杯都会被拿走。</p><div class="formula">我最后拿到的杯数 = pᵢ + 所有未获保护的他人的原配额之和</div></div>
+<h2>由一个起点传到所有人</h2>
+<p>设有一个责任的起点，再列出责任能沿哪些关系传递。只取包含起点且对这些关系封闭的最小范围，避免随意添加义务。一个人进入范围，恰好等于他能从起点沿有限步抵达。若起点没有被承认，即便整张图彼此连通，空集也满足全部传递规则。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="身份未明，给每个位置赋权，先分好水，对凹评价都最优，身份已知，只保留受保护份额，计划仍成立，承诺覆盖他人" viewBox="0 0 660 92" class="row"><title>身份未明，给每个位置赋权，先分好水，对凹评价都最优，身份已知，只保留受保护份额，计划仍成立，承诺覆盖他人</title><defs><marker id="arrdurable" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6e897d"/></marker></defs><rect x="5.0" y="5" width="138.5" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="74.25" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">身份未明</text><text x="74.25" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">给每个位置赋权</text><path d="M146.5 45 L171.5 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrdurable)"/><rect x="175.5" y="5" width="138.5" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="244.75" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">先分好水</text><text x="244.75" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">对凹评价都最优</text><path d="M317.0 45 L342.0 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrdurable)"/><rect x="346.0" y="5" width="138.5" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="415.25" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">身份已知</text><text x="415.25" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">只保留受保护份额</text><path d="M487.5 45 L512.5 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrdurable)"/><rect x="516.5" y="5" width="138.5" height="80" rx="4" fill="#faeee6" stroke="#a43d21" stroke-width=".7"/><text x="585.75" y="39" text-anchor="middle" font-size="16" fill="#a43d21" font-weight="600">计划仍成立</text><text x="585.75" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">承诺覆盖他人</text></svg><figcaption>这四个阶段分别用到信息、评价方式、规范和可行性。</figcaption></figure>
+<p>当有至少两人、每个位置都被某个信号覆盖、杯数为人数的正整数倍时，前后两阶段都能维持原计划，恰好要求信号不区分位置、责任起点成立，以及任意两人之间都有这样的有向路径。</p>
+<p class="q">这是一个关于承诺覆盖和可行分配的结论。把别人的一杯留在桌上，可以出于信实，也可能只因为违约不被允许。行为本身没有交代动机。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Fidelity.surplus">Fidelity.surplus</a><a href="开始阅读.html#proof/Fidelity.stands_iff">Fidelity.stands_iff</a><a href="开始阅读.html#proof/Fidelity.durable_iff">Fidelity.durable_iff</a><a href="开始阅读.html#proof/Discipleship.no_seed">Discipleship.no_seed</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>17</b></div></footer>
+        </section>
+<section id="golden" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>你愿意怎样被人对待</h1>
+        <blockquote class="quote">你们愿意人怎样待你们，你们也要怎样待人。<cite><a href="开始阅读.html#bible/LUK%206%3A31">路 6:31</a></cite></blockquote>
+<p>我喜欢安静，你需要陪伴。若我去看你，设 x 是我喜欢接受的方式，y 是你喜欢接受的方式。这里先作一个极端简化，规则只收到 (x, y)，看不到姓名、病情、文化和成本。</p>
+<h2>两种自然的规则</h2>
+<p>要求无论把“安静”“陪伴”改叫什么名字，甚至把几类方式合成一类，都可以先执行规则再换标签，或者先换标签再执行规则。这就是下面的交换条件。</p>
+<div class="eq"><p class="plain">把“安静”和“陪伴”换成数字编号。先选再改名，应该和先改名再选得到同一种照料。编号本身不能左右选择。</p><div class="formula">f(P(x, y)) = P(f(x), f(y))　　对所有标签映射 f 成立</div></div>
+<p>先用数字 0 和 1 代表双方的喜好，再把它们改叫 x 和 y。P(0, 1) 就是问，在这两个编号中你选哪一个。规定不受改名影响，原来选哪边，此后就一直选哪边。第一种永远选施予者偏好的方式，第二种永远选接受者偏好的方式。若只观察双方喜好相同的例子，两条规则完全无法区分。</p>
+<h2>谁收到他所盼望的</h2>
+<p>让两人互相提供照料。只要一次喜好不同，第二种就能让两人都收到想要的照料，第一种让两人都错过。可如果对方的决定已经固定，单独改变我的做法未必改善我收到的待遇。共同采纳与各自算计，可能走向不同的结果。</p>
+<p class="q"><strong>经文解释的限制</strong>　这个小模型提醒我们先听对方。它没有把经文缩成满足一切偏好。若对方希望我做一件伤害他的事，就必须加入善、伤害和正当性的判断。</p>
+<p class="more">对读　<a href="开始阅读.html#bible/MAT%207%3A12">太 7:12</a>　·　<a href="开始阅读.html#bible/LUK%206%3A32-36">路 6:32-36</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/GoldenRule.classification">GoldenRule.classification</a><a href="开始阅读.html#proof/GoldenRule.one_disagreement_suffices">GoldenRule.one_disagreement_suffices</a><a href="开始阅读.html#proof/GoldenRule.inefficient_equilibrium">GoldenRule.inefficient_equilibrium</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>18</b></div></footer>
+        </section>
+<section id="enemy" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>有一杯水，能给仇敌吗</h1>
+        <blockquote class="quote">只是我告诉你们，要爱你们的仇敌，为那逼迫你们的祷告。<cite><a href="开始阅读.html#bible/MAT%205%3A44">太 5:44</a></cite></blockquote>
+<p>如果暂时不用一个总分衡量世界的善，可以先比较每个人的可行机会。说方案乙改进甲，意思是每个人在甲能实现的每个目标，在乙也能实现，且至少有一人多了一个能实现的目标。</p>
+<h2>一条不必先给目标定价的判据</h2>
+<p>把目标理解为一组可接受的结果。一个人的机会是他能得到的结果集合。只要检验所有只含一个结果的目标，就知旧集合是否被新集合包含。因而比较所有目标，恰好等价于比较机会集的包含关系。</p>
+<p>我们再明确引入一条规范，剔除那些存在严格改进的可行行动。把“应当如此”定义为仍有获准的行动，且每一个都如此。现在假如有人没得到水时，总能另找一种方案，保留所有人已获的机会，并给他水。只要获准方案存在，这个人就应得到水。即便专门指定他为敌人，证明也没有一步失效。</p>
+<h2>可是只有一杯</h2>
+<p>如果杯子不能分，两人都必须喝完一杯才算得救，那么给甲和给乙可能不能互相改进。若两种选择都获准，规则便没有要求一定给甲，也没有要求一定给乙。它保留了现实的艰难。</p>
+<p class="q">爱仇敌远比“没有代价时也让他得益”走得更远。经文还说要为逼迫自己的人祷告。这里证明的是一项有限的伦理后果。如何承担代价、如何在两种伤害之间作选择，仍需更多判断。</p>
+<p class="more">继续研读　<a href="开始阅读.html#case/M08">互惠的界限</a>　·　<a href="#mercy">饶恕与边界</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Sharing.all_persons_all_goals">Sharing.all_persons_all_goals</a><a href="开始阅读.html#proof/Obligation.aid_even_to_an_enemy">Obligation.aid_even_to_an_enemy</a><a href="开始阅读.html#proof/Obligation.scarce_counterexample">Obligation.scarce_counterexample</a><a href="开始阅读.html#proof/Discipleship.prayer_and_regard">Discipleship.prayer_and_regard</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>19</b></div></footer>
+        </section>
+<section id="tensor" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>偏心需要记住多少身份</h1>
+        <p class="lead">甲给自己打十分，给乙打两分。乙恰好相反。现在能不能只给每人存一份很短的清单，就还原所有人彼此的评分？</p>
+<p>设有 n 人。打分的人有一份清单 A，被打分的人有一份清单 B，每份都有 r 个整数。比如清单是“2、3”和“4、1”，打分就是两倍的四加三倍的一，共十一分。</p>
+<div class="eq"><p class="plain">把两份清单中对应的数逐项相乘再相加，算出一个人给另一个人的评分。清单最短能有几项，才还原得了整张表？</p><div class="formula">Mᵢⱼ = ∑ₛ Aᵢₛ Bₛⱼ　　　　 s 取 1 至 r</div></div>
+<p>至少两人。给自己打 a 分，给他人打 b 分，分数都是非负整数。把 k 次评分相乘，k 至少为 1。这样得到的大表叫作<strong>张量幂</strong>。</p>
+<div class="data"><table><thead><tr><th>评分规则</th><th>一次要几项</th><th>连续 k 次要几项</th></tr></thead><tbody><tr><td>谁都得零分</td><td>0</td><td>0</td></tr><tr><td>谁都得一样的正分</td><td>1</td><td>1</td></tr><tr><td>给自己的分和给别人的不同</td><td>n</td><td>nᵏ</td></tr></tbody></table></div>
+<h2>为什么最后一行增长得这么快</h2>
+<p>拿两个人来说，连续三次打分，打分者可以依次是甲甲甲、甲甲乙，等等。每次有两种人选，三次就有八种顺序。只要对自己和别人打的分不同，八种顺序造成的区别就都得保留，哪怕两种分只差一分。</p>
+<p>证明先把两行相减。两行只在各自给自己打分的地方不同。依次比较所有行就能看出，每个人都留下了一个无法被其余人合力替代的区别。对每次评分重复这一步，就得到最后一列。</p>
+<p class="q">这里算的只是按方框里那种算法还原评分，最少要几项。没有规定人的爱有几分。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Rank.full">Rank.full</a><a href="开始阅读.html#proof/Powers.power_cost">Powers.power_cost</a><a href="开始阅读.html#proof/Fold.trichotomy">Fold.trichotomy</a><a href="开始阅读.html#proof/Fold.self_and_rank">Fold.self_and_rank</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>20</b></div></footer>
+        </section>
+<section id="errors" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>一下　从选择到行动</b></header>
+        <div class="sheet-body"><h1>若有两种误差，差别还在吗</h1>
+        <p class="lead">上页的评分表要是抄错了，还能分清自己和别人吗？受算术张量几何启发，我们给四个格子各安排两种改法。</p>
+<p>取两个人。自己的评价为 16，给对方的评价为 4。允许四个数各自增加一个绝对值至多为 1 的整数，再分别增加 512 的任意整数倍。第二类改变可以非常大。</p>
+<div class="eq"><p class="plain">四个格子分别可以多一分、少一分或不变，再各自加减任意多个 512。我们想知道这样的改动能不能彻底抹平两人的区别。</p><div class="formula">M = ((16, 4), (4, 16))　　　 M′ = M + E + 512 Z</div></div>
+<h2>小误差挪不开，大步长跨不过</h2>
+<p>把左上和右下的数相乘，再减去另两个数的乘积，这叫行列式。原来的值是 16 × 16 − 4 × 4 = 240。把小误差代入两项乘积并展开。每个原数乘一个误差，最多差 16，这样的项有四个。误差互乘，最多差 1，这样的项有两个。合计最多差 66。因此加完小误差，行列式还在 174 到 306 之间。</p>
+<p>再对任意一格增加 512 的倍数，行列式的变化也是 512 的倍数。上面那个区间不含 512 的倍数，最终行列式不可能为零。所以不能只存一项，就靠相乘把四个数全还原出来。即使给出这样的两类扰动，再取 k 次张量幂，精确分解代价仍是 2ᵏ。</p>
+<h2>这和信仰有什么关系</h2>
+<p>我们得到了一种有误差时仍能识别身份差别的判据。它说明在这张表上难以消除自他之分。要说人应怎样彼此相待，还要回到赋予这些数字意义的解释和规范。</p>
+<p class="q"><strong>范围</strong>　这里先扰动二阶整数矩阵，再取幂，算的是分组后的精确分解维数。原预印本考虑平面布局、连线代价与渐近界。这里没有重证那项一般结果，也没有把几何量当成爱的大小。</p>
+<p class="source">参读　<a href="https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md">算术张量几何预印本及配套资料</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Tensor.two_error_nonsingular">Tensor.two_error_nonsingular</a><a href="开始阅读.html#proof/Tensor.example_16_4">Tensor.example_16_4</a><a href="开始阅读.html#proof/Powers.doubled">Powers.doubled</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>21</b></div></footer>
+        </section>
+<section id="origin" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>往前追问，必然会遇到一位吗</h1>
+        <blockquote class="quote">起初，　神创造天地。<cite><a href="开始阅读.html#bible/GEN%201%3A1">创 1:1</a></cite></blockquote>
+<p>先想一棵树。树叶靠树枝支撑，树枝靠树干支撑，树干又有根。现在把“靠什么才能成立”画成一张关系图。这张图可能有很多条支路，甚至有几棵彼此无关的树。</p>
+<p>写 x ≼ y，读作“x 是 y 自己，或是 y 所依靠的根据”。如果树叶靠树枝，树枝靠树干，便可说树叶也靠树干。还加一条规则，若两者互为根据，就把它们算作同一个。这样的次序叫<strong>偏序</strong>。</p>
+<div class="eq"><p class="plain">任挑两件事，都能追到某个共同的根据。只要还有一件事的全部根据数得完，就能推出万事有同一个最初根据。反过来也成立。</p><div class="formula">有且仅有一个根　⇔　任意两者都有共同前项，且有一处的全部前项只有有限个</div></div>
+<h2>为什么只查一份有限的名单就够</h2>
+<p>把那件事和它所有的根据写下来。从中挑一个再也追不上去的，叫作甲。随便找另一样东西乙。按条件，甲和乙有一个共同根据。它既然支撑甲，也在刚才那张名单上。可是甲已经追到头了，所以这个共同根据就只能是甲本身。换任何一个乙，答案都一样。</p>
+<h2>如果总能往前再走一步</h2>
+<p>把时间写成正负整数。任挑两年，都有更早的一年。但找不到最早的一年。这提醒我们，每次追问都能得到一个更早的回答，并不能保证追问会结束。</p>
+<p class="q">《创世记》的开篇直接讲到创造者。这里的数学只问，一张依赖关系图在什么条件下有唯一的根。这个根有没有意志，证明中还没有涉及。</p>
+<p class="more">主题 01　<a href="开始阅读.html#topic/01">独一的神</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Origin.exact_price">Origin.exact_price</a><a href="开始阅读.html#proof/Origin.no_first_in_integer_time">Origin.no_first_in_integer_time</a><a href="开始阅读.html#proof/Ground.infinite_regress">Ground.infinite_regress</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>22</b></div></footer>
+        </section>
+<section id="necessary" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>从独立走向必然</h1>
+        <p class="lead">根的性质是没有严格更早的根据。必然存在的意思是，在所允许的每一个可能世界中都存在。两句话使用了不同的关系。</p>
+<p>用 w₀ 指我们所在的世界，E(w, x) 是说在世界 w 里可以找到 x。比如这张桌子确实存在，但木匠也可能没有做它。我们试着给这样的事物加一条要求，称为充足理由原则。</p>
+<div class="eq"><p class="plain">一件东西现在存在，但本可以不存在。我们额外要求它有一个现实中存在、比它更根本的理由。这里的“先”指依赖关系。</p><div class="formula">E(w₀, x) 且 ¬∀w E(w, x)　⇒　存在现实的 y，且 y 严格先于 x</div></div>
+<p>前一页若已得到根 r，且 r 现实存在，便可反证。倘若 r 并非必然，原则会给出一个严格先于它的 y。但根是万物的根据，也得排在 y 前面。按这里的规则，两个东西互为根据就只能是同一个。这样一来，刚找到的 y 就不可能比根更早。</p>
+<h2>这会不会使一切都变成必然</h2>
+<p>取全体自然数为依赖次序，0 是根。在第一个世界中所有自然数都存在，在另一个世界中只有 0 存在。现实世界取第一个。每一个正数都能找到 0 作为严格在先的理由。这套模型里 0 必然存在，1 却不必然存在。</p>
+<h2>哪一步会把偶然性抹掉</h2>
+<p>若额外规定任何先在者的必然性都能往后自动传给一切依赖者，所有东西都会随根一同变成必然。这条传递条件没有包含在刚才的证明中。依赖于必然者与同样具有必然性要分开说。</p>
+<p class="q"><strong>术语边界</strong>　这里的可能世界是一组允许的解释。哪些可能性应该算进去，改变论域会不会改变结论，也是原则的一部分。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Ground.one_necessary_ground">Ground.one_necessary_ground</a><a href="开始阅读.html#proof/Ground.ground_without_collapse">Ground.ground_without_collapse</a><a href="开始阅读.html#proof/Ground.collapse_if_inherited">Ground.collapse_if_inherited</a><a href="开始阅读.html#proof/Ground.independent_need_not_be_necessary">Ground.independent_need_not_be_necessary</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>23</b></div></footer>
+        </section>
+<section id="modal" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>把一切正性质放在一起</h1>
+        <p class="lead">有一条本体论论证的路线，问拥有全部正性质的对象是否存在。我们只取一个简化的外延版本，试着把它的假设反过来分类。</p>
+<p>先固定对象集 X。每个性质是一组对象。选出一族称作“正”的性质。称 x 完满，意指 x 属于所有被选的集合。要求空性质不为正，正性质蕴含的较宽性质也为正，并要求“完满”本身就是正性质。</p>
+<div class="eq"><p class="plain">先圈出一群至少有一位的对象。凡是这群对象全都有的性质，就列入“正性质”。满足上面三条规则的名单都能这样得到。</p><div class="formula">这三条成立　⇔　存在一个非空集合 S，正性质恰是包含 S 的全部集合</div></div>
+<p>第三条和第一条保证 S 非空。每个正性质都包含 S，这是完满的定义。反过来，包含 S 的性质都由完满性蕴含，故由第二条为正。若倒过来从任意非空 S 出发，确实也能构成这三条。</p>
+<h2>能得到唯一的一位吗</h2>
+<p>取两个人，并令 S 正好含这两人。三条全都成立，两人也都完满。若再要求任意性质和它的否定中至少有一个为正，取“就是甲”这个性质就可排除两个不同的完满对象。这项额外要求相当强。</p>
+<h2>每个世界里都有，与有一位在每个世界里</h2>
+<p>不同世界可以选不同的单元素集合。于是每个世界中都有一位完满者，却找不到同一位在每个世界中都完满。如果要从前一句走到后一句，必须解释跨世界的性质怎样保持。</p>
+<p class="more">这里参考 Benzmüller 的简化路线。Lean 证明的是上面的具体分类及反例。术语“正”本身没有替我们选定哪一种善。</p>
+<p class="source">参读　<a href="https://arxiv.org/abs/2202.06264">Benzmüller · 论本体论论证</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Modal.exact_strength">Modal.exact_strength</a><a href="开始阅读.html#proof/Modal.multiple_perfect">Modal.multiple_perfect</a><a href="开始阅读.html#proof/Modal.unique_if_decided">Modal.unique_if_decided</a><a href="开始阅读.html#proof/Modal.no_modal_collapse">Modal.no_modal_collapse</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>24</b></div></footer>
+        </section>
+<section id="knowledge" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>根怎样有知识、能力和意志</h1>
+        <p class="lead">我们给每个候选者两本账。一册记录它能分辨哪些世界，另一册记录它能给哪些人提供哪些机会。暂时不替它选择行动。</p>
+<p>好比车票上只印了日期。同一天有两趟车，就不能从日期看出你坐哪一趟。若票号每趟都不同，配一张对照表，就连这趟车停哪几站也能查出来。</p>
+<p>把一趟车换作一个可能世界。每两个世界只要不同，观察结果就不同，才能靠它回答所有关于世界的是非题。只问记录够不够用，暂时不问有没有人理解它。</p>
+<h2>根要兼有这两种能力，必须付出什么</h2>
+<div class="data"><table><thead><tr><th>条件</th><th>为何需要</th></tr></thead><tbody><tr><td>合看所有观察能区分世界</td><td>否则有一对谁也分不开的世界</td></tr><tr><td>两份信息可由第三者一同保有</td><td>分别掌握两项事实，未必有谁同时掌握它们</td></tr><tr><td>两份机会也可由一个来源覆盖</td><td>一个人能提供水，另一个能提供食物，不保证有共同提供者</td></tr><tr><td>根在两种次序中都不容严格改进</td><td>合并根与任一候选者，若不能增加项目，根就已覆盖对方</td></tr></tbody></table></div>
+<p>这些条件合起来既充分也必要。获得全部已给出的机会，意思是每个目标分别可行。它不要求同时落实“把这杯水全部给甲”和“把同一杯水全部给乙”。</p>
+<h2>可是它愿意吗</h2>
+<p>保持根、信息和能力完全不动，换一换它在面临同一选择时会怎样做。有的选择符合所给的善，有的却不符合。甚至假定这里没有任何对象有意识，也不会违反前面的数学规则。经文说万有因旨意而有，恰好提供了前面没有出现的内容。</p>
+<p class="more">对读　<a href="开始阅读.html#bible/REV%204%3A11">启 4:11</a>　·　<a href="开始阅读.html#focus/C08">从共因到旨意</a>　·　<a href="开始阅读.html#topic/03">知识与机会的精确条件</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Information.identifiable_iff">Information.identifiable_iff</a><a href="开始阅读.html#proof/Convergence.price">Convergence.price</a><a href="开始阅读.html#proof/Convergence.still_open">Convergence.still_open</a><a href="开始阅读.html#proof/Bridges.will">Bridges.will</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>25</b></div></footer>
+        </section>
+<section id="foreknow" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>预知一件事，会取消选择吗</h1>
+        <p class="lead">一个棋手还在犹豫。看台上的人拥有更多信息，已经知道他会走哪一步。若有人当场把预测念出来，棋手还能故意走另一步吗？</p>
+<p>把可能的完整经历记作 h。棋手能见的过去是 P(h)，旁观者能见的是 S(h)，棋手最终作出的二选一行动是 A(h)。我们只检验一种“开放”，即在相同的可见过去下，仍有两份经历产生不同动作。</p>
+<h2>私下知道</h2>
+<p>若 S 完全能由 P 算出，且 A 又能由 S 算出，A 自然可以由 P 算出。反过来，假如 S 不能由 P 恢复，就有两份过去看起来相同、旁观者却能分开的经历。专门选择一个能区分这两个观察值的行动问题，就得到一个旁观者知道、对棋手仍然开放的例子。</p>
+<div class="eq"><p class="plain">只要旁观者能分清两段对棋手来说一模一样的经历，就能找到一道旁观者答得出、棋手暂时答不出的二选一问题。</p><div class="formula">存在一个对旁观者可知而对棋手开放的二选一问题　⇔　S 不能由 P 完全恢复</div></div>
+<h2>当面宣布</h2>
+<p>设真实动作是 a，公布的信息为 D(a)，棋手的回应规则为 f。写成 f(D(a)) = a，就是说播报员说完，棋手听完，最后走的那一步还得和预报相符。若直接公布二选一答案，棋手的规则却是听到什么就选相反项，方程无解。</p>
+<p>对一个非空动作集，若想让<strong>任意</strong>回应规则都至少有一个相容答案，公告就必须对所有动作给出相同信息。因为只要两种动作收到的公告不同，就可以专门制造一条避开自己的回应规则。</p>
+<p class="q">这区分了知道、告知以及告知后怎样行动。没有把对主体的信息不完备当成形上学的自由意志，也没有假定神的知识必然以公开预告的方式运作。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Foreknowledge.known_but_open">Foreknowledge.known_but_open</a><a href="开始阅读.html#proof/Foreknowledge.private_example">Foreknowledge.private_example</a><a href="开始阅读.html#proof/Foreknowledge.universal_iff">Foreknowledge.universal_iff</a><a href="开始阅读.html#proof/Foreknowledge.full_disclosure">Foreknowledge.full_disclosure</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>26</b></div></footer>
+        </section>
+<section id="evil" class="sheet loose">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>从错误提示到试探者</h1>
+        <p class="lead">想象两只盒子，一只装着东西。你只能听到一个提示。每一种藏法都出现十次，其中九次有人指对，一次有人指错。</p>
+<p>二十次里，一律照提示选会对十八次。任意一条只根据提示行动的固定规则，都不会取得更高的正确数。若指错的人能独占你没找到的东西，他就有理由利用你这条合理的策略。若你能看穿他的来源，改成专挑他说的另一只盒子，他原有的动机就会翻转。</p>
+<h2>可识别的行为和不可识别的身份</h2>
+<p>把任意一串提示和选择保留下来。若我们只观察这串记录，并在可能世界里另设一项“有人格的超自然敌对者存在”，却没有给两者搭起约束，那么可以在记录完全相同的世界中分别肯定、否定这一项。即使策略性欺骗会自然出现，也没有据此认出撒但。</p>
+<h2>缺少一个东西，就一定是恶吗</h2>
+<p>设 x 现在没有某种性质。要称它为“缺失本应有的善”，还需知道它本来应有什么。把应有的范围分别设为包含 x 和不含 x，眼前的情况相同，判断却相反。同样，对于一套完全不涉及价值方向的事实，可以加上两种相反的严格偏好次序。</p>
+<p class="q">这没有说善恶随意。它精确指出，从描述走到“本应”还要解释目的、应有的秩序或规范根据。机会包含关系能发现一些无损改进，遇到冲突时，它会保留尚未定夺的选择。</p>
+<p class="more">对读　<a href="开始阅读.html#bible/MAT%204%3A3">太 4:3</a> 中的试探者与 <a href="开始阅读.html#bible/JAS%201%3A14">雅 1:14</a> 中的私欲。不同层次的解释不必彼此排斥。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Freedom.rational_signal_game">Freedom.rational_signal_game</a><a href="开始阅读.html#proof/Freedom.tempter_underdetermined">Freedom.tempter_underdetermined</a><a href="开始阅读.html#proof/Freedom.moral_reversal">Freedom.moral_reversal</a><a href="开始阅读.html#proof/Freedom.absence_is_not_itself_a_defect">Freedom.absence_is_not_itself_a_defect</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>27</b></div></footer>
+        </section>
+<section id="shared" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二上　万有与源头</b></header>
+        <div class="sheet-body"><h1>完全的爱需要第三位吗</h1>
+        <blockquote class="quote">没有爱心的，就不认识　神，因为　神就是爱。<cite><a href="开始阅读.html#bible/1JN%204%3A8">约一 4:8</a></cite></blockquote>
+<p>为了检验一种从爱出发的论证，我们把它写成关系 L。先假设群体非空，每位都爱某个不同于自己的对象。再加一条，若甲爱乙且两位不同，就有一位丙，既与他们不同，又是两人共同所爱。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三点与四点的完全图，每条边都能找到一个共同的第三者。" viewBox="0 0 660 212" class="triangle"><title>三点与四点的完全图，每条边都能找到一个共同的第三者。</title><path d="M224.7 129.5 L158.0 14.0" fill="none" stroke="#a43d21" stroke-width="1.5" /><path d="M91.3 129.5 L158.0 14.0" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M91.3 129.5 L224.7 129.5" fill="none" stroke="#116756" stroke-width="1.5" /><circle cx="158.0" cy="14.0" r="11" stroke="#a43d21" stroke-width="1.5" fill="#fffdf7"/><circle cx="158.0" cy="14.0" r="4" stroke="none" stroke-width="1" fill="#a43d21"/><circle cx="224.7" cy="129.5" r="11" stroke="#a43d21" stroke-width="1.5" fill="#fffdf7"/><circle cx="224.7" cy="129.5" r="4" stroke="none" stroke-width="1" fill="#a43d21"/><circle cx="91.3" cy="129.5" r="11" stroke="#116756" stroke-width="1.5" fill="#fffdf7"/><circle cx="91.3" cy="129.5" r="4" stroke="none" stroke-width="1" fill="#116756"/><text x="158" y="201" text-anchor="middle" font-size="15" fill="#143b39" font-weight="500">恰有一个共同的第三者</text><path d="M577.0 91.0 L500.0 14.0" fill="none" stroke="#a43d21" stroke-width="1.5" /><path d="M500.0 168.0 L500.0 14.0" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M500.0 168.0 L577.0 91.0" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M423.0 91.0 L500.0 14.0" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M423.0 91.0 L577.0 91.0" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M423.0 91.0 L500.0 168.0" fill="none" stroke="#116756" stroke-width="1.5" /><circle cx="500.0" cy="14.0" r="11" stroke="#a43d21" stroke-width="1.5" fill="#fffdf7"/><circle cx="500.0" cy="14.0" r="4" stroke="none" stroke-width="1" fill="#a43d21"/><circle cx="577.0" cy="91.0" r="11" stroke="#a43d21" stroke-width="1.5" fill="#fffdf7"/><circle cx="577.0" cy="91.0" r="4" stroke="none" stroke-width="1" fill="#a43d21"/><circle cx="500.0" cy="168.0" r="11" stroke="#116756" stroke-width="1.5" fill="#fffdf7"/><circle cx="500.0" cy="168.0" r="4" stroke="none" stroke-width="1" fill="#116756"/><circle cx="423.0" cy="91.0" r="11" stroke="#116756" stroke-width="1.5" fill="#fffdf7"/><circle cx="423.0" cy="91.0" r="4" stroke="none" stroke-width="1" fill="#116756"/><text x="500" y="201" text-anchor="middle" font-size="15" fill="#143b39" font-weight="500">每一对都有两个候选者</text><path d="M330 20 L330 191" fill="none" stroke="#afc1b5" stroke-width="1" stroke-dasharray="3 5"/></svg><figcaption>点表示位置。图中一条线表示两个方向都相爱。棕色的两位在两幅图上都找得到共同所爱的第三者。</figcaption></figure>
+<p>第一条给出彼此不同的两位，第二条立即给出第三位。因此这组要求至少需要三个位置。问题在于上界。四个人若全都彼此相爱，照样满足这些要求。</p>
+<h2>若再要求最小</h2>
+<p>在每一对不同者都相爱的范围里，若要求拿走任何一人或几人后，剩下的人都无法满足原来的全部条件，便恰好剩三位。理由很简单，任何三个不同者自己就能满足条件。这样也就看清楚，“最小”在这里承担了全部上界，仍须为它另找理由。</p>
+<p class="more">圣维克多的理查德关于共同之爱的论证提供了历史参照。本节测试一个简化关系模型。阿奎那对于能否凭自然理性认识三一提出了不同立场。</p>
+<p class="source">参读　<a href="https://research-portal.st-andrews.ac.uk/p/en/studenttheses/richard-of-st-victors-argument-for-the-necessity-of-the-trinity-a">圣安德鲁斯大学 · 论理查德</a>　<a href="https://www.newadvent.org/summa/1032.htm">阿奎那《神学大全》第一部第 32 题</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Communion.at_least_three">Communion.at_least_three</a><a href="开始阅读.html#proof/Communion.fourth_not_excluded">Communion.fourth_not_excluded</a><a href="开始阅读.html#proof/Communion.price_of_three">Communion.price_of_three</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>28</b></div></footer>
+        </section>
+<section id="algebra" class="sheet tight">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>我们究竟构造了一个什么对象</h1>
+        <p class="lead">先把神学称谓放在一边。想象手里有一张牌，还有两台机器。一台每次读一张牌，另一台每次读两张。读过的牌还能再用。</p>
+<div class="eq"><p class="plain">X 是全部牌面，o 是起手那张。R 表示把一张牌翻面，星号表示两张牌配出一张。我们事先没有规定总共有几种牌面。</p><div class="formula">(X, o, R, ∗)　　　 o ∈ X　　　 R : X → X　　　 ∗ : X × X → X</div></div>
+<p>两台机器遵守五条规则。翻两次还原。两张相同的牌配出原牌。交换左右不影响结果。拿同一张连续配两次，能找回另一张。最后，先配再翻与先翻两张再配，结果相同。</p>
+<h2>为什么得不到第四张</h2>
+<p>起手的牌叫 a，翻面后叫 b，先假定两张不同。拿 a 和 b 配出 c。如果 c 就是 a，再拿 a 去配，按相同牌的规则应得 a，按连续配两次的规则又该找回 b。矛盾。同样，c 也不能是 b。</p>
+<p>把 c 翻过来，相当于把 a 和 b 都翻过来再配，结果仍是 c。查下表，先看左列，再看顶行，交叉处就是配出来的牌。</p>
+<div class="data"><table><thead><tr><th>左 ∗ 右</th><th>a</th><th>b</th><th>c</th></tr></thead><tbody><tr><td>a</td><td>a</td><td>c</td><td>b</td></tr><tr><td>b</td><td>c</td><td>b</td><td>a</td></tr><tr><td>c</td><td>b</td><td>a</td><td>c</td></tr></tbody></table></div>
+<p>不论再操作多少次，都得不到第四张。如果每张牌都能这样得到，整个牌组就只有这三种。若第一张翻面后仍是自己，就只能得到一种。</p>
+<p class="q">数学上这是一个带起点和映照的 Steiner 拟群。我们解释了“三”怎样出现。至于神的生命为何应当遵守这五条规则，仍需另找理由。</p>
+<p class="source">参读　<a href="https://arxiv.org/abs/2412.06055">Steiner 拟群的数学背景</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Generation.one_or_three">Generation.one_or_three</a><a href="开始阅读.html#proof/Generation.three_of_generation">Generation.three_of_generation</a><a href="开始阅读.html#proof/Triangle.initial">Triangle.initial</a><a href="开始阅读.html#proof/Triangle.test_exact">Triangle.test_exact</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>29</b></div></footer>
+        </section>
+<section id="seven" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>七条规则，一条一条撤掉</h1>
+        <p class="lead">要检验一个结论究竟由什么逼出，最有力的办法之一，是只撤掉一条要求，保留其他条件，再造出一个结论失败的完整世界。</p>
+<div class="data"><table><thead><tr><th>撤去的要求</th><th>一个仍满足其他六条的构造</th><th>元素个数</th></tr></thead><tbody><tr><td>映照两次复原</td><td>三乘三的表格，交错交换行列并映照一个坐标</td><td>9</td></tr><tr><td>自己配对仍是自己</td><td>用两个开关，配对时相同就关、不同就开。翻面交换左右</td><td>4</td></tr><tr><td>配对可交换</td><td>不管第一端是什么，配对总返回第二端</td><td>2</td></tr><tr><td>同一端连续配对可恢复</td><td>五格钟面上取中点，加倍后应与两端之和指向同一格</td><td>5</td></tr><tr><td>映照保持配对</td><td>在九点平面上只交换两对点，破坏运算的相容性</td><td>9</td></tr><tr><td>起点的像不同</td><td>只有一个元素，每次操作都返回它</td><td>1</td></tr><tr><td>全部对象可生成</td><td>在九点平面里，只从对角线上生成三个点</td><td>9</td></tr></tbody></table></div>
+<p>这些反例给出每一条相对于另外六条的必要性。换一套语言，有没有更短的公理？这些实验没有回答。特别是把七条合成一句合取，并不会让它们变得更容易相信。</p>
+<h2>三格表还能做什么</h2>
+<p>把这套牌换成任意一套遵守同样五条规则的牌。只要起手牌对起手牌，翻面和配对都照旧做，每张旧牌在新系统里该对应什么就只剩一个答案。数学上说，这套三格表是初始对象。</p>
+<p>更实用的结果是，只要排除映照固定起点的退化情形，两个由起点造出的闭表达式是否相等，在三格表里各算一次就知道。由此检验的是任意表达式，长度没有预设上限。</p>
+<p class="more">实验　<a href="开始阅读.html#generate">亲手撤掉七条中的任一条，查看运算与生成次序</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Alternatives.independent">Alternatives.independent</a><a href="开始阅读.html#proof/Alternatives.indeed_missing">Alternatives.indeed_missing</a><a href="开始阅读.html#proof/Triangle.initial">Triangle.initial</a><a href="开始阅读.html#proof/Triangle.completeness">Triangle.completeness</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>30</b></div></footer>
+        </section>
+<section id="essence" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>三个位置如何谈一个本体</h1>
+        <p class="lead">算出了三个位置，就一定有人爱谁吗？把“甲给予乙”这条关系处处解释为假，仍能保持全部运算的对称性。这是必须正面承认的反例。</p>
+<h2>加入一件给予</h2>
+<p>再加两条。至少有一位给过另一位东西。每次固定一位、交换另外两位时，原有的给予关系仍然保持。写成 G(x, y)，就是“x 给过 y”。</p>
+<p>在三格表上，固定 p 就是把每位 x 换成 p ∗ x。比如先有甲给乙。固定甲，调换乙和丙，就有甲给丙。固定丙，调换甲和乙，便有乙给丙。照这样继续，六个方向都能得到。于是任意不同两位之间都有给予。在这一步，交换所保持的只是“有没有给予”，并未要求父与子的一切关系可以互换。</p>
+<h2>一个本体</h2>
+<p>用 e(p) 表示位格 p 的本体。现在另加一条很强的规定，若甲给乙，乙的本体就以甲的本体为根据。这里沿用第 22 页的次序，允许一个东西是它自己的根据。</p>
+<div class="eq"><p class="plain">假如甲的本体是乙的根据，乙的本体又是甲的根据，按我们选的次序规则，两者的本体就相同。这并不把甲和乙当成同一个人。</p><div class="formula">G(x, y) 且 G(y, x)　⇒　e(x) ≼ e(y) 且 e(y) ≼ e(x)　⇒　e(x) = e(y)</div></div>
+<p>再要求每个存在的根据链都能往前追溯到某个位格的本体。所有这些本体已经相同，因此它们共同给出唯一根。从这里接上充足理由条件，得到根的必然性。</p>
+<p class="q"><strong>明确的代价</strong>　给予为何能联系到存在根据？为什么要求每个存在都有上述前项？这都是模型的形上学选择。若把“父是神”和“子是神”都硬写成与同一个位格相等，反而会立刻推出父就是子。</p>
+<p class="source">参读　<a href="https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.index.html">《天主教教理》232–267</a>　<a href="https://www.oikoumene.org/resources/documents/nicene-constantinopolitan-creed">普世教会协会 · 信经文本</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Expression.nothing_forces_love">Expression.nothing_forces_love</a><a href="开始阅读.html#proof/Expression.all_edges">Expression.all_edges</a><a href="开始阅读.html#proof/Expression.one_essence">Expression.one_essence</a><a href="开始阅读.html#proof/Expression.root">Expression.root</a><a href="开始阅读.html#proof/Communion.naive_identity_fails">Communion.naive_identity_fails</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>31</b></div></footer>
+        </section>
+<section id="spirit" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>名字、差遣和发出</h1>
+        <blockquote class="quote">但我要从父那里差保惠师来，就是从父出来真理的圣灵；他来了，就要为我作见证。<cite><a href="开始阅读.html#bible/JHN%2015%3A26">约 15:26</a></cite></blockquote>
+<p>在有且只有三个位置的模型里，先识别父和子。如果某一位从父出来，又由子差遣，并且这两种关系各自都不以同一位同时为两端，这一位就不同于父，也不同于子。因此保惠师在这个模型里有唯一的位置。</p>
+<h2>把关系分别写出来</h2>
+<div class="data"><table><thead><tr><th>待检验的关系</th><th>解释甲</th><th>解释乙</th></tr></thead><tbody><tr><td>父为保惠师的来源</td><td>有</td><td>有</td></tr><tr><td>子差遣保惠师</td><td>有</td><td>有</td></tr><tr><td>子也为保惠师的来源</td><td>有</td><td>没有</td></tr></tbody></table></div>
+<p>两个模型都满足前两条，也都保留了三位的区分、共同本体、叙事和这里列出的 31 项具体结论。它们仅在讨论到第三条时才显出这处区别。即使请人发明一种全新的算法，只给它前面那 31 项的真值，也无法可靠判断这第三条。</p>
+<p>因此本书沿用信经中从父出来的表述，保留关于“和子”的问题。一个二元关系中有无某条边，还不足以代表不同传统对发出与差遣的完整理解。</p>
+<h2>同受敬拜也有方向</h2>
+<p>“凡受敬拜者都具有神性”只给出必要条件。让三位同具神性而只把敬拜谓词给父，仍满足这个必要条件。若要求敬拜资格完全按本体决定，并从敬拜父出发，就能推出三位同受敬拜。这项要求在本模型中与所求结论等强。</p>
+<p class="more">三个主题　<a href="开始阅读.html#topic/22">称谓</a>　·　<a href="开始阅读.html#topic/24">发出与差遣</a>　·　<a href="开始阅读.html#topic/25">敬拜与荣耀</a></p>
+<p class="source">参读　<a href="https://www.oikoumene.org/resources/documents/nicene-constantinopolitan-creed">普世教会协会 · 信经文本</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Articles.article24">Articles.article24</a><a href="开始阅读.html#proof/Articles.procession_open">Articles.procession_open</a><a href="开始阅读.html#proof/Creed.no_readout">Creed.no_readout</a><a href="开始阅读.html#proof/Articles.article25">Articles.article25</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>32</b></div></footer>
+        </section>
+<section id="mediator" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>每件事有人能担，和一位能担一切</h1>
+        <p class="lead">把需要按自然数排成一级一级。高一级有人承担，表示他也能承担所有较低级。若每一级都能找到一位承担者，是不是一定有同一位承担全部？</p>
+<div class="eq"><p class="plain">每一笔债都找得到人来还，是否就有同一个人能还清任意大的一笔债？左边允许每次换人，右边得始终是同一位。</p><div class="formula">∀n ∃p　能承担(p, n)　　　能否推出　　　∃p ∀n　能承担(p, n) ？</div></div>
+<h2>一个很容易错的换序</h2>
+<p>想象有无穷多位候选，第 p 位刚好能承担第 0 到第 p 级。任何一级都有人能够胜任，却没有一位可以承担全部。这里连从高到低的覆盖也满足。</p>
+<p>若候选只有有限多个，反过来假设每人都有一级做不到。把这些失败等级列出来，取其中最大的一级。若有人能处理这一级，按向下覆盖，他连自己做不到的那一级也能处理。矛盾。候选无限多也有一种做法。把每位候选人写成一串是非回答，一旦他不能胜任某一级，只看有限几个回答就能看出。还要满足后文所讲的封闭条件。</p>
+<h2>为什么说一位中保</h2>
+<p>再加三项限定。获授权代表人的须有人性。任何非神性的候选能力都有上界。在有神性的人选中，获最基本授权的是道，具有人性者在这次使命中又被识别为耶稣。由前面的存在论证，能承担全部的那一位必须兼有两性，故两条身份限制落在同一位身上，也排除了第二位全能承担者。</p>
+<p class="q">这是一种受安瑟伦启发的模型。有限代表类、需要的层次和非神性能力的上界都有实质分量。不能仅因有困难就推出必然有拯救者，逐级有人承担也是一个强前提。</p>
+<p class="more">对读　<a href="开始阅读.html#bible/1TI%202%3A5">提前 2:5</a>　·　<a href="开始阅读.html#topic/14">一位中保的形式命题</a></p>
+<p class="source">参读　<a href="https://www.ccel.org/ccel/anselm/basic_works.vi.iii.vi.html">安瑟伦《神为何成为人》卷二第六章</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Mediator.one_for_all">Mediator.one_for_all</a><a href="开始阅读.html#proof/Mediator.infinite_pool_counterexample">Mediator.infinite_pool_counterexample</a><a href="开始阅读.html#proof/Compact.compact_mediator">Compact.compact_mediator</a><a href="开始阅读.html#proof/Derivation.identification">Derivation.identification</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>33</b></div></footer>
+        </section>
+<section id="incarnation" class="sheet tight">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>同一位主，按什么意义受死</h1>
+        <blockquote class="quote">道成了肉身，住在我们中间，充充满满地有恩典有真理。我们也见过他的荣光，正是父独生子的荣光。<cite><a href="开始阅读.html#bible/JHN%201%3A14">约 1:14</a></cite></blockquote>
+<p>前一页用两条身份限制将道与耶稣相认。在降生的模型里，先把三个问题分清。说的是谁？按什么本性说？在什么时候说？B(p, n, t) 读作“这一位 p 在时刻 t 具有本性 n”。</p>
+<h2>为何能够区分两性</h2>
+<p>神性按所给解释是永恒的，所取的人性不是。若它们相同，同一个性质就得既真又假。因此二者不同。再承认道一直具有神性、耶稣从降生起真实具有人性并持存，又限定只有这两种本性，就可得出同一位子在此后每一个时刻兼具两性。</p>
+<div class="data"><table><thead><tr><th>受死之时的述语</th><th>在模型中的判断</th></tr></thead><tbody><tr><td>按所取的人性活着</td><td>否</td></tr><tr><td>按神性活着</td><td>是</td></tr><tr><td>承当两种述语的主语相同</td><td>是</td></tr></tbody></table></div>
+<h2>会产生矛盾吗</h2>
+<p>如果删去“按人性”和“按神性”，只剩“这位主此刻活着”和“这位主此刻没有活着”，两句就直接冲突了。保留限定，判断针对的本性不同，主语仍是同一位。Lean 检验的是这两个有具体限定的句子能否同时成立。</p>
+<p class="q">这个区分没有把死亡降格为只在文字里变换标签。真实受死在叙事层有清楚的前提。这里也没有用两项布尔值穷尽基督的心智、意志、受苦或人性的完整内容。</p>
+<p class="more">主题 12 至 15　<a href="开始阅读.html#topic/12">降生</a>　·　<a href="开始阅读.html#topic/13">二性</a>　·　<a href="开始阅读.html#topic/15">交出与受难</a></p>
+<p class="source">参读　<a href="https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/artcile_3.index.html">《天主教教理》论道成肉身</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Christology.not_confused">Christology.not_confused</a><a href="开始阅读.html#proof/Christology.no_flattening">Christology.no_flattening</a><a href="开始阅读.html#proof/Articles.article13">Articles.article13</a><a href="开始阅读.html#proof/Articles.article15">Articles.article15</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>34</b></div></footer>
+        </section>
+<section id="grace" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>恩典、信心与行为</h1>
+        <p class="lead">如果每一次和好都伴随行动，行动就是买得和好的代价吗？设想两台机制，在所有正常观察中给你完全相同的结果。</p>
+<p>取两个布尔输入，是否有礼物 g，是否有信心 f。令回应 r 为二者同时成立。在没有干预时，行动 a 与 r 同步发生。现在只看两种不同的因果安排。</p>
+<div class="data"><table><thead><tr><th>机制</th><th>和好的条件</th><th>没有干预时</th><th>已有回应，强制阻断行动时</th></tr></thead><tbody><tr><td>行动作为果子</td><td>r</td><td>r</td><td>和好仍为真</td></tr><tr><td>行动是额外门槛</td><td>r 且 a</td><td>r</td><td>和好为假</td></tr></tbody></table></div>
+<p>任你怎样选择礼物和信心，正常观察下这两行都相同。就算做完全部四种观察，也没法从中读出最后一列。除非还有别的理由能说明主张的是哪一条因果联系。</p>
+<h2>代价的类比能走多远</h2>
+<p>在一笔必须精确结清的账目里，若所欠为 d，自付为 a，且 a 小于 d，就必须有一份正的补足额 d − a。该额唯一。若同一个制度也允许直接免除，则即使无人补足也可能得到释放。我们用两条短证明保留了这项差异。</p>
+<p>这表示，就算采用债的比喻，要从比喻走到某一种赎罪论，还需说明公义、赦免和基督工作的关系。实际经文在为罪受死、挽回、和好与新约等不同语境中说话。</p>
+<p class="q">两台机制是为了辨认因果推断的错误。本书没有把它们分别当作任意两个教会传统的完整立场，也没有把罪等同于可量化的金钱。</p>
+<p class="more">对读　<a href="开始阅读.html#bible/EPH%202%3A8-10">弗 2:8-10</a>　·　<a href="开始阅读.html#case/G01">工资与礼物</a>　·　<a href="开始阅读.html#case/G03">口头的信心与行动</a></p>
+<p class="source">参读　<a href="https://plato.stanford.edu/entries/atonement/">斯坦福哲学百科 · 赎罪</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Grace.same_observations">Grace.same_observations</a><a href="开始阅读.html#proof/Grace.causal_difference">Grace.causal_difference</a><a href="开始阅读.html#proof/Grace.costly_mercy">Grace.costly_mercy</a><a href="开始阅读.html#proof/Grace.alternative_release">Grace.alternative_release</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>35</b></div></footer>
+        </section>
+<section id="mercy" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>二下　生成与基督论</b></header>
+        <div class="sheet-body"><h1>饶恕之后，还记得发生过什么</h1>
+        <p class="lead">一个人今天向我道歉，明天又来。若我还清楚记得昨天发生的事，就一定说明我昨天没有饶恕他吗？</p>
+<p>设 S 是我们之间全部的历史。另记一个只与这次是否应当施怜悯有关的资格量 K。历史可以增加，K 可以重置。为了检验“有没有最后一次”，先明说三条条件。</p>
+<div class="data"><table><thead><tr><th>条件</th><th>起到的作用</th></tr></thead><tbody><tr><td>第一轮给予怜悯</td><td>让推理有一个起点</td></tr><tr><td>每轮蒙怜悯，下一轮真正悔改时资格回到起点</td><td>说明怎样从已经发生的事过渡到下一轮</td></tr><tr><td>相关资格相同，怜悯的判断相同</td><td>说明为什么可沿着资格相等来推理</td></tr></tbody></table></div>
+<p>由归纳法，任何自然数 n 所指的这一轮都满足条件。若有人提出一个最后次数 k，下一次 k + 1 又是一个符合条件的情形。单给一个很大的数，推不出这个无上限结论。真正支持归纳的是每一轮如何更新。</p>
+<h2>一个保留记忆的反例</h2>
+<p>用自然数 n 记录已经走过的轮数。把相关资格设成同一个值，让每轮都可蒙怜悯。再令信任只在最初成立。第二个状态里，记录已经是 1，仍有怜悯，信任却没有自动恢复。三件事可以分开。</p>
+<p class="q">这个反例只说明逻辑上的区别。它没有要求遭受伤害的人继续暴露在危险中，也没有替具体处境判断是否真有悔改。模型中关于悔改和资格恢复的每一项假设都应当单独读。</p>
+<p class="more">对读　<a href="开始阅读.html#bible/MAT%2018%3A21-22">太 18:21-22</a>　·　<a href="开始阅读.html#bible/LUK%2017%3A3-4">路 17:3-4</a>　·　<a href="开始阅读.html#focus/K08">次数是否形成停止线</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Grace.without_quota">Grace.without_quota</a><a href="开始阅读.html#proof/Grace.no_last_case">Grace.no_last_case</a><a href="开始阅读.html#proof/Grace.mercy_does_not_erase_history">Grace.mercy_does_not_erase_history</a><a href="开始阅读.html#proof/Grace.forgive_with_boundary">Grace.forgive_with_boundary</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>36</b></div></footer>
+        </section>
+<section id="text" class="sheet loose">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>先确认我们读的是哪一行</h1>
+        <p class="lead">本地保存了 eBible 编号 cmn-cu89s 的简体中文和合本，按这个版本的 66 卷组织。全文核对、引用定位和经文论证分开统计。</p>
+<div class="data"><table><thead><tr><th>核对对象</th><th>数量</th><th>它意味着什么</th></tr></thead><tbody><tr><td>正文</td><td>66 卷，1,189 章</td><td>逐章检查同版三种文本格式的对应</td></tr><tr><td>正文记录</td><td>31,021 条</td><td>以源文件的一条记录计，合节不重复计入</td></tr><tr><td>有正文的经节编号</td><td>31,092 个</td><td>其中有 70 条合节记录覆盖多个编号</td></tr><tr><td>本版编号间隙</td><td>11 处</td><td>保留前一节的译注，不补造独立正文</td></tr><tr><td>译注</td><td>1,013 条</td><td>与主要正文分别呈现</td></tr><tr><td>进入各类研究的正文</td><td>1,468 条</td><td>含前提、对照、数字、清晨、精读和信经主题，取并集</td></tr></tbody></table></div>
+<p>从两个固定压缩包提取逐行文本、XML 和 USFM。去掉用作排版的方括号和空白，再检查相同节号下的字句，以及每章的编号排列。三种格式之间的规范化正文差异为零。方括号内的字仍然保留。阅读页还保留逐行原文的方括号与译注。</p>
+<h2>哪一种误差能被发现</h2>
+<p>拷贝时少一行、把合节算作两条、把脚注当成新节，都会触发相应的检查。同一个译本若在多个格式里沿用了同样的译法，这种一致无法证明译法一定正确。三种格式也不能当成三位独立见证人。</p>
+<p class="more">本地示例　<a href="开始阅读.html#bible/ACT%208%3A37">徒 8:37 的编号位置</a>　·　<a href="开始阅读.html#bible">打开全文</a></p>
+<p class="source">参读　<a href="https://ebible.org/bible/details.php?id=cmn-cu89s">eBible · 本版说明</a>　<a href="https://ebible.org/study/content/texts/cmn-cu89s/about.html">eBible · 版本和许可</a>　<a href="https://ebible.org/Scriptures/cmn-cu89s_vpl.zip">逐行文本与 XML</a>　<a href="https://ebible.org/Scriptures/cmn-cu89s_usfm.zip">USFM 数据</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Codex.align">Codex.align</a><a href="开始阅读.html#proof/Codex.partition">Codex.partition</a><a href="开始阅读.html#proof/Codex.merged_not_two_lines">Codex.merged_not_two_lines</a><a href="开始阅读.html#proof/Codex.gap_excludes_main">Codex.gap_excludes_main</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>37</b></div></footer>
+        </section>
+<section id="cases" class="sheet tight">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>一节经文怎样变成一道题</h1>
+        <blockquote class="quote">万物是借着他造的；凡被造的，没有一样不是借着他造的。<cite><a href="开始阅读.html#bible/JHN%201%3A3">约 1:3</a></cite></blockquote>
+<p>设 A 表示“道是受造物”，B 表示“道使自己成为受造物”。先按“凡受造的都包括在内”来读，再假设没有谁能创造自己。下面四行把两件事各答一次是或否。</p>
+<div class="eq"><p class="plain">如果道也在受造之列，道就得参与创造自己。既然这里排除了自己创造自己，就得排除最初的假设。两步都要有根据。</p><div class="formula">A → B　　　 ¬B　　　 因此 ¬A</div></div>
+<div class="data"><table><thead><tr><th>A</th><th>B</th><th>若 A 则 B</th><th>非 B</th><th>相容吗</th></tr></thead><tbody><tr><td>假</td><td>假</td><td>真</td><td>真</td><td>相容</td></tr><tr><td>假</td><td>真</td><td>真</td><td>假</td><td>不相容</td></tr><tr><td>真</td><td>假</td><td>假</td><td>真</td><td>不相容</td></tr><tr><td>真</td><td>真</td><td>真</td><td>假</td><td>不相容</td></tr></tbody></table></div>
+<p>如果允许自己创造自己，最后一行又能通过。如果把“万物”读成“除道之外的其余一切”，道就不再受这条规则限制，第三行也可能通过。这样一来，争论落在了“万物”到底包括谁。</p>
+<h2>为什么四行就够</h2>
+<p>这道题只问 A 和 B，别的题怎么填都不影响它。两个问题各有两种答案，合起来只有四行。第一行能同时满足两个前提，其他三行都办不到，所以每份合格的答卷在 A 这一格都得填“假”。</p>
+<p class="q">这里的“经”也经过人的判断。把一句汉语转为 A → B，已经在选择论域。本书保存经节、符号表、解释说明和逐条删去的反例，读者可以逐项质疑。</p>
+<p class="more">细读　<a href="开始阅读.html#case/C01">C01 的原始前提</a>　·　<a href="开始阅读.html#topic/09">受生与受造</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Logic.Expr.corresponds">Logic.Expr.corresponds</a><a href="开始阅读.html#proof/Logic.exhaust_exact">Logic.exhaust_exact</a><a href="开始阅读.html#proof/Logic.certify">Logic.certify</a><a href="开始阅读.html#proof/Readings.C01_audit">Readings.C01_audit</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>38</b></div></footer>
+        </section>
+<section id="if" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>把一个“若”字读掉了</h1>
+        <blockquote class="quote">于是这话传在弟兄中间，说那门徒不死。其实，耶稣不是说他不死，乃是说：「我若要他等到我来的时候，与你何干？」<cite><a href="开始阅读.html#bible/JHN%2021%3A23">约 21:23</a></cite></blockquote>
+<p>这是经文本身就展示的一次误传。有人听到关于那门徒等候的条件句，转述时却成了他不会死。若主说的是“我若愿意如此”，听者没有获得那个“若”后面的事情必定发生的保证。</p>
+<h2>我们究竟排除了什么</h2>
+<p>问题 A24 把三件事分开。第一，记录中有这句条件话。第二，叙述者明确纠正了流言。第三，这类条件句一经说出，就必然作出了关于不死的无条件断言。</p>
+<p>若第三项成立，又有第一项，就不能同时保留第二项。于是我们排除了第三项。这一推导不会判断那门徒实际在哪一年去世，也不需要判断耶稣在此所说的“来”是哪一个历史时刻。</p>
+<div class="eq"><p class="plain">我没有说“他来过”，可能因为我没看见，也可能因为我还没开口。这和我说过“他没来”差得很远。</p><div class="formula">对“没有断言 P”的忠实转述　不等于　对“已经断言非 P”的忠实转述</div></div>
+<h2>给整套论证做同样的检查</h2>
+<p>265 个问题中，单案前提足以推出目标的有 231 个。逐一去掉每个可推题的一条前提，保存了 539 个令其余前提成立、目标却失败的反例。另 34 个问题，各能写出两份合格答卷。一份说“是”，一份说“否”。</p>
+<p>其中 160 个可推目标本身形如“若 A 则 B”。每一个都另有让 A 为真的实例。至于这些实例能不能放在同一个世界里，稍后还会遇到一处真正的困难。</p>
+<p class="more">对照　<a href="开始阅读.html#case/A24">主没有说什么</a>　·　<a href="开始阅读.html#case/D03">责任的条件句</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Readings.A24_audit">Readings.A24_audit</a><a href="开始阅读.html#proof/Logic.smaller_fails">Logic.smaller_fails</a><a href="开始阅读.html#proof/Logic.certify_open">Logic.certify_open</a><a href="开始阅读.html#proof/Logic.open_not_entailed">Logic.open_not_entailed</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>39</b></div></footer>
+        </section>
+<section id="shared-names" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>让不同经卷说到同一件事</h1>
+        <p class="lead">每道题单独答对，合起来仍可能矛盾。若一题里的“基督已复活”和另一题里的“耶稣已复活”指同一事实，就不能让它们在同一解释里一真一假。</p>
+<p>给每个局部命题安排全局编号。允许跨题共用编号，但必须把这些对应一条条列明。824 个局部位置经七组共指映射到 807 个全局位置。我们在同一份赋值里同时检验全部条件。</p>
+<div class="data"><table><thead><tr><th>共指组</th><th>本次作出的识别</th></tr></thead><tbody><tr><td>复活事件</td><td>八处说到的事件共用一位，报告的存在另列</td></tr><tr><td>复活的实例</td><td>两处“死人复活”的存在量词取同一范围</td></tr><tr><td>信是否徒然</td><td>两段讨论取同一类信者和同一种“徒然”</td></tr><tr><td>道或子受造</td><td>在三个问题中采用同一位的基督论读法</td></tr><tr><td>所领受的恩典</td><td>三段针对同一位受教者</td></tr><tr><td>是否赚取救恩</td><td>两段共用同一种能自夸的工资含义</td></tr><tr><td>主祷文</td><td>四题针对同一次完整诵读</td></tr></tbody></table></div>
+<h2>受差是否等于被造</h2>
+<p>在 T05 中，只知道子受差、顺服，是否受造有两种相容答案。若承认这一题所说的子与 C01 的道为同一位，前面排除自造的反证就能跨题使用，“子是受造物”在这个联合解释里为假。</p>
+<p class="q">共指目录可以被检验、修改、重建。仅列出七组不会证明已经找到了全部应当共指的地方。这里的 807 个位置只对应当前题库。</p>
+<p class="more">查验　<a href="开始阅读.html#case/T05">单案赋值</a>　·　<a href="开始阅读.html#basis/T05">跨题的最小前提</a>　·　<a href="开始阅读.html#joint">全部共指</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Readings.T05_open">Readings.T05_open</a><a href="开始阅读.html#proof/Joint.word_not_created">Joint.word_not_created</a><a href="开始阅读.html#proof/Survey.all_265">Survey.all_265</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>40</b></div></footer>
+        </section>
+<section id="layers-table" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>只读经文，先能确定多少</h1>
+        <p class="lead">给 605 条前提分别标注来源。其中 383 条是经文释义，189 条是另加的解释，19 条是规范，4 条是信仰前提，10 条是例子的具体设定。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="添加五类前提后，三种结论数的变化。" viewBox="0 0 660 224" class="bars"><title>添加五类前提后，三种结论数的变化。</title><text x="5" y="25" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">经</text><rect x="94" y="8" width="110.5" height="23" fill="#116756"/><rect x="204.5" y="8" width="0.0" height="23" fill="#a43d21"/><rect x="204.5" y="8" width="340.0" height="23" fill="#dfd8c7"/><text x="654" y="25" text-anchor="end" font-size="14" fill="#143b39" font-weight="500">65 / 0 / 200</text><text x="5" y="62" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">经、释</text><rect x="94" y="45" width="353.59999999999997" height="23" fill="#116756"/><rect x="447.59999999999997" y="45" width="1.7" height="23" fill="#a43d21"/><rect x="449.29999999999995" y="45" width="95.2" height="23" fill="#dfd8c7"/><text x="654" y="62" text-anchor="end" font-size="14" fill="#143b39" font-weight="500">208 / 1 / 56</text><text x="5" y="99" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">再加规范</text><rect x="94" y="82" width="377.4" height="23" fill="#116756"/><rect x="471.4" y="82" width="1.7" height="23" fill="#a43d21"/><rect x="473.09999999999997" y="82" width="71.39999999999999" height="23" fill="#dfd8c7"/><text x="654" y="99" text-anchor="end" font-size="14" fill="#143b39" font-weight="500">222 / 1 / 42</text><text x="5" y="136" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">再加信仰</text><rect x="94" y="119" width="379.09999999999997" height="23" fill="#116756"/><rect x="473.09999999999997" y="119" width="1.7" height="23" fill="#a43d21"/><rect x="474.79999999999995" y="119" width="69.7" height="23" fill="#dfd8c7"/><text x="654" y="136" text-anchor="end" font-size="14" fill="#143b39" font-weight="500">223 / 1 / 41</text><text x="5" y="173" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">再加实例</text><rect x="94" y="156" width="394.4" height="23" fill="#116756"/><rect x="488.4" y="156" width="1.7" height="23" fill="#a43d21"/><rect x="490.09999999999997" y="156" width="54.4" height="23" fill="#dfd8c7"/><text x="654" y="173" text-anchor="end" font-size="14" fill="#143b39" font-weight="500">232 / 1 / 32</text><circle cx="97" cy="210" r="6" stroke="none" stroke-width="1" fill="#116756"/><text x="109" y="215" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">可推真</text><circle cx="224" cy="210" r="6" stroke="none" stroke-width="1" fill="#a43d21"/><text x="236" y="215" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">可推假</text><circle cx="353" cy="210" r="6" stroke="none" stroke-width="1" fill="#dfd8c7"/><text x="365" y="215" text-anchor="start" font-size="14" fill="#143b39" font-weight="500">两面可行</text></svg><figcaption>每行合计 265 个目标。每行累积保留上行前提。数字从左到右依次是目标必真、必假、正反都能成立。</figcaption></figure>
+<h2>最左边的数为什么只有 65</h2>
+<p>有些经文已经说出了一个条件及其后果，几段条件句连起来就能推到目标。另一些问题需要先指明同一个词是否指同一位，或者一个比喻能解释到哪里。还有些道德判断需要给出关于应当如何行动的规则。</p>
+<p>只保留标作经文的前提时，65 道目标可推真，另外 200 道开放。这里沿用已经作出的翻译、断句、命题切分与七组共指。“只读经文”在这次实验里的准确意思是<strong>只启用标为经的公式</strong>，不能把 65 当成没有经过人解释的教义数。</p>
+<h2>不能把增长量当作证明力的分数</h2>
+<p>后加的规范有时需要先前的解释才能起作用。若更换加入的顺序，哪一层先使结论确定可能会改变。与其只数每层增加几题，不如直接看每道题不可少的最小前提组合。</p>
+<p class="more">核验　<a href="开始阅读.html#basis/R09">切换五类前提，检查具体目标</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Layers.tallies">Layers.tallies</a><a href="开始阅读.html#proof/Layers.open_means_both">Layers.open_means_both</a><a href="开始阅读.html#proof/Basis.counts">Basis.counts</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>41</b></div></footer>
+        </section>
+<section id="paths" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>复活命题的五条最小路径</h1>
+        <p class="lead">在原始版本里，问 R09 所指的事件是否发生。逐个寻找足以推出它的前提集合，且要求拿掉集合里的任何一条都会失去这份保证。</p>
+<div class="data"><table><thead><tr><th>路径</th><th>原始前提编号</th><th>推理的关键</th></tr></thead><tbody><tr><td>一</td><td>R07.1</td><td>直接读入《哥林多前书》15:20 的宣认</td></tr><tr><td>二</td><td>R08.1</td><td>在另一题里再次读入同一宣认</td></tr><tr><td>三</td><td>R05.2、R06.2</td><td>若未复活则信徒然，再接受信并非徒然</td></tr><tr><td>四</td><td>R06.1、R06.2</td><td>换一个标签使用同一个反证</td></tr><tr><td>五</td><td>R10.1、R10.2、R10.3</td><td>有这份传述，它在此事上不会误报，且采用保真规则</td></tr></tbody></table></div>
+<p>所以“五条”不等于“五份独立证据”。第一和第二是同一节。第三和第四有同一条公式。最后一条若没有说明可靠性的依据，也只能是一条待审的历史判断。</p>
+<h2>怎样知道没有遗漏</h2>
+<p>原来有 605 条理由，每条都可留可删，共有 2⁶⁰⁵ 种选择。我们没有一份一份去试。程序一边列出足够推出结论的路线，一边列出能同时切断所有路线的删法。对每种这样的删法，它还必须交出一份满足其余条件、却让目标落空的答卷。</p>
+<div class="eq"><p class="plain">不论你留下哪几条理由，只要一条完整的推理路线还在，结论就能保住。每条路线都断了一处，就能找出反例。</p><div class="formula">对任何保留方案，能推出目标　⇔　它包含一条列出的最小路径</div></div>
+<p>对 265 项的正反两面，合计找到 278 个最小支持集、867 个最小阻断集。这里的“最小”是说拿掉任何一项就失效。一个三条理由组成的推理，也可能和另一条两步推理一样，都没有多余的步骤。</p>
+<p class="more">进入　<a href="开始阅读.html#basis/R09">查看 R09 的所有支持集和阻断反例</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Basis.every_choice">Basis.every_choice</a><a href="开始阅读.html#proof/Basis.smallest">Basis.smallest</a><a href="开始阅读.html#proof/Scope.extend_model">Scope.extend_model</a><a href="开始阅读.html#proof/Basis.counts">Basis.counts</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>42</b></div></footer>
+        </section>
+<section id="repairs" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>真正要修的是哪六条</h1>
+        <p class="lead">先前的跨题共指带来一个问题。一项宣认在一题里是合理的起点，到了另一题，可能正好就是要独立检验的结论。若不标明，很容易把引用又算成证明。</p>
+<p>给这次修订定两条可判定的标准。保留的任何单条公式，不得独自推出任一研究目标或其反面。不同标签的公式在统一编号后，也不能完全同形。</p>
+<div class="data"><table><thead><tr><th>移出推导集</th><th>原因</th></tr></thead><tbody><tr><td>R07.1、R08.1</td><td>同一复活宣认可以分别单独决定 R09</td></tr><tr><td>N03.2</td><td>直接给出子非受造，已经决定另题的目标或其否定</td></tr><tr><td>G02.1</td><td>“若领受恩典则不能夸工资”直接给出 G01 的目标</td></tr><tr><td>R05.1</td><td>与保留的 R04.1 统一编号后重复</td></tr><tr><td>R06.1</td><td>与保留的 R05.2 统一编号后重复</td></tr></tbody></table></div>
+<h2>为何不能只删五条</h2>
+<p>前四项各自违反第一条，都必须移出。另外有两对互不重叠的同形公式，且不含刚才四项，每对至少再移出一项。下界是六。表中恰好删去六项，新集合也确实满足两项标准。</p>
+<h2>删减是否损失了其他内容</h2>
+<p>剩下 599 条仍能推出被移出的六条。换句话说，原先合格的答卷现在都合格，原先不合格的也没有一份趁机过关。原始资料都还在。读者可以核对当时为何引用，也能比较修订前后的推导。</p>
+<p class="q">这个最优性只针对所列两项标准。公式字面不同却意义等价、多个弱前提共同藏入目标，乃至解释选择上的偏向，仍需另作审查。</p>
+<p class="more">查看　<a href="开始阅读.html#revision">六项修订与可恢复性</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Clean.optimum">Clean.optimum</a><a href="开始阅读.html#proof/Repair.equivalent">Repair.equivalent</a><a href="开始阅读.html#proof/Repair.single_never_enough">Repair.single_never_enough</a><a href="开始阅读.html#proof/Repair.exactly_the_same">Repair.exactly_the_same</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>43</b></div></footer>
+        </section>
+<section id="triggers" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>不能让所有“若”同时成真</h1>
+        <blockquote class="quote">若基督没有复活，我们所传的便是枉然，你们所信的也是枉然；<cite><a href="开始阅读.html#bible/1CO%2015%3A14">林前 15:14</a></cite></blockquote>
+<p>保罗在这里考虑“若基督没有复活”的后果。R04、R05 两题的前件更强，假设没有任何死人复活的实例。可是主要论证已推出基督复活，又保留了没有实例就没有基督复活的联系。若强迫两个前件在主论证中也成立，便要求同一个解释既承认又不承认复活。</p>
+<h2>让两种检验各尽其用</h2>
+<div class="data"><table><thead><tr><th>情境</th><th>保留</th><th>可以同时实际检验的前件</th></tr></thead><tbody><tr><td>主论证</td><td>599 条</td><td>其余 158 个，保留复活事件</td></tr><tr><td>反事实</td><td>597 条</td><td>另测 R04、R05 的“没有一个实例”</td></tr></tbody></table></div>
+<p>在主论证之外，暂缓 R06.2“信并非徒然”和 R10.2“这份见证在此事上不会误报”。两条分别是剩余两条独立论证路径的关键。保留其他 597 项，仍然保留“若没有死人复活，基督也未复活”这个联系。</p>
+<p>在这个反事实中，记录没有消失，推理的后果也不被随意抹掉。若传讲的核心事件没有发生，按所读的论证，传讲、信和人仍在罪中的判断都要跟着改变。</p>
+<p class="q"><strong>修复的要点</strong>　160 个有前件的推论都要经得住前件为真的检验。它们可以分属主论证和反事实。若一个世界把相反的前件同时当真，验证器应该拒绝这个要求，而不是删除经文中的条件句。</p>
+<p class="more">实验　<a href="开始阅读.html#revision">主论证与反事实的两份实例</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Activity.never_all">Activity.never_all</a><a href="开始阅读.html#proof/Counterfactual.suspension">Counterfactual.suspension</a><a href="开始阅读.html#proof/Counterfactual.all_live">Counterfactual.all_live</a><a href="开始阅读.html#proof/Contexts.repaired">Contexts.repaired</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>44</b></div></footer>
+        </section>
+<section id="revision" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>若无复活，至少要改几处</h1>
+        <p class="lead">把一份符合主论证的答卷摊开，假设“从来没有一个死人复活”。另外 597 条要求都不放松。原答卷最少要改哪几处？</p>
+<p>只知道最少改几处，未必能知道具体改哪几处。这次有个更强的结论。给定原答卷，Lean 能挑出一批非改不可的格子。只改这批就够，无论另想什么办法，也省不掉其中任何一格。下面选一份原答卷举例。</p>
+<div class="data"><table><thead><tr><th>从内置主模型出发</th><th>原值</th><th>反事实</th></tr></thead><tbody><tr><td>基督已复活</td><td>真</td><td>假</td></tr><tr><td>至少有一个死人复活的实例</td><td>真</td><td>假</td></tr><tr><td>信是徒然</td><td>假</td><td>真</td></tr><tr><td>关于此事的传讲落空</td><td>假</td><td>真</td></tr><tr><td>信者仍在罪中</td><td>假</td><td>真</td></tr><tr><td>这份传述在此事上不会误报</td><td>真</td><td>假</td></tr></tbody></table></div>
+<h2>为什么有时会变成十处</h2>
+<p>再考虑四条可选联系。未来有人复起或特定应许成就，是否算作复活实例？“不再死”以及“死亡没有最终支配权”，是否要求在先的复活？把这些时间与含义的选择逐一打开，四个开关共有十六种组合。</p>
+<p>在内置例子里，基础修订恰改六处。四条联系全加上，共改十处。其中有的判断会连带迫使其他判断改变。实验页逐项列出这些后果。对其他起始赋值，定理保证改动集合最小，数目不必照搬。</p>
+<p class="q"><strong>两个问题务必区别</strong>　只问“事件能否不同”可以改一位。要求“完全没有死人复活的实例”，又要保留保罗所说的一系列后果，就需要更多改动。</p>
+<p class="more">实验　<a href="开始阅读.html#revision">比较十六种解释</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Counterfactual.minimum">Counterfactual.minimum</a><a href="开始阅读.html#proof/Counterfactual.best">Counterfactual.best</a><a href="开始阅读.html#proof/Counterfactual.changes">Counterfactual.changes</a><a href="开始阅读.html#proof/Counterfactual.changes_iff">Counterfactual.changes_iff</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>45</b></div></footer>
+        </section>
+<section id="how-many" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>265 个问题，答案有多少种</h1>
+        <p class="lead">一道题开放，可能是因为另一道题尚未给出答案。要知道我们还缺多少信息，就要列出能同时实现的整套答案。</p>
+<p>把每个目标公式的真假依次记录，得到一份 265 位的答卷。先不启用后面另加的精读解释。Lean 证明了两件事，任何可行答卷都满足下面的限制，凡满足限制的答卷也都能构造出相应的完整赋值。</p>
+<h2>从四处复活前提看</h2>
+<p>始终有 228 个目标为真，T05 的目标为假。R06、R09 和 R10 给的是同一事件的判断。事件真时，按应许推出 R08 的条件命题也为真。另外 32 个目标可以自由选择。</p>
+<div class="data"><table><thead><tr><th>前提情况</th><th>四题有几种联动答案</th><th>整份答卷数</th><th>最少是非位数</th></tr></thead><tbody><tr><td>保留四处中任一处</td><td>1</td><td>4,294,967,296</td><td>32</td></tr><tr><td>四处均暂缓</td><td>3</td><td>12,884,901,888</td><td>34</td></tr></tbody></table></div>
+<p>事件真时 R08 必真，只有一种组合。事件假时 R08 的条件命题还可真也可假，所以一共三种。多问一个是非问题，最多只能把可分辨的答案数翻一番。现在答案变成三倍，多问一次不够。Lean 还给出了只多问两次就能分清的办法。</p>
+<h2>不能把答案数解释成概率</h2>
+<p>这只计算不同的答案组合。一个组合可能由许多种赋值实现，也可能需要苛刻的条件。没有给这些模型指定抽样权重。不能从“有三种”推出哪一种占三分之一的可能性。</p>
+<p class="q">若从 599 项的修订集开始，先前三条由宣认或重复得到的路径已移出，只需再检验剩下的两条。全部启用与全部暂缓的两端仍有相同的答卷数。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Survey.all_265">Survey.all_265</a><a href="开始阅读.html#proof/Profiles.counted">Profiles.counted</a><a href="开始阅读.html#proof/Profiles.sharp">Profiles.sharp</a><a href="开始阅读.html#proof/Contexts.main_iff">Contexts.main_iff</a><a href="开始阅读.html#proof/Contexts.test_iff">Contexts.test_iff</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>46</b></div></footer>
+        </section>
+<section id="close" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>把 34 道开放题再读一遍</h1>
+        <p class="lead">哪些题真的还需要更多材料？哪些题只要把问题说准确，就可以向前走一步？我们把精读的选择保存为另一组可以开关的解释。</p>
+<p>34 道单案开放题中，联合模型先解决了两道。T05 因道与子的共同指称而为假，R09 的复活事件由其他题中的前提决定为真。其余 32 道再分别处理。</p>
+<div class="data"><table class="nums"><thead><tr><th>启用范围</th><th>必真</th><th>必假</th><th>开放</th><th>答卷数</th></tr></thead><tbody><tr><td>原始联合读法</td><td>232</td><td>1</td><td>32</td><td>4,294,967,296</td></tr><tr><td>另采 18 项语义分析</td><td>232</td><td>19</td><td>14</td><td>16,384</td></tr><tr><td>再采 11 项附加解释</td><td>235</td><td>27</td><td>3</td><td>8</td></tr></tbody></table></div>
+<h2>“不能唯一确定”也可能是定理</h2>
+<p>例如 F03 问，光辉与真像两个称谓是否唯一确定受生的哲学机制。若把“唯一确定”精确读成“任意两份使用同样称谓的解释，在机制上都相同”，只要有一对保留表述、机制有别的模型，就可否定这一全称命题。这不会否定称谓本身。</p>
+<h2>额外解释要明说</h2>
+<p>R07 问，一个复活实例能否推出所有人复活。只给实例不能。若再按《约翰福音》5 章的应许，将每一位死者都列入召唤范围，并接受从听见到出来、复起的关系，便可得到普遍结论。新内容来自更广的应许。</p>
+<p class="q">精读层把明确的语义或另加的命题接到所选题目的答案上。它证明所给选择怎样约束答卷。它没有证明汉语句子只有这一种解释，也没有把全部可选前提一律列入主论证。</p>
+<p class="more">实验　<a href="开始阅读.html#focus/F03">比喻可以决定什么</a>　·　<a href="开始阅读.html#focus/R07">一个实例与普遍应许</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Selections.criterion">Selections.criterion</a><a href="开始阅读.html#proof/Selections.tallies">Selections.tallies</a><a href="开始阅读.html#proof/Selections.optimal">Selections.optimal</a><a href="开始阅读.html#proof/Bridges.summons">Bridges.summons</a><a href="开始阅读.html#proof/Focus.aligned">Focus.aligned</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>47</b></div></footer>
+        </section>
+<section id="open" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三上　从经文到推理</b></header>
+        <div class="sheet-body"><h1>最后三道题为什么留白</h1>
+        <p class="lead">这三项是给定 265 题、当前精读设定后的余额。若扩大题库，开放的问题当然还会增加。</p>
+<h2>W04　何时该回答愚昧人</h2>
+<p>《箴言》26:4–5 同时警惕两件事，像对方一样陷入愚妄，以及让对方自以为聪明。若把行动压成答与不答，两个风险同时存在时可能无解。若能区分“纠正对方”和“模仿对方”，就有机会纠正而不模仿。眼前能否这样回答，取决于实际处境。</p>
+<h2>G12　愿万人得救，是否保证每个人的结局</h2>
+<p>在模型中把愿望、给予、领受和终局分开。即使把邀请理解为向所有人开放，仍可以让某一位没有领受。若要推出每人最终蒙接纳，需要再给出普遍成就的理由。这个问题也不能由所有死者都复起直接代答。</p>
+<h2>D13　整部文献可以自证其历史真实吗</h2>
+<p>一个文本可以作出关于其来源、功用与真实的见证。把这段见证忠实记下来，仍需另外说明，允许哪些传递差错、哪些记述具有独立支持，以及每一个历史断言如何核对。后文会给出一条对整份档案适用的判据。</p>
+<div class="eq"><p class="plain">三个开关各能开或关，合起来有八种摆法。这里逐一确认了八种都讲得通。现实中这三件事是否相关，还得另查。</p><div class="formula">三项各有两种可行答案，全部 2³ = 8 种组合都能实现</div></div>
+<p class="q">这里保留的三题，与后文信经模型中再临日期、发出关系和最终接纳的变化，属于两次不同的检验。不能把数目相近的结果当成同一组问题。</p>
+<p class="more">分别阅读　<a href="开始阅读.html#focus/W04">箴言</a>　·　<a href="开始阅读.html#focus/G12">普遍邀请</a>　·　<a href="开始阅读.html#focus/D13">文献自证</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/ReadingSpace.dilemma">ReadingSpace.dilemma</a><a href="开始阅读.html#proof/ReadingSpace.two_aims">ReadingSpace.two_aims</a><a href="开始阅读.html#proof/ReadingSpace.response">ReadingSpace.response</a><a href="开始阅读.html#proof/Refinement.eight">Refinement.eight</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>48</b></div></footer>
+        </section>
+<section id="event" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>把报告留在桌上，只改变事件</h1>
+        <p class="lead">我把六项报告完整交给你，也给你同样的 597 条前提。这些话能否全部保留，却让“事情究竟有没有发生”出现两个不同答案？</p>
+<div class="data"><table><thead><tr><th>保留的内容</th><th>解释甲</th><th>解释乙</th></tr></thead><tbody><tr><td>空墓记录及消息传达</td><td>保留</td><td>保留</td></tr><tr><td>保罗传递了复活的见证</td><td>保留</td><td>保留</td></tr><tr><td>传述中的受死、安葬、第三日与同一主语</td><td>保留</td><td>保留</td></tr><tr><td>第 0 位所指的复活事件</td><td>真</td><td>假</td></tr><tr><td>其余 806 个全局位置</td><td>彼此相同</td><td>彼此相同</td></tr></tbody></table></div>
+<p>我们在 Lean 里给出了表中这两份答卷。所以，哪怕有一台判断器能读到其余 806 个位置中的全部信息，也不可能在这个模型类中总是答对事件究竟发生与否。它在这两次得到的输入完全一样。</p>
+<h2>这个反例有多牢固</h2>
+<p>原模型让“已经复活”推出第 709 位的“不再死”。若再把后者读成预设复活，两者就会同真同假。这时连第 709 位也必须跟着改变。若只固定六项报告，仍然可以有相反的事件判断。</p>
+<h2>它没有证明什么</h2>
+<p>解释乙的存在不表明历史上确有这样一种经过，也不表明两种解释同样可信。它排除的是一类论断，即仅凭给定材料的这套形式表达，就已经逻辑排除了相反事件。若实际证据足以排除乙，正应当把这个理由补进来。</p>
+<p class="more">实验　<a href="开始阅读.html#joint">切换决定事件的四处前提</a>　·　<a href="开始阅读.html#reports">改变共同来源</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Account.identical_background">Account.identical_background</a><a href="开始阅读.html#proof/Event.all_other_atoms">Event.all_other_atoms</a><a href="开始阅读.html#proof/Event.strengthened_difference">Event.strengthened_difference</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>49</b></div></footer>
+        </section>
+<section id="witness" class="sheet tight">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>两份见证，能挡住一次失误吗</h1>
+        <p class="lead">两位朋友都说看见了同一件事。一个关键问题是，他们分别亲眼看见，还是都在复述同一个人的话？</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="两条分开的路径与经过同一中介的两条路径。" viewBox="0 0 660 166" class="networks"><title>两条分开的路径与经过同一中介的两条路径。</title><path d="M54 36 L155 36" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M155 36 L256 36" fill="none" stroke="#116756" stroke-width="1.5" /><circle cx="54" cy="36" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="54" y="41" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">源</text><circle cx="256" cy="36" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="256" y="41" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">报</text><circle cx="155" cy="36" r="21" stroke="#a43d21" stroke-width="1.3" fill="#faeee6"/><text x="155" y="41" text-anchor="middle" font-size="15" fill="#a43d21" font-weight="500">传</text><path d="M54 104 L155 104" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M155 104 L256 104" fill="none" stroke="#116756" stroke-width="1.5" /><circle cx="54" cy="104" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="54" y="109" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">源</text><circle cx="256" cy="104" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="256" y="109" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">报</text><circle cx="155" cy="104" r="21" stroke="#a43d21" stroke-width="1.3" fill="#faeee6"/><text x="155" y="109" text-anchor="middle" font-size="15" fill="#a43d21" font-weight="500">传</text><text x="155" y="157" text-anchor="middle" font-size="15" fill="#143b39" font-weight="500">至少两处失误</text><path d="M396 36 L497 70" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M497 70 L598 36" fill="none" stroke="#116756" stroke-width="1.5" /><circle cx="396" cy="36" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="396" y="41" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">源</text><circle cx="598" cy="36" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="598" y="41" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">报</text><path d="M396 104 L497 70" fill="none" stroke="#116756" stroke-width="1.5" /><path d="M497 70 L598 104" fill="none" stroke="#116756" stroke-width="1.5" /><circle cx="396" cy="104" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="396" y="109" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">源</text><circle cx="598" cy="104" r="21" stroke="#116756" stroke-width="1.3" fill="#fffdf7"/><text x="598" y="109" text-anchor="middle" font-size="15" fill="#116756" font-weight="500">报</text><circle cx="497" cy="70" r="21" stroke="#a43d21" stroke-width="1.3" fill="#faeee6"/><text x="497" y="75" text-anchor="middle" font-size="15" fill="#a43d21" font-weight="500">传</text><text x="497" y="157" text-anchor="middle" font-size="15" fill="#143b39" font-weight="500">一处失误已经足够</text><path d="M327 10 L327 152" fill="none" stroke="#afc1b5" stroke-width="1" stroke-dasharray="3 5"/></svg><figcaption>两边都收到两份肯定报告。假设最多只有一个环节出错。经过这个环节的报告可能传错，其余报告必须与事实相符。</figcaption></figure>
+<h2>假如事情没发生</h2>
+<p>左边要让两份报告都说错，需要两处错误。右边如果共用的环节出错，一处就够了。可见两份文字不一定提供两次独立的保证。</p>
+<p>如果也有人报告“没有发生”，就得再试一遍。假如事情发生了，能解释这些相反报告吗？要是两头都解释不通，材料和规则就互相冲突了。</p>
+<div class="eq"><p class="plain">只有两种故事可选。要留下“发生过”，就要能讲通它，同时排除“没发生”。只完成后半步，可能连一个故事也没剩下。</p><div class="formula">确定事件发生　⇔　否定报告可能全错，肯定报告不可能全错</div></div>
+<h2>三份记录可以怎样共用来源</h2>
+<p>三份记录各经两人传递，依次是甲乙、乙丙、甲丙。任挑两份都能找到一人重合。可是没有一人经手了全部三份。所以最多错一处时，三份肯定报告不可能全错。</p>
+<p class="q">这是三份指定的传递记录，不允许换人拼出新记录。“最多错一处”是举例用的假设。经文本身没有给我们测定这些来源是否独立、可能错几处。</p>
+<p class="more">实验　<a href="开始阅读.html#reports">选择共用来源、交叉路径或冲突报告</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Witness.exact_price">Witness.exact_price</a><a href="开始阅读.html#proof/Witness.overlapping_routes">Witness.overlapping_routes</a><a href="开始阅读.html#proof/Witness.common_origin">Witness.common_origin</a><a href="开始阅读.html#proof/Account.reliability_price">Account.reliability_price</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>50</b></div></footer>
+        </section>
+<section id="archive" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>要证明一整部文献，需要什么</h1>
+        <p class="lead">想象面前有一柜档案。要检验的每一句都先写成某件事的肯定或否定。允许同一份报告被多条论证引用，也允许一个来源的失误影响许多题目。</p>
+<h2>先定题目</h2>
+<p>“甲说门开着”和“门开着”是两个题目。“门九点开着”和“门十点没有开着”也可以是两个。若把时间抹去，可能造出冲突。若给每一句都编一个永不重复的题号，又会把真正的冲突藏起来。</p>
+<h2>再定允许的失误</h2>
+<p>在每一种允许的失误安排里，把路径上碰到失误的报告暂时放到一边。其余报告必须保真。若它们对同一题目给出相反答案，这个安排不可行。只要没有这样的冲突，就可以依照保留下来的报告填完一份可能的世界说明。</p>
+<div class="eq"><p class="plain">先找出所有可能的出错方式。每一种讲得通的情形下，每件事都要有至少一份不会出错的记录支持它。不同情形下，能靠得住的可以是不同的记录。</p><div class="formula">全部断言得到确定　⇔　有可行安排，并且在每个可行安排下，每条断言都有同题、同方向的保真报告</div></div>
+<h2>为什么要求每一种安排都覆盖</h2>
+<p>选一个可行安排。若某题只剩相反方向的报告，这一题已被否定。若没有任何报告约束这道题，便可把它填成相反答案，不动其他任何题目。两种情形都会破坏全书断言的保证。</p>
+<p class="q">这给出了这种档案模型的充要条件。诗歌、比喻、祈求、诫命和关于未来的应许，不能未经解释便一律算成这类事实。我们也没有得到涵盖整本圣经的实际证据网络。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/ArchiveProof.jointly_true">ArchiveProof.jointly_true</a><a href="开始阅读.html#proof/ArchiveProof.absent">ArchiveProof.absent</a><a href="开始阅读.html#proof/ArchiveProof.viable_iff">ArchiveProof.viable_iff</a><a href="开始阅读.html#proof/ArchiveProof.whole">ArchiveProof.whole</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>51</b></div></footer>
+        </section>
+<section id="finite" class="sheet loose">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>若有无限多份报告，能用有限份证明吗</h1>
+        <p class="lead">一张纸上能写“如果……就……”“没有”“两者都发生”“至少一个发生”。每张纸只涉及有限个问题，但纸张可以无穷多。</p>
+<p>把“这份报告的保证失效，或者内容为真”作为一条约束。几份报告可以共用同一个失效条件。我们要证明一个事先写好的有限结论表，要求它在所有符合背景和报告的世界里成立。</p>
+<h2>能不能挑出有限的几张</h2>
+<p>把可能的世界写成一长串零和一。假定某个世界违反背景时，总能读到有限的前缀就知道它违反了背景。数学上称这样的背景集合为闭集。若整批报告足够，就能挑出<strong>同一份有限清单</strong>，对全部允许的世界和误差同时足够。</p>
+<p>若没有这样的清单，任取有限批报告都还有反例。沿二叉树逐位选择，使每一段开头都保留这种可能。得到的无限序列满足每条约束，却不满足全部结论，与出发时的假定冲突。</p>
+<div class="eq"><p class="plain">整批材料得能放在一起。还要能挑出有限几份，配上同样的背景就够推出要查的结论。这并没有让无限多的核对工作自动结束。</p><div class="formula">审核通过　⇔　没有有限批报告与背景冲突，且有一批有限报告足以推出全部所求</div></div>
+<h2>两个边界</h2>
+<p>规定“总有一位为真”，再逐一排除第 1、2、3 位直到无穷。只剩第 0 位为真。少排除任意一位都不能这样断定。这个背景不闭。又若每份报告只肯定自己那一位，而目标是肯定全部无限多位，也找不到统一的有限清单。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/FiniteEvidence.relative">FiniteEvidence.relative</a><a href="开始阅读.html#proof/FiniteEvidence.joint_witness">FiniteEvidence.joint_witness</a><a href="开始阅读.html#proof/FiniteEvidence.audit">FiniteEvidence.audit</a><a href="开始阅读.html#proof/FiniteEvidence.not_closed">FiniteEvidence.not_closed</a><a href="开始阅读.html#proof/FiniteEvidence.infinite_targets">FiniteEvidence.infinite_targets</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>52</b></div></footer>
+        </section>
+<section id="tree" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>能确定的事，一定有问法吗</h1>
+        <p class="lead">假设两位读者接受全部相同的约束。他们可以对世界有不同想象。但只要他们对所有允许问的问题回答相同，对目标判断就必然相同。</p>
+<p>这叫由观察确定。表面上，它要求比较任意两份可能无穷长的答案。让约束、观察和目标仍用前页的有限公式表达，约束和观察的条数可以无限。Lean 证明了一条更具体的等价关系。</p>
+<div class="eq"><p class="plain">如果所有问题都答得一样的两个人必定得到同一结论，那么在这里，挑出有限几个是非问题轮流问，就足以判定答案。</p><div class="formula">任意两个模型都不能同答而异判　⇔　存在一棵有限的是非问答树，且只用有限条约束就能核验它</div></div>
+<h2>问答树是怎样得到的</h2>
+<p>在纸的左右两边各写一个可能发生的故事。要求两边的观察都相同，目标却相反。若做不到，有限性定理保证只用有限条约束和有限个观察的相等关系就已经做不到。逐个询问这些观察。每条能走到底的路径都只许一个答案。走不到的路径填什么都无妨。</p>
+<h2>回到复活见证</h2>
+<p>若暂缓那四处足以确定事件的前提，又只允许询问完全不受事件位改变影响的公式，第 49 页的两个故事对每一问都答得一样，怎么追问也无法分开它们。若恢复任一处，则全部可行模型已同意事件为真，连提问也不必了。可见<strong>能决定</strong>和<strong>经由独立观察才决定</strong>有着不同的分量。</p>
+<p class="q">若目标改成“无穷多位里至少有一位为真”，逐位全知当然足够，任何有限树却会漏掉某一位。这里证明的是命题逻辑中的具体结果。可与贝特可定义性问题对读。</p>
+<p class="source">参读　<a href="https://encyclopediaofmath.org/wiki/Beth_definability_theorem">数学百科全书 · 贝特可定义性定理</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Decision.definability">Decision.definability</a><a href="开始阅读.html#proof/Decision.infinite_target">Decision.infinite_target</a><a href="开始阅读.html#proof/Event.identifies_iff">Event.identifies_iff</a><a href="开始阅读.html#proof/Event.explicit_iff">Event.explicit_iff</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>53</b></div></footer>
+        </section>
+<section id="third" class="sheet tight">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>“第三日”是怎样推出来的</h1>
+        <p class="lead">把日子和事件分开。若一个人死后又活，最早是哪一天？这里先按天编号，受死当日计为第一日。模型没有小时和分钟。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="受死日，d，安息日，d ＋ 1，探墓日，d ＋ 2" viewBox="0 0 660 92" class="row"><title>受死日，d，安息日，d ＋ 1，探墓日，d ＋ 2</title><defs><marker id="arrdays" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6e897d"/></marker></defs><rect x="5.0" y="5" width="195.33333333333334" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="102.66666666666667" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">受死日</text><text x="102.66666666666667" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">d</text><path d="M203.33333333333334 45 L228.33333333333334 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrdays)"/><rect x="232.33333333333334" y="5" width="195.33333333333334" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="330.0" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">安息日</text><text x="330.0" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">d ＋ 1</text><path d="M430.6666666666667 45 L455.6666666666667 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrdays)"/><rect x="459.6666666666667" y="5" width="195.33333333333334" height="80" rx="4" fill="#faeee6" stroke="#a43d21" stroke-width=".7"/><text x="557.3333333333334" y="39" text-anchor="middle" font-size="16" fill="#a43d21" font-weight="600">探墓日</text><text x="557.3333333333334" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">d ＋ 2</text></svg><figcaption>取受死日为 d。相邻两日的次序来自所选日历。这里约定在每天一个固定的观察点记录是否活着。</figcaption></figure>
+<blockquote class="quote">她们就回去，预备了香料香膏。她们在安息日，便遵着诫命安息了。<cite><a href="开始阅读.html#bible/LUK%2023%3A56">路 23:56</a></cite></blockquote>
+<h2>两条容易多读的前提</h2>
+<p>这一节说妇女在安息日安息。要推出日子的下界，我们<strong>另加</strong>安息日的记录点主仍未复生。要给出上界，又<strong>另加</strong>若确有复活，到探墓日的记录点已至少活过一次。空墓本身并没有给出这条推论。</p>
+<p>若事件本身已经确定，便能在日历上划掉不合适的日子。把下面的结论反过来读，两条日期限制也都能得到。</p>
+<div class="eq"><p class="plain">受死当天已经算第一日。第二日还没有复生，第三日观察时已复生，第一次能记为复生的日子便只剩第三日。</p><div class="formula">在事件确已发生的条件下，首次日是第三日　⇔　下界与上界都成立</div></div>
+<h2>换掉一项，会怎样</h2>
+<p>保持对事件的肯定和同一日历。拿走下界，可以早一天。拿走上界，可以晚一天。两个反例各自有模型。所以，哪怕相信事件，关于日期仍有独立的解释负担。若要再断言以后不再死，还需生命逐日延续的条件。</p>
+<p class="more">查阅　<a href="开始阅读.html#topic/17">第三日</a>　·　<a href="开始阅读.html#topic/18">同一位与生命延续</a>　·　<a href="开始阅读.html#tests">改动日期条件</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Articles.article17">Articles.article17</a><a href="开始阅读.html#proof/Articles.interval_exact">Articles.interval_exact</a><a href="开始阅读.html#proof/Articles.calendar_independence">Articles.calendar_independence</a><a href="开始阅读.html#proof/Articles.permanent">Articles.permanent</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>54</b></div></footer>
+        </section>
+<section id="morning" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>三下　复活与证据</b></header>
+        <div class="sheet-body"><h1>清晨的四段叙述可以怎样并读</h1>
+        <p class="lead">从《马太福音》28 章、《马可福音》16 章、《路加福音》24 章和《约翰福音》20 章标出 19 段原句。先保留各段给出的先后、人物和人数下限，再问能否把某些场次合在一起。</p>
+<h2>彼得到底跑了几次</h2>
+<p>按这里采用的叙事顺序，路加先写妇女报信，后写彼得到墓。约翰先写马利亚报失，再写彼得到墓，最后写她报告见主。若认定是同一次彼得到墓，路加所记报信就得早于约翰最后一次报信。若又把这两次报信合并，顺序会绕回自己。</p>
+<div class="data"><table><thead><tr><th>两项同时采用便无解</th><th>与它冲突的另一项</th></tr></thead><tbody><tr><td>约翰与马可所记抵达为同一时刻</td><td>按“黑”与“日出”分居同一界线两侧</td></tr><tr><td>彼得两处记述为同一次到墓</td><td>路加报信等同于约翰末次报信</td></tr><tr><td>路加报信等同于约翰初次报失</td><td>路加报信等同于约翰末次报信</td></tr><tr><td>两组妇女中撒罗米的在场情况相同</td><td>认定约翰的抵达场景中没有撒罗米</td></tr><tr><td>马可和路加两处登场人数完全相同</td><td>把马可的一位理解为恰好一位</td></tr><tr><td>路加报信属马可沉默所指范围且稍后发生</td><td>沉默从离开起一直持续</td></tr></tbody></table></div>
+<p>在选定的 11 项解释中，上面 6 对已经列尽冲突。2,048 种勾法里，405 种有具体安排。没勾某项表示不强求它。关闭所有选项，仍需遵守底层的叙述顺序。</p>
+<p class="q">405 数的是读法组合。一个组合可以有许多种安排。从可排列到历史实际发生，仍然要经过证据检验。</p>
+<p class="more">对读　<a href="开始阅读.html#morning">勾选解释，查看冲突和时序</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Morning.peter_loop">Morning.peter_loop</a><a href="开始阅读.html#proof/Morning.compatible_iff">Morning.compatible_iff</a><a href="开始阅读.html#proof/Morning.two_schedules">Morning.two_schedules</a><a href="开始阅读.html#proof/Morning.schedules_and_history">Morning.schedules_and_history</a><a href="开始阅读.html#proof/Morning.count">Morning.count</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>55</b></div></footer>
+        </section>
+<section id="flood" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>四　数字与校勘</b></header>
+        <div class="sheet-body"><h1>玛土撒拉与洪水的年份</h1>
+        <p class="lead">有些数字能直接按原句核对。有些需要先说清怎样读年谱。《创世记》里的两条加法恰好落到一起，很适合用来观察这条界线。</p>
+<blockquote class="quote">玛土撒拉共活了九百六十九岁就死了。<cite><a href="开始阅读.html#bible/GEN%205%3A27">创 5:27</a></cite></blockquote>
+<blockquote class="quote">当洪水泛滥在地上的时候，挪亚整六百岁。<cite><a href="开始阅读.html#bible/GEN%207%3A6">创 7:6</a></cite></blockquote>
+<h2>按本版所记数字连续相加</h2>
+<p>从亚当算起，取到玛土撒拉出生为止的七个年数。130、105、90、70、65、162 和 65 相加为 687。此后把年谱分成两路。一路加他自己的寿数。另一路加他生拉麦、拉麦生挪亚和洪水时挪亚的年龄。</p>
+<div class="eq"><p class="plain">从同一个起点算，一条算法加上玛土撒拉的寿数，另一条沿儿孙的年龄推到洪水年。两条都落在第 1,656 年，先后月份仍未定。</p><div class="formula">687 ＋ 969 ＝ 687 ＋ 187 ＋ 182 ＋ 600 ＝ 1,656</div></div>
+<p>这两路在这个累计刻度上相遇。若世代之间另有空档，或年龄不能这样直接相加，就要重算。即使接受连续算法，也不能得知谁先谁后，更不能据此断言玛土撒拉死于洪水。</p>
+<h2>五个月是一百五十天吗</h2>
+<p><a href="开始阅读.html#bible/GEN%207%3A11">创 7:11</a> 的二月十七日到 <a href="开始阅读.html#bible/GEN%208%3A4">创 8:4</a> 的七月十七日，若每月均按三十天，差值正是 <a href="开始阅读.html#bible/GEN%208%3A3">创 8:3</a> 所记的一百五十日。这一计算展示一种相容的日历假设。它没有考定历法、换算公历年代或判定叙事的历史来源。</p>
+<p class="more">展开原句　<a href="开始阅读.html#number/gen01">连续年谱</a>　·　<a href="开始阅读.html#number/gen02">月份与日数</a>　·　<a href="开始阅读.html#number/age10">挪亚的岁数</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Numbers.gen01">Numbers.gen01</a><a href="开始阅读.html#proof/Numbers.gen02">Numbers.gen02</a><a href="开始阅读.html#proof/Numbers.age10">Numbers.age10</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>56</b></div></footer>
+        </section>
+<section id="ledger" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>四　数字与校勘</b></header>
+        <div class="sheet-body"><h1>同一批人，到底有多少</h1>
+        <p class="lead">本次抽取 262 处数词，写成 58 项运算，其中 10 项保留数值差异。先让机器按本版原字核对，再逐项讨论什么条件可能消除差异。</p>
+<h2>七十与七十五</h2>
+<p>本版 <a href="开始阅读.html#bible/GEN%2046%3A27">创 46:27</a> 记七十人，<a href="开始阅读.html#bible/ACT%207%3A14">徒 7:14</a> 记七十五人。四组家属数相加为 33 ＋ 16 ＋ 14 ＋ 7 ＝ 70。换以 <a href="开始阅读.html#bible/GEN%2046%3A26">创 46:26</a> 的六十六人为起点，若加在埃及出生的两位，再计雅各与约瑟便是七十。若要得到七十五，则需在六十六人上加九人。参读的《出埃及记》译注说明了另一传统的计法。先问“哪一份名单”，才能要求人数相等。</p>
+<h2>三笔账对照利未人数</h2>
+<p>《民数记》3 章里，三族人数相加是 7,500 ＋ 8,600 ＋ 6,200 ＝ 22,300。总数写作 22,000。还可以从另外两笔账反推。</p>
+<div class="eq"><p class="plain">每人交五份，一共收了一千三百六十五份，就能反推有二百七十三人交钱。再从头生人数里减去他们，就得到二万二千。</p><div class="formula">赎银 1,365 ÷ 每人 5 ＝ 多出 273 人</div></div>
+<p>若不另列任何人，并保持首尾两族不变，中间一项只能是 8,300。NIV 的译注确实列出这样的异读。若保留 8,600，则需解释为何另列 300。只算加法，首项改作 7,200 或末项改作 5,900 也行。这后两种仅是数学上可行的例子。</p>
+<p class="q">所有试算都保留原版正文。算式可以检验一项校勘建议是否自洽。它不能凭空生成支持某个读数的手稿。</p>
+<p class="more">看差额　<a href="开始阅读.html#number/gen04">雅各一家</a>　·　<a href="开始阅读.html#number/levites">利未各族</a></p>
+<p class="source">参读　<a href="https://bible.usccb.org/bible/exodus/1">USCCB · 出 1:5 译注</a>　<a href="https://www.biblegateway.com/passage/?search=Numbers+3%3A28&amp;version=NIV%3BESV%3BKJV">NIV · 民 3:28 译注</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Reconciliation.household">Reconciliation.household</a><a href="开始阅读.html#proof/Reconciliation.ledger">Reconciliation.ledger</a><a href="开始阅读.html#proof/Reconciliation.levite_options">Reconciliation.levite_options</a><a href="开始阅读.html#proof/Reconciliation.other_clans">Reconciliation.other_clans</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>57</b></div></footer>
+        </section>
+<section id="kings" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>四　数字与校勘</b></header>
+        <div class="sheet-body"><h1>两位王的年龄和铜海的容量</h1>
+        <p class="lead">同一个数值分歧，可以问三个不同的问题。能不能精确相等？有没有文献支持另一种读法？若只当近似数，至少要允许多大偏差？</p>
+<div class="data"><table><thead><tr><th>项目</th><th>本版一处</th><th>本版另一处</th></tr></thead><tbody><tr><td>亚哈谢登基</td><td><a href="开始阅读.html#bible/2KI%208%3A26">王下 8:26</a>　22 岁</td><td><a href="开始阅读.html#bible/2CH%2022%3A2">代下 22:2</a>　42 岁</td></tr><tr><td>约雅斤登基</td><td><a href="开始阅读.html#bible/2KI%2024%3A8">王下 24:8</a>　18 岁</td><td><a href="开始阅读.html#bible/2CH%2036%3A9">代下 36:9</a>　8 岁</td></tr><tr><td>铜海可容</td><td><a href="开始阅读.html#bible/1KI%207%3A26">王上 7:26</a>　2,000 罢特</td><td><a href="开始阅读.html#bible/2CH%204%3A5">代下 4:5</a>　3,000 罢特</td></tr></tbody></table></div>
+<h2>两种强度的证据</h2>
+<p>若父亲约兰三十二岁登基，在位八年，按 <a href="开始阅读.html#bible/2CH%2021%3A20">代下 21:20</a> 估计去世时约四十岁。允许上下差一岁，并按儿子紧接继位、届时年纪须小于父亲终年计算，两个候选中只有二十二岁合适。译注也列有二十二岁的文本见证。</p>
+<p>约雅斤一题只固定《列王纪下》的十八岁，再要求同次登基年龄相等。另一处若在八岁和十八岁中选，就只余十八岁。这个推论明显依赖固定哪一端。异读的根据另见译注。</p>
+<h2>容量需要另外的解释</h2>
+<p>两个中文句子都用了“可容”。若主张有使用容量与最大容量之分，还需要给出区分的证据，且使用量须为最大量的三分之二。若只求同一个近似值，双方至少各允许相差 500，才会第一次在 2,500 相遇。</p>
+<div class="eq"><p class="plain">例如两个记载相差十，若都允许偏离同一个真值五，就能在中间碰上。若只许各差四，两边还隔着二。</p><div class="formula">共同容差的下限　＝　两读数之差的绝对值除以二，向上取整</div></div>
+<p class="source">参读　<a href="https://www.biblegateway.com/passage/?search=2+Chronicles+22%3A2&amp;version=NIV">NIV · 代下 22:2 译注</a>　<a href="https://www.biblegateway.com/passage/?search=2Chr.36.9&amp;version=ESV%3BNIV">ESV、NIV · 代下 36:9 译注</a>　<a href="https://classic.net.bible.org/verse.php?book=2ch&amp;chapter=4&amp;verse=5">NET · 代下 4:5 注</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Reconciliation.least_radius">Reconciliation.least_radius</a><a href="开始阅读.html#proof/Reconciliation.ahaziah">Reconciliation.ahaziah</a><a href="开始阅读.html#proof/Reconciliation.accession">Reconciliation.accession</a><a href="开始阅读.html#proof/Reconciliation.sea_ratio">Reconciliation.sea_ratio</a><a href="开始阅读.html#proof/Reconciliation.sea_minimum">Reconciliation.sea_minimum</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>58</b></div></footer>
+        </section>
+<section id="rolls" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>四　数字与校勘</b></header>
+        <div class="sheet-body"><h1>名册漏掉了谁</h1>
+        <p class="lead">两张表相差多少人？这道题若只看末行总计，可能把两笔方向相反的变动抵消掉。若想知道究竟是谁，还得回到名字。</p>
+<div class="data"><table class="nums"><thead><tr><th>大卫数点人数</th><th>以色列</th><th>犹大</th><th>两栏相加</th></tr></thead><tbody><tr><td><a href="开始阅读.html#bible/2SA%2024%3A9">撒下 24:9</a></td><td>800,000</td><td>500,000</td><td>1,300,000</td></tr><tr><td><a href="开始阅读.html#bible/1CH%2021%3A5">代上 21:5</a></td><td>1,100,000</td><td>470,000</td><td>1,570,000</td></tr><tr><td>有方向的变化</td><td>＋300,000</td><td>−30,000</td><td>＋270,000</td></tr></tbody></table></div>
+<p>若两栏可分开比较，一栏升一栏降。“两边都只多算了一些人”无法解释这种变化。逐栏绝对变动至少为 330,000 个计数单位。一个人若换栏会涉及两处，不能据此断定是这么多不同的人。</p>
+<h2>归回的人</h2>
+<p><a href="开始阅读.html#bible/EZR%202%3A64-65">拉 2:64-65</a> 和 <a href="开始阅读.html#bible/NEH%207%3A66-67">尼 7:66-67</a> 都记会众 42,360 人。分项相加分别为 29,818 与 31,089。假定都在同一批人内，各自不重复计人。若有 s 人两份都列，合起来列出的就是 60,907 减去 s，不能超过共同总数。</p>
+<div class="eq"><p class="plain">两份名单至少有 18,547 人重合。每比这个下限多重合一人，总数中就要多出一位两张名单都没写到的人。</p><div class="formula">18,547 ≤ s ≤ 29,818　　两边都漏列的人数 ＝ s − 18,547</div></div>
+<p>中间每个人数都排得出来。若合起来没有漏掉任何人，重合数就只能是 18,547。两处另记仆婢同为 7,337 人，歌者分别 200 和 245 人。即使把这两笔加回，各自也都填不满差额。</p>
+<p class="q">名单的范围、重叠和遗漏是待证的历史问题。上述结果只刻画给定读法下能成立的数量关系。</p>
+<p class="more">核对　<a href="开始阅读.html#number/parallel4">数点</a>　·　<a href="开始阅读.html#number/parallel6">歌者</a>　·　<a href="开始阅读.html#number/returnEzra">以斯拉</a>　·　<a href="开始阅读.html#number/returnNeh">尼希米</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Reconciliation.no_uniform_enlargement">Reconciliation.no_uniform_enlargement</a><a href="开始阅读.html#proof/Reconciliation.census_cost">Reconciliation.census_cost</a><a href="开始阅读.html#proof/Reconciliation.singers">Reconciliation.singers</a><a href="开始阅读.html#proof/Reconciliation.overlap">Reconciliation.overlap</a><a href="开始阅读.html#proof/Reconciliation.exhausted">Reconciliation.exhausted</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>59</b></div></footer>
+        </section>
+<section id="bridge" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>神先爱我们，这句话改变了什么</h1>
+        <blockquote class="quote">神差他独生子到世间来，使我们借着他得生，　神爱我们的心在此就显明了。 不是我们爱　神，乃是　神爱我们，差他的儿子为我们的罪作了挽回祭，这就是爱了。 亲爱的[弟兄]啊，　神既是这样爱我们，我们也当彼此相爱。<cite><a href="开始阅读.html#bible/1JN%204%3A9-11">约一 4:9-11</a></cite></blockquote>
+<p>读这三节，可以发现“爱”在句中有不同位置。先是神向人所做的事，再是对这件事的认识，最后才是人向人的责任。若只保留最后一句，读者很容易以为爱只是另加的一条行为限制。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A　领受，差子与挽回的见证，B　承认，神先这样爱了我们，C　回应，我们也当彼此相爱" viewBox="0 0 660 92" class="row"><title>A　领受，差子与挽回的见证，B　承认，神先这样爱了我们，C　回应，我们也当彼此相爱</title><defs><marker id="arrlove" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6e897d"/></marker></defs><rect x="5.0" y="5" width="195.33333333333334" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="102.66666666666667" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">A　领受</text><text x="102.66666666666667" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">差子与挽回的见证</text><path d="M203.33333333333334 45 L228.33333333333334 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrlove)"/><rect x="232.33333333333334" y="5" width="195.33333333333334" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="330.0" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">B　承认</text><text x="330.0" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">神先这样爱了我们</text><path d="M430.6666666666667 45 L455.6666666666667 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrlove)"/><rect x="459.6666666666667" y="5" width="195.33333333333334" height="80" rx="4" fill="#faeee6" stroke="#a43d21" stroke-width=".7"/><text x="557.3333333333334" y="39" text-anchor="middle" font-size="16" fill="#a43d21" font-weight="600">C　回应</text><text x="557.3333333333334" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">我们也当彼此相爱</text></svg><figcaption>在 D03 中把三步分开。第一步涉及对见证的领受，第二步承认这显明神的先爱，第三步承认自己的责任。</figcaption></figure>
+<h2>一条有效的推论，可以有几种读者</h2>
+<p>从 A 推 B，从 B 推 C，就能从 A 推 C。若不另说某人已经领受，下面四种情形都允许。表中“是”指当事人承认这一项。每一行的条件推论都成立。</p>
+<div class="data"><table><thead><tr><th>A　领受</th><th>B　承认先爱</th><th>C　承认责任</th><th>一句可能的说明</th></tr></thead><tbody><tr><td>否</td><td>否</td><td>否</td><td>我还没有接受这份见证。</td></tr><tr><td>否</td><td>否</td><td>是</td><td>我出于其他理由承认这责任。</td></tr><tr><td>否</td><td>是</td><td>是</td><td>我承认先爱，尚未接受这段完整表述。</td></tr><tr><td>是</td><td>是</td><td>是</td><td>我接受见证，并承认这也是我的责任。</td></tr></tbody></table></div>
+<p>Lean 验证了比三列真值表更强的结论。固定整份 265 题的任何可行答卷，这四行都能放回去。只需改动第 153、154、155 位。读者认同推论，并不自动表示他已经踏出第一步。</p>
+<p class="more">阅读　<a href="开始阅读.html#case/D03">约翰一书的两步推理</a>　·　<a href="开始阅读.html#cup">改变领受与回应</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Readings.D03_audit">Readings.D03_audit</a><a href="开始阅读.html#proof/Response.keep">Response.keep</a><a href="开始阅读.html#proof/Response.rows">Response.rows</a><a href="开始阅读.html#proof/Union.models">Union.models</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>60</b></div></footer>
+        </section>
+<section id="articles" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>三十一项究竟是怎样数的</h1>
+        <p class="lead">采用一份关于尼西亚—君士坦丁堡信经的研读提纲，按话题分为 31 项。教会中另有不同分段和表达。这里的编号只是本项目的查阅顺序。</p>
+<p>每项挑一个可以说清真假的具体问题。譬如“圣灵赐生命”，这里问的是在已接受所列应许、内住和复活条件后，能不能对每一位在所论范围中的人得到结论。要求这个范围有人，免得所有人都不符合条件。</p>
+<h2>导读原来把困难放在哪里</h2>
+<div class="data"><table><thead><tr><th>研读入口</th><th>主题数</th><th>优先核对</th></tr></thead><tbody><tr><td>条件推导</td><td>8</td><td>哪些结论在所给结构下必然成立</td></tr><tr><td>经文见证</td><td>13</td><td>一项叙述或应许是怎样进入前提的</td></tr><tr><td>信经解释</td><td>6</td><td>怎样从经文语言走到本体、关系和教会</td></tr><tr><td>解释待定</td><td>4</td><td>同一用语允许哪些不同的进一步解释</td></tr></tbody></table></div>
+<p>以上分类说明从哪里读起。现在四类都有明确的条件定理。同一条定理里可以同时用到经文、形上学假定和逻辑推演。另列五项门徒生活的应用，不另加进信经主题总数。</p>
+<h2>如何看下面两页</h2>
+<p>左栏是研读主题，右栏是验过的具体结论的简写。逐项使用的定义、前提、158 次正文定位和保留问题，都可在同名互动卡片查到。31 条结论用同一份解释，且已构造出能满足它们的模型。</p>
+<p class="q"><strong>证明了多少条完整教义？</strong> 若要求只用数学公理、无需神学和历史前提，当前完成数为零。若要求把每个主题里一条界定清楚的条件结论写成 Lean 定理并同时满足，则是 31 项。</p>
+<p class="source">参读　<a href="https://www.oikoumene.org/resources/documents/nicene-constantinopolitan-creed">普世教会协会 · 信经文本</a>　<a href="https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/artcile_3.index.html">《天主教教理》论道成肉身</a></p>
+<p class="more">研读　<a href="开始阅读.html#faith">查看全部主题和生活应用</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Creed.inventory">Creed.inventory</a><a href="开始阅读.html#proof/Creed.together">Creed.together</a><a href="开始阅读.html#proof/Creed.inhabited">Creed.inhabited</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>61</b></div></footer>
+        </section>
+<section id="first-list" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>从创造到安葬　01–16</h1>
+        <p class="lead">前面称“道”，后来称“子”或“耶稣”，凭什么说的是同一位？每一项都有自己的条件。先读右栏的大意，想知道用到了哪些条件，再查对应题号。</p>
+<div class="data"><table><thead><tr><th>研读主题</th><th>各题条件都成立时，能推出什么</th></tr></thead><tbody><tr><td><a href="开始阅读.html#topic/01">01　独一的神</a></td><td>共同根源只有一个。各位格同有这本体，在每个可能世界它都存在。</td></tr><tr><td><a href="开始阅读.html#topic/02">02　称神为父</a></td><td>祷告从一人传给另一人，大家所称的“父”仍是同一位。</td></tr><tr><td><a href="开始阅读.html#topic/03">03　全能与知识</a></td><td>凭根源所见能答出有关世界的是非题。各人可有的机会也都能保留。</td></tr><tr><td><a href="开始阅读.html#topic/04">04　可见与不可见</a></td><td>看得见和看不见的受造物中，都有藉子而成的例子。受造物有别于根源。</td></tr><tr><td><a href="开始阅读.html#topic/05">05　独一的主</a></td><td>说“耶稣”和“道”指的是同一位，只有他是这里说的受生者。</td></tr><tr><td><a href="开始阅读.html#topic/06">06　独生与万世以前</a></td><td>每个所考察的世界里都有子。世界以前，子已经与父同享荣耀。</td></tr><tr><td><a href="开始阅读.html#topic/07">07　光与光辉</a></td><td>只看子所显出的像，也足以分清所考察的每一种世界。</td></tr><tr><td><a href="开始阅读.html#topic/08">08　同一本体</a></td><td>父、子、灵是互不相同的三位。没有第四位，三位同有一个本体。</td></tr><tr><td><a href="开始阅读.html#topic/09">09　受生与受造</a></td><td>子是受生的。他的本体不在受造物之列。</td></tr><tr><td><a href="开始阅读.html#topic/10">10　万物藉子而有</a></td><td>无论最初造的还是后来才有的，每一样受造物都藉子而有。</td></tr><tr><td><a href="开始阅读.html#topic/11">11　为人的救恩</a></td><td>对每位托付给他的人，耶稣都愿使他复起、得生命，也能补足所需。</td></tr><tr><td><a href="开始阅读.html#topic/12">12　降生</a></td><td>童贞女马利亚所怀与所生的是同一位。这次怀孕出于圣灵。</td></tr><tr><td><a href="开始阅读.html#topic/13">13　成为人</a></td><td>同一位耶稣既是神也是人。神性永恒，人性有开端。</td></tr><tr><td><a href="开始阅读.html#topic/14">14　一位中保</a></td><td>只有耶稣能承担这里列出的全部需要。他同时具有神性和人性。</td></tr><tr><td><a href="开始阅读.html#topic/15">15　受难</a></td><td>判决、钉十字架、死亡、安葬，说的都是他，次序也对得上。</td></tr><tr><td><a href="开始阅读.html#topic/16">16　为罪与安葬</a></td><td>按这里对仆人经文的读法，为罪而死的正是后来被安葬的那一位。</td></tr></tbody></table></div>
+<p class="q">例如第 15 项核对的是叙述内部的身份与次序。彼拉多的名字、年代和判令须从叙述与史料进入。公式里只有判令这一角色的标记，不会自己生成罗马官员的姓名。</p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Articles.article01">Articles.article01</a><a href="开始阅读.html#proof/Articles.article08">Articles.article08</a><a href="开始阅读.html#proof/Articles.article12">Articles.article12</a><a href="开始阅读.html#proof/Articles.article14">Articles.article14</a><a href="开始阅读.html#proof/Articles.article15">Articles.article15</a><a href="开始阅读.html#proof/Articles.article16">Articles.article16</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>62</b></div></footer>
+        </section>
+<section id="last-list" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>从复活到新创造　17–31</h1>
+        <p class="lead">读到“所有人”，先问这句话讲的是谁。第 23 项说有圣灵住在里面的人，第 30 项说死者，第 31 项说蒙接纳的人。他们是不是同一群人，还要另查。</p>
+<div class="data"><table><thead><tr><th>研读主题</th><th>各题条件都成立时，能推出什么</th></tr></thead><tbody><tr><td><a href="开始阅读.html#topic/17">17　第三日复活</a></td><td>在所列证据和日期条件下，耶稣死后第一次重新活着是在第三日。</td></tr><tr><td><a href="开始阅读.html#topic/18">18　胜过死亡</a></td><td>受死当天，他按人性死，按神性活。从第三日起，他按人性持续活着。</td></tr><tr><td><a href="开始阅读.html#topic/19">19　升天与右边</a></td><td>升天、就座、得王位和后来显现的，都是耶稣。</td></tr><tr><td><a href="开始阅读.html#topic/20">20　审判</a></td><td>活人、死人都在受审者之中。审判他们每个人的都是耶稣。</td></tr><tr><td><a href="开始阅读.html#topic/21">21　国度无穷</a></td><td>按这里的传位规则，从升天那天起，不论往后查哪一天，耶稣仍在位。</td></tr><tr><td><a href="开始阅读.html#topic/22">22　圣灵与主</a></td><td>保惠师就是圣灵，与子有别。圣灵被称作主，也有另一位被称作主。</td></tr><tr><td><a href="开始阅读.html#topic/23">23　赐生命</a></td><td>照这里给出的应许，凡有圣灵住在他里面的，父都藉圣灵使他复生。</td></tr><tr><td><a href="开始阅读.html#topic/24">24　从父出与差遣</a></td><td>既从父出来、又由子差遣的只有一位，就是这里所说的保惠师。</td></tr><tr><td><a href="开始阅读.html#topic/25">25　敬拜与荣耀</a></td><td>若同一本体应同受敬拜，按所给条件，父、子、灵都受敬拜和荣耀。</td></tr><tr><td><a href="开始阅读.html#topic/26">26　借先知说话</a></td><td>先知受圣灵感动而说的话，按这里的传法传下来，仍可说出自圣灵。</td></tr><tr><td><a href="开始阅读.html#topic/27">27　独一的教会</a></td><td>成员领受的恩赐可以不同。他们同属一个身体，并没有第二个共同身体。</td></tr><tr><td><a href="开始阅读.html#topic/28">28　根基与差遣</a></td><td>每位成员都分别为圣，差遣能追到使徒。所列各处都有人奉差前往。</td></tr><tr><td><a href="开始阅读.html#topic/29">29　一洗与赦罪</a></td><td>全体成员受的是同一种洗礼。成员中凡悔改的都蒙赦免。</td></tr><tr><td><a href="开始阅读.html#topic/30">30　死人复活</a></td><td>在所说的死者中，每个人都听见呼唤、出来、复起。</td></tr><tr><td><a href="开始阅读.html#topic/31">31　来世生命</a></td><td>新时期从主再来时或其后开始。蒙接纳的人一直活着，旧日的痛苦过去了。</td></tr></tbody></table></div>
+<p class="q">第 30 项与第 31 项可以同时成立，却仍留下“每个人是否最终蒙接纳”。第 24 项也容许继续讨论圣灵与子的发出关系。保留问题是为了把较强的解释另行检验。</p>
+<p class="more">继续试验　<a href="开始阅读.html#tests">逐项变动九个附加条件</a>　·　<a href="开始阅读.html#focus/G12">领受与结局</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Articles.article17">Articles.article17</a><a href="开始阅读.html#proof/Articles.article21">Articles.article21</a><a href="开始阅读.html#proof/Articles.article24">Articles.article24</a><a href="开始阅读.html#proof/Articles.article27">Articles.article27</a><a href="开始阅读.html#proof/Articles.article30">Articles.article30</a><a href="开始阅读.html#proof/Articles.article31">Articles.article31</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>63</b></div></footer>
+        </section>
+<section id="checks" class="sheet small">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>把九个附加条件逐个关掉</h1>
+        <p class="lead">另定一项较强的任务。要求当前解释符合检验情境和报告，同一报告的每个可行解释都肯定复活，且前两页的 31 条结论全部成立。何时恰好能做到？</p>
+<p>先固定一套解释。它本身已经包含本体、差遣、生命历程、经文和教会等实质设定。Lean 证明，在这个范围内，较强任务成立当且仅当以下九项同时成立。</p>
+<div class="data"><table><thead><tr><th>检查</th><th>检验的具体内容</th></tr></thead><tbody><tr><td>01　观测相容</td><td>这份答卷符合 597 条前提，报告与事情发生与否的判断也不冲突。</td></tr><tr><td>02　保真界限</td><td>按容许的失误范围，不能把所有说“发生了”的报告全算作误报。</td></tr><tr><td>03　信息与能力</td><td>能分清世界，信息和机会都能各自合并，根源两方面都不能再增加。</td></tr><tr><td>04　像的保真</td><td>像不能区分的世界，源头也不能区分。</td></tr><tr><td>05　在位延续</td><td>若在相邻日失位，至少一天不活。连同不再死，这就排除失位。</td></tr><tr><td>06　称号共用</td><td>圣灵称主，另有不同的一位也称主。不要求一切称号都由本体决定。</td></tr><tr><td>07　敬拜依据</td><td>若本体相同，在敬拜这一判断上不能给出不同答案。</td></tr><tr><td>08　日期下界</td><td>受死隔天的安息日，在约定的时刻他确实还没有恢复生命。</td></tr><tr><td>09　日期上界</td><td>若确有复活，到探墓日那个时刻为止，他在死后至少又活过一次。</td></tr></tbody></table></div>
+<h2>有 512 种勾法，为什么只能实现 384 种</h2>
+<p>若 08 不成立，即已在安息日活着，09 就不可能再失败。最后两项只有三种组合。前七项每项都能过或不过，共 128 种勾法。每种再配三种日期结果，合计 2⁷ × 3，也就是 384 种。每一项都有仅它失败的反例。</p>
+<p class="q">这是在所定背景中逐项不可省的检查表。九项不是公理总数。把九项写成一句合取也不会减少论证的负担。</p>
+<p class="more">实验　<a href="开始阅读.html#tests/111111111">选择要撤掉的条件</a>　·　<a href="开始阅读.html#topic/22">比共用称号更强的读法</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Requirements.criterion">Requirements.criterion</a><a href="开始阅读.html#proof/Requirements.stronger_than_needed">Requirements.stronger_than_needed</a><a href="开始阅读.html#proof/Combinations.count">Combinations.count</a><a href="开始阅读.html#proof/Combinations.cannot_drop">Combinations.cannot_drop</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>64</b></div></footer>
+        </section>
+<section id="projection" class="sheet loose">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>信经能让 265 题多确定几道</h1>
+        <p class="lead">我们原先有 265 道经文题，其中 32 道没有定论。把 31 项信经结论都放进来，还能多答出几道？在这一版连接方式下，答案是<strong>零道</strong>。</p>
+<h2>为什么会这样</h2>
+<p>想象两份表格。第一张逐题记下我们怎样读经文。第二张记录关于位格、教会、日历等的具体解释。两张表里有些问题明确共用同一个答案，有些只是名字看着像。</p>
+<p>暂时拿掉主论证里的两条理由，留下 597 条。这时“基督已经复活”还可以填是或否。若要第二张表也通过检验，第 17 项就会要求第一张表上的复活事件为真。</p>
+<div class="eq"><p class="plain">如果第一张表符合这 597 条要求，且复活这一格填了“是”，我们总能把第二张表填完。其他已经填好的回答都不必动。</p><div class="formula">能补齐第二张表　⇔　满足 597 条且复活事件为真</div></div>
+<p>现在把那两条理由放回去，回到 599 条。复活这一格本来就只能填“是”。所以添上第二张表，原先能交的答卷依然全部能交。那 32 道开放题一道也没有减少。</p>
+<h2>用一个具体问题试试</h2>
+<p>信经第 30 项谈所有死者复起。经文题 R07 也提到死人复活。如果两边各用各的名单，各有各的召唤，电脑不会因为中文看着相似就把它们认成同一件事。</p>
+<p class="q">这个结果暴露了我们这套翻译的局限。下一页会让两处使用同一批死者和同一次召唤，再看结论。这一步需要解释为什么这样读经。</p>
+<p class="more">回看　<a href="#how-many">原始答卷</a>　·　<a href="#close">精读规则</a>　·　<a href="#checks">较强任务</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Extension.projection">Extension.projection</a><a href="开始阅读.html#proof/Extension.conservative">Extension.conservative</a><a href="开始阅读.html#proof/Extension.answer_space">Extension.answer_space</a><a href="开始阅读.html#proof/Extension.trial_answers">Extension.trial_answers</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>65</b></div></footer>
+        </section>
+<section id="integrated" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>同一位主、同一份见证与同一杯水</h1>
+        <p class="lead">我们可以要求对同一个模型逐项检查。凡需要谈复活的地方，事件共用同一个判断，生命历程共用一条时间线。谈到人怎样回应，也回到这份经文赋值。</p>
+<h2>这一次接通了哪些内容</h2>
+<p>在精读解释下，T01、T07、C08 使用信经模型的生成结构与共同根据。把意志归给创造者仍是附加假设。R07 使用同一批死者。G12 把领受、得救与最终蒙接纳对齐，这是本次选读。D13 用两项断言作示例，第一项确实指向同一复活事件，第二项留给另外的证据。</p>
+<p>所有 8 种精读答卷都能同时满足 31 条信经结论、599 条前提和上述联系。若取领受的那一行，先按身份不明时的要求分好水，后按可执行的承诺保护所有可达者，前后都能保持各一份。</p>
+<figure class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="来源与生命，同一位主体，报告与解释，同一份赋值，领受与责任，承认应当，分配与兑现，保障两人的份额" viewBox="0 0 660 92" class="row"><title>来源与生命，同一位主体，报告与解释，同一份赋值，领受与责任，承认应当，分配与兑现，保障两人的份额</title><defs><marker id="arrunion" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6e897d"/></marker></defs><rect x="5.0" y="5" width="138.5" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="74.25" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">来源与生命</text><text x="74.25" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">同一位主体</text><path d="M146.5 45 L171.5 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrunion)"/><rect x="175.5" y="5" width="138.5" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="244.75" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">报告与解释</text><text x="244.75" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">同一份赋值</text><path d="M317.0 45 L342.0 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrunion)"/><rect x="346.0" y="5" width="138.5" height="80" rx="4" fill="#ecf2ea" stroke="#116756" stroke-width=".7"/><text x="415.25" y="39" text-anchor="middle" font-size="16" fill="#116756" font-weight="600">领受与责任</text><text x="415.25" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">承认应当</text><path d="M487.5 45 L512.5 45" fill="none" stroke="#6e897d" stroke-width="1.2" marker-end="url(#arrunion)"/><rect x="516.5" y="5" width="138.5" height="80" rx="4" fill="#faeee6" stroke="#a43d21" stroke-width=".7"/><text x="585.75" y="39" text-anchor="middle" font-size="16" fill="#a43d21" font-weight="600">分配与兑现</text><text x="585.75" y="64" text-anchor="middle" font-size="13" fill="#143b39" font-weight="500">保障两人的份额</text></svg><figcaption>从报告到事件要付出保真条件。从责任到行动要付出承诺和能力条件。这两处都能单独检查。</figcaption></figure>
+<h2>哪些事情仍可以变化</h2>
+<p>每份答卷都有四种领受与回应状态。对每一种，模型又允许灵与子有或没有另加的发出关系。先固定例子中再临的时间。八份答卷，每份有四种回应，每种回应各配两种发出关系，所以一共是 8 × 4 × 2 ＝ 64 种。再临的时刻还可任意推后，即使把升天日固定不动。</p>
+<p class="q">64 只是这几项观察的组合数。把范围缩到本次明确联结的内容，能同时检验原来分开的几条论证。其余处境各异的比喻、人物和例子仍分别解释。</p>
+<p class="more">试验　<a href="开始阅读.html#cup">把答卷、领受与分水放在一起</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Concordance.anchors">Concordance.anchors</a><a href="开始阅读.html#proof/Concordance.all_sheets">Concordance.all_sheets</a><a href="开始阅读.html#proof/Concordance.realize">Concordance.realize</a><a href="开始阅读.html#proof/Experiment.precise">Experiment.precise</a><a href="开始阅读.html#proof/Experiment.counts">Experiment.counts</a><a href="开始阅读.html#proof/Union.integrated">Union.integrated</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>66</b></div></footer>
+        </section>
+<section id="actions" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>五　合在一起</b></header>
+        <div class="sheet-body"><h1>只改一个回答，水去了哪里</h1>
+        <p class="lead">选定一份精读答卷。两位读者都认可同一条条件推论，都没有接受这个例子里论证的第一步。其一已从别处承认彼此相爱的责任，另一位尚未承认。</p>
+<div class="data"><table><thead><tr><th>固定与改动</th><th>读者甲</th><th>读者乙</th></tr></thead><tbody><tr><td>31 项信经结论</td><td>全部成立</td><td>全部成立</td></tr><tr><td>265 道经文题</td><td>同一份答卷</td><td>同一份答卷</td></tr><tr><td>807 个位置中的另外 806 个</td><td>逐项相同</td><td>逐项相同</td></tr><tr><td>第 155 位　承认彼此相爱的责任</td><td>是</td><td>否</td></tr><tr><td>身份揭晓前的分法</td><td>各一份</td><td>各一份</td></tr><tr><td>身份揭晓后，自己与另一人</td><td>1 与 1</td><td>2 与 0</td></tr></tbody></table></div>
+<h2>差别究竟从哪里来</h2>
+<p>两人都在允许的分法中为自己保留最多的水。这里明确规定，把承认的责任作为不得降低份额的承诺，并能从自己这边传到对方。在甲的规则下，拿走对方的一份已经不被允许。乙的规则中没有这种保障。于是各自的最优选择都是唯一的。</p>
+<p>这个例子排除了一个强猜想。即使给出全部这些问题的答案，也不能替人决定如何回应。相同的道理，若没有约定承诺如何生效，口头承认也不能保证实际分水。</p>
+<p class="q"><strong>切勿据此给现实中的人贴标签。</strong> 这里的行动者只追求自己的份额。现实中的人即便没有作出某项宣认，也可能出于怜悯、友情或公义给人水。模型没有否认这些理由。</p>
+<p class="more">试验　<a href="开始阅读.html#cup">查看相差一项的两个模型</a>　·　<a href="#flexible">若不事先承诺</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Concordance.twins">Concordance.twins</a><a href="开始阅读.html#proof/Concordance.actions">Concordance.actions</a><a href="开始阅读.html#proof/Union.distribution">Union.distribution</a><a href="开始阅读.html#proof/Union.cup">Union.cup</a><a href="开始阅读.html#proof/Union.exact_test">Union.exact_test</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>67</b></div></footer>
+        </section>
+<section id="verify" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>附　复验与边界</b></header>
+        <div class="sheet-body"><h1>怎样知道程序真的检查过</h1>
+        <p class="lead">本地文件夹保留了原始版本、人工解释、自动生成的逐题材料、数学定义、证明和本机检查日志。只读正文时，直接打开“开始阅读.html”即可。</p>
+<h2>从原文到证明</h2>
+<p>先点开经文论证，核对引文上下文和前提标签。再看公式中的“若”“并且”“所有人”是否符合你愿意接受的解释。最后点定理名。定理冒号以后是所要证明的命题，证明体和用到的定义都可查看。</p>
+<div class="data"><table><thead><tr><th>本机检查</th><th>本次结果</th></tr></thead><tbody><tr><td>Lean 4.14.0 具名定理</td><td>132 个模块，共 1,421 条。一般定理与辅助引理 1098 条。</td></tr><tr><td>逐题和数字证书</td><td>经文题 265 项，数值关系 58 项。另检查 1,189 章。</td></tr><tr><td>重新交给内核检查</td><td>6,526 个安全声明，其中有 2,907 个定理常量。</td></tr><tr><td>依赖与反向测试</td><td>没有新增逻辑公理。故意写错的 33 项均被拒绝。</td></tr></tbody></table></div>
+<h2>三个容易误读的数字</h2>
+<p>具名定理里有 268 条在依赖表中不使用逻辑公理。其他定理可用 Lean 标准基础中的命题外延、选择和商类型原理。这个统计不数定理参数和结构字段里的神学条件。内核还检查了编译器生成的辅助定理，故定理常量数大于具名定理数。</p>
+<p>在装有指定 Lean 和 Python 的电脑上运行“一键复验.cmd”，可从空构建目录重复核对。检查器还会试送若干故意错误的说法，例如将“空墓”单独当成已经复活。若错误断言意外通过，验证就会停止。</p>
+<p class="q">机器能检查一段推理有没有跳步。汉语语句是否译对、见证是否可信、哪一种神学解释最适当，仍请读者查核。</p>
+<p class="source">参读　<a href="https://lean-lang.org/doc/reference/latest/">Lean 语言参考手册</a>　<a href="https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/">Lean 官方教程 · 公理与计算</a></p>
+<p class="more">查看　<a href="开始阅读.html#proof">源码和依赖</a>　·　<a href="开始阅读.html#results">按问题查阅结果</a></p></div>
+        <footer class="sheet-foot">
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>68</b></div></footer>
+        </section>
+<section id="end" class="sheet ">
+        <header class="top"><a href="#cover"><i class="sign"></i>从「我」到邻舍</a><b>结　回到那杯水</b></header>
+        <div class="sheet-body"><h1>那一杯水留给谁</h1>
+        <p class="lead">刚开始，我以为只要把「我」刻画得足够清楚，那一杯水就会自己找到该去的地方。</p>
+<p>我们确实发现了一些不随名字改变的性质。一个起点经过两种运算，在所定规则下，只能生成三个彼此有别的位置。一个人完全照自己的利益打算，在某种无知与评价条件下，也必须给每个位置同样的份额。这些结论都可以证明，也都能指出是哪条条件在起作用。</p>
+<p>我们还发现，若准许我等到看清自己是谁以后才行动，完全相同的起点可以产生另一种选择。我可以设计一条谁都能使用的规则，却让每个人都只照顾自己。对称在这里没有替人发出爱的命令。</p>
+<h2>经文把问题带回一件事</h2>
+<blockquote class="quote">我们爱，因为　神先爱我们。<cite><a href="开始阅读.html#bible/1JN%204%3A19">约一 4:19</a></cite></blockquote>
+<p>这句话把目光从我的结构移向一个先于我的行动。要对它作出回应，就要追问这个“他”是谁，这份爱怎样显明，见证能否信赖。沿着这条线追下去，我们能看见所用的每一条理由，知道换掉哪一条，哪一步就走不通。</p>
+<p>我们的工作还没有从数学中认出历史上的耶稣，没有证明整本圣经的历史断言，也没有把信心化成定理。它已经能把许多模糊的“当然如此”变成可重做的论证，把几种貌似无从置疑的推论变成可以亲手检查的反例。</p>
+<h2>还有一个问题留给我</h2>
+<p>倘若我相信自己先蒙了爱，承认这份责任，手中也确实有水，我将怎样对待墙那边正在口渴的人？</p>
+<p class="more">返回　<a href="#opening">最初的问题</a>　·　<a href="#toc">目录</a>　·　<a href="开始阅读.html#home">互动实验</a></p></div>
+        <footer class="sheet-foot"><div class="refs"><span>LEAN 4</span><a href="开始阅读.html#proof/Generation.normal_forms">Generation.normal_forms</a><a href="开始阅读.html#proof/Union.after_receiving">Union.after_receiving</a><a href="开始阅读.html#proof/Concordance.actions">Concordance.actions</a></div>
+        <div class="base"><a href="#toc">道与证明　/　目录</a><b>69</b></div></footer>
+        </section></main><script>const sheets=[...document.querySelectorAll(".sheet")],ix=document.querySelector(".sticky span");
+        function mark(){
+          const i=sheets.findIndex(s=>s.getBoundingClientRect().bottom>innerHeight*.32);
+          ix.textContent="第 "+(i<0?sheets.length:i+1)+" 页 / "+sheets.length;
+        }
+        const btn=document.getElementById("math");
+        btn.onclick=()=>{
+          const at=sheets.find(s=>s.getBoundingClientRect().bottom>innerHeight*.32);
+          const y=at?.getBoundingClientRect().top;
+          const mode=document.body.classList.toggle("plain-only");
+          btn.textContent=mode?"显示公式":"只读中文";
+          btn.setAttribute("aria-pressed",String(mode));
+          if(at)scrollBy({top:at.getBoundingClientRect().top-y,behavior:'instant'});
+          mark();
+        };
+        addEventListener("scroll",mark,{passive:true});mark();</script></body></html>

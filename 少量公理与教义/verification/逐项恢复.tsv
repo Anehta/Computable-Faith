@@ -1,0 +1,750 @@
+﻿组号	恢复哪一项	仍然不用	最短可行清单之一	含存在的项数	直收题数
+Z001	t01		N2538	33	27
+Z002	t02		N2538	33	27
+Z003	t03		N2538	33	27
+Z004	t06		N2538	33	27
+Z005	t07		N2538	33	27
+Z006	t11		N2538	33	27
+Z007	t12		N2538	33	27
+Z008	t13		N2538	33	27
+Z009	t14		N2538	33	27
+Z010	t15		N2538	33	27
+Z011	t16		N2538	33	27
+Z012	t19		N2538	33	27
+Z013	t20		N2538	33	27
+Z014	t21		N2538	33	27
+Z015	t24		N2538	33	27
+Z016	t25		N2538	33	27
+Z017	t26		N2538	33	27
+Z018	t27		N2538	33	27
+Z019	t28		N2538	33	27
+Z020	t29		N2538	33	27
+Z021	t30		N2538	33	27
+Z022	t31		N2538	33	27
+Z023	t10	W.via	N0018	33	28
+Z023	W.via	t10	N2538	33	27
+Z024	t04	W.visible	N2538	33	27
+Z024	W.visible	t04	N4218	35	26
+Z025	t04	W.invisible	N2538	33	27
+Z025	W.invisible	t04	N4218	35	26
+Z026	t04	t09 W.noSelf	N2538	33	27
+Z026	t09	t04 W.noSelf	N3378	35	27
+Z026	W.noSelf	t04 t09	N4218	35	26
+Z027	t17	L.rest	N2538	33	27
+Z027	L.rest	t17	N2658	34	26
+Z028	t17	t18 L.byThird	N2898	35	26
+Z028	t18	t17 L.byThird	N2658	34	26
+Z028	L.byThird	t17 t18	N3138	39	25
+Z029	t17	L.overlap t18	N2898	35	26
+Z029	L.overlap	t17 t18	N3138	39	25
+Z029	t18	t17 L.overlap	N2658	34	26
+Z030	t17	L.overlap link	N2538	33	27
+Z030	L.overlap	t17 link	N2778	36	26
+Z030	link	t17 L.overlap	N2658	34	26
+Z031	t17	L.change t18	N2898	35	26
+Z031	L.change	t17 t18	N3138	39	25
+Z031	t18	t17 L.change	N2658	34	26
+Z032	t17	L.change link	N2538	33	27
+Z032	L.change	t17 link	N2778	36	26
+Z032	link	t17 L.change	N2658	34	26
+Z033	t17	L.warning t18	N2898	35	26
+Z033	L.warning	t17 t18	N3138	39	25
+Z033	t18	t17 L.warning	N2658	34	26
+Z034	t17	L.warning link	N2538	33	27
+Z034	L.warning	t17 link	N2778	36	26
+Z034	link	t17 L.warning	N2658	34	26
+Z035	t18	L.livingGod	N2538	33	27
+Z035	L.livingGod	t18	N2898	35	26
+Z036	t18	L.endures	N2538	33	27
+Z036	L.endures	t18	N2898	35	26
+Z037	t18	L.embodiment start	N2538	33	27
+Z037	L.embodiment	t18 start	N2898	35	26
+Z037	start	t18 L.embodiment	N3018	35	26
+Z038	t23	L.guest	N2538	33	27
+Z038	L.guest	t23	N2598	34	26
+Z039	t23	L.raise	N2538	33	27
+Z039	L.raise	t23	N2598	34	26
+Z040	t22	U B	N2522	35	28
+Z040	U	t22 B	N2533	35	27
+Z040	B	t22 U	N2538	33	27
+Z041	t22	H.title	N2537	35	28
+Z041	H.title	t22	N2538	33	27
+Z042	A.title	S.report Q.first H.anointed	N2544	35	27
+Z042	S.report	A.title Q.first H.anointed	N2547	36	27
+Z042	Q.first	A.title S.report H.anointed	N2541	35	27
+Z042	H.anointed	A.title S.report Q.first	N2538	33	27
+Z043	A.title	S.report Q.first H.sole	N2544	35	27
+Z043	S.report	A.title Q.first H.sole	N2547	36	27
+Z043	Q.first	A.title S.report H.sole	N2541	35	27
+Z043	H.sole	A.title S.report Q.first	N2538	33	27
+Z044	A.title	S.report Q.transmitted H.anointed	N2544	35	27
+Z044	S.report	A.title Q.transmitted H.anointed	N2547	36	27
+Z044	Q.transmitted	A.title S.report H.anointed	N2541	35	27
+Z044	H.anointed	A.title S.report Q.transmitted	N2538	33	27
+Z045	A.title	S.report Q.transmitted H.sole	N2544	35	27
+Z045	S.report	A.title Q.transmitted H.sole	N2547	36	27
+Z045	Q.transmitted	A.title S.report H.sole	N2541	35	27
+Z045	H.sole	A.title S.report Q.transmitted	N2538	33	27
+Z046	A.title	S.report Q.sincere H.anointed	N2544	35	27
+Z046	S.report	A.title Q.sincere H.anointed	N2547	36	27
+Z046	Q.sincere	A.title S.report H.anointed	N2541	35	27
+Z046	H.anointed	A.title S.report Q.sincere	N2538	33	27
+Z047	A.title	S.report Q.sincere H.sole	N2544	35	27
+Z047	S.report	A.title Q.sincere H.sole	N2547	36	27
+Z047	Q.sincere	A.title S.report H.sole	N2541	35	27
+Z047	H.sole	A.title S.report Q.sincere	N2538	33	27
+Z048	A.title	S.report Q.correct H.anointed	N2544	35	27
+Z048	S.report	A.title Q.correct H.anointed	N2547	36	27
+Z048	Q.correct	A.title S.report H.anointed	N2541	35	27
+Z048	H.anointed	A.title S.report Q.correct	N2538	33	27
+Z049	A.title	S.report Q.correct H.sole	N2544	35	27
+Z049	S.report	A.title Q.correct H.sole	N2547	36	27
+Z049	Q.correct	A.title S.report H.sole	N2541	35	27
+Z049	H.sole	A.title S.report Q.correct	N2538	33	27
+Z050	A.title	S.accurate Q.first H.anointed	N2544	35	27
+Z050	S.accurate	A.title Q.first H.anointed	N2547	36	27
+Z050	Q.first	A.title S.accurate H.anointed	N2541	35	27
+Z050	H.anointed	A.title S.accurate Q.first	N2538	33	27
+Z051	A.title	S.accurate Q.first H.sole	N2544	35	27
+Z051	S.accurate	A.title Q.first H.sole	N2547	36	27
+Z051	Q.first	A.title S.accurate H.sole	N2541	35	27
+Z051	H.sole	A.title S.accurate Q.first	N2538	33	27
+Z052	A.title	S.accurate Q.transmitted H.anointed	N2544	35	27
+Z052	S.accurate	A.title Q.transmitted H.anointed	N2547	36	27
+Z052	Q.transmitted	A.title S.accurate H.anointed	N2541	35	27
+Z052	H.anointed	A.title S.accurate Q.transmitted	N2538	33	27
+Z053	A.title	S.accurate Q.transmitted H.sole	N2544	35	27
+Z053	S.accurate	A.title Q.transmitted H.sole	N2547	36	27
+Z053	Q.transmitted	A.title S.accurate H.sole	N2541	35	27
+Z053	H.sole	A.title S.accurate Q.transmitted	N2538	33	27
+Z054	A.title	S.accurate Q.sincere H.anointed	N2544	35	27
+Z054	S.accurate	A.title Q.sincere H.anointed	N2547	36	27
+Z054	Q.sincere	A.title S.accurate H.anointed	N2541	35	27
+Z054	H.anointed	A.title S.accurate Q.sincere	N2538	33	27
+Z055	A.title	S.accurate Q.sincere H.sole	N2544	35	27
+Z055	S.accurate	A.title Q.sincere H.sole	N2547	36	27
+Z055	Q.sincere	A.title S.accurate H.sole	N2541	35	27
+Z055	H.sole	A.title S.accurate Q.sincere	N2538	33	27
+Z056	A.title	S.accurate Q.correct H.anointed	N2544	35	27
+Z056	S.accurate	A.title Q.correct H.anointed	N2547	36	27
+Z056	Q.correct	A.title S.accurate H.anointed	N2541	35	27
+Z056	H.anointed	A.title S.accurate Q.correct	N2538	33	27
+Z057	A.title	S.accurate Q.correct H.sole	N2544	35	27
+Z057	S.accurate	A.title Q.correct H.sole	N2547	36	27
+Z057	Q.correct	A.title S.accurate H.sole	N2541	35	27
+Z057	H.sole	A.title S.accurate Q.correct	N2538	33	27
+Z058	A.title	S.criterion Q.first H.anointed	N2544	35	27
+Z058	S.criterion	A.title Q.first H.anointed	N2547	36	27
+Z058	Q.first	A.title S.criterion H.anointed	N2541	35	27
+Z058	H.anointed	A.title S.criterion Q.first	N2538	33	27
+Z059	A.title	S.criterion Q.first H.sole	N2544	35	27
+Z059	S.criterion	A.title Q.first H.sole	N2547	36	27
+Z059	Q.first	A.title S.criterion H.sole	N2541	35	27
+Z059	H.sole	A.title S.criterion Q.first	N2538	33	27
+Z060	A.title	S.criterion Q.transmitted H.anointed	N2544	35	27
+Z060	S.criterion	A.title Q.transmitted H.anointed	N2547	36	27
+Z060	Q.transmitted	A.title S.criterion H.anointed	N2541	35	27
+Z060	H.anointed	A.title S.criterion Q.transmitted	N2538	33	27
+Z061	A.title	S.criterion Q.transmitted H.sole	N2544	35	27
+Z061	S.criterion	A.title Q.transmitted H.sole	N2547	36	27
+Z061	Q.transmitted	A.title S.criterion H.sole	N2541	35	27
+Z061	H.sole	A.title S.criterion Q.transmitted	N2538	33	27
+Z062	A.title	S.criterion Q.sincere H.anointed	N2544	35	27
+Z062	S.criterion	A.title Q.sincere H.anointed	N2547	36	27
+Z062	Q.sincere	A.title S.criterion H.anointed	N2541	35	27
+Z062	H.anointed	A.title S.criterion Q.sincere	N2538	33	27
+Z063	A.title	S.criterion Q.sincere H.sole	N2544	35	27
+Z063	S.criterion	A.title Q.sincere H.sole	N2547	36	27
+Z063	Q.sincere	A.title S.criterion H.sole	N2541	35	27
+Z063	H.sole	A.title S.criterion Q.sincere	N2538	33	27
+Z064	A.title	S.criterion Q.correct H.anointed	N2544	35	27
+Z064	S.criterion	A.title Q.correct H.anointed	N2547	36	27
+Z064	Q.correct	A.title S.criterion H.anointed	N2541	35	27
+Z064	H.anointed	A.title S.criterion Q.correct	N2538	33	27
+Z065	A.title	S.criterion Q.correct H.sole	N2544	35	27
+Z065	S.criterion	A.title Q.correct H.sole	N2547	36	27
+Z065	Q.correct	A.title S.criterion H.sole	N2541	35	27
+Z065	H.sole	A.title S.criterion Q.correct	N2538	33	27
+Z066	A.title	S.sole Q.first H.anointed	N2544	35	27
+Z066	S.sole	A.title Q.first H.anointed	N2547	36	27
+Z066	Q.first	A.title S.sole H.anointed	N2541	35	27
+Z066	H.anointed	A.title S.sole Q.first	N2538	33	27
+Z067	A.title	S.sole Q.first H.sole	N2544	35	27
+Z067	S.sole	A.title Q.first H.sole	N2547	36	27
+Z067	Q.first	A.title S.sole H.sole	N2541	35	27
+Z067	H.sole	A.title S.sole Q.first	N2538	33	27
+Z068	A.title	S.sole Q.transmitted H.anointed	N2544	35	27
+Z068	S.sole	A.title Q.transmitted H.anointed	N2547	36	27
+Z068	Q.transmitted	A.title S.sole H.anointed	N2541	35	27
+Z068	H.anointed	A.title S.sole Q.transmitted	N2538	33	27
+Z069	A.title	S.sole Q.transmitted H.sole	N2544	35	27
+Z069	S.sole	A.title Q.transmitted H.sole	N2547	36	27
+Z069	Q.transmitted	A.title S.sole H.sole	N2541	35	27
+Z069	H.sole	A.title S.sole Q.transmitted	N2538	33	27
+Z070	A.title	S.sole Q.sincere H.anointed	N2544	35	27
+Z070	S.sole	A.title Q.sincere H.anointed	N2547	36	27
+Z070	Q.sincere	A.title S.sole H.anointed	N2541	35	27
+Z070	H.anointed	A.title S.sole Q.sincere	N2538	33	27
+Z071	A.title	S.sole Q.sincere H.sole	N2544	35	27
+Z071	S.sole	A.title Q.sincere H.sole	N2547	36	27
+Z071	Q.sincere	A.title S.sole H.sole	N2541	35	27
+Z071	H.sole	A.title S.sole Q.sincere	N2538	33	27
+Z072	A.title	S.sole Q.correct H.anointed	N2544	35	27
+Z072	S.sole	A.title Q.correct H.anointed	N2547	36	27
+Z072	Q.correct	A.title S.sole H.anointed	N2541	35	27
+Z072	H.anointed	A.title S.sole Q.correct	N2538	33	27
+Z073	A.title	S.sole Q.correct H.sole	N2544	35	27
+Z073	S.sole	A.title Q.correct H.sole	N2547	36	27
+Z073	Q.correct	A.title S.sole H.sole	N2541	35	27
+Z073	H.sole	A.title S.sole Q.correct	N2538	33	27
+Z074	A.title	S.promise Q.first H.anointed	N2544	35	27
+Z074	S.promise	A.title Q.first H.anointed	N2547	36	27
+Z074	Q.first	A.title S.promise H.anointed	N2541	35	27
+Z074	H.anointed	A.title S.promise Q.first	N2538	33	27
+Z075	A.title	S.promise Q.first H.sole	N2544	35	27
+Z075	S.promise	A.title Q.first H.sole	N2547	36	27
+Z075	Q.first	A.title S.promise H.sole	N2541	35	27
+Z075	H.sole	A.title S.promise Q.first	N2538	33	27
+Z076	A.title	S.promise Q.transmitted H.anointed	N2544	35	27
+Z076	S.promise	A.title Q.transmitted H.anointed	N2547	36	27
+Z076	Q.transmitted	A.title S.promise H.anointed	N2541	35	27
+Z076	H.anointed	A.title S.promise Q.transmitted	N2538	33	27
+Z077	A.title	S.promise Q.transmitted H.sole	N2544	35	27
+Z077	S.promise	A.title Q.transmitted H.sole	N2547	36	27
+Z077	Q.transmitted	A.title S.promise H.sole	N2541	35	27
+Z077	H.sole	A.title S.promise Q.transmitted	N2538	33	27
+Z078	A.title	S.promise Q.sincere H.anointed	N2544	35	27
+Z078	S.promise	A.title Q.sincere H.anointed	N2547	36	27
+Z078	Q.sincere	A.title S.promise H.anointed	N2541	35	27
+Z078	H.anointed	A.title S.promise Q.sincere	N2538	33	27
+Z079	A.title	S.promise Q.sincere H.sole	N2544	35	27
+Z079	S.promise	A.title Q.sincere H.sole	N2547	36	27
+Z079	Q.sincere	A.title S.promise H.sole	N2541	35	27
+Z079	H.sole	A.title S.promise Q.sincere	N2538	33	27
+Z080	A.title	S.promise Q.correct H.anointed	N2544	35	27
+Z080	S.promise	A.title Q.correct H.anointed	N2547	36	27
+Z080	Q.correct	A.title S.promise H.anointed	N2541	35	27
+Z080	H.anointed	A.title S.promise Q.correct	N2538	33	27
+Z081	A.title	S.promise Q.correct H.sole	N2544	35	27
+Z081	S.promise	A.title Q.correct H.sole	N2547	36	27
+Z081	Q.correct	A.title S.promise H.sole	N2541	35	27
+Z081	H.sole	A.title S.promise Q.correct	N2538	33	27
+Z082	A.introduce	S.report Q.first H.anointed	N2544	35	27
+Z082	S.report	A.introduce Q.first H.anointed	N2547	36	27
+Z082	Q.first	A.introduce S.report H.anointed	N2541	35	27
+Z082	H.anointed	A.introduce S.report Q.first	N2538	33	27
+Z083	A.introduce	S.report Q.first H.sole	N2544	35	27
+Z083	S.report	A.introduce Q.first H.sole	N2547	36	27
+Z083	Q.first	A.introduce S.report H.sole	N2541	35	27
+Z083	H.sole	A.introduce S.report Q.first	N2538	33	27
+Z084	A.introduce	S.report Q.transmitted H.anointed	N2544	35	27
+Z084	S.report	A.introduce Q.transmitted H.anointed	N2547	36	27
+Z084	Q.transmitted	A.introduce S.report H.anointed	N2541	35	27
+Z084	H.anointed	A.introduce S.report Q.transmitted	N2538	33	27
+Z085	A.introduce	S.report Q.transmitted H.sole	N2544	35	27
+Z085	S.report	A.introduce Q.transmitted H.sole	N2547	36	27
+Z085	Q.transmitted	A.introduce S.report H.sole	N2541	35	27
+Z085	H.sole	A.introduce S.report Q.transmitted	N2538	33	27
+Z086	A.introduce	S.report Q.sincere H.anointed	N2544	35	27
+Z086	S.report	A.introduce Q.sincere H.anointed	N2547	36	27
+Z086	Q.sincere	A.introduce S.report H.anointed	N2541	35	27
+Z086	H.anointed	A.introduce S.report Q.sincere	N2538	33	27
+Z087	A.introduce	S.report Q.sincere H.sole	N2544	35	27
+Z087	S.report	A.introduce Q.sincere H.sole	N2547	36	27
+Z087	Q.sincere	A.introduce S.report H.sole	N2541	35	27
+Z087	H.sole	A.introduce S.report Q.sincere	N2538	33	27
+Z088	A.introduce	S.report Q.correct H.anointed	N2544	35	27
+Z088	S.report	A.introduce Q.correct H.anointed	N2547	36	27
+Z088	Q.correct	A.introduce S.report H.anointed	N2541	35	27
+Z088	H.anointed	A.introduce S.report Q.correct	N2538	33	27
+Z089	A.introduce	S.report Q.correct H.sole	N2544	35	27
+Z089	S.report	A.introduce Q.correct H.sole	N2547	36	27
+Z089	Q.correct	A.introduce S.report H.sole	N2541	35	27
+Z089	H.sole	A.introduce S.report Q.correct	N2538	33	27
+Z090	A.introduce	S.accurate Q.first H.anointed	N2544	35	27
+Z090	S.accurate	A.introduce Q.first H.anointed	N2547	36	27
+Z090	Q.first	A.introduce S.accurate H.anointed	N2541	35	27
+Z090	H.anointed	A.introduce S.accurate Q.first	N2538	33	27
+Z091	A.introduce	S.accurate Q.first H.sole	N2544	35	27
+Z091	S.accurate	A.introduce Q.first H.sole	N2547	36	27
+Z091	Q.first	A.introduce S.accurate H.sole	N2541	35	27
+Z091	H.sole	A.introduce S.accurate Q.first	N2538	33	27
+Z092	A.introduce	S.accurate Q.transmitted H.anointed	N2544	35	27
+Z092	S.accurate	A.introduce Q.transmitted H.anointed	N2547	36	27
+Z092	Q.transmitted	A.introduce S.accurate H.anointed	N2541	35	27
+Z092	H.anointed	A.introduce S.accurate Q.transmitted	N2538	33	27
+Z093	A.introduce	S.accurate Q.transmitted H.sole	N2544	35	27
+Z093	S.accurate	A.introduce Q.transmitted H.sole	N2547	36	27
+Z093	Q.transmitted	A.introduce S.accurate H.sole	N2541	35	27
+Z093	H.sole	A.introduce S.accurate Q.transmitted	N2538	33	27
+Z094	A.introduce	S.accurate Q.sincere H.anointed	N2544	35	27
+Z094	S.accurate	A.introduce Q.sincere H.anointed	N2547	36	27
+Z094	Q.sincere	A.introduce S.accurate H.anointed	N2541	35	27
+Z094	H.anointed	A.introduce S.accurate Q.sincere	N2538	33	27
+Z095	A.introduce	S.accurate Q.sincere H.sole	N2544	35	27
+Z095	S.accurate	A.introduce Q.sincere H.sole	N2547	36	27
+Z095	Q.sincere	A.introduce S.accurate H.sole	N2541	35	27
+Z095	H.sole	A.introduce S.accurate Q.sincere	N2538	33	27
+Z096	A.introduce	S.accurate Q.correct H.anointed	N2544	35	27
+Z096	S.accurate	A.introduce Q.correct H.anointed	N2547	36	27
+Z096	Q.correct	A.introduce S.accurate H.anointed	N2541	35	27
+Z096	H.anointed	A.introduce S.accurate Q.correct	N2538	33	27
+Z097	A.introduce	S.accurate Q.correct H.sole	N2544	35	27
+Z097	S.accurate	A.introduce Q.correct H.sole	N2547	36	27
+Z097	Q.correct	A.introduce S.accurate H.sole	N2541	35	27
+Z097	H.sole	A.introduce S.accurate Q.correct	N2538	33	27
+Z098	A.introduce	S.criterion Q.first H.anointed	N2544	35	27
+Z098	S.criterion	A.introduce Q.first H.anointed	N2547	36	27
+Z098	Q.first	A.introduce S.criterion H.anointed	N2541	35	27
+Z098	H.anointed	A.introduce S.criterion Q.first	N2538	33	27
+Z099	A.introduce	S.criterion Q.first H.sole	N2544	35	27
+Z099	S.criterion	A.introduce Q.first H.sole	N2547	36	27
+Z099	Q.first	A.introduce S.criterion H.sole	N2541	35	27
+Z099	H.sole	A.introduce S.criterion Q.first	N2538	33	27
+Z100	A.introduce	S.criterion Q.transmitted H.anointed	N2544	35	27
+Z100	S.criterion	A.introduce Q.transmitted H.anointed	N2547	36	27
+Z100	Q.transmitted	A.introduce S.criterion H.anointed	N2541	35	27
+Z100	H.anointed	A.introduce S.criterion Q.transmitted	N2538	33	27
+Z101	A.introduce	S.criterion Q.transmitted H.sole	N2544	35	27
+Z101	S.criterion	A.introduce Q.transmitted H.sole	N2547	36	27
+Z101	Q.transmitted	A.introduce S.criterion H.sole	N2541	35	27
+Z101	H.sole	A.introduce S.criterion Q.transmitted	N2538	33	27
+Z102	A.introduce	S.criterion Q.sincere H.anointed	N2544	35	27
+Z102	S.criterion	A.introduce Q.sincere H.anointed	N2547	36	27
+Z102	Q.sincere	A.introduce S.criterion H.anointed	N2541	35	27
+Z102	H.anointed	A.introduce S.criterion Q.sincere	N2538	33	27
+Z103	A.introduce	S.criterion Q.sincere H.sole	N2544	35	27
+Z103	S.criterion	A.introduce Q.sincere H.sole	N2547	36	27
+Z103	Q.sincere	A.introduce S.criterion H.sole	N2541	35	27
+Z103	H.sole	A.introduce S.criterion Q.sincere	N2538	33	27
+Z104	A.introduce	S.criterion Q.correct H.anointed	N2544	35	27
+Z104	S.criterion	A.introduce Q.correct H.anointed	N2547	36	27
+Z104	Q.correct	A.introduce S.criterion H.anointed	N2541	35	27
+Z104	H.anointed	A.introduce S.criterion Q.correct	N2538	33	27
+Z105	A.introduce	S.criterion Q.correct H.sole	N2544	35	27
+Z105	S.criterion	A.introduce Q.correct H.sole	N2547	36	27
+Z105	Q.correct	A.introduce S.criterion H.sole	N2541	35	27
+Z105	H.sole	A.introduce S.criterion Q.correct	N2538	33	27
+Z106	A.introduce	S.sole Q.first H.anointed	N2544	35	27
+Z106	S.sole	A.introduce Q.first H.anointed	N2547	36	27
+Z106	Q.first	A.introduce S.sole H.anointed	N2541	35	27
+Z106	H.anointed	A.introduce S.sole Q.first	N2538	33	27
+Z107	A.introduce	S.sole Q.first H.sole	N2544	35	27
+Z107	S.sole	A.introduce Q.first H.sole	N2547	36	27
+Z107	Q.first	A.introduce S.sole H.sole	N2541	35	27
+Z107	H.sole	A.introduce S.sole Q.first	N2538	33	27
+Z108	A.introduce	S.sole Q.transmitted H.anointed	N2544	35	27
+Z108	S.sole	A.introduce Q.transmitted H.anointed	N2547	36	27
+Z108	Q.transmitted	A.introduce S.sole H.anointed	N2541	35	27
+Z108	H.anointed	A.introduce S.sole Q.transmitted	N2538	33	27
+Z109	A.introduce	S.sole Q.transmitted H.sole	N2544	35	27
+Z109	S.sole	A.introduce Q.transmitted H.sole	N2547	36	27
+Z109	Q.transmitted	A.introduce S.sole H.sole	N2541	35	27
+Z109	H.sole	A.introduce S.sole Q.transmitted	N2538	33	27
+Z110	A.introduce	S.sole Q.sincere H.anointed	N2544	35	27
+Z110	S.sole	A.introduce Q.sincere H.anointed	N2547	36	27
+Z110	Q.sincere	A.introduce S.sole H.anointed	N2541	35	27
+Z110	H.anointed	A.introduce S.sole Q.sincere	N2538	33	27
+Z111	A.introduce	S.sole Q.sincere H.sole	N2544	35	27
+Z111	S.sole	A.introduce Q.sincere H.sole	N2547	36	27
+Z111	Q.sincere	A.introduce S.sole H.sole	N2541	35	27
+Z111	H.sole	A.introduce S.sole Q.sincere	N2538	33	27
+Z112	A.introduce	S.sole Q.correct H.anointed	N2544	35	27
+Z112	S.sole	A.introduce Q.correct H.anointed	N2547	36	27
+Z112	Q.correct	A.introduce S.sole H.anointed	N2541	35	27
+Z112	H.anointed	A.introduce S.sole Q.correct	N2538	33	27
+Z113	A.introduce	S.sole Q.correct H.sole	N2544	35	27
+Z113	S.sole	A.introduce Q.correct H.sole	N2547	36	27
+Z113	Q.correct	A.introduce S.sole H.sole	N2541	35	27
+Z113	H.sole	A.introduce S.sole Q.correct	N2538	33	27
+Z114	A.introduce	S.promise Q.first H.anointed	N2544	35	27
+Z114	S.promise	A.introduce Q.first H.anointed	N2547	36	27
+Z114	Q.first	A.introduce S.promise H.anointed	N2541	35	27
+Z114	H.anointed	A.introduce S.promise Q.first	N2538	33	27
+Z115	A.introduce	S.promise Q.first H.sole	N2544	35	27
+Z115	S.promise	A.introduce Q.first H.sole	N2547	36	27
+Z115	Q.first	A.introduce S.promise H.sole	N2541	35	27
+Z115	H.sole	A.introduce S.promise Q.first	N2538	33	27
+Z116	A.introduce	S.promise Q.transmitted H.anointed	N2544	35	27
+Z116	S.promise	A.introduce Q.transmitted H.anointed	N2547	36	27
+Z116	Q.transmitted	A.introduce S.promise H.anointed	N2541	35	27
+Z116	H.anointed	A.introduce S.promise Q.transmitted	N2538	33	27
+Z117	A.introduce	S.promise Q.transmitted H.sole	N2544	35	27
+Z117	S.promise	A.introduce Q.transmitted H.sole	N2547	36	27
+Z117	Q.transmitted	A.introduce S.promise H.sole	N2541	35	27
+Z117	H.sole	A.introduce S.promise Q.transmitted	N2538	33	27
+Z118	A.introduce	S.promise Q.sincere H.anointed	N2544	35	27
+Z118	S.promise	A.introduce Q.sincere H.anointed	N2547	36	27
+Z118	Q.sincere	A.introduce S.promise H.anointed	N2541	35	27
+Z118	H.anointed	A.introduce S.promise Q.sincere	N2538	33	27
+Z119	A.introduce	S.promise Q.sincere H.sole	N2544	35	27
+Z119	S.promise	A.introduce Q.sincere H.sole	N2547	36	27
+Z119	Q.sincere	A.introduce S.promise H.sole	N2541	35	27
+Z119	H.sole	A.introduce S.promise Q.sincere	N2538	33	27
+Z120	A.introduce	S.promise Q.correct H.anointed	N2544	35	27
+Z120	S.promise	A.introduce Q.correct H.anointed	N2547	36	27
+Z120	Q.correct	A.introduce S.promise H.anointed	N2541	35	27
+Z120	H.anointed	A.introduce S.promise Q.correct	N2538	33	27
+Z121	A.introduce	S.promise Q.correct H.sole	N2544	35	27
+Z121	S.promise	A.introduce Q.correct H.sole	N2547	36	27
+Z121	Q.correct	A.introduce S.promise H.sole	N2541	35	27
+Z121	H.sole	A.introduce S.promise Q.correct	N2538	33	27
+Z122	A.encounter	S.report Q.first H.anointed	N2544	35	27
+Z122	S.report	A.encounter Q.first H.anointed	N2547	36	27
+Z122	Q.first	A.encounter S.report H.anointed	N2541	35	27
+Z122	H.anointed	A.encounter S.report Q.first	N2538	33	27
+Z123	A.encounter	S.report Q.first H.sole	N2544	35	27
+Z123	S.report	A.encounter Q.first H.sole	N2547	36	27
+Z123	Q.first	A.encounter S.report H.sole	N2541	35	27
+Z123	H.sole	A.encounter S.report Q.first	N2538	33	27
+Z124	A.encounter	S.report Q.transmitted H.anointed	N2544	35	27
+Z124	S.report	A.encounter Q.transmitted H.anointed	N2547	36	27
+Z124	Q.transmitted	A.encounter S.report H.anointed	N2541	35	27
+Z124	H.anointed	A.encounter S.report Q.transmitted	N2538	33	27
+Z125	A.encounter	S.report Q.transmitted H.sole	N2544	35	27
+Z125	S.report	A.encounter Q.transmitted H.sole	N2547	36	27
+Z125	Q.transmitted	A.encounter S.report H.sole	N2541	35	27
+Z125	H.sole	A.encounter S.report Q.transmitted	N2538	33	27
+Z126	A.encounter	S.report Q.sincere H.anointed	N2544	35	27
+Z126	S.report	A.encounter Q.sincere H.anointed	N2547	36	27
+Z126	Q.sincere	A.encounter S.report H.anointed	N2541	35	27
+Z126	H.anointed	A.encounter S.report Q.sincere	N2538	33	27
+Z127	A.encounter	S.report Q.sincere H.sole	N2544	35	27
+Z127	S.report	A.encounter Q.sincere H.sole	N2547	36	27
+Z127	Q.sincere	A.encounter S.report H.sole	N2541	35	27
+Z127	H.sole	A.encounter S.report Q.sincere	N2538	33	27
+Z128	A.encounter	S.report Q.correct H.anointed	N2544	35	27
+Z128	S.report	A.encounter Q.correct H.anointed	N2547	36	27
+Z128	Q.correct	A.encounter S.report H.anointed	N2541	35	27
+Z128	H.anointed	A.encounter S.report Q.correct	N2538	33	27
+Z129	A.encounter	S.report Q.correct H.sole	N2544	35	27
+Z129	S.report	A.encounter Q.correct H.sole	N2547	36	27
+Z129	Q.correct	A.encounter S.report H.sole	N2541	35	27
+Z129	H.sole	A.encounter S.report Q.correct	N2538	33	27
+Z130	A.encounter	S.accurate Q.first H.anointed	N2544	35	27
+Z130	S.accurate	A.encounter Q.first H.anointed	N2547	36	27
+Z130	Q.first	A.encounter S.accurate H.anointed	N2541	35	27
+Z130	H.anointed	A.encounter S.accurate Q.first	N2538	33	27
+Z131	A.encounter	S.accurate Q.first H.sole	N2544	35	27
+Z131	S.accurate	A.encounter Q.first H.sole	N2547	36	27
+Z131	Q.first	A.encounter S.accurate H.sole	N2541	35	27
+Z131	H.sole	A.encounter S.accurate Q.first	N2538	33	27
+Z132	A.encounter	S.accurate Q.transmitted H.anointed	N2544	35	27
+Z132	S.accurate	A.encounter Q.transmitted H.anointed	N2547	36	27
+Z132	Q.transmitted	A.encounter S.accurate H.anointed	N2541	35	27
+Z132	H.anointed	A.encounter S.accurate Q.transmitted	N2538	33	27
+Z133	A.encounter	S.accurate Q.transmitted H.sole	N2544	35	27
+Z133	S.accurate	A.encounter Q.transmitted H.sole	N2547	36	27
+Z133	Q.transmitted	A.encounter S.accurate H.sole	N2541	35	27
+Z133	H.sole	A.encounter S.accurate Q.transmitted	N2538	33	27
+Z134	A.encounter	S.accurate Q.sincere H.anointed	N2544	35	27
+Z134	S.accurate	A.encounter Q.sincere H.anointed	N2547	36	27
+Z134	Q.sincere	A.encounter S.accurate H.anointed	N2541	35	27
+Z134	H.anointed	A.encounter S.accurate Q.sincere	N2538	33	27
+Z135	A.encounter	S.accurate Q.sincere H.sole	N2544	35	27
+Z135	S.accurate	A.encounter Q.sincere H.sole	N2547	36	27
+Z135	Q.sincere	A.encounter S.accurate H.sole	N2541	35	27
+Z135	H.sole	A.encounter S.accurate Q.sincere	N2538	33	27
+Z136	A.encounter	S.accurate Q.correct H.anointed	N2544	35	27
+Z136	S.accurate	A.encounter Q.correct H.anointed	N2547	36	27
+Z136	Q.correct	A.encounter S.accurate H.anointed	N2541	35	27
+Z136	H.anointed	A.encounter S.accurate Q.correct	N2538	33	27
+Z137	A.encounter	S.accurate Q.correct H.sole	N2544	35	27
+Z137	S.accurate	A.encounter Q.correct H.sole	N2547	36	27
+Z137	Q.correct	A.encounter S.accurate H.sole	N2541	35	27
+Z137	H.sole	A.encounter S.accurate Q.correct	N2538	33	27
+Z138	A.encounter	S.criterion Q.first H.anointed	N2544	35	27
+Z138	S.criterion	A.encounter Q.first H.anointed	N2547	36	27
+Z138	Q.first	A.encounter S.criterion H.anointed	N2541	35	27
+Z138	H.anointed	A.encounter S.criterion Q.first	N2538	33	27
+Z139	A.encounter	S.criterion Q.first H.sole	N2544	35	27
+Z139	S.criterion	A.encounter Q.first H.sole	N2547	36	27
+Z139	Q.first	A.encounter S.criterion H.sole	N2541	35	27
+Z139	H.sole	A.encounter S.criterion Q.first	N2538	33	27
+Z140	A.encounter	S.criterion Q.transmitted H.anointed	N2544	35	27
+Z140	S.criterion	A.encounter Q.transmitted H.anointed	N2547	36	27
+Z140	Q.transmitted	A.encounter S.criterion H.anointed	N2541	35	27
+Z140	H.anointed	A.encounter S.criterion Q.transmitted	N2538	33	27
+Z141	A.encounter	S.criterion Q.transmitted H.sole	N2544	35	27
+Z141	S.criterion	A.encounter Q.transmitted H.sole	N2547	36	27
+Z141	Q.transmitted	A.encounter S.criterion H.sole	N2541	35	27
+Z141	H.sole	A.encounter S.criterion Q.transmitted	N2538	33	27
+Z142	A.encounter	S.criterion Q.sincere H.anointed	N2544	35	27
+Z142	S.criterion	A.encounter Q.sincere H.anointed	N2547	36	27
+Z142	Q.sincere	A.encounter S.criterion H.anointed	N2541	35	27
+Z142	H.anointed	A.encounter S.criterion Q.sincere	N2538	33	27
+Z143	A.encounter	S.criterion Q.sincere H.sole	N2544	35	27
+Z143	S.criterion	A.encounter Q.sincere H.sole	N2547	36	27
+Z143	Q.sincere	A.encounter S.criterion H.sole	N2541	35	27
+Z143	H.sole	A.encounter S.criterion Q.sincere	N2538	33	27
+Z144	A.encounter	S.criterion Q.correct H.anointed	N2544	35	27
+Z144	S.criterion	A.encounter Q.correct H.anointed	N2547	36	27
+Z144	Q.correct	A.encounter S.criterion H.anointed	N2541	35	27
+Z144	H.anointed	A.encounter S.criterion Q.correct	N2538	33	27
+Z145	A.encounter	S.criterion Q.correct H.sole	N2544	35	27
+Z145	S.criterion	A.encounter Q.correct H.sole	N2547	36	27
+Z145	Q.correct	A.encounter S.criterion H.sole	N2541	35	27
+Z145	H.sole	A.encounter S.criterion Q.correct	N2538	33	27
+Z146	A.encounter	S.sole Q.first H.anointed	N2544	35	27
+Z146	S.sole	A.encounter Q.first H.anointed	N2547	36	27
+Z146	Q.first	A.encounter S.sole H.anointed	N2541	35	27
+Z146	H.anointed	A.encounter S.sole Q.first	N2538	33	27
+Z147	A.encounter	S.sole Q.first H.sole	N2544	35	27
+Z147	S.sole	A.encounter Q.first H.sole	N2547	36	27
+Z147	Q.first	A.encounter S.sole H.sole	N2541	35	27
+Z147	H.sole	A.encounter S.sole Q.first	N2538	33	27
+Z148	A.encounter	S.sole Q.transmitted H.anointed	N2544	35	27
+Z148	S.sole	A.encounter Q.transmitted H.anointed	N2547	36	27
+Z148	Q.transmitted	A.encounter S.sole H.anointed	N2541	35	27
+Z148	H.anointed	A.encounter S.sole Q.transmitted	N2538	33	27
+Z149	A.encounter	S.sole Q.transmitted H.sole	N2544	35	27
+Z149	S.sole	A.encounter Q.transmitted H.sole	N2547	36	27
+Z149	Q.transmitted	A.encounter S.sole H.sole	N2541	35	27
+Z149	H.sole	A.encounter S.sole Q.transmitted	N2538	33	27
+Z150	A.encounter	S.sole Q.sincere H.anointed	N2544	35	27
+Z150	S.sole	A.encounter Q.sincere H.anointed	N2547	36	27
+Z150	Q.sincere	A.encounter S.sole H.anointed	N2541	35	27
+Z150	H.anointed	A.encounter S.sole Q.sincere	N2538	33	27
+Z151	A.encounter	S.sole Q.sincere H.sole	N2544	35	27
+Z151	S.sole	A.encounter Q.sincere H.sole	N2547	36	27
+Z151	Q.sincere	A.encounter S.sole H.sole	N2541	35	27
+Z151	H.sole	A.encounter S.sole Q.sincere	N2538	33	27
+Z152	A.encounter	S.sole Q.correct H.anointed	N2544	35	27
+Z152	S.sole	A.encounter Q.correct H.anointed	N2547	36	27
+Z152	Q.correct	A.encounter S.sole H.anointed	N2541	35	27
+Z152	H.anointed	A.encounter S.sole Q.correct	N2538	33	27
+Z153	A.encounter	S.sole Q.correct H.sole	N2544	35	27
+Z153	S.sole	A.encounter Q.correct H.sole	N2547	36	27
+Z153	Q.correct	A.encounter S.sole H.sole	N2541	35	27
+Z153	H.sole	A.encounter S.sole Q.correct	N2538	33	27
+Z154	A.encounter	S.promise Q.first H.anointed	N2544	35	27
+Z154	S.promise	A.encounter Q.first H.anointed	N2547	36	27
+Z154	Q.first	A.encounter S.promise H.anointed	N2541	35	27
+Z154	H.anointed	A.encounter S.promise Q.first	N2538	33	27
+Z155	A.encounter	S.promise Q.first H.sole	N2544	35	27
+Z155	S.promise	A.encounter Q.first H.sole	N2547	36	27
+Z155	Q.first	A.encounter S.promise H.sole	N2541	35	27
+Z155	H.sole	A.encounter S.promise Q.first	N2538	33	27
+Z156	A.encounter	S.promise Q.transmitted H.anointed	N2544	35	27
+Z156	S.promise	A.encounter Q.transmitted H.anointed	N2547	36	27
+Z156	Q.transmitted	A.encounter S.promise H.anointed	N2541	35	27
+Z156	H.anointed	A.encounter S.promise Q.transmitted	N2538	33	27
+Z157	A.encounter	S.promise Q.transmitted H.sole	N2544	35	27
+Z157	S.promise	A.encounter Q.transmitted H.sole	N2547	36	27
+Z157	Q.transmitted	A.encounter S.promise H.sole	N2541	35	27
+Z157	H.sole	A.encounter S.promise Q.transmitted	N2538	33	27
+Z158	A.encounter	S.promise Q.sincere H.anointed	N2544	35	27
+Z158	S.promise	A.encounter Q.sincere H.anointed	N2547	36	27
+Z158	Q.sincere	A.encounter S.promise H.anointed	N2541	35	27
+Z158	H.anointed	A.encounter S.promise Q.sincere	N2538	33	27
+Z159	A.encounter	S.promise Q.sincere H.sole	N2544	35	27
+Z159	S.promise	A.encounter Q.sincere H.sole	N2547	36	27
+Z159	Q.sincere	A.encounter S.promise H.sole	N2541	35	27
+Z159	H.sole	A.encounter S.promise Q.sincere	N2538	33	27
+Z160	A.encounter	S.promise Q.correct H.anointed	N2544	35	27
+Z160	S.promise	A.encounter Q.correct H.anointed	N2547	36	27
+Z160	Q.correct	A.encounter S.promise H.anointed	N2541	35	27
+Z160	H.anointed	A.encounter S.promise Q.correct	N2538	33	27
+Z161	A.encounter	S.promise Q.correct H.sole	N2544	35	27
+Z161	S.promise	A.encounter Q.correct H.sole	N2547	36	27
+Z161	Q.correct	A.encounter S.promise H.sole	N2541	35	27
+Z161	H.sole	A.encounter S.promise Q.correct	N2538	33	27
+Z162	A.reliable	S.report Q.first H.anointed	N2544	35	27
+Z162	S.report	A.reliable Q.first H.anointed	N2547	36	27
+Z162	Q.first	A.reliable S.report H.anointed	N2541	35	27
+Z162	H.anointed	A.reliable S.report Q.first	N2538	33	27
+Z163	A.reliable	S.report Q.first H.sole	N2544	35	27
+Z163	S.report	A.reliable Q.first H.sole	N2547	36	27
+Z163	Q.first	A.reliable S.report H.sole	N2541	35	27
+Z163	H.sole	A.reliable S.report Q.first	N2538	33	27
+Z164	A.reliable	S.report Q.transmitted H.anointed	N2544	35	27
+Z164	S.report	A.reliable Q.transmitted H.anointed	N2547	36	27
+Z164	Q.transmitted	A.reliable S.report H.anointed	N2541	35	27
+Z164	H.anointed	A.reliable S.report Q.transmitted	N2538	33	27
+Z165	A.reliable	S.report Q.transmitted H.sole	N2544	35	27
+Z165	S.report	A.reliable Q.transmitted H.sole	N2547	36	27
+Z165	Q.transmitted	A.reliable S.report H.sole	N2541	35	27
+Z165	H.sole	A.reliable S.report Q.transmitted	N2538	33	27
+Z166	A.reliable	S.report Q.sincere H.anointed	N2544	35	27
+Z166	S.report	A.reliable Q.sincere H.anointed	N2547	36	27
+Z166	Q.sincere	A.reliable S.report H.anointed	N2541	35	27
+Z166	H.anointed	A.reliable S.report Q.sincere	N2538	33	27
+Z167	A.reliable	S.report Q.sincere H.sole	N2544	35	27
+Z167	S.report	A.reliable Q.sincere H.sole	N2547	36	27
+Z167	Q.sincere	A.reliable S.report H.sole	N2541	35	27
+Z167	H.sole	A.reliable S.report Q.sincere	N2538	33	27
+Z168	A.reliable	S.report Q.correct H.anointed	N2544	35	27
+Z168	S.report	A.reliable Q.correct H.anointed	N2547	36	27
+Z168	Q.correct	A.reliable S.report H.anointed	N2541	35	27
+Z168	H.anointed	A.reliable S.report Q.correct	N2538	33	27
+Z169	A.reliable	S.report Q.correct H.sole	N2544	35	27
+Z169	S.report	A.reliable Q.correct H.sole	N2547	36	27
+Z169	Q.correct	A.reliable S.report H.sole	N2541	35	27
+Z169	H.sole	A.reliable S.report Q.correct	N2538	33	27
+Z170	A.reliable	S.accurate Q.first H.anointed	N2544	35	27
+Z170	S.accurate	A.reliable Q.first H.anointed	N2547	36	27
+Z170	Q.first	A.reliable S.accurate H.anointed	N2541	35	27
+Z170	H.anointed	A.reliable S.accurate Q.first	N2538	33	27
+Z171	A.reliable	S.accurate Q.first H.sole	N2544	35	27
+Z171	S.accurate	A.reliable Q.first H.sole	N2547	36	27
+Z171	Q.first	A.reliable S.accurate H.sole	N2541	35	27
+Z171	H.sole	A.reliable S.accurate Q.first	N2538	33	27
+Z172	A.reliable	S.accurate Q.transmitted H.anointed	N2544	35	27
+Z172	S.accurate	A.reliable Q.transmitted H.anointed	N2547	36	27
+Z172	Q.transmitted	A.reliable S.accurate H.anointed	N2541	35	27
+Z172	H.anointed	A.reliable S.accurate Q.transmitted	N2538	33	27
+Z173	A.reliable	S.accurate Q.transmitted H.sole	N2544	35	27
+Z173	S.accurate	A.reliable Q.transmitted H.sole	N2547	36	27
+Z173	Q.transmitted	A.reliable S.accurate H.sole	N2541	35	27
+Z173	H.sole	A.reliable S.accurate Q.transmitted	N2538	33	27
+Z174	A.reliable	S.accurate Q.sincere H.anointed	N2544	35	27
+Z174	S.accurate	A.reliable Q.sincere H.anointed	N2547	36	27
+Z174	Q.sincere	A.reliable S.accurate H.anointed	N2541	35	27
+Z174	H.anointed	A.reliable S.accurate Q.sincere	N2538	33	27
+Z175	A.reliable	S.accurate Q.sincere H.sole	N2544	35	27
+Z175	S.accurate	A.reliable Q.sincere H.sole	N2547	36	27
+Z175	Q.sincere	A.reliable S.accurate H.sole	N2541	35	27
+Z175	H.sole	A.reliable S.accurate Q.sincere	N2538	33	27
+Z176	A.reliable	S.accurate Q.correct H.anointed	N2544	35	27
+Z176	S.accurate	A.reliable Q.correct H.anointed	N2547	36	27
+Z176	Q.correct	A.reliable S.accurate H.anointed	N2541	35	27
+Z176	H.anointed	A.reliable S.accurate Q.correct	N2538	33	27
+Z177	A.reliable	S.accurate Q.correct H.sole	N2544	35	27
+Z177	S.accurate	A.reliable Q.correct H.sole	N2547	36	27
+Z177	Q.correct	A.reliable S.accurate H.sole	N2541	35	27
+Z177	H.sole	A.reliable S.accurate Q.correct	N2538	33	27
+Z178	A.reliable	S.criterion Q.first H.anointed	N2544	35	27
+Z178	S.criterion	A.reliable Q.first H.anointed	N2547	36	27
+Z178	Q.first	A.reliable S.criterion H.anointed	N2541	35	27
+Z178	H.anointed	A.reliable S.criterion Q.first	N2538	33	27
+Z179	A.reliable	S.criterion Q.first H.sole	N2544	35	27
+Z179	S.criterion	A.reliable Q.first H.sole	N2547	36	27
+Z179	Q.first	A.reliable S.criterion H.sole	N2541	35	27
+Z179	H.sole	A.reliable S.criterion Q.first	N2538	33	27
+Z180	A.reliable	S.criterion Q.transmitted H.anointed	N2544	35	27
+Z180	S.criterion	A.reliable Q.transmitted H.anointed	N2547	36	27
+Z180	Q.transmitted	A.reliable S.criterion H.anointed	N2541	35	27
+Z180	H.anointed	A.reliable S.criterion Q.transmitted	N2538	33	27
+Z181	A.reliable	S.criterion Q.transmitted H.sole	N2544	35	27
+Z181	S.criterion	A.reliable Q.transmitted H.sole	N2547	36	27
+Z181	Q.transmitted	A.reliable S.criterion H.sole	N2541	35	27
+Z181	H.sole	A.reliable S.criterion Q.transmitted	N2538	33	27
+Z182	A.reliable	S.criterion Q.sincere H.anointed	N2544	35	27
+Z182	S.criterion	A.reliable Q.sincere H.anointed	N2547	36	27
+Z182	Q.sincere	A.reliable S.criterion H.anointed	N2541	35	27
+Z182	H.anointed	A.reliable S.criterion Q.sincere	N2538	33	27
+Z183	A.reliable	S.criterion Q.sincere H.sole	N2544	35	27
+Z183	S.criterion	A.reliable Q.sincere H.sole	N2547	36	27
+Z183	Q.sincere	A.reliable S.criterion H.sole	N2541	35	27
+Z183	H.sole	A.reliable S.criterion Q.sincere	N2538	33	27
+Z184	A.reliable	S.criterion Q.correct H.anointed	N2544	35	27
+Z184	S.criterion	A.reliable Q.correct H.anointed	N2547	36	27
+Z184	Q.correct	A.reliable S.criterion H.anointed	N2541	35	27
+Z184	H.anointed	A.reliable S.criterion Q.correct	N2538	33	27
+Z185	A.reliable	S.criterion Q.correct H.sole	N2544	35	27
+Z185	S.criterion	A.reliable Q.correct H.sole	N2547	36	27
+Z185	Q.correct	A.reliable S.criterion H.sole	N2541	35	27
+Z185	H.sole	A.reliable S.criterion Q.correct	N2538	33	27
+Z186	A.reliable	S.sole Q.first H.anointed	N2544	35	27
+Z186	S.sole	A.reliable Q.first H.anointed	N2547	36	27
+Z186	Q.first	A.reliable S.sole H.anointed	N2541	35	27
+Z186	H.anointed	A.reliable S.sole Q.first	N2538	33	27
+Z187	A.reliable	S.sole Q.first H.sole	N2544	35	27
+Z187	S.sole	A.reliable Q.first H.sole	N2547	36	27
+Z187	Q.first	A.reliable S.sole H.sole	N2541	35	27
+Z187	H.sole	A.reliable S.sole Q.first	N2538	33	27
+Z188	A.reliable	S.sole Q.transmitted H.anointed	N2544	35	27
+Z188	S.sole	A.reliable Q.transmitted H.anointed	N2547	36	27
+Z188	Q.transmitted	A.reliable S.sole H.anointed	N2541	35	27
+Z188	H.anointed	A.reliable S.sole Q.transmitted	N2538	33	27
+Z189	A.reliable	S.sole Q.transmitted H.sole	N2544	35	27
+Z189	S.sole	A.reliable Q.transmitted H.sole	N2547	36	27
+Z189	Q.transmitted	A.reliable S.sole H.sole	N2541	35	27
+Z189	H.sole	A.reliable S.sole Q.transmitted	N2538	33	27
+Z190	A.reliable	S.sole Q.sincere H.anointed	N2544	35	27
+Z190	S.sole	A.reliable Q.sincere H.anointed	N2547	36	27
+Z190	Q.sincere	A.reliable S.sole H.anointed	N2541	35	27
+Z190	H.anointed	A.reliable S.sole Q.sincere	N2538	33	27
+Z191	A.reliable	S.sole Q.sincere H.sole	N2544	35	27
+Z191	S.sole	A.reliable Q.sincere H.sole	N2547	36	27
+Z191	Q.sincere	A.reliable S.sole H.sole	N2541	35	27
+Z191	H.sole	A.reliable S.sole Q.sincere	N2538	33	27
+Z192	A.reliable	S.sole Q.correct H.anointed	N2544	35	27
+Z192	S.sole	A.reliable Q.correct H.anointed	N2547	36	27
+Z192	Q.correct	A.reliable S.sole H.anointed	N2541	35	27
+Z192	H.anointed	A.reliable S.sole Q.correct	N2538	33	27
+Z193	A.reliable	S.sole Q.correct H.sole	N2544	35	27
+Z193	S.sole	A.reliable Q.correct H.sole	N2547	36	27
+Z193	Q.correct	A.reliable S.sole H.sole	N2541	35	27
+Z193	H.sole	A.reliable S.sole Q.correct	N2538	33	27
+Z194	A.reliable	S.promise Q.first H.anointed	N2544	35	27
+Z194	S.promise	A.reliable Q.first H.anointed	N2547	36	27
+Z194	Q.first	A.reliable S.promise H.anointed	N2541	35	27
+Z194	H.anointed	A.reliable S.promise Q.first	N2538	33	27
+Z195	A.reliable	S.promise Q.first H.sole	N2544	35	27
+Z195	S.promise	A.reliable Q.first H.sole	N2547	36	27
+Z195	Q.first	A.reliable S.promise H.sole	N2541	35	27
+Z195	H.sole	A.reliable S.promise Q.first	N2538	33	27
+Z196	A.reliable	S.promise Q.transmitted H.anointed	N2544	35	27
+Z196	S.promise	A.reliable Q.transmitted H.anointed	N2547	36	27
+Z196	Q.transmitted	A.reliable S.promise H.anointed	N2541	35	27
+Z196	H.anointed	A.reliable S.promise Q.transmitted	N2538	33	27
+Z197	A.reliable	S.promise Q.transmitted H.sole	N2544	35	27
+Z197	S.promise	A.reliable Q.transmitted H.sole	N2547	36	27
+Z197	Q.transmitted	A.reliable S.promise H.sole	N2541	35	27
+Z197	H.sole	A.reliable S.promise Q.transmitted	N2538	33	27
+Z198	A.reliable	S.promise Q.sincere H.anointed	N2544	35	27
+Z198	S.promise	A.reliable Q.sincere H.anointed	N2547	36	27
+Z198	Q.sincere	A.reliable S.promise H.anointed	N2541	35	27
+Z198	H.anointed	A.reliable S.promise Q.sincere	N2538	33	27
+Z199	A.reliable	S.promise Q.sincere H.sole	N2544	35	27
+Z199	S.promise	A.reliable Q.sincere H.sole	N2547	36	27
+Z199	Q.sincere	A.reliable S.promise H.sole	N2541	35	27
+Z199	H.sole	A.reliable S.promise Q.sincere	N2538	33	27
+Z200	A.reliable	S.promise Q.correct H.anointed	N2544	35	27
+Z200	S.promise	A.reliable Q.correct H.anointed	N2547	36	27
+Z200	Q.correct	A.reliable S.promise H.anointed	N2541	35	27
+Z200	H.anointed	A.reliable S.promise Q.correct	N2538	33	27
+Z201	A.reliable	S.promise Q.correct H.sole	N2544	35	27
+Z201	S.promise	A.reliable Q.correct H.sole	N2547	36	27
+Z201	Q.correct	A.reliable S.promise H.sole	N2541	35	27
+Z201	H.sole	A.reliable S.promise Q.correct	N2538	33	27
+Z202	D.reading	Q.second H.title	N2537	35	28
+Z202	Q.second	D.reading H.title	N2542	36	28
+Z202	H.title	D.reading Q.second	N2538	33	27
+Z203	D.reading	Q.transmitted H.title	N2537	35	28
+Z203	Q.transmitted	D.reading H.title	N2542	36	28
+Z203	H.title	D.reading Q.transmitted	N2538	33	27
+Z204	D.reading	Q.sincere H.title	N2537	35	28
+Z204	Q.sincere	D.reading H.title	N2542	36	28
+Z204	H.title	D.reading Q.sincere	N2538	33	27
+Z205	D.reading	Q.correct H.title	N2537	35	28
+Z205	Q.correct	D.reading H.title	N2542	36	28
+Z205	H.title	D.reading Q.correct	N2538	33	27
+Z206	D.valid	Q.second H.title	N2537	35	28
+Z206	Q.second	D.valid H.title	N2542	36	28
+Z206	H.title	D.valid Q.second	N2538	33	27
+Z207	D.valid	Q.transmitted H.title	N2537	35	28
+Z207	Q.transmitted	D.valid H.title	N2542	36	28
+Z207	H.title	D.valid Q.transmitted	N2538	33	27
+Z208	D.valid	Q.sincere H.title	N2537	35	28
+Z208	Q.sincere	D.valid H.title	N2542	36	28
+Z208	H.title	D.valid Q.sincere	N2538	33	27
+Z209	D.valid	Q.correct H.title	N2537	35	28
+Z209	Q.correct	D.valid H.title	N2542	36	28
+Z209	H.title	D.valid Q.correct	N2538	33	27
+Z210	H.purpose	B	N2533	35	27
+Z210	B	H.purpose	N2538	33	27
+Z211	H.realized	B	N2533	35	27
+Z211	B	H.realized	N2538	33	27
+Z212	t08	G.unbegotten	N2538	33	27
+Z212	G.unbegotten	t08	N2566	37	26
+Z213	t08	G.source	N2538	33	27
+Z213	G.source	t08	N2566	37	26
+Z214	t08	G.fromFather	N2538	33	27
+Z214	G.fromFather	t08	N2566	37	26
+Z215	t08	G.bySon	N2538	33	27
+Z215	G.bySon	t08	N2566	37	26
+Z216	t08	G.sender t22	N2538	33	27
+Z216	G.sender	t08 t22	N2566	37	26
+Z216	t22	t08 G.sender	N2577	37	27

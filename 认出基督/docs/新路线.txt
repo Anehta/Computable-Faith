@@ -1,0 +1,31 @@
+01|共同根据|Common.root|meet bare via jointWork selfBan inhabitedWorld goodExample
+02|同一位父|Transport.prayer|earlier ourFather sameAddress
+03|分辨与机会|Common.capacity|meet bare via jointWork selfBan separate
+24|保惠师与圣灵|Derive.p24|sourceHelp sourceSpirit justOne sendHelp
+12|受孕与所生者|Derive.p12|24 sameChild mother virgin early agency childWord
+05|道与耶稣|Derive.p05|12 sameChild namesake born onlySon
+04|可见与不可见|Derive.p04|01 05 via selfBan seen unseen
+06|先在和荣耀|Derive.p06|01 05 formerGlory presence
+07|像与分辨|Derive.p07|01 03 05 icon
+08|三位同体|Derive.p08|01 05 24 notBorn notOwnSource notOwnSender relations justOne
+09|受生非受造|Derive.p09|04 05 01
+10|藉他而有|Derive.p10|05 via
+13|一位二性|Derive.p13|05 ever begins divineBearer assumes twoKinds
+14|中保|Finite.mediator|05 13 supply finiteAgent license embodied sonAlone divinity
+27|一个身体|Transport.body|earlier keepBody different
+28|传承与万族|Transport.commission|earlier 27 apostle dedicated carry firstField connected
+29|一洗与赦免|Derive.p29|27 oneRite penitent forgive
+11|使人得生命|Derive.p11|05 14 29 given lifeGoal raiseGoal
+15|受难与埋葬|Derive.p15|05 governor crucifixion death grave prisoner toCross toDeath toBurial sameVictim later deathIndex trulyDead
+16|为罪与医治|Derive.p16|05 11 14 15 atoning covered benefit
+17|第三日|Derive.p17|report bodily restDay resurrection
+18|死与不再死|Derive.p18|05 13 15 17 alreadyBorn divineLife permanent
+19|升天和再来|Derive.p19|05 ascentRecord honor installation returnPledge
+21|不更替|Derive.p21|18 19 afterThird succession
+30|死者复起|Derive.p30|deadWitness hearAll answer emergence
+20|审判范围|Saving.judge|27 21 30 living everyone arrive jurisdiction
+25|敬拜与荣耀|Derive.p25|05 10 jointWork selfBan revere praise
+22|圣灵称主|Derive.p22|08 24 25 lordName
+23|赐生命|Derive.p23|11 17 guest renew
+26|言说和归属|Transport.last|24 utter inspire sourceText chainText
+31|同住与生命|Derive.p31|afterComing received entry noExile inhabit noTears noDeath

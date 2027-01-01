@@ -1,0 +1,8 @@
+# The archived Lean build logs and sources have byte-for-byte checksums.
+# Preserve original line endings on Windows, Linux and macOS.
+* -text
+*.zip binary
+*.pdf binary
+*.woff2 binary
+/index.html -diff
+/together.html -diff

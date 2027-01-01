@@ -1,0 +1,19 @@
+{
+  "recorded": "2026-12-27T22:28:08+08:00",
+  "lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+  "command": "lake build Eidos.Cardinal",
+  "exit": 0,
+  "transcript": "Build completed successfully.\n",
+  "sha256": {
+    "Eidos/Bearer.lean": "1d05812cc490f7fe55fb5abdb9e5d346bcbd157114eaf9b2b2e8c068a150f594",
+    "Eidos/Cardinal.lean": "54e6cce2a249a6d7f97dddddb2295a8d494a627b69703a126ff005f07bd8bf52",
+    "Eidos/Change.lean": "e1505abe9a99d663e7e64dcdbcc9bce8f075c8944e74cf3417e96a74eea17306",
+    "Eidos/Pairing.lean": "31e55436aae8b227df4caa685be21d183a3797de34f20f6c6dbcc802b128f43c",
+    "Eidos/Scenes.lean": "d45743bd2cba9eea5cb97b4690e8f3534e5d53057f47f1c46ef25f2fafae615b",
+    "Eidos/Support.lean": "e89ad473bb8694e0ba0ec153b481505a02987d5efe5bee306d7b357bb0c7b7b2",
+    "Eidos/Symmetry.lean": "d8a03c8f06255358cdc263eda51285ca1d0336365cb944d59e462208f82e953b",
+    "lean-toolchain": "6faf6530819a0bc6d6092a2d9b974ea8e8adfec955d0e51e02e1f82734264d14",
+    "lakefile.toml": "6e3f11d2eda11c5ea0af5ce6e0012e49c79f753514ced84790548696bee44265"
+  },
+  "theorems": 68
+}

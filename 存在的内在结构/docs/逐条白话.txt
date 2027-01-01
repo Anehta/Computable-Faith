@@ -1,0 +1,340 @@
+Iso.injective	一套有双向还原办法的换名，不会把本来不同的两个对象叫成同一个。
+Iso.onto	每个新名字都有一个旧名字和它对应，不会多出无主的名字。
+Iso.same	如果两套双向配对在正向逐项相同，反向也只可能是同一种。
+Change.identity_only	放在任意操作前后都不影响结果的操作存在，而且只有一种。
+Change.center	在全部自映射里，能和每个操作调换先后次序的，只有原样不动。
+Change.erases	把所有输入都送到同一处，就能抹掉前一步做过的任何事。
+Change.represented	能抹掉任意前一步的操作，只要试一个输入就能知道全部输出。
+Change.reset_inj	把一切送往两个不同的终点，就会得到两种不同的操作。
+Change.points	只要有对象，每个彻底抹去上一步的操作便对应唯一一个终点。
+Change.composition	先把一切归到甲，再做某项操作，终点就是这项操作作用于甲的结果。
+Change.determined	任意两个操作只要接在每个重置操作后面结果相同，它们就是同一个操作。
+Change.closed	世界非空时，所有重置操作组成非空的一组，前后接上别的操作都还在这一组里。
+Change.least	任何非空且前后可接任意操作的集合，都包含全部重置操作。
+Change.exceptional	空世界的恒等操作也能抹去任意前一步，却找不到任何一个终点。
+Change.collision	空世界和只有一个对象的世界有相同的操作表，但对象不能一一配对。
+Recover.reverse	如果操作表的正向配对保留先后接续，反过来配对也一样保留。
+Recover.carries	一张表里能抹掉任意前一步的操作，换到对应表后仍有这项本领。
+Recover.transports	把某个重置操作翻译到另一张表，再任试一个输入，就能读出新终点。
+Recover.decoder_left	把重置操作的终点翻译过去再译回来，得到的仍是原来那个对象。
+Recover.acts	从重置操作还原出的对应，连每一个操作怎样作用于每个对象都能对上。
+Recover.unique	若两套对象配对都能解释同一个操作表对应，两套对象配对一定相同。
+Recover.reconstruction	两边都非空时，每一种保留接续的操作表配对都来自唯一的对象配对。
+Recover.lifting	任给一种对象配对，先译回旧名、做操作、再译出，就得到相配的操作表。
+Recover.forced	若操作在对象上的作用已经逐项对齐，操作表的翻译办法就随之确定。
+Recover.exact_correspondence	两个非空世界的操作表能按给定方式保留接续，恰好等于这次翻译来自唯一的换名。
+Symmetry.swap	任选两个对象，可以只交换它们的名字，保留其他对象的名字。
+Symmetry.pair	任意两对各自不同的对象，都可以同时把第一位对第一位、第二位对第二位。
+Symmetry.equal_cases	不受换名影响的关系，在每一个自己对自己的例子上答案相同。
+Symmetry.distinct_cases	同样不受换名影响时，只要两端不同，换成哪一对答案都一样。
+Symmetry.classification	换名不变的二元关系恰好只有四类形式，分别是全无、相同、不同和全部。
+Symmetry.mirror	不依靠名字的二元关系，调换两个对象的前后顺序也保持成立与否。
+Symmetry.no_strict	如果关系一旦成立就不准反向成立，且任意换名都不变，它便处处不成立。
+Symmetry.no_favorite	一个对象要在所有换名下都留在原处，恰好要求所有对象都等于它。
+Intrinsic.table_bound	就算准许查完整操作表，只要不偏爱表上的名字，两个重置终点之间仍只有四类关系。
+Intrinsic.choices	仅与所有换名相容的自映射，要么原样不动，要么把每个对象送到唯一的另一位。
+Intrinsic.two_only	若每个对象都恰有一个不同于它的去处，从任一点看全体只有它和它的搭档。
+Intrinsic.flip_example	翻转真假可以和每种换名交换顺序，却不能和全部自映射交换顺序。
+Bearer.excludes	若每种情形都有对象，“总能找到另一位”不成立，恰好说明有一幕只剩这一位。
+Bearer.characterization	一个对象兼具所有每幕总有人具备的性质，当且仅当有一幕只有它在场。
+Bearer.fixed_iff	要始终在场且兼具所有不可免的性质，恰好需要它每幕都在，并且有一幕只有它。
+Bearer.one	一旦某位始终在场又兼具全部不可免的性质，其他始终在场者只能是它。
+Bearer.unique	有且仅有一位这样的承担者，等价于某位既从不缺席，又能在一幕里独自出现。
+Bearer.interchange	任意一批不可免的性质都可同时满足，恰好要求每幕至少有一位有机会独自在场。
+Bearer.conjunction	能把任意多条不可免的性质一次合起来，也就能把任意两条合起来。
+Bearer.uniform	有唯一的固定承担者，等价于有一个对象，其具备的性质恰好是所有不可免的性质。
+Conjunction.finite_list	每幕非空时，若任意两条不可免的性质能合并，同样可以合并任意一张有限清单。
+Conjunction.finite_scene	在一幕只有有限个候选者时，两两可合并就能找出当幕兼具全部性质的候选者。
+Conjunction.finite_equivalence	若每一幕都非空且候选者有限，两条能合并与任意多条都能合并等价。
+Conjunction.filled	反例只允许含有任意大自然数的情形，每一种这样的情形都确实非空。
+Conjunction.eventually	在这个反例里，某性质每幕都有人有，恰好意味着超过某一门槛的数全有。
+Conjunction.jointly	两个门槛可以一起越过，所以任意两条这样的性质都能同时满足。
+Conjunction.none_all	对每一个候选数，都有一条它过不了却总有人过得了的门槛。
+Conjunction.finite_only	两条总能合并的规则确实可以成立，而同时合并全部性质却失败。
+Resolution.image	若只能看见一种读数，在读数上问问题和对产生该读数的对象问同一问题结果相同。
+Resolution.class_only	具备所有可见的不可免性质，等价于有一幕所有在场者都给出与它相同的读数。
+Resolution.recovers	如果读数足以区分任意两个个体，靠读数所得的检验便和直接检查个体一样强。
+Resolution.blurred	两人一直同场且胸牌同色时，按颜色两人都合格，按个体却没人兼具所有性质。
+Resolution.bare	若任何非空名单都算可能，每份名单都有人具备某性质，就等于人人都具备它。
+Resolution.everybody	在全部非空名单都许可时，每一个对象都能兼具全部不可免的性质。
+Resolution.unavoidable_person	在全部非空名单都许可时，某位从不缺席，恰好要求根本没有另一位。
+Resolution.no_name	只要有一幕可以检查，任意换名都不变且每幕总有人具备的性质一定人人都有。
+Support.chain	若甲在必有乙，乙在必有丙，就能推出甲在必有丙。
+Support.profiles	两位在出场上彼此离不开，等价于把两人的出场记录逐幕比较都相同。
+Support.ground	每幕非空时，所有人都离不开的对象恰好是每一幕都在的对象。
+Support.prevailing	若每两位都有共同依赖，出场范围无法再扩大的对象正好是所有人都离不开的对象。
+Support.climb_from	若每个对象的出场范围都还能严格扩大，从任一对象开始都能排出一条无限上升链。
+Support.either	两两有共同依赖时，或有一位从不缺席，或从指定的对象出发能无限扩大出场范围。
+Support.criterion	有候选者、每幕非空且不能无限扩大时，始终在场者存在恰好等于两两有共同依赖。
+Support.one_profile	只要有人始终在场，所有这类对象共有的出场记录便只有一种。
+Support.individuals	已知有人始终在场，只有一个这样的人还要求这组里任意两位其实相同。
+Support.collapse	若某位从不缺席，那么它一出现就保证每一位都在，等价于每一位都从不缺席。
+Scenes.generated	保留所有“有甲就有乙”的新名单，恰好能由先取若干幕的共同成员再把各组并起来得到。
+Scenes.robust	每幕非空时，总在场者也会出现在所有保留原有依赖关系的非空新名单里。
+Scenes.unbounded	每幕让超过当幕门槛的数出场，两两有共同依赖，却能无穷上升而没有从不缺席者。
+Scenes.separated	让两人各自单独出场，不能无限上升，却也没有共同依赖。
+Scenes.common	任给非空的一群人，让他们始终在场，另加一个偶尔在场者，两个附加条件仍成立。
+Scenes.exact_copies	在这组例子里，始终在场者可与起初指定的任意一群人逐个对应。
+Pairing.neither	交换两个不同输入时，若顺序和名字都不影响规则，答案就不能是这两个输入中的任一个。
+Pairing.no_fourth	若输出落在两个输入以外，另一个输入以外的候选也只能等于这个输出。
+Pairing.trio	两个不同的输入连同输出，已经列尽了满足规则的整群对象。
+Pairing.size	有两位不同的对象，又有这种交换和换名不变的运算，就恰有三位。
+Pairing.diagonal	把同一个对象输入两次，得到的只能是它本身。
+Pairing.value	两次输入相同就返回它们自己，输入不同就返回不在输入里的另一位。
+Pairing.determined	同一个群体上，满足两条要求的单值运算至多只有一种。
+Pairing.recovers	把同一个输入再和第一次的答案配一次，就找回当初另一个输入。
+Pairing.nonassoc	多于一位时，连续运算不能随意改变括号的位置，先算哪一对可能影响答案。
+Pairing.no_anchor	即使要求换名保留整张运算表，仍能让事先指出的任意一位换到别处。
+Cardinal.transport	三位互不相同且合起来覆盖全体，经过任何一一换名后依然如此。
+Cardinal.any_pair	确知一群对象只有三位，任取其中不同的两位，总能补齐第三位。
+Cardinal.answer	给定三位时，相同就还给自己、不同就取余下一位的要求总有唯一答案。
+Cardinal.construct	恰有三位的群体必定容许那种不分顺序又不偏名字的运算，而且运算唯一。
+Cardinal.exact_three	一旦知道不止一位，那种运算存在与恰好有三位是等价条件。
+Cardinal.unrestricted	连空群体都计入时，有唯一这种运算，恰好要求至多一位或者正好三位。
+Cardinal.few_names	用“空位、填否、填是”可以造出一个恰有三种可能的例子。
+Cardinal.not_two	只有两位的群体容不下同时满足两项要求的单值运算。
+Cardinal.independent	两位时两条运算要求各自都能满足，但无法在同一运算中同时满足。
+Cardinal.actual_model	一个具体模型同时容许共同依赖、没有无限扩大、三位始终在场者和唯一的这类运算。
+Cardinal.single_profile	若始终在场者不止一位且有该运算，得到的是一种出场记录和三位承担者，不能推出只有一人。
+Options.inclusive	允许把两个输入都列为答案时，不管群体多大，都能做到既不偏名字也不偏顺序。
+Options.inputs	对一对给定输入，交换顺序和改名都不影响的名单必须把两个输入同取或同舍。
+Options.outsiders	对同一对输入，所有没有被输入的人也必须同取或同舍。
+Options.four	因此每一对的允许名单只有四种形式，空、两个输入、其余各位或全部。
+Options.single	若每对输入的公平名单都恰有一位，就能还原出一个满足两条规则的单值运算。
+Options.no_input_only	多于一位时，这个运算不能保证答案总在两个输入中选取。
+Options.no_enlarging	已经有多位且容许这项单选运算时，添一个新对象便无法继续满足同样的要求。
+Names.labels	一个给定的有序三人名单，可以和三种不同记号逐个配对。
+Names.match_three	若两边都给出排好序的完整三人名单，就只有一种按顺序逐项配对的办法。
+Names.two_anchors	两组三人间只要各有两个不同名字已经对齐，第三个名字及整个对照表就唯一了。
+Names.one_anchor	若仅对齐第一个名字，其余两位可以有两种不同的对应办法。
+Names.operation_natural	满足规则的两个群体之间，只要一一配对，不需另外安排就会保持运算。
+Names.order_matters	即使坚持保持运算，指定第一位之后仍有两种对第二位给出相反答案的配对。
+Scope.renames	若任意合并分组都能与列名单交换次序，只改姓名当然也能保持这套规则。
+Scope.test	把被问者单独分成一组，其余合成一组，就能用两组的情形检验某个人是否入选。
+Scope.other	当被问者和提出名单者不同，所有群体的判断都等于同一次两人试验的判断。
+Scope.two_to_one	若另一个人能入选，把入选者和提出者合成一组后，这个组自己也必须入选。
+Scope.self	某个人会不会把自己列入，可由两人例子读出，连单人群体也遵守同一判断。
+Scope.universal	在合并后名单完全一致的条件下，只要有一回选进别人，所有群体便都得全选。
+Scope.classification	能适应任意合并的规则恰有三类，谁也不选、只选自己或所有人都选。
+Scope.selfish	只列自己的名单完全通过分组检验，遇到两个人时仍然没有全选。
+Scope.others_fail	只列别人虽然不偏爱姓名，合并姓名后却可能选出不同组别。
+Lists.unnamed	对于任何两个从未被输入指到的对象，若一个入选，另一个也会入选。
+Lists.extra_copies	在每个位置有独立标签的试验里，若可选额外对象，添多少额外对象也都会选中。
+Lists.generic	检验哪一个输入位置会被照抄，有一位未点名者作对照和有任意多位作对照效果相同。
+Lists.formula	结果名单可由两件事复原，是否选入无名者，以及哪些输入位置被照抄。
+Lists.classification	能与所有分组合并相容的名单，或者始终全选，或者只照抄一组固定位置。
+Lists.no_accidental_extra	在任意一次名单中选进从未被点名的人，恰好意味着这项规则永远全选。
+Lists.unique_positions	如果结果总是照抄固定的一批输入位置，哪一批位置也能被唯一找出。
+Pick.impartial	若输入位置也可以任意调换，就只剩空名单、全部被点名者或全体成员。
+Pick.projection	在任何非空群体都必须选出唯一一位且接受任意合并，恰好等价于照抄某个固定位置。
+Pick.no_slot	若既要唯一结果、又要位置平等、还要与合并相容，就只能有一个输入位置。
+Pick.unpointed	完全没有输入位置时，不存在对一切非空群体都适用的这类单选办法。
+Judgment.range_test	一种判断不受重复报告影响，恰好意味着它只取决于出现过哪些不同的报告。
+Judgment.mixed	有人赞成又有人反对的任何情况，在合并重复报告之后都等于一次一比一的试验。
+Judgment.signs	大家都赞成便通过、都反对便否决，这两条已经把通过的范围夹在全体与至少一人之间。
+Judgment.classification	一赞成一反对时若通过，就采用至少一人规则，若否决，就采用全体一致规则。
+Judgment.alternatives	在所有非空群体上，符合两条条件的判法只能从这两种里选一种。
+Judgment.some_rule	只要有人赞成就通过，确实尊重一致意见和合并重复，一比一时通过。
+Judgment.all_rule	必须全体赞成才通过，也尊重两条要求，一比一时否决。
+Judgment.reversal_impossible	把每人意见反过来便要求总答案也反过来，这和任意合并重复报告不能并存。
+Answer.order	若对任意多项的“至少一个”都回答一致，那么认可一项后，也必认可它所能推出的项。
+Answer.pinpoint	若承认“就是甲”，且对否定和推论保持一致，所有答案都和直接问甲的性质相同。
+Answer.identifiable	若同一套完整答案可以同时代表甲和乙，甲与乙必是同一对象。
+Answer.exact_point	在尊重否定和推论时，肯对某个单人问题回答是，恰好能唯一认出所代表的个体。
+Answer.coverage	若对否定和任意多项的“至少一个”保持一致，就必定认可至少一个单人问题。
+Answer.representation	满足这两条问答要求，恰好等于有唯一一位对象，使每条回答都和它的性质相符。
+Answer.no_privilege	若还要求任何换名都不影响这些答案，就必须恰好有一个对象，反过来也成立。
+Answer.diagonal	每件东西都只编一道真假问题，取每道题问自身再取反，就得到漏编的一题。
+Readout.recode_iff	读数转写若与任意后续换算都相容，就等于每个接收位置固定向一个源位置取数。
+Readout.reports	对否定和任意“至少一个”保持一致的是非转写，恰好来自唯一的取数对应表。
+Readout.extend	这样的真假问答规则能唯一扩展成一套对任何读数类型都适用的换算一致规则。
+Readout.reverse_comp	报告从甲传到乙再传到丙，追查读数来自哪里就得从丙经乙查回甲。
+Inside.fixed	若把每道题问自身再统一改答案得到的题也在表里，这个改法就必须有个答案改了也不变。
+Inside.smaller	如果一种改法能把每个答案都改掉，按这种改法造出的自问题一定漏在表外。
+Inside.two_answers	只要有两种不同答案，给每个对象一个题号就不可能列全所有题目。
+Inside.capacity	有对象可编号时，这种内部表能列全问题恰好要求所有答案其实都相同。
+Inside.cannot_close	内部表若已能列完某类问题，而这类问题允许取反，那道逐号自问的问题就不能也属于该类。
+Inside.self_allowed	让每人问“是不是我自己”可以成立，问题出在把所有可能的问题都装进表里。
+Inside.outside	若允许直接用问题本身作外部编号，就能为每个问题找到编号。
+Word.commutes	只要一张翻译表保留每种动作的作用，连续做任意一串动作再翻译也会一致。
+Word.universal	把空记录送到指定起点并尊重每一种动作，就唯一决定了如何把所有动作串译成状态。
+Word.remembers	在只负责保存动作记录的机器里，从空记录做一串动作会原样留下这串记录。
+Word.read	若一项统一办法就是执行某串动作，用记录机器试一次便能读出这串动作。
+Word.action	对全部保留动作的翻译都一致的规则，恰好相当于执行唯一一串固定的有限动作。
+Word.every_word	每一串事先固定的有限动作，都确实能在不同的机器间保持一致。
+Word.rename	在记录机上替动作改名，所得动作串恰好逐项跟着改名。
+Word.only_silence	至少两种动作时，若连动作名称也不能偏爱，兼容这些翻译的统一规则只能执行空串。
+Word.no_labels	根本没有动作种类时，一致的做法只会留下起点。
+Policy.clock	用自然数时钟试一次，能读出每种兼容所有步进翻译的规则所走的唯一固定步数。
+Policy.all_numbers	任何一个固定的非负整数步数都能满足这项一致性要求。
+Policy.not_forced	对任意指定步数，都另有一种一致的规则不必走这个步数。
+Policy.double	把每次加一改成每次加二，从零走同样多步所得的数就翻倍。
+Policy.neutral_pace	若还是同一套规则，连两步合成一步也不许改变结果，就只能返回起点。
+Step.add	先走一段再走一段，与从起点连续走两段的总步数到达同一处。
+Step.move	两个时刻的完整状态相同，各再走同样多步，结果仍然相同。
+Step.push	保留一步规律的转写也会保留从起点连续走任意多步的结果。
+Step.count	从零开始每次加一，走了几步就读到几。
+Step.injective	若走一步不会把不同状态合并，走任意有限步也不会合并它们。
+Step.forward	某个完整状态以后还会再到达，沿同一条轨迹继续走到的各状态也会再到达。
+Step.no_early_repeat	若第 k 格从此不再回来，第 k 格和此前每一格都不可能与各自后面的状态重复。
+Step.cycle	若一步不合并状态，轨迹上某处发生重复，就等价于起始状态会再回来。
+Step.far	只要能回到起点一次，任给多晚的期限都还能在它以后回到起点。
+Step.rare	一步不合并状态时，指定时刻以后不再遇见当时的状态，恰好说明整条轨迹没有重复。
+Trace.test	一张完整记录能由固定判据读出，当且仅当每次遇到相同完整状态都给相同答案。
+Trace.unrestricted	同一条轨迹能容纳任意读数记录，等价于每一天经过的完整状态都不同。
+Trace.single	规律和轨迹已知时，一个读数由既有观察决定，恰好要求当天的状态已被观察过。
+Trace.future	观察到第 k 格后，全部读数已经决定，恰好要求下一格会回到此前见过的完整状态。
+Trace.reachable_known	两种读法生成完全相同的记录，等价于它们在所有实际到过的状态上逐个一致。
+Again.earliest	若起初为真而接下来的 k 格都为假，那么这 k 格的完整状态都不可能是起点。
+Again.minimal	只要中断期间不回到起点，用“是不是起点”作唯一肯定条件就能重现这段记录。
+Again.admissible	起初为真且接连 k 格为假的记录有实现，恰好说明这段时间不回到起点。
+Again.at_time	已有这段记录时，所有合格读法都在指定时刻肯定，恰好说明那时回到了起点。
+Again.infinitely	若起点对应肯定且起点会重现，无论等到多晚，以后总还会有肯定的读数。
+Again.weak	已知中断记录可以实现，所有合格读法都必须再肯定一次，恰好要求起点重现。
+Again.often_iff	在同一前提下，保证再肯定一次和保证无论多晚都还会再肯定，条件相同。
+Again.after_loss	每个起初为真、一步后为假的判据都要再次为真，恰好要求起始状态会重现。
+Again.relapse	中断至少有一格时，若状态回到起点，那么否定读数也会在任意期限后再现。
+Again.incompatible	若否定可以在任意期限以后出现，就不会从某时起一直肯定。
+Again.no_law	只凭规律和一段可以实现的正长度中断，无法让所有固定判据都迟早永远肯定。
+Again.split	要么所有合格读法反复肯定却不持续，要么有一种合格的读法从此不再肯定。
+Restoration.unpack	若日历符合先有、连断若干格、随后永远有的样式，就同时有中断和最终持续两个性质。
+Restoration.forbid	一旦确定中断之后最终会一直肯定，中断末格的完整状态就不能再出现。
+Restoration.optimistic	只要末格不再出现，把中断期间到过的状态全部排除，就会从下一格开始一直肯定。
+Restoration.pessimistic	在同一条件下，若只承认最初的状态，则整张日历只有第零格肯定。
+Restoration.criterion	连续中断至少一格，能按指定日子永久恢复，恰好要求中断末格的状态不再重现。
+Restoration.eventual	若某种读法能在中断后迟早永久恢复，就存在一种读法可以让它紧接中断马上永久恢复。
+Restoration.alternatives	一张永久恢复的日历可以实现时，同一规律也容许另一种读法在中断后再无肯定。
+Restoration.never_compelled	既有中断真实可行时，不能只凭同一规律让所有读法都紧接中断永久恢复。
+Restoration.all_lengths	若一步不合并状态，能实现一种正长度中断后永久恢复的记录，就能实现任何记录。
+Restoration.shorter	若能在较长的连续中断后永久恢复，换一种读法也能实现更短的中断。
+Restoration.boundary	中断长度为零时，单点不动的例子就能一直肯定，末格不再重现这一要求不再必要。
+Size.count_bound	把一串互不相同的状态装进一张名单，名单长度至少要和这串状态一样长。
+Size.segment	轨迹上若有连续一段状态互不相同，整条轨迹的状态数上限不能小于这一段的长度。
+Size.grow	一个状态数上限成立，换成更宽的上限也成立。
+Size.collision	若至多能到达 n 种状态，从第零格数到第 n 格已经至少有两格相同。
+Size.forced_cycle	可达状态有限且一步不合并状态时，起点必定会重现。
+Size.two_signs	在这样的有限系统里，若曾从肯定转入否定，以后无论多晚两种读数都会重现。
+Size.minimum	连续中断 k 格以后永久恢复，至少需要 k 加 2 个完整状态。
+Size.merging	有限个可达状态若能给出永久恢复的日历，步进函数就不可能在整个状态空间上保持一一性。
+Size.autonomous_cover	若第 j 格重现了此前某一格，此后不会再有新的状态，总共至多见到 j 种。
+Size.exact_cap	给定上限 n 能覆盖所有可达状态，当且仅当前 n 加 1 格已经发生一次重复。
+Window.from_forever	如果一段中断前为真且中断后每格都为真，就完整符合目标日历。
+Window.across	一旦已经看到恢复，任一中断格的完整状态都与样本中它后面的各格不同。
+Window.loop	恢复后的肯定区间若已经重复了某个完整状态，往后就会一直肯定。
+Window.cost	连续 k 个否再连续 m 个是，若后来还会熄灭，至少要经过 k 加 m 个完整状态。
+Window.guarantee	当已有正长度恢复样本，且上限严格小于 k 加 m 时，永久恢复就可以确定。
+Window.universal	这个严格不等式适用于所定义的全部机器，无须指定某台机器的内部接线。
+Window.three_observations	至多四种状态时，两日否定后，第三日至第五日都肯定，就能保证以后一直肯定。
+Wheel.position	转盘每次前进一格，走到哪里由总步数除以转盘格数所得的余数决定。
+Wheel.wheel_size	正格数的转盘走遍每个位置，能覆盖它的上限至少得等于转盘格数。
+Wheel.sample	转盘只需 k 加 m 格，就能给出先肯定、再否定 k 次、接着肯定 m 次的记录。
+Wheel.fails_next	在最后一次已知肯定的下一天，这只转盘马上回到否定。
+Wheel.sharp	只要 k 和 m 都为正，能从样本普遍保证从此肯定，恰好要求上限小于 k 加 m。
+Wheel.stops	另一台计数器每次前进一格，走到第 k 加 1 格就永远停在那里。
+Wheel.lasts	这台停止式计数器能实现刚好中断 k 格、随后一直肯定的完整记录。
+Wheel.hold_size	从零走到终点的停止式计数器只需 k 加 2 个状态就能容纳整条轨迹。
+Wheel.attainable	至少一个中断格时，存在永久恢复的实例，恰好要求允许至少 k 加 2 个状态。
+Wheel.twin	转盘与停止式计数器到观察结束前逐格吻合，紧接着一个转暗、一个保持亮。
+Wheel.threshold	四种状态上限下，第三日和第四日都肯定还不够，连续看到第五日才够。
+Evidence.sample_of_pattern	任何一张此后永远肯定的完整日历，截到任意有限长度也符合相应的观察要求。
+Evidence.possible	若 k、m 都为正，样本能出现的最低上限是 k 加上 m 与 2 中较小的数。
+Evidence.useful	样本有实例并且足以保证永久恢复，要求上限至少为 k 加 2，且小于 k 加 m。
+Evidence.least_days	已知上限 n 不低于 k 加 2，连续看 n 减 k 加 1 个肯定日恰好是最短保证。
+Evidence.every_cut	无论连续看多少个肯定日，只要允许 k 加 m 个状态，总还有能够推翻保证的实例。
+Evidence.four	四个状态下，两日肯定和三日肯定两组样本都能发生，只有后一组能保证永久。
+Shift.reversible	在整数线上每步加一，不会合并状态，并且每个位置都有来处。
+Shift.forwards	从整数零点开始每天加一，第几天就到达对应的整数。
+Shift.unbounded	整数时钟永远经过新状态，不可能给出有限的可达状态数上限。
+Shift.commutant	凡是保持整数时钟步进的自映射，都等于把整条线平移固定的一段距离。
+Shift.rigid	若还得保住整数零点，就连平移也只能留在原处，每个点都固定不动。
+Shift.without_origin	没有指定起点时，若性质在每种保留步进的换名下都不变，任意两点的答案都一样。
+Shift.template	整数时钟和一个固定判据就能产生任意指定长度的中断，随后一直肯定。
+Shift.alternative	另一个判据在无限的过去直到末个中断日都和前者相同，后来却不再肯定。
+Shift.any_horizon	任意选定一个观察截止日，总能改用一个在此之前完全一致、紧接着却转暗的判据。
+Shift.unforced	固定整数时钟与起点后，仅换判据就可以实现任意一张从零开始的日历。
+Hidden.orbit	在含有开关的状态里，前进一步只改时刻，不会擅自改动开关。
+Hidden.reversible	即使把开关也算进完整状态，这个步进仍然能逐步倒推。
+Hidden.state_at	从某种开关位置起步，过了几天就到达相应日期，开关的位置始终相同。
+Hidden.twin	两种开关在过去直到最后一个中断日给出同样读数，以后一种持续肯定，另一种不再肯定。
+Hidden.both_gaps	两个起点都确实符合起初肯定、随后中断的记录，不存在用矛盾前提取巧的问题。
+Hidden.two_outcomes	同一条规律和同一个判据下，一个起点最终一直肯定，另一个连一次再肯定也没有。
+Hidden.same_full_state	若两个时刻的完整状态真的一样，往后走相同步数的每个读数都相同。
+Hidden.externally_distinct	不存在同时保留每日变化和读数、又能把第一个起点送到第二个起点的转写。
+Diverge.mismatch	同一台机器的两段记录若开头一样，较早的中断格不能和另一段后面的已见内部状态混同，起始格也要另查下一格。
+Diverge.bad_segment	最终会失败的那条轨迹，在最后一个已知肯定日之前，从零开始经过的各格必须两两不同。
+Diverge.aligned	若两种起点的状态在对应时刻相遇，或坏轨迹提前接入好轨迹的持续段，就不可能如预计那样分开。
+Diverge.apart	持续轨迹前 k 加 2 格的状态，不能和另一条前 k 加 m 格里的状态共用。
+Diverge.cost	把这两批互不重叠的状态相加，同一台机器至少要容纳两倍 k 加 m 加 2 个状态。
+Common.offset	让两台指针走同一条直线，前面一支从第 k 加 m 格起步，走到最后一格便不再前进。
+Common.persistent	从前面的起点开始，正好先中断 k 格，再一直肯定。
+Common.early	从后面的起点开始，只要已经观察到至少一次恢复，读数就能在整个样本里和前者吻合。
+Common.extinguished	走到最后一个观察日的下一格，后面的指针会再次报出否定。
+Common.witness	这两个起点确实在同一套规律和读数下出现了所要求的分歧。
+Common.budget	那条直线上有两倍 k 加 m 加 2 个状态，就足够装下两条轨迹。
+Common.sharp	在见过恢复的前提下，共用机器能产生这种分歧，恰好要求至少两倍 k 加 m 加 2 个状态。
+Common.against_known	若已知一个起点会一直肯定且合计状态数低于分歧门槛，另一个通过样本的起点也必须符合完整日历。
+Common.seven_or_eight	两日为否又见两日为是时，共用七个状态不足以容纳这两种未来，八个就可以。
+Before.disjoint	还没看见恢复时，另一条轨迹最初两格也不能与持续轨迹所需的前 k 加 2 格共用。
+Before.cost	把两个起点合计，至少要有 k 加 4 个完整状态才有这样的歧义。
+Before.on_time	在补做的例子里，从零起步会按时到终点并停在那里。
+Before.waits	另一支指针从第 k 加 2 格起步，第一步先到了专设的等待格。
+Before.range	若不放行，另一支指针从第一步起就一直停在等待格。
+Before.later	若放行，另一支指针会晚一步接到原来那条通往终点的路上。
+Before.different	两种放行设置分别使第二支指针从此不再肯定，或比原定日期晚一天恢复。
+Before.witness	允许晚一天和允许不再恢复的两种例子，都只要 k 加 4 个状态就能产生分歧。
+Before.zero_boundary	尚未见到恢复时，分歧有模型的精确下限就是 k 加 4。
+Before.all_lengths	一次肯定也没再见到时下限为 k 加 4，已经见到时下限改为两倍 k 加 m 加 2。
+Observer.suffix	从走过 n 步的状态重新开始记录，读到的就是原记录从第 n 格起的那一段。
+Observer.shift	从某个状态走一步再开始读，恰好删去它原来记录的第一格。
+Observer.preserves	若一种转写保留步进和读数，它也会保留每个状态之后所有的读数。
+Observer.agreement	再把起点也对齐之后，转写前后的整张日历完全相同。
+Observer.route	保留起点和步进的转写，会把两边同一天所在的完整状态对应起来。
+Observer.one_route	若每个状态都能从起点到达，就至多有一种同时保住起点、步进和读数的转写。
+Observer.into_reduced	两边状态都可达且目标一侧可用未来区分时，相同记录给出唯一覆盖整个目标系统的转写。
+Minimal.reconstruction	两台都已去掉多余状态的机器给出相同记录，恰好等于存在唯一的完整结构配对。
+Minimal.path	用日历的后续片段当状态，走 n 步就得到从第 n 格开始的片段。
+Minimal.actual	用后续片段搭成的机器逐日读出的日历，恰好就是拿来搭机器的原日历。
+Minimal.reduced	这些片段都能到达，任意两个不同片段迟早有一格读数不同。
+Minimal.compress	若原机器里每个状态都能到达，就有唯一办法把它压到只保留可辨片段的机器上。
+Minimal.tails	精简机器的状态数不超过 n，恰好要求前 n 加 1 个后续片段中有两个相同。
+Minimal.lower	任何生成同一日历的机器所能达到的状态数上限，都不会低于精简机器所需的数。
+Minimal.exact_memory	想用至多 n 个状态实现日历，只需检查按后续片段所造的标准机器能不能放下。
+Minimal.price	若连续中断 k 格后永久恢复且 k 为正，精简机器恰好需要 k 加 2 个状态。
+Minimal.invisible	同一张日历可以由有限台阶实现，也能由一生不停走出新位置的整数时钟实现。
+Identify.source	若第一位的已知对照不能改变，第二个不同位置的来源必定是另一位合格者。
+Identify.one_match	两边各有三位且第一位已知时，整张对应表唯一与另外两位中恰有一人合格等价。
+Identify.detect	每条轨迹状态数低于观察门槛时，样本中仅一人合格就等同于只有一张符合完整日历的对应表。
+Identify.known_source	若已知只有一位符合完整日历且两人合计状态不足以隐藏分歧，样本也只能选中这一位。
+Identify.zero_known	若尚未观察到恢复，在同样已知唯一符合者时，合计低于 k 加 4 个状态也能从样本辨认它。
+Recognition.fits	给两位候选安排同一系统里的两个起点，就能把两条轨迹的共同上限用在三人例子里。
+Recognition.distinguishes	在有分歧的轨迹对里，恰有一人符合全部日历，却无法靠有限样本唯一辨认。
+Recognition.sharp	已知恰有一名完整符合者时，有限观察必能辨认他的准确上限，取决于是否已见过首次恢复。
+Recognition.demo_small	具体演示里，从任何一位的起点出发都至多经过四种完整状态。
+Recognition.demo_sample	演示里，另外两位中仅一位符合前两日为否、第三日至第五日为是。
+Recognition.demo_identifies	在该示例中，给定第一位和不同的第二个位置，有限样本便能唯一确定整张合格对照表。
+Calibration.number	新旧两册写“恰好三位”所用的表达不同，逐项检验后两者完全等价。
+Calibration.generation	上册的反照和生成条件足以保证其中的配对运算满足本册的交换和任意换名要求。
+Calibration.all_choices	本册运算配上任意两位不同的起点和对应者，都能补出符合上册生成要求的系统。
+Calibration.forget_origin	若不止一位，忘掉上册的起点与反照后，剩余运算满足的条件恰好就是本册这两条。
+Calibration.built_in	上册的解释结构在定义中已有生成条件，它所附带的运算自动满足新规则。
+Calibration.eight	从上册第 8 项可读出父、耶稣、圣灵互异并覆盖所论的三位。
+Calibration.named_points	在第 8 项给定的角色解释下，原来的组合运算用于父和耶稣，得到剩下那一位。
+Calibration.every_eighth	把新模型中两位分别指定对应父和耶稣后，第三位的对应和整个配对表就唯一。
+Calibration.no_second	若只指定父，即使完整保留运算，另一位仍有对应耶稣和不对应耶稣两种配法。
+Calibration.Days.clock	死亡当天算第一日，旧第三日起持续为真的记录，加上初始肯定才是新样式。
+Calibration.Days.projection	上册第 17 项及 31 项模型能对上的这一列，加上初始肯定，恰好从第三日起持续肯定。
+Calibration.Days.admissible	某个固定读法能带着第零日对上旧模型的一列日历，恰好要求第二日的完整状态不再出现。
+Calibration.Days.same_law	只要前两日否定的记录可行，固定规律仍不能迫使所有合格读法都和第 17 项的日历相符。
+Calibration.Days.reversible_needs_infinity	若一步不合并状态，又读出了含第零日和第 17 项的日历，就不能有有限的状态数上限。
+Calibration.Days.hidden_state	同一规律和读法下，过去完全相同的两个开关位置，一个可与 31 项模型的日历对齐，另一个连第 17 项的日历也不符合。
+Calibration.Days.enough	至多四种状态时，样本通过到第五日就能找到一个 31 项模型与这一列记录相符。
+Calibration.Days.insufficient	第三日和第四日都亮的四格转盘，无法对上旧第 17 项的完整日历。
+Calibration.Days.arbitrary_length	没有状态上限时，任意多日的肯定记录都有两种延续，一种匹配那一列，另一种不匹配。
+Calibration.Joint.dated	对一个已经满足第 17 项的特定旧模型，本册日历样式等于第零日为真且死后逐日吻合。
+Calibration.Joint.coordinate	固定旧模型的日历条件后，同时比第一位和每日记录，等价于新工程的两位置匹配条件。
+Calibration.Joint.identification	若旧模型满足 31 项且每条轨迹最多四种状态，唯一符合样本者恰好给出唯一的单列身份对照。
+Calibration.Joint.actual_example	真实编译的旧模型中确有一例，能和本册演示在第一位与一列日历上作唯一对照。
+Calibration.Joint.same_record	改变指定候选的隐蔽开关，所有人直到第二日的记录仍然相同。
+Calibration.Joint.detected	三人之一已对准第一位时，打开另一位的开关可以获得唯一符合旧模型这两项信息的对应。
+Calibration.Joint.nobody	关闭开关的系统里，无论挑谁，所得死后日历都无法对上上册的第 17 项。
+Calibration.Joint.all_structure	三人运算、第一位、规律、判据和前两日都相同，第三日的差别能让一边唯一匹配，另边无法匹配。

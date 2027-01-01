@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "started": "2026-12-27T18:38:01+08:00",
+  "finished": "2026-12-27T18:40:55+08:00",
+  "mode": "fresh",
+  "env": {
+    "Lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+    "Python": "3.12.11",
+    "OS": "Windows AMD64"
+  },
+  "statistics": {
+    "text": {
+      "books": 66,
+      "chapters": 1189,
+      "records": 31021,
+      "addresses": 31092,
+      "merged": 70,
+      "gaps": 11,
+      "notes": 1013,
+      "different": 0
+    },
+    "sources": {
+      "vpl": "6283137b11bd8181b56f36be2ebd39bbd99102809ef2e0cc74c3d6af954f2265",
+      "usfm": "cfb125d2d9de4bde3d5b9f1ca5f3f5f703a091e1b1cf67279399ea26d4d36214"
+    },
+    "groups": 19,
+    "cases": 265,
+    "proved": 231,
+    "open": 34,
+    "active": 160,
+    "premises": 605,
+    "by_kind": {
+      "经": 383,
+      "释": 189,
+      "例": 10,
+      "规": 19,
+      "信": 4
+    },
+    "drop_tests": 539,
+    "premise_records": 818,
+    "comparison_records": 496,
+    "numeric_records": 228,
+    "used_before_schedule": 1446,
+    "morning_anchors": 19,
+    "focus_anchors": 66,
+    "focus_rows": 60,
+    "doctrine_refs": 158,
+    "doctrine_distinct": 140,
+    "used_any": 1468,
+    "premise_books": 66,
+    "premise_chapters": 202,
+    "gospels": {
+      "MAT": 28,
+      "MRK": 16,
+      "LUK": 24,
+      "JHN": 21
+    },
+    "model_slots": 807,
+    "aliases": 7,
+    "support": {
+      "cores": 278,
+      "cuts": 867,
+      "multiple": 11,
+      "by_kind": {
+        "经": [
+          65,
+          0,
+          200
+        ],
+        "经释": [
+          208,
+          1,
+          56
+        ],
+        "经释规": [
+          222,
+          1,
+          42
+        ],
+        "经释规信": [
+          223,
+          1,
+          41
+        ],
+        "经释规信例": [
+          232,
+          1,
+          32
+        ]
+      }
+    },
+    "local_atoms": 824,
+    "independent_answers": 32,
+    "tokens": 262,
+    "comparisons": 58,
+    "by_result": {
+      "比对": 44,
+      "条件计算": 4,
+      "差异": 10
+    }
+  },
+  "modules": 132,
+  "theorems": 1421,
+  "structures": 104,
+  "direct_refs": 2021,
+  "families": {
+    "general": 1098,
+    "number": 58,
+    "argument": 265
+  },
+  "checks_generated": 37,
+  "kernel": {
+    "PROJECT_MODULES": 132,
+    "PROJECT_CONSTANTS": 22701,
+    "REPLAY_SKIPPED": 16175,
+    "PARTIAL_COMPILER_HELPERS": 34,
+    "REPLAYED_THEOREM_CONSTANTS": 2907,
+    "REPLAYED_SAFE_CONSTANTS": 6526,
+    "NEW_LOGICAL_AXIOMS": 0
+  },
+  "foundations": {
+    "propext, Classical.choice, Quot.sound": 756,
+    "propext": 155,
+    "propext, Quot.sound": 239,
+    "none": 268,
+    "Quot.sound": 3
+  },
+  "rejected": [
+    "把应当彼此相爱的条件句误读为已经领受",
+    "领受并承认先爱却拒绝 D03 的结论",
+    "把未排除互相冲突条件的 128 种设置都算进联合检验",
+    "事前机会相等就声称等分在完全揭示后仍能使线性收益最高",
+    "把三十一个主题误报成三十二个",
+    "把九项检查的全部纸面组合都说成可能",
+    "安息日已复生却在较晚的探墓日之前仍未复生",
+    "把第三日的含首日计数错写成从受死日加三",
+    "声称精读解释一旦全部启用就没有开放项",
+    "混淆已经联合判定与额外解释",
+    "把 8 种完整答案组合篡改为 7 种",
+    "声称五条就能完成指定的去重修订",
+    "把反事实检验错看成只改事件本身",
+    "漏掉最终支配权对不再死的联动",
+    "差额只有三百却把中间宗族改作八千二百",
+    "两份归回名单重叠人数少于共同总数允许的下限",
+    "声称允许各差四百九十九就能同时解释铜海的两个容量",
+    "把利未宗族之和强行改为记载的总数",
+    "删掉保真的前提后仍声称必然复活",
+    "只凭空墓记录断定复活",
+    "把合节内的编号再占用一次",
+    "把条件句擅改成无条件断言",
+    "把正文数词的数值擅改一岁",
+    "把不同字句申报为同一章的相同原文",
+    "未满足共同分母与阈值却宣称通过换位检验",
+    "把起点误认作它的第一幅像",
+    "把交替换位两步后的返回量写成零",
+    "强行把最后报信与彼得同一次行程排成循环",
+    "把两个不等可能的位置误报为同时适合线性和截断评价",
+    "把 33 位二进制答案误当作足够区分所有撤下四项后的组合",
+    "把五条最小推导路径误当作四条",
+    "把身份互换后的自利当成同等关切",
+    "把马太的天快亮改作日出仍要求原句核对通过"
+  ],
+  "duration": 173.47,
+  "seconds": {
+    "decode": 2.06,
+    "build": 78.56,
+    "chapters": 2.12,
+    "dependencies": 11.08,
+    "index": 2.42,
+    "replay": 76.69,
+    "negative": 0.5
+  }
+}

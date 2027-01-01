@@ -1,0 +1,24 @@
+bible|eBible · 本版说明|https://ebible.org/bible/details.php?id=cmn-cu89s
+about|eBible · 版本和许可|https://ebible.org/study/content/texts/cmn-cu89s/about.html
+vpl|逐行文本与 XML|https://ebible.org/Scriptures/cmn-cu89s_vpl.zip
+usfm|USFM 数据|https://ebible.org/Scriptures/cmn-cu89s_usfm.zip
+creed|普世教会协会 · 信经文本|https://www.oikoumene.org/resources/documents/nicene-constantinopolitan-creed
+trinity|《天主教教理》232–267|https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.index.html
+natures|《天主教教理》论道成肉身|https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/artcile_3.index.html
+modal|Benzmüller · 论本体论论证|https://arxiv.org/abs/2202.06264
+richard|圣安德鲁斯大学 · 论理查德|https://research-portal.st-andrews.ac.uk/p/en/studenttheses/richard-of-st-victors-argument-for-the-necessity-of-the-trinity-a
+aquinas|阿奎那《神学大全》第一部第 32 题|https://www.newadvent.org/summa/1032.htm
+anselm|安瑟伦《神为何成为人》卷二第六章|https://www.ccel.org/ccel/anselm/basic_works.vi.iii.vi.html
+atonement|斯坦福哲学百科 · 赎罪|https://plato.stanford.edu/entries/atonement/
+impartial|斯坦福哲学百科 · 公正无偏|https://plato.stanford.edu/entries/impartiality/
+markov|MIT · 马尔可夫链讲义|https://people.csail.mit.edu/ronitt/COURSE/S20/NOTES/lec9-scribe.pdf
+atg|算术张量几何预印本及配套资料|https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md
+steiner|Steiner 拟群的数学背景|https://arxiv.org/abs/2412.06055
+beth|数学百科全书 · 贝特可定义性定理|https://encyclopediaofmath.org/wiki/Beth_definability_theorem
+count|USCCB · 出 1:5 译注|https://bible.usccb.org/bible/exodus/1
+levi|NIV · 民 3:28 译注|https://www.biblegateway.com/passage/?search=Numbers+3%3A28&version=NIV%3BESV%3BKJV
+king1|NIV · 代下 22:2 译注|https://www.biblegateway.com/passage/?search=2+Chronicles+22%3A2&version=NIV
+king2|ESV、NIV · 代下 36:9 译注|https://www.biblegateway.com/passage/?search=2Chr.36.9&version=ESV%3BNIV
+sea|NET · 代下 4:5 注|https://classic.net.bible.org/verse.php?book=2ch&chapter=4&verse=5
+lean|Lean 语言参考手册|https://lean-lang.org/doc/reference/latest/
+logic|Lean 官方教程 · 公理与计算|https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/

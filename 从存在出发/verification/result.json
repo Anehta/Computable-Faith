@@ -1,0 +1,292 @@
+{
+  "status": "PASS",
+  "mode": "fresh",
+  "started": "2026-12-27T20:27:46+08:00",
+  "finished": "2026-12-27T20:29:06+08:00",
+  "seconds": 80.34,
+  "lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+  "python": "3.12.11",
+  "modules": 31,
+  "theorems": 317,
+  "kernel": {
+    "PROJECT_MODULES": 31,
+    "PROJECT_CONSTANTS": 1133,
+    "REPLAY_SKIPPED": 256,
+    "PARTIAL_COMPILER_HELPERS": 8,
+    "REPLAYED_THEOREM_CONSTANTS": 505,
+    "REPLAYED_SAFE_CONSTANTS": 877,
+    "NEW_LOGICAL_AXIOMS": 0
+  },
+  "direct_refs": 544,
+  "foundations": {
+    "propext": 28,
+    "propext, Quot.sound": 49,
+    "propext, Classical.choice, Quot.sound": 144,
+    "none": 96
+  },
+  "comparison": {
+    "theorems": 20,
+    "kernel": {
+      "PROJECT_MODULES": 1,
+      "PROJECT_CONSTANTS": 30,
+      "REPLAY_SKIPPED": 0,
+      "PARTIAL_COMPILER_HELPERS": 0,
+      "REPLAYED_THEOREM_CONSTANTS": 21,
+      "REPLAYED_SAFE_CONSTANTS": 30,
+      "NEW_LOGICAL_AXIOMS": 0
+    },
+    "index": {
+      "Comparison.exact17": {
+        "path": "checks/Comparison.lean",
+        "line": 28,
+        "module": "StudyLink"
+      },
+      "Comparison.transport17": {
+        "path": "checks/Comparison.lean",
+        "line": 36,
+        "module": "StudyLink"
+      },
+      "Comparison.pattern17": {
+        "path": "checks/Comparison.lean",
+        "line": 41,
+        "module": "StudyLink"
+      },
+      "Comparison.projection": {
+        "path": "checks/Comparison.lean",
+        "line": 56,
+        "module": "StudyLink"
+      },
+      "Comparison.instantiates": {
+        "path": "checks/Comparison.lean",
+        "line": 68,
+        "module": "StudyLink"
+      },
+      "Comparison.never": {
+        "path": "checks/Comparison.lean",
+        "line": 73,
+        "module": "StudyLink"
+      },
+      "Comparison.old_independent": {
+        "path": "checks/Comparison.lean",
+        "line": 77,
+        "module": "StudyLink"
+      },
+      "Comparison.fresh_independent": {
+        "path": "checks/Comparison.lean",
+        "line": 87,
+        "module": "StudyLink"
+      },
+      "Comparison.alternative": {
+        "path": "checks/Comparison.lean",
+        "line": 102,
+        "module": "StudyLink"
+      },
+      "Comparison.nonvacuous": {
+        "path": "checks/Comparison.lean",
+        "line": 111,
+        "module": "StudyLink"
+      },
+      "Comparison.complete_time": {
+        "path": "checks/Comparison.lean",
+        "line": 121,
+        "module": "StudyLink"
+      },
+      "Comparison.gaps_matter": {
+        "path": "checks/Comparison.lean",
+        "line": 132,
+        "module": "StudyLink"
+      },
+      "Comparison.read_day": {
+        "path": "checks/Comparison.lean",
+        "line": 143,
+        "module": "StudyLink"
+      },
+      "Comparison.named_route": {
+        "path": "checks/Comparison.lean",
+        "line": 150,
+        "module": "StudyLink"
+      },
+      "Comparison.three_people": {
+        "path": "checks/Comparison.lean",
+        "line": 161,
+        "module": "StudyLink"
+      },
+      "Comparison.no_name_rescues": {
+        "path": "checks/Comparison.lean",
+        "line": 171,
+        "module": "StudyLink"
+      },
+      "Comparison.necessary_part": {
+        "path": "checks/Comparison.lean",
+        "line": 186,
+        "module": "StudyLink"
+      },
+      "Comparison.arbitrary_name": {
+        "path": "checks/Comparison.lean",
+        "line": 197,
+        "module": "StudyLink"
+      },
+      "Comparison.free_background": {
+        "path": "checks/Comparison.lean",
+        "line": 216,
+        "module": "StudyLink"
+      },
+      "Comparison.from_bare_existence": {
+        "path": "checks/Comparison.lean",
+        "line": 224,
+        "module": "StudyLink"
+      }
+    },
+    "foundations": {
+      "Comparison.projection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.fresh_independent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.alternative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.nonvacuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.complete_time": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.gaps_matter": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.named_route": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.three_people": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.no_name_rescues": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.arbitrary_name": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.free_background": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.from_bare_existence": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.exact17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.transport17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.pattern17": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.instantiates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.never": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.old_independent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.read_day": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Comparison.necessary_part": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "rejected": [
+    "至少有一个会被非空世界推翻",
+    "凭存在断定至少有两个",
+    "凭存在断定至多有一个",
+    "凭至少两件断定至少三件",
+    "至少三件却不能推出至少两件",
+    "只有两件也能找到三个不同者",
+    "三件不能满足至少三件",
+    "只检查到两件就能覆盖第三层量词",
+    "把收到时间误作发送时间",
+    "把另一人的源头标记当成传话者姓名",
+    "把第三、四天的轮班者当成同一人",
+    "把隔日回答当作每日回答",
+    "含首日的第三天应再加三",
+    "说接收端没能区分两个预录版本",
+    "把第三天与第四天的试验对调",
+    "声称两个岗位是同一个节点"
+  ],
+  "finite": {
+    "graph": {
+      "ordered_graphs": 341,
+      "graph_cases": 317702,
+      "pairwise_crossing": 175145,
+      "dual": 144755
+    },
+    "votes": {
+      "rules": 256,
+      "rule_board_pairs": 131072,
+      "monotone": 20,
+      "mono_and_dual": 4,
+      "commuting": 24,
+      "all_three": 3
+    },
+    "names": {
+      "assignments": 256,
+      "partitions": 15,
+      "evidence_tables": 4096,
+      "consistent": 470,
+      "open": 540,
+      "distinct": 1380,
+      "equal": 900
+    },
+    "life": {
+      "slots": 7,
+      "input_tables": 4096,
+      "consistent": 486,
+      "legal_histories": 2048
+    }
+  }
+}

@@ -1,0 +1,95 @@
+home	Home	首页
+guideTitle	What follows from what we believe?	从我们相信的事，能推出什么？
+caseTitle	Bible questions	经文问答
+open	More than one answer is possible	答案尚未确定
+established	The reasons are sufficient	理由充分
+chapter	Chapter	章
+verse	Verse	节
+evaluate	Try changing the assumptions	试着调整前提
+caseIntro	These are questions from the first book.	这些问题来自第一册。
+caseHow	Select a question and see whether the reasons given are enough to answer it.	选一道题，看看给出的理由能否确定答案。
+caseSpace	These questions have their own numbers and assumptions.	这组问题有独立的编号和前提。
+caseSeparate	We examine each question on its own.	这里把每一题分开考察。
+true	The statement is true	命题成立
+false	The statement is false	命题不成立
+possibleYes	An example where the statement is true	命题成立的例子
+possibleNo	An example where the statement is false	命题不成立的例子
+caseLimit	The explanation below refers to the original set of assumptions.	下面的释义针对最初列出的全部前提。
+caseCount	Possible situations	符合前提的情形
+caseCountYes	Situations where the statement is true	命题成立的情形
+caseCountNo	Situations where the statement is false	命题不成立的情形
+caseTarget	Statement to test	要检验的命题
+caseSettings	Compare the two examples	比较两种情形
+allCases	All questions	全部问题
+caseLogic	Read the letters as short names for the statements below.	下面每个字母都代表一句话。
+law	General rule	一般规则
+interpret	Interpretation	解释
+record	What the text reports	经文记载
+belief	Assumption of faith	信仰前提
+scene	Example	例子
+originalStatus	Result with all the assumptions	采用全部前提时的结果
+series	A path through the five books	五册阅读路线
+myBible	Find a Bible in your language	查找自己语言的圣经
+online	Internet connection required	联网阅读
+privacy	Only the external Bible links require an internet connection.	只有打开外部圣经链接才需要联网。
+external	The Bible translations are published by other organizations.	链接指向其他机构出版的圣经译本。
+editions	Available editions	可选译本
+readChapter	Read the chapter	打开这一章
+selectVersion	Choose a Bible translation	选择圣经译本
+partial	Some passages are shown in English.	部分段落以英文显示。
+readEn	The English text appears where a translation is missing.	尚无可靠译稿的地方会标明英文。
+helpTranslate	Help improve the translation	帮助改进译文
+helpText	When suggesting a correction, include the language, the number and the wording you propose.	建议修改时，请写明语言、编号和你建议的说法。
+export	Save a copy	保存副本
+copyLink	Copy the link	复制链接
+copyDone	Link copied	已复制链接
+theme	Topic	主题
+display	Reading settings	阅读设置
+textSize	Text size	字号
+identical	The same person	同一个人
+twoPeople	Two different people	两个人
+personA	First person	第一人
+personB	Second person	第二人
+dayOne	First day	第一天
+dayTwo	Second day	第二天
+dayThree	Third day	第三天
+alive	Alive	活着
+dead	Dead	已死
+unknown	Unknown	未知
+loveLabel	Does the command alone guarantee that they obey?	仅凭命令就能保证遵行吗？
+sideQuestion	Does someone who serves God actually love another person whose name is in the book of life?	事奉神的人一定会实际爱另一位记在生命册上的人吗？
+stepOne	The command	命令
+stepTwo	The additional assumption	多加的一步
+stepThree	The conclusion	结论
+swap	Try changing the example	换一种情形
+sameDemo	In this example, one person is welcomed and a different person sees Jesus.	这个例子里，蒙接纳和亲见耶稣的是两个人。
+sameDemo2	In this example the same person is welcomed and sees Jesus.	这个例子里，蒙接纳和亲见耶稣的是同一个人。
+clearWhy	Temporarily set aside all the new assumptions.	暂时放下所有新增前提。
+shareHint	The numbers stay the same in every language.	不同语言沿用同一套编号。
+critical	Why this step matters	这一步为什么重要
+supports	What supports this claim?	这项结论依靠什么？
+core	How the conclusions are related	结论之间的关系
+pageNote	Select an entry to see the details.	选一条，查看详细说明。
+bookOne	From myself to my neighbor	从「我」到邻舍
+bookTwo	From existence to Christ?	从存在到基督？
+bookThree	The inner structure of existence	存在的内在结构
+bookFour	A few assumptions and Christian doctrine	少量公理与教义
+bookFive	Recognizing Christ	认出基督
+guide	How to read this study	怎样读这项研究
+indexTitle	Study materials	研读材料
+download	Download	下载
+proofCode	Proofs and source code	证明与源代码
+independent	Independent verification	独立复验
+conditional	The conclusions depend on the assumptions.	结论取决于所接受的前提。
+review	The wording has not been checked by a native speaker.	译文尚未经母语读者审校。
+further	Beyond the first example	读完第一个例子之后
+proofStep	Follow the argument	跟着推一步
+oneMore	The reasoning depends on this additional rule.	这一步推理依赖下面这条规则。
+teaching	For discussion	一起讨论
+yesPlain	There is enough information to draw this conclusion.	这些信息足以推出结论。
+noPlain	We do not have enough information to draw this conclusion.	这些信息还不足以推出结论。
+testResult	What changes?	哪些结果会变？
+oldCount	The earlier assumptions already give us the first group of conclusions.	原来的前提已经足以推出第一组结论。
+fullSet	Accept all the assumptions	采用全部前提
+summary	In brief	简要说明
+findMore	Explore another question	再选一个问题

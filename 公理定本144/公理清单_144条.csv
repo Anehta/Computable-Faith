@@ -1,0 +1,145 @@
+﻿编号,类别,中文前提,按114项目标反推,经文线索,形式表达或定义,Lean 定位,备注,定本内序,来源,说明
+A0,存在,至少有一样东西存在。形式上，指定的对象范围里有成员,,,Nonempty w.X,Canon.Existence.A0,采用单列存在的约定。在已给出人名和对象的记录中，非空性往往已经隐含。,1,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+01,解释判断,凡受造的都藉道而有,直接,约 1:3,"∀ e, a.made e → a.through a.word e",Role.check .via,,3,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+03,一般原则,施作者不能参与创造自己的本体,直接,,"∀ p, a.made (a.essence p) → ¬a.through p (a.essence p)",Role.check .selfBan,,4,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+04,信仰前提,从两者向下找共同根据，可保有后者已通过的一项检验，涵盖实在、善性、分辨和供给四类,直接,,Source.four v,Role.check .meet,这是一组保留性质的要求，包含四类检验。按一个编号计数并不表示它只承诺一件事。,5,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+05,信仰前提,每个所论位格的本体，都没有与它不同的更低根据,额外,,Source.basic v,Role.check .bare,,6,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+06,一般原则,每个所考虑的情境至少有一样实在之物,直接,,"∀ w, ∃ x, a.real w x",Role.check .inhabitedWorld,,7,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+08,一般原则,每种选为正的性质都至少有一个实例,直接,,"∀ g, a.positive g → ∃ x, g x",Role.check .goodExample,,8,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+10,解释判断,通往每个人至少有一条传授路径，沿途接收者若是成员，传者也是成员,额外,,Transport.parent v,Role.check .earlier,,9,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+11,经文记录,祷文的起始传授者称呼父,直接,太 6:9,a.address a.first = a.father,Role.check .ourFather,,10,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+12,解释判断,沿每次传授保持所称呼的对象,直接,太 6:9,"∀ i j, a.sends i j → a.address i = a.address j",Role.check .sameAddress,,11,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+13,一般原则,每两个不同情境至少有一个观察者能分清,直接,,"∀ x y, x ≠ y → ∃ e, a.see e x ≠ a.see e y",Role.check .separate,,12,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+16,经文记录,有一件可见的受造物,直接,西 1:16,"∃ e, a.visible e ∧ a.made e",Role.check .seen,,13,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+17,经文记录,有一件不可见的受造物,直接,西 1:16,"∃ e, ¬a.visible e ∧ a.made e",Role.check .unseen,,14,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+18,解释判断,在说受孕的这一条里，孩子名叫耶稣,直接,路 1:31,a.named a.conceived = some a.jesus,Role.check .namesake,,15,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+20,解释判断,道是受生者,直接,约 1:14,a.begotten a.word,Role.check .son,,2,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+21,信仰前提,同一本体内，是否为父、是否受生都一样，就认作同一位,直接,,Role.separates v,Role.check .onlySon,在第 01、05 题等条件下，这条判断已经限制了位格数量。见正文第 7 页。,16,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+22,经文记录,有一处创世前的情境，父与道共享荣耀,直接,约 17:5,"∃ w, a.prior w ∧ a.gloryBefore w a.father a.word",Role.check .formerGlory,,17,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+23,信仰前提,若所承载的本体实在，位格就在场,额外,,"∀ w p, a.real w (a.essence p) → a.present w p",Role.check .presence,,18,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+24,解释判断,受生者的像不丢失其本体的可辨区别,直接,来 1:3,"∀ p, a.begotten p → ∀ x y, a.image p x = a.image p y → a.see (a.essence p) x = a.see (a.essence p) y",Role.check .icon,,19,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+25,信仰前提,父不处在受生的位置,直接,,¬a.begotten a.father,Role.check .notBorn,,20,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+26,解释判断,父不从父自己发出,额外,,¬a.origin a.father a.father,Role.check .notOwnSource,,21,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+27,解释判断,耶稣在这次差遣中不差遣自己,额外,约 15:26,¬a.mission a.jesus a.jesus,Role.check .notOwnSender,,22,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+28,解释判断,耶稣与圣灵有别,直接,约 14:16、约 14:26,a.jesus ≠ a.spirit,Role.check .relations,,23,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+29,解释判断,至少有一位受托给子的人,直接,约 17:6,"∃ i, a.people i",Role.check .given,,24,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+30,解释判断,对受托的人，道以给予生命为目的,直接,约 6:40,"∀ i, a.people i → a.goalLife a.word i",Role.check .lifeGoal,,25,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+31,解释判断,对受生者和受托的人，给生命的使命含使其复起,直接,约 6:40,"∀ p i, a.begotten p → a.people i → a.goalLife p i → a.goalRaise p i",Role.check .raiseGoal,,26,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+32,解释判断,所生孩子的母亲是马利亚,直接,太 1:18-25,a.mother a.delivered = a.mary,Role.check .mother,,27,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+33,解释判断,在所生孩子的记录中，马利亚是童女,直接,太 1:18-25,a.virgin a.mary a.delivered,Role.check .virgin,,28,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+34,解释判断,所生孩子的记录把受孕放在同房以前,直接,太 1:18-25,a.beforeUnion a.delivered,Role.check .early,,29,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+35,解释判断,所生孩子的记录把来源归给保惠师,直接,太 1:18-25,a.source a.delivered = a.helper,Role.check .agency,,30,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+36,信仰前提,把这次受孕所指的孩子认作道,直接,约 1:14,a.named a.conceived = some a.word,Role.check .childWord,受孕记录中的指称与出生记录的归属在模型中分别处理。这里并没有自动把两份记录的对象认作同一个孩子。,31,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+37,信仰前提,神性无始,直接,,a.eternal a.deity,Role.check .ever,,32,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+38,信仰前提,所取的人性有起点,直接,,¬a.eternal a.humanity,Role.check .begins,形式上只要求所取人性不具有永恒属性。哪一天开始承载人性另见 40。,33,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+39,信仰前提,受生者从取人性的起点起承载神性,直接,约 1:1,"∀ p, a.begotten p → ∀ t, a.start ≤ t → a.bears p a.deity t",Role.check .divineBearer,,34,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+40,解释判断,道自设定的时刻起承载人性,直接,约 1:14,"∀ t, a.start ≤ t → a.bears a.word a.humanity t",Role.check .assumes,,35,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+41,信仰前提,从这个起点算，受生者所承载的本性限于神性和人性,直接,,"∀ p n t, a.begotten p → a.start ≤ t → a.bears p n t → n = a.deity ∨ n = a.humanity",Role.check .twoKinds,,36,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+42,信仰前提,任取四项需要，都有同一位能获准并承担这四项,直接,,Role.four a.Repairs,Role.check .supply,一次要求对任选四种需要都有同一位能够同时满足，这比每项各有不同人能满足要强。,37,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+44,解释判断,所论位格若在第零级获准且能承担，就算作人,额外,提前 2:5,"∀ p, a.Repairs (some p) 0 → a.human (some p)",Role.check .license,,38,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+45,信仰前提,算作人却不受生的位格，至少有一级未获授权,额外,,"∀ p, a.human (some p) → ¬a.begotten p → ∃ n, ¬a.authorized (some p) n",Role.check .embodied,,39,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+47,信仰前提,其他人合在一起，至少有一级没法同时获准并承担,直接,,Finite.outside v,Role.check .finiteAgent,,40,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+48,解释判断,受生者承载神性就满足代表的神性判据,直接,,"∀ p t, a.begotten p → a.bears p a.deity t → a.divine (some p)",Role.check .divinity,,41,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+49,经文记录,有彼拉多交付的记录,直接,可 15:15,a.pilate a.order,Role.check .governor,,42,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+50,经文记录,有钉十字架的记录,直接,可 15:24,a.crucified a.cross,Role.check .crucifixion,,43,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+51,经文记录,有断气的记录,直接,可 15:37,a.deadAt a.expiry,Role.check .death,,44,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+52,经文记录,有安葬的记录,直接,可 15:46,a.buried a.grave,Role.check .grave,,45,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+53,经文记录,交付的对象是耶稣,直接,可 15:15,a.who a.order = some a.jesus,Role.check .prisoner,,46,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+57,解释判断,交付、钉十字架、断气、安葬，相邻两幕所指相同,直接,可 15:15、可 15:24、可 15:37、可 15:46,"∀ x y, DirectText.adjacent v x y → a.who x = a.who y",Role.check .sameVictim,,47,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+58,解释判断,这四幕的相邻记录依次向后,额外,可 15:15、可 15:24、可 15:37、可 15:46,"∀ x y, DirectText.adjacent v x y → a.tick x < a.tick y",Role.check .later,,48,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+60,解释判断,这次断气若属实，所指者在死亡日按人性不活,直接,可 15:37,"∀ p, a.deadAt a.expiry → a.who a.expiry = some p → ¬a.lives p a.died",Role.check .trulyDead,,49,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+61,信仰前提,采用为罪而死的解释,直接,林前 15:3,a.forSins a.expiry,Role.check .atoning,第 16 题也含这一判断。为罪而死的解释在这里已经作为前提给出。,50,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+62,信仰前提,受托者在所论医治范围内,额外,彼前 2:24,"∀ i, a.people i → a.included i",Role.check .covered,,51,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+63,信仰前提,为罪而死且能代偿的这位，使范围内的人得医治,直接,彼前 2:24,"∀ p i, a.who a.expiry = some p → a.forSins a.expiry → a.included i → a.Repairs (some p) (a.need i) → a.heals p i",Role.check .benefit,,52,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+64,经文记录,在死后至第三日的窗口内至少有一次显现见证,额外,路 24:13-36,"∃ t, a.died < t ∧ t ≤ a.third ∧ v.testimony a.jesus t",Role.check .report,,53,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+65,信仰前提,所采纳的显现见证足以担保所指之人当时按人性活着,额外,路 24:39,"∀ p t, v.testimony p t → a.lives p t",Role.check .bodily,第 64 项只给显现见证。此条再认定该见证足以证明按人性活着。,54,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+66,解释判断,死后次日仍未按人性复生,直接,,¬a.lives a.jesus (a.died + 1),Role.check .restDay,,55,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+67,解释判断,这位死后再有生命，就算复活宣告所指的事件,直接,林前 15:4,"∀ t, a.died < t → a.lives a.jesus t → a.event",Role.check .resurrection,,56,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+68,解释判断,降生起点不晚于死亡日,额外,,a.start ≤ a.died,Role.check .alreadyBorn,,57,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+69,信仰前提,神性所承担的生命不受人性死亡中断,额外,,"∀ p t, a.bears p a.deity t → a.livesAs p a.deity t",Role.check .divineLife,,58,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+70,信仰前提,耶稣在死后若再活着，次日仍活着,直接,罗 6:9,"∀ t, a.died < t → a.lives a.jesus t → a.lives a.jesus (t+1)",Role.check .permanent,,59,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+71,经文记录,按叙事，升天的是道所指的那一位,直接,徒 1:9,a.ascends a.word a.ascent,Role.check .ascentRecord,,60,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+72,解释判断,若耶稣这天升天，他就在这天得尊荣,直接,徒 2:33,a.ascends a.jesus a.ascent → a.seat a.jesus a.ascent,Role.check .honor,,61,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+73,解释判断,若耶稣这天得尊荣，他就在这天登位,直接,诗 110:1,a.seat a.jesus a.ascent → a.throne a.ascent = some a.jesus,Role.check .installation,,62,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+75,经文记录,所论者中有活人,直接,徒 10:42,"∃ i, a.live i",Role.check .living,,63,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+77,解释判断,这次审判所论之人全属活人或死者,额外,徒 10:42,"∀ i, a.live i ∨ a.dead i",Role.check .everyone,,64,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+79,信仰前提,再临时的君王审判活人及被唤起者,借助,太 25:31-32,"∀ p, a.throne a.coming = some p → ∀ i, a.live i ∨ a.raised i → a.judges p i",Role.check .jurisdiction,,65,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+80,解释判断,升天不早于所说第三日,额外,徒 1:3,a.third ≤ a.ascent,Role.check .afterThird,,66,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+81,信仰前提,只从升天日算起，在位者次日仍活着就不换人,直接,路 1:32-33,"∀ p t, a.ascent ≤ t → a.throne t = some p → a.lives p (t+1) → a.throne (t+1) = some p",Role.check .succession,,67,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+82,解释判断,在这个用语中，配受敬拜者也得称为主,额外,,"∀ p, a.worship p → a.lord p",Role.check .lordName,,68,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+83,信仰前提,受托的人有圣灵内住,额外,罗 8:9-11,"∀ i, a.people i → a.dwells a.spirit i",Role.check .guest,,69,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+84,信仰前提,复活事件成立时，父藉内住者使其居所之人复生,直接,罗 8:11,"a.event → ∀ i, a.dwells a.spirit i → a.revives a.father a.spirit i",Role.check .renew,,70,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+85,经文记录,保惠师从父出来,直接,约 15:26,a.origin a.father a.helper,Role.check .sourceHelp,,71,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+86,解释判断,父与圣灵有别,直接,约 15:26,a.father ≠ a.spirit,Role.check .sourceSpirit,,72,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+88,经文记录,耶稣差遣保惠师,直接,约 15:26,a.mission a.jesus a.helper,Role.check .sendHelp,,73,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+89,信仰前提,本体非受造，且有一位同本体者参与一切创造，这位就配受敬拜,直接,启 4:11,Source.esteem v,Role.check .revere,,74,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+90,解释判断,只问这三位，配得敬拜就配得荣耀,直接,启 4:11,"∀ p, (p = a.father ∨ p = a.jesus ∨ p = a.spirit) → a.worship p → a.glory p",Role.check .praise,,75,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+91,经文记录,所选先知有一次起始言说,直接,彼后 1:21,a.speaks a.prophet a.firstWord,Role.check .utter,,76,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+92,信仰前提,所选先知受保惠师推动,直接,彼后 1:21,a.moved a.helper a.prophet,Role.check .inspire,,77,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+93,解释判断,先知若受圣灵感动说出这里的话，这句话归于圣灵,直接,彼后 1:21,a.moved a.spirit a.prophet → a.speaks a.prophet a.firstWord → a.behind a.spirit a.firstWord,Role.check .sourceText,,78,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+94,解释判断,原话到末端至少有一条保留来源的实际传述链,额外,,Transport.record v,Role.check .chainText,,79,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+97,解释判断,成员之间相传时，双方同属一个身体,直接,林前 12:13,Source.internal v,Role.check .keepBody,,80,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+98,经文记录,有一位成员的恩赐不同于第一人,直接,林前 12:4-11,"∃ i, a.member i ∧ a.gift i ≠ a.gift a.first",Role.check .different,,81,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+99,解释判断,这批传授起于使徒,额外,弗 2:20,a.apostolic a.first,Role.check .apostle,,82,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+100,信仰前提,起始者被分别出来,借助,,a.setApart a.first,Role.check .dedicated,,83,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+101,信仰前提,进入这条成员传授链时保留奉献身份,直接,,"∀ i j, a.sends i j → a.member j → a.setApart i → a.setApart j",Role.check .carry,,84,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+102,解释判断,起始者受派到一个起始族群,额外,太 28:19,a.membersSent a.first v.field,Role.check .firstField,,85,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+103,信仰前提,通往每族至少有一条能延续差遣的路径,额外,,Transport.mission v,Role.check .connected,,86,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+105,解释判断,成员若属同一身体，洗礼就同类型,直接,弗 4:4-6,"∀ i j, a.member i → a.member j → a.body i = a.body j → a.rite i = a.rite j",Role.check .oneRite,,87,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+106,经文记录,成员中至少有一位悔改,直接,徒 2:37-41,"∃ i, a.member i ∧ a.turns i",Role.check .penitent,,88,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+107,信仰前提,所论成员悔改时得到赦免,直接,徒 2:38,"∀ i, a.member i → a.turns i → a.forgiven i",Role.check .forgive,,89,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+108,经文记录,所论者中有死者,直接,约 11:14,"∃ i, a.dead i",Role.check .deadWitness,,90,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+109,信仰前提,每位死者听见召唤,直接,约 5:28,"∀ i, a.dead i → a.hears i",Role.check .hearAll,,91,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+110,信仰前提,所说听见召唤的死者应声出来,直接,约 5:28-29,"∀ i, a.dead i → a.hears i → a.emerges i",Role.check .answer,,92,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+111,解释判断,这里死者出来表示复起,直接,约 5:29,"∀ i, a.dead i → a.emerges i → a.raised i",Role.check .emergence,,93,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+112,解释判断,新创造的起点不早于再临,直接,,a.coming ≤ a.beginning,Role.check .afterComing,,94,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+113,信仰前提,至少有一人蒙接纳,额外,启 7:9,"∃ i, a.welcomed i",Role.check .received,正文保留此项。只按第 31 题字面和未来亲见，可以不要求确实有人蒙接纳。,95,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+114,信仰前提,蒙接纳者在起点得以同住,直接,启 21:3,"∀ i, a.welcomed i → a.home i a.beginning",Role.check .entry,,96,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+115,信仰前提,只问蒙接纳者，新创造中的同住延续到次日,直接,启 22:5,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.home i (t+1)",Role.check .noExile,,97,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+116,解释判断,只问蒙接纳者，新创造中的同住带来生命,直接,,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → a.alive i t",Role.check .inhabit,,98,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+117,信仰前提,只问蒙接纳者，新创造中的同住排除眼泪,直接,启 21:4,"∀ i t, a.welcomed i → a.beginning ≤ t → a.home i t → ¬a.tears i t",Role.check .noTears,,99,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+B01,王位,把大卫的王位与第 21 题中耶稣升天后所坐的王位认作同一个,额外,,w.david = w.b.m .exalted,JointWitness.extra .david,同一人能有两个职分。仅仅由同一个人在位，推不出两个王位相同。,100,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+B02,身份判据,凡是基督的，都曾在大卫的王位上至少在位一次,借助,,LastDay.royal,JointWitness.extra .king,这是必要条件，单凭一次在位还认不出基督。,101,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+B03,身份判据,凡是基督的，每次在位以后还会有更晚一次在位,借助,,LastDay.continuing,JointWitness.extra .later,它排除最后一次在位，允许中间有间断。,102,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+B04,应许,如果西面去世，他在去世之前一定亲眼见过某一位基督,直接,路 2:26,Simeon.assurance,JointWitness.extra .assurance,此处接受保证的内容为真。若依据仅来自已经认定耶稣是基督，论证会循环。,103,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+B05,事实判断,西面确实会去世,直接,,Simeon.dies,JointWitness.extra .death,没有这一步，上一个条件句可能永远用不上。,104,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C01,王职,把诗篇第 18 篇所指的受膏王位与大卫的王位认作同一个,额外,,w.song = w.david,CompleteWork.newPay .song,这里假定两个名称指同一个王位。,105,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C02,权柄,凡配受敬拜者，均对每一位所论活人或死者有权柄,额外,,Service.sacred,CompleteWork.newPay .right,这比只说耶稣有权柄强。权柄也不能代替个人的信从。,106,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C03,传讲,耶稣在指定的传讲使命中得到能力,额外,,w.empowered (jesus w) w.mission,Supplement.asksFor .strength,C03 至 C05 须是同一项使命。,107,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C04,传讲,耶稣领受了这项使命的委派,额外,,w.mandated (jesus w) w.mission,Supplement.asksFor .commission,能说一件事与受命说这件事是两个判断。,108,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C05,传讲,耶稣实际传达了这项使命所托付的信息,额外,,w.delivered (jesus w) w.mission,Supplement.asksFor .teaching,受命不自动保证已经完成。,109,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C06,祭司,在升天的那一天，耶稣担任祭司,额外,,w.priest (jesus w) (day w),Supplement.asksFor .initial,这里指定从哪一天起算。,110,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+C07,祭司,从升天日起，若耶稣当天是祭司且次日仍活着，次日仍任祭司,额外,,Threefold.stays,Supplement.asksFor .tenure,配合 18 题和第 80 项，逐日推出祭司职分持续。,111,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F01,父的旨意,若耶稣的使命包括使某人复起，父就定意赐生命给这个人,,,"∀ i, v.a.goalRaise v.a.jesus i → x.plan v.a.root i",Basis.Inventory.Waiting.asks v x .purpose,把子的使命接到父的旨意上。,112,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F02,圣灵的凭据,圣灵内住于谁，谁就从圣灵所共有的神性得到凭据,,,(applyTo v.a x).rule .gift,Basis.Inventory.Waiting.asks v x .gift,受托者和领受凭据的人必须是同一个人。,113,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F03,应许兑现,若同一来源对同一人既有旨意又给了凭据，必有一天兑现,,,(applyTo v.a x).rule .faithful,Basis.Inventory.Waiting.asks v x .faithful,这是关于神信实的实质前提，单凭同一本体得不到。,114,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F04,死亡止息,从兑现日起，所论人群中不再有人死亡,,,(applyTo v.a x).rule .death,Basis.Inventory.Waiting.asks v x .death,范围是整个模型所论的人，强于只说领受者不死。,115,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F05,生命延续,从兑现日起，领受者持续活着,,,(applyTo v.a x).rule .life,Basis.Inventory.Waiting.asks v x .life,死亡不再发生，单独看仍不能保证有人活着。,116,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F06,相见地点,从兑现日起，领受者一直住在更新的人间,,,(applyTo v.a x).rule .home,Basis.Inventory.Waiting.asks v x .home,这一步指定地点。只有相见还可能是在别处。,117,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F07,亲身相见,若中保所共有的神性向某人兑现应许，此人将在当天或以后亲见这位中保,,,(applyTo v.a x).rule .meeting,Basis.Inventory.Waiting.asks v x .meeting,这是重要信仰前提。只有应许兑现，还推不出面对面相见。,118,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F08,当下观察,提问的今天仍有人死亡,,,(applyTo v.a x).rule .pending,Basis.Inventory.Waiting.asks v x .pending,结合 F04，可排除应许在今天或更早已兑现。,119,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F09,时间定位,耶稣升天的日子不晚于提问的今天,,,v.a.ascent ≤ x.today,Basis.Inventory.Waiting.asks v x .past,把相见放在升天之后。,120,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F10,显现的含义,若一位在更新的人间与人亲身相见，就把这位记为当天显现,,,observed v.a x,Basis.Inventory.Waiting.asks v x .observation,规则对任意位格和日子适用。,121,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+F11,日历约定,若有人在更新的人间亲见子，且从此这人长存、死亡止息，就把最早满足这些条件的日子记为再来日,,,calendar v.a x,Basis.Inventory.Waiting.asks v x .date,它给旧表的日期栏定含义。日子是否存在另由前面的条件推出。,122,原表,第4列只沿用旧表114项目标核对口径，空白不表示间接推出。
+H01,圣灵的见证,采用约翰的见证，圣灵降下，停留在耶稣身上。,,约 1:32–34,r.rests (name s),Basis.Inventory.Edition.test s r .descent,这是对特定见证和所指人物的采信。经文说到用圣灵施洗，也说到神的儿子。H01 只取停留的记号。,123,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+H02,职分与委任,谁受能力、受差遣并传达所托的信息，长任祭司，又长坐大卫的王位，就认定谁受托承担圣约使命。,,路 1:32–33，来 7:24，徒 3:22,"∀ x, ministry s x → r.covenant x",Basis.Inventory.Edition.test s r .covenant,把三项职分合成足以确认委任的条件，是这套解释的选择。长任、长坐各指从某日起一直如此。,124,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+H03,称号判据,凡同时有圣灵停留的记号、又受托承担圣约使命的人，都称为基督。,,徒 10:38，徒 2:36,"∀ x, signs s r x → entitled s x",Basis.Inventory.Edition.test s r .title,从记号认定称号的充分条件。徒 2:36 直接谈耶稣，本条推广到任何人选，须独立辩护。,125,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+G01,发出召集,每逢有人在更新的人间亲见耶稣、从此长存，且死亡从此止息，当天就有召集。,,可 13:27，帖前 4:16,"∀ t, finalDay s t → r.call t",Basis.Inventory.Edition.test s r .summons,把符合终局条件的相见与召集放在同一天。没有指定公历日期。,126,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+G02,生命册,每一位蒙接纳的人，名字都记在羔羊的生命册上。,,启 21:27,"∀ i, received s i → r.written i",Basis.Inventory.Edition.test s r .book,把“蒙接纳”与准许进入圣城对应起来。本条方向只从蒙接纳走到记名。,127,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+G03,参加聚集,凡记在册上的人，一有召集，当天就参加聚集。,,可 13:27，帖前 4:17,"∀ i t, r.written i → r.call t → r.attends i t",Basis.Inventory.Edition.test s r .gather,以记名者为召聚范围，并假定没有一人缺席。,128,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+G04,亲见耶稣,每一位参加聚集的人，都在聚集当天亲见耶稣。,,帖前 4:17，启 22:4,"∀ i t, r.attends i t → met s i t",Basis.Inventory.Edition.test s r .face,把与主相遇理解为每个人都亲眼见到耶稣。,129,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+G05,同日所在,每一位参加聚集的人，当天也在更新的人间。,,启 21:1–3，帖前 4:17,"∀ i t, r.attends i t → s.x.land i t",Basis.Inventory.Edition.test s r .place,帖前说在空中相遇。同日在更新的人间是额外的地点和时间判断，模型不描述移动过程。,130,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+R01,死者改变,死者若已复起并参加聚集，就在聚集那天经历改变。,,林前 15:52，帖前 4:16,"∀ i t, (data s).dead i → (data s).raised i → r.attends i t → r.changed i t",Basis.Inventory.Edition.test s r .departed,把复起和改变分开记录。这里还要用已复起及参加聚集两个条件。,131,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+R02,活人改变,属于活人一组的人若参加聚集，就在当天经历改变。,,林前 15:51–52,"∀ i t, (data s).live i → r.attends i t → r.changed i t",Basis.Inventory.Edition.test s r .living,允许活人经历改变，条件里没有要求他们先死亡。,132,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+R03,穿上不朽坏,每个人在经历改变的当天穿上不朽坏。,,林前 15:53–54,"∀ i t, r.changed i t → r.clothed i t",Basis.Inventory.Edition.test s r .clothing,模型把身体改变与不朽坏分作两个判断，未给出生理机制。,133,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+R04,不朽坏延续,一个人若已穿上不朽坏，而次日所论人群中无人死亡，他次日仍穿着不朽坏。,,林前 15:54，启 21:4,"∀ i t, r.clothed i t → ¬(history s).mortality (t+1) → r.clothed i (t+1)",Basis.Inventory.Edition.test s r .keep,按相邻两天表述延续的规则，用于逐日推理。,134,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+R05,衔接两日,一个人从经历改变的当天起，直到新创造开始那天，都持续活着。,,帖前 4:17，林前 15:52–54,"∀ i t, r.changed i t → ∀ u, t ≤ u → u ≤ (data s).beginning → (data s).alive i u",Basis.Inventory.Edition.test s r .passage,若两天不同，填补这段时间。两个端点都包括在内，起点晚于终点时不约束任何日子。,135,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+S01,内住与归属,凡有圣灵内住的人，都属基督。,,罗 8:9、14–15,"∀ i, spiritIn s i → r.belongs i",Basis.Inventory.Edition.test s r .indwelling,“没有基督的灵，就不属基督”只能给出必要方向。这里另取内住足以确认归属的解释。,136,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+S02,记名与归属,凡名字记在羔羊生命册上的人，都属基督。,,启 21:27，启 14:4,"∀ i, r.written i → r.belongs i",Basis.Inventory.Edition.test s r .lamb,把记名理解成归属羔羊。这个解释不单靠一节经文的字面得出。,137,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+S03,儿女的名分,若一个人属基督，且耶稣差遣了圣灵，这个人就得儿女的名分。,,加 4:4–7，罗 8:14–15,"∀ i, r.belongs i → (data s).mission (data s).jesus (data s).spirit → r.adopted i",Basis.Inventory.Edition.test s r .adoption,加 4:6 从已有名分说到神差儿子的灵。本条把归属与子的差遣合用，另须解释施行者和推理方向。,138,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+S04,承受产业,凡得儿女名分的人，也是后嗣，可以承受产业。,,罗 8:17，加 4:7,"∀ i, r.adopted i → r.heir i",Basis.Inventory.Edition.test s r .inherit,这里只取儿女与后嗣的关系，未处理同受苦与同得荣耀的条件。,139,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+S05,长久代求,若一个人属基督，且耶稣长任祭司，耶稣就为这个人代求。,,来 7:24–25,"∀ i, r.belongs i → Threefold.office (story s) (name s) → r.pleads i",Basis.Inventory.Edition.test s r .advocate,用属基督者解释经文所说靠他来到神面前的人，须说明这两个范围的对应。,140,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+S06,审判与定罪,若耶稣为某人代求，也审判他，且耶稣为罪而死并复活，就不定这人的罪。,,罗 8:33–34,"∀ i, r.pleads i → (data s).judges (data s).jesus i → (data s).forSins (data s).expiry → (data s).event → ¬r.condemned i",Basis.Inventory.Edition.test s r .verdict,这是对代求效力的信仰判断。它没有把所有受审者都列为蒙赦免者。,141,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+L01,开始事奉,凡是后嗣又参加聚集的人，在聚集那天事奉神。,,启 22:3，罗 8:17,"∀ i t, r.heir i → r.attends i t → r.serves i t",Basis.Inventory.Edition.test s r .worship,把参加聚集的后嗣归入事奉者，并指定从聚集当天开始。,142,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+L02,继续事奉,若一个人今天事奉神，次日仍穿着不朽坏，他次日也事奉神。,,启 22:3–5,"∀ i t, r.serves i t → r.clothed i (t+1) → r.serves i (t+1)",Basis.Inventory.Edition.test s r .enduring,“今天”可指所考察的任何一天。用一日到次日的规则表达持续事奉。,143,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。
+L03,实行相爱,若甲当天事奉神，乙是另一位记名的人，甲当天就实际爱乙。,,约 13:34，林前 13:8,"∀ i j t, i ≠ j → r.serves i t → r.written j → r.loves i j t",Basis.Inventory.Edition.test s r .love,从相爱的命令到实际遵行，需要另作假设。这里先给出一个方向，交换两人后才得到彼此相爱。,144,本次加入,不计入旧114项核对，本次删项影响见新增依赖表。

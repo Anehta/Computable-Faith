@@ -1,0 +1,671 @@
+{
+  "status": "PASS",
+  "leanCacheInArchive": false,
+  "temporaryCopyWithChineseAndSpaces": true,
+  "secondVolumeIndependentImportRoots": [
+    "Arche",
+    "Std"
+  ],
+  "markdownLinks": 6870,
+  "checked": "2026-12-27T21:50:45+08:00",
+  "package": {
+    "result": "PASS",
+    "files": 309,
+    "verified": 308,
+    "bytes": 20007772,
+    "expanded": 45268873,
+    "sha256": "01244de52a72167d95701debcd41636cf1f9a87c1783e92c74b5f45c41c86911",
+    "manifest": 28030,
+    "checked": "2026-12-27T21:50:03+08:00"
+  },
+  "readerChecks": {
+    "reader": {
+      "structures": 104,
+      "fieldCount": 716,
+      "traced": 2021,
+      "cupModels": 32,
+      "twinChecks": 8,
+      "waterPairs": 99990,
+      "articles": 31,
+      "topicAnchors": 158,
+      "patterns": 384,
+      "accepted": 1,
+      "focusCases": 124,
+      "focusMarks": 66,
+      "cores": 278,
+      "cuts": 867,
+      "coreRows": 2852,
+      "witnesses": 15118,
+      "selectionsTried": 34,
+      "cfChecks": 16,
+      "cfAttempts": 6336,
+      "roundTrips": 1190,
+      "proofs": 1421,
+      "rows": 2496,
+      "drops": 539,
+      "conditional": 160,
+      "attempts": 4480,
+      "plans": 136962,
+      "pledges": 128,
+      "walks": 1085,
+      "networks": 10976,
+      "algebras": 8,
+      "schedules": 405,
+      "verses": 31021,
+      "chapters": 1189,
+      "cases": 265,
+      "numbers": 58,
+      "layouts": 185,
+      "local_links": 155,
+      "browser": "149.0.7827.55",
+      "network_requests": 0,
+      "console_errors": 0,
+      "status": "PASS",
+      "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+    },
+    "book1": {
+      "status": "PASS",
+      "pages": 69,
+      "plain_explanations": 36,
+      "screen_widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "html_links": 652,
+      "proof_links": 251,
+      "pdf_links": 215,
+      "unique_reference_urls": 24,
+      "bookmarks": 186,
+      "pdf_bytes": 6956321,
+      "pdf_sha256": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+      "html_sha256": "64fbc1c8126991c59a4f4d00a1bcec33856638379a64cd109912b3d05cd2c77b",
+      "reader_sha256": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5"
+    },
+    "book2": {
+      "pages": 72,
+      "bookmarks": 125,
+      "links": 474,
+      "destinations": 168,
+      "glyphs_checked": 46413,
+      "formula_explanations": 26,
+      "theorem_notes": 337,
+      "definition_page": 4,
+      "pdf_bytes": 5648081,
+      "pdf_sha256": "79831956badb27d93a59aef24260e9cb31f15a5c4477277e27ea207a036602a0",
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "opened_proofs": 337,
+      "third_day_matches": 18,
+      "experiments": {
+        "graph": 64,
+        "vote": 2048,
+        "delay": 18,
+        "shifts": 4,
+        "roads": 2,
+        "count": 1728
+      },
+      "html_bytes": 687623,
+      "html_sha256": "0f37f3f593e72157429ad9bc69d1ec77680b317ebf3112777d1c9c9b06b680b5",
+      "status": "PASS",
+      "network_requests": 0
+    }
+  },
+  "files": {
+    "output/pdf/从我到邻舍.pdf": "1585ea27b456970c827a60c0f0374580031b384dda50fcf0eda990d2f57a0c54",
+    "output/pdf/从存在到基督.pdf": "79831956badb27d93a59aef24260e9cb31f15a5c4477277e27ea207a036602a0",
+    "开始阅读.html": "36cb91c82771c751fa493baba21d9091757720b70f5be11708d657658299d7d5",
+    "研究报告.html": "64fbc1c8126991c59a4f4d00a1bcec33856638379a64cd109912b3d05cd2c77b",
+    "从存在出发/开始阅读.html": "0f37f3f593e72157429ad9bc69d1ec77680b317ebf3112777d1c9c9b06b680b5",
+    "本地成果包.zip": "01244de52a72167d95701debcd41636cf1f9a87c1783e92c74b5f45c41c86911"
+  },
+  "revision": {
+    "chapter": "我们为什么要做形式化证明",
+    "page": 6,
+    "changedContents": [
+      "docs/研究稿.txt",
+      "output/pdf/从我到邻舍.pdf",
+      "verification/报告检查.json",
+      "研究报告.html"
+    ],
+    "changedPdfPages": [
+      2,
+      6
+    ],
+    "pages": 69,
+    "unchangedPagesByTextAndPixels": 67,
+    "verifiedPdfLinks": {
+      "cover": 1,
+      "toc": 2,
+      "paths": 42,
+      "repairs": 43,
+      "event": 49
+    },
+    "allExtractedEntriesChecked": 309,
+    "extractedReportRetested": true,
+    "completeLeanRebuildThisEdit": false,
+    "leanInputsUnchanged": true,
+    "verifiedInputCounts": [
+      178,
+      39,
+      103
+    ],
+    "isolatedLeanChecks": [
+      "withAdditionalPremise",
+      "statementAloneDoesNotSettleIt",
+      "repeatingOneAssumption"
+    ]
+  },
+  "previousFullLeanVerification": {
+    "archive": "归档/上册第6页改写前/解包复验.json",
+    "checked": "2026-12-27T21:09:51+08:00",
+    "zipSha256": "8014182f8bf7f65f75b8c35926b09ec1fad95c38b33ab0fa85b27e2a60185ff3",
+    "freshCommand": "两册复验.cmd --no-pause",
+    "excludedResultFields": [
+      "started",
+      "finished",
+      "duration",
+      "seconds"
+    ],
+    "runs": {
+      "Logos": {
+        "initialStarted": "2026-12-27T18:38:01+08:00",
+        "initialFinished": "2026-12-27T18:40:55+08:00",
+        "initialSeconds": 173.47,
+        "sameExceptTiming": true,
+        "sameFiles": {
+          "inputs.json": "ad2477955c41f78a927e2b0dc95dc7198543cdbc4800ecedbfc36cce371d99c3",
+          "trace.json": "2dac42aaba91a13a4d8fe07009f727742e74f592c7b42f18d3d858ab2f34f464",
+          "报告检查.json": "1766dd3328f303a0e87dd71b74324513151b87f9f92907b470358b4abb4caa2e",
+          "dependencies.json": "98a8857a41ddd643c50c9a19fd83bd47ef1226aac31eb1d999e2d01086d324bd",
+          "阅读页检查.json": "1df9ee026ceb040c66c248252d1f05f53a305c442bdd2b3d7c96bd1ccf1f5210"
+        },
+        "freshResult": {
+          "status": "PASS",
+          "started": "2026-12-27T21:05:19+08:00",
+          "finished": "2026-12-27T21:08:13+08:00",
+          "mode": "fresh",
+          "env": {
+            "Lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+            "Python": "3.12.11",
+            "OS": "Windows AMD64"
+          },
+          "statistics": {
+            "text": {
+              "books": 66,
+              "chapters": 1189,
+              "records": 31021,
+              "addresses": 31092,
+              "merged": 70,
+              "gaps": 11,
+              "notes": 1013,
+              "different": 0
+            },
+            "sources": {
+              "vpl": "6283137b11bd8181b56f36be2ebd39bbd99102809ef2e0cc74c3d6af954f2265",
+              "usfm": "cfb125d2d9de4bde3d5b9f1ca5f3f5f703a091e1b1cf67279399ea26d4d36214"
+            },
+            "groups": 19,
+            "cases": 265,
+            "proved": 231,
+            "open": 34,
+            "active": 160,
+            "premises": 605,
+            "by_kind": {
+              "经": 383,
+              "释": 189,
+              "例": 10,
+              "规": 19,
+              "信": 4
+            },
+            "drop_tests": 539,
+            "premise_records": 818,
+            "comparison_records": 496,
+            "numeric_records": 228,
+            "used_before_schedule": 1446,
+            "morning_anchors": 19,
+            "focus_anchors": 66,
+            "focus_rows": 60,
+            "doctrine_refs": 158,
+            "doctrine_distinct": 140,
+            "used_any": 1468,
+            "premise_books": 66,
+            "premise_chapters": 202,
+            "gospels": {
+              "MAT": 28,
+              "MRK": 16,
+              "LUK": 24,
+              "JHN": 21
+            },
+            "model_slots": 807,
+            "aliases": 7,
+            "support": {
+              "cores": 278,
+              "cuts": 867,
+              "multiple": 11,
+              "by_kind": {
+                "经": [
+                  65,
+                  0,
+                  200
+                ],
+                "经释": [
+                  208,
+                  1,
+                  56
+                ],
+                "经释规": [
+                  222,
+                  1,
+                  42
+                ],
+                "经释规信": [
+                  223,
+                  1,
+                  41
+                ],
+                "经释规信例": [
+                  232,
+                  1,
+                  32
+                ]
+              }
+            },
+            "local_atoms": 824,
+            "independent_answers": 32,
+            "tokens": 262,
+            "comparisons": 58,
+            "by_result": {
+              "比对": 44,
+              "条件计算": 4,
+              "差异": 10
+            }
+          },
+          "modules": 132,
+          "theorems": 1421,
+          "structures": 104,
+          "direct_refs": 2021,
+          "families": {
+            "general": 1098,
+            "number": 58,
+            "argument": 265
+          },
+          "checks_generated": 37,
+          "kernel": {
+            "PROJECT_MODULES": 132,
+            "PROJECT_CONSTANTS": 22701,
+            "REPLAY_SKIPPED": 16175,
+            "PARTIAL_COMPILER_HELPERS": 34,
+            "REPLAYED_THEOREM_CONSTANTS": 2907,
+            "REPLAYED_SAFE_CONSTANTS": 6526,
+            "NEW_LOGICAL_AXIOMS": 0
+          },
+          "foundations": {
+            "propext, Classical.choice, Quot.sound": 756,
+            "propext": 155,
+            "propext, Quot.sound": 239,
+            "none": 268,
+            "Quot.sound": 3
+          },
+          "rejected": [
+            "把应当彼此相爱的条件句误读为已经领受",
+            "领受并承认先爱却拒绝 D03 的结论",
+            "把未排除互相冲突条件的 128 种设置都算进联合检验",
+            "事前机会相等就声称等分在完全揭示后仍能使线性收益最高",
+            "把三十一个主题误报成三十二个",
+            "把九项检查的全部纸面组合都说成可能",
+            "安息日已复生却在较晚的探墓日之前仍未复生",
+            "把第三日的含首日计数错写成从受死日加三",
+            "声称精读解释一旦全部启用就没有开放项",
+            "混淆已经联合判定与额外解释",
+            "把 8 种完整答案组合篡改为 7 种",
+            "声称五条就能完成指定的去重修订",
+            "把反事实检验错看成只改事件本身",
+            "漏掉最终支配权对不再死的联动",
+            "差额只有三百却把中间宗族改作八千二百",
+            "两份归回名单重叠人数少于共同总数允许的下限",
+            "声称允许各差四百九十九就能同时解释铜海的两个容量",
+            "把利未宗族之和强行改为记载的总数",
+            "删掉保真的前提后仍声称必然复活",
+            "只凭空墓记录断定复活",
+            "把合节内的编号再占用一次",
+            "把条件句擅改成无条件断言",
+            "把正文数词的数值擅改一岁",
+            "把不同字句申报为同一章的相同原文",
+            "未满足共同分母与阈值却宣称通过换位检验",
+            "把起点误认作它的第一幅像",
+            "把交替换位两步后的返回量写成零",
+            "强行把最后报信与彼得同一次行程排成循环",
+            "把两个不等可能的位置误报为同时适合线性和截断评价",
+            "把 33 位二进制答案误当作足够区分所有撤下四项后的组合",
+            "把五条最小推导路径误当作四条",
+            "把身份互换后的自利当成同等关切",
+            "把马太的天快亮改作日出仍要求原句核对通过"
+          ],
+          "duration": 174.11,
+          "seconds": {
+            "decode": 2.03,
+            "build": 78.31,
+            "chapters": 2.22,
+            "dependencies": 11.75,
+            "index": 2.42,
+            "replay": 76.83,
+            "negative": 0.52
+          }
+        }
+      },
+      "Arche": {
+        "initialStarted": "2026-12-27T20:27:46+08:00",
+        "initialFinished": "2026-12-27T20:29:06+08:00",
+        "initialSeconds": 80.34,
+        "sameExceptTiming": true,
+        "sameFiles": {
+          "inputs.json": "b56ebef6fe0ebc5b89cd1c603a2741d8b06401209e253581f8fac9d169d0b723",
+          "trace.json": "2922e5d5885628a0c77292c7d0cea490c161199d5f5f7e86f8fb7930606f2c2f",
+          "报告检查.json": "da9f7a3cd092ea9256e1bf96fe103b44b76b8e42ab09153d299c27c5e99a9148",
+          "corrections.txt": "489493dd3f45f52139b414c4467dd67c984e0e50c6cb9b075a24e5b473f25945",
+          "negative-input.txt": "820351efbad2f9a84f20d040db64aa7dc0879c6b4690d5e9769ead36c781e80f"
+        },
+        "freshResult": {
+          "status": "PASS",
+          "mode": "fresh",
+          "started": "2026-12-27T21:08:14+08:00",
+          "finished": "2026-12-27T21:09:34+08:00",
+          "seconds": 80.55,
+          "lean": "Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)",
+          "python": "3.12.11",
+          "modules": 31,
+          "theorems": 317,
+          "kernel": {
+            "PROJECT_MODULES": 31,
+            "PROJECT_CONSTANTS": 1133,
+            "REPLAY_SKIPPED": 256,
+            "PARTIAL_COMPILER_HELPERS": 8,
+            "REPLAYED_THEOREM_CONSTANTS": 505,
+            "REPLAYED_SAFE_CONSTANTS": 877,
+            "NEW_LOGICAL_AXIOMS": 0
+          },
+          "direct_refs": 544,
+          "foundations": {
+            "propext": 28,
+            "propext, Quot.sound": 49,
+            "propext, Classical.choice, Quot.sound": 144,
+            "none": 96
+          },
+          "comparison": {
+            "theorems": 20,
+            "kernel": {
+              "PROJECT_MODULES": 1,
+              "PROJECT_CONSTANTS": 30,
+              "REPLAY_SKIPPED": 0,
+              "PARTIAL_COMPILER_HELPERS": 0,
+              "REPLAYED_THEOREM_CONSTANTS": 21,
+              "REPLAYED_SAFE_CONSTANTS": 30,
+              "NEW_LOGICAL_AXIOMS": 0
+            },
+            "index": {
+              "Comparison.exact17": {
+                "path": "checks/Comparison.lean",
+                "line": 28,
+                "module": "StudyLink"
+              },
+              "Comparison.transport17": {
+                "path": "checks/Comparison.lean",
+                "line": 36,
+                "module": "StudyLink"
+              },
+              "Comparison.pattern17": {
+                "path": "checks/Comparison.lean",
+                "line": 41,
+                "module": "StudyLink"
+              },
+              "Comparison.projection": {
+                "path": "checks/Comparison.lean",
+                "line": 56,
+                "module": "StudyLink"
+              },
+              "Comparison.instantiates": {
+                "path": "checks/Comparison.lean",
+                "line": 68,
+                "module": "StudyLink"
+              },
+              "Comparison.never": {
+                "path": "checks/Comparison.lean",
+                "line": 73,
+                "module": "StudyLink"
+              },
+              "Comparison.old_independent": {
+                "path": "checks/Comparison.lean",
+                "line": 77,
+                "module": "StudyLink"
+              },
+              "Comparison.fresh_independent": {
+                "path": "checks/Comparison.lean",
+                "line": 87,
+                "module": "StudyLink"
+              },
+              "Comparison.alternative": {
+                "path": "checks/Comparison.lean",
+                "line": 102,
+                "module": "StudyLink"
+              },
+              "Comparison.nonvacuous": {
+                "path": "checks/Comparison.lean",
+                "line": 111,
+                "module": "StudyLink"
+              },
+              "Comparison.complete_time": {
+                "path": "checks/Comparison.lean",
+                "line": 121,
+                "module": "StudyLink"
+              },
+              "Comparison.gaps_matter": {
+                "path": "checks/Comparison.lean",
+                "line": 132,
+                "module": "StudyLink"
+              },
+              "Comparison.read_day": {
+                "path": "checks/Comparison.lean",
+                "line": 143,
+                "module": "StudyLink"
+              },
+              "Comparison.named_route": {
+                "path": "checks/Comparison.lean",
+                "line": 150,
+                "module": "StudyLink"
+              },
+              "Comparison.three_people": {
+                "path": "checks/Comparison.lean",
+                "line": 161,
+                "module": "StudyLink"
+              },
+              "Comparison.no_name_rescues": {
+                "path": "checks/Comparison.lean",
+                "line": 171,
+                "module": "StudyLink"
+              },
+              "Comparison.necessary_part": {
+                "path": "checks/Comparison.lean",
+                "line": 186,
+                "module": "StudyLink"
+              },
+              "Comparison.arbitrary_name": {
+                "path": "checks/Comparison.lean",
+                "line": 197,
+                "module": "StudyLink"
+              },
+              "Comparison.free_background": {
+                "path": "checks/Comparison.lean",
+                "line": 216,
+                "module": "StudyLink"
+              },
+              "Comparison.from_bare_existence": {
+                "path": "checks/Comparison.lean",
+                "line": 224,
+                "module": "StudyLink"
+              }
+            },
+            "foundations": {
+              "Comparison.projection": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.fresh_independent": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.alternative": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.nonvacuous": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.complete_time": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.gaps_matter": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.named_route": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.three_people": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.no_name_rescues": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.arbitrary_name": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.free_background": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.from_bare_existence": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.exact17": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.transport17": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.pattern17": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.instantiates": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.never": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.old_independent": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.read_day": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ],
+              "Comparison.necessary_part": [
+                "propext",
+                "Classical.choice",
+                "Quot.sound"
+              ]
+            }
+          },
+          "rejected": [
+            "至少有一个会被非空世界推翻",
+            "凭存在断定至少有两个",
+            "凭存在断定至多有一个",
+            "凭至少两件断定至少三件",
+            "至少三件却不能推出至少两件",
+            "只有两件也能找到三个不同者",
+            "三件不能满足至少三件",
+            "只检查到两件就能覆盖第三层量词",
+            "把收到时间误作发送时间",
+            "把另一人的源头标记当成传话者姓名",
+            "把第三、四天的轮班者当成同一人",
+            "把隔日回答当作每日回答",
+            "含首日的第三天应再加三",
+            "说接收端没能区分两个预录版本",
+            "把第三天与第四天的试验对调",
+            "声称两个岗位是同一个节点"
+          ],
+          "finite": {
+            "graph": {
+              "ordered_graphs": 341,
+              "graph_cases": 317702,
+              "pairwise_crossing": 175145,
+              "dual": 144755
+            },
+            "votes": {
+              "rules": 256,
+              "rule_board_pairs": 131072,
+              "monotone": 20,
+              "mono_and_dual": 4,
+              "commuting": 24,
+              "all_three": 3
+            },
+            "names": {
+              "assignments": 256,
+              "partitions": 15,
+              "evidence_tables": 4096,
+              "consistent": 470,
+              "open": 540,
+              "distinct": 1380,
+              "equal": 900
+            },
+            "life": {
+              "slots": 7,
+              "input_tables": 4096,
+              "consistent": 486,
+              "legal_histories": 2048
+            }
+          }
+        }
+      }
+    }
+  }
+}
